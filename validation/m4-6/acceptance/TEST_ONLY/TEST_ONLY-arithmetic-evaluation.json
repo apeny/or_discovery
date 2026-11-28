@@ -1,0 +1,132 @@
+{
+  "truth": true,
+  "complete": true,
+  "budget_exhausted": false,
+  "evaluations": 12,
+  "certificate": {
+    "certificate_id": 2,
+    "node_path": "/expression",
+    "bindings": {},
+    "truth": true,
+    "quantifier": "ForAll",
+    "symbol_id": "x",
+    "domain_ref": "463f2998327eb3a694145e6014444480b2235be84aa6cfd57871cc64f1cd816c",
+    "original_domain_ref": "463f2998327eb3a694145e6014444480b2235be84aa6cfd57871cc64f1cd816c",
+    "cases": [
+      {
+        "value": 0,
+        "child": 0,
+        "truth": true
+      },
+      {
+        "value": 1,
+        "child": 1,
+        "truth": true
+      }
+    ],
+    "complete": true,
+    "all_cases_known": true
+  },
+  "certificates": [
+    {
+      "certificate_id": 0,
+      "node_path": "/expression/body",
+      "bindings": {
+        "x": 0
+      },
+      "truth": true,
+      "comparison_trace_id": 1
+    },
+    {
+      "certificate_id": 1,
+      "node_path": "/expression/body",
+      "bindings": {
+        "x": 1
+      },
+      "truth": true,
+      "comparison_trace_id": 3
+    },
+    {
+      "certificate_id": 2,
+      "node_path": "/expression",
+      "bindings": {},
+      "truth": true,
+      "quantifier": "ForAll",
+      "symbol_id": "x",
+      "domain_ref": "463f2998327eb3a694145e6014444480b2235be84aa6cfd57871cc64f1cd816c",
+      "original_domain_ref": "463f2998327eb3a694145e6014444480b2235be84aa6cfd57871cc64f1cd816c",
+      "cases": [
+        {
+          "value": 0,
+          "child": 0,
+          "truth": true
+        },
+        {
+          "value": 1,
+          "child": 1,
+          "truth": true
+        }
+      ],
+      "complete": true,
+      "all_cases_known": true
+    }
+  ],
+  "counterexample_bindings": [],
+  "trace": [
+    {
+      "trace_id": 0,
+      "kind": "assignment",
+      "node_path": "/expression",
+      "bindings": {
+        "x": 0
+      },
+      "quantifier": "ForAll",
+      "value_ref": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    {
+      "trace_id": 1,
+      "kind": "comparison",
+      "node_path": "/expression/body",
+      "bindings": {
+        "x": 0
+      },
+      "operator": "eq",
+      "left_ref": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "right_ref": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "truth": true,
+      "comparison_semantics": "literal_AST_bounds_no_extra_epsilon"
+    },
+    {
+      "trace_id": 2,
+      "kind": "assignment",
+      "node_path": "/expression",
+      "bindings": {
+        "x": 1
+      },
+      "quantifier": "ForAll",
+      "value_ref": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    {
+      "trace_id": 3,
+      "kind": "comparison",
+      "node_path": "/expression/body",
+      "bindings": {
+        "x": 1
+      },
+      "operator": "eq",
+      "left_ref": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "right_ref": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "truth": true,
+      "comparison_semantics": "literal_AST_bounds_no_extra_epsilon"
+    }
+  ],
+  "values": {
+    "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9": 0,
+    "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b": 1,
+    "463f2998327eb3a694145e6014444480b2235be84aa6cfd57871cc64f1cd816c": [
+      0,
+      1
+    ]
+  },
+  "formal_verification": false
+}

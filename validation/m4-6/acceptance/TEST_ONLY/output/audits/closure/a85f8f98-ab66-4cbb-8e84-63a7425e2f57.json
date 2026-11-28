@@ -1,0 +1,51 @@
+{
+  "content_sha256": "e128125c2e3724f778d7501fcf2899e1f8ea2fbccef0ddc096d1deddc4613f24",
+  "created_at": "2026-11-28T09:27:47.319567+00:00",
+  "payload": {
+    "bundle_content_sha256": "897903f07a4aad57b9009629a562102d82ee158c7e816f1e84214ceaf46c7972",
+    "bundle_id": "a85f8f98-ab66-4cbb-8e84-63a7425e2f57",
+    "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\bundles\\a85f8f98-ab66-4cbb-8e84-63a7425e2f57.json",
+    "completeness": "complete_for_explicit_request",
+    "counts": {
+      "counterexample_refs": 1,
+      "difference_rows": 3,
+      "violated_rows": 1
+    },
+    "errors": [],
+    "formal_verification": false,
+    "freshness": "current",
+    "hash_authentication": "File hashes establish byte identity, not an external signature or proof.",
+    "numerical_evidence_only": true,
+    "omissions": [],
+    "request": {
+      "approved_source_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY"
+      ],
+      "experiments_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\inputs\\experiments"
+      ],
+      "limits": {
+        "max_counterexamples": 10000,
+        "max_experiments": 100,
+        "max_refs": 12000,
+        "max_report_rows": 100000,
+        "max_reports": 1000,
+        "max_total_bytes": 134217728
+      },
+      "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output",
+      "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+      "project_manifest_path": null,
+      "properties_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\inputs\\properties",
+      "property_ids": [
+        "873f2e71-e062-41ec-851a-1bad9493ada3"
+      ],
+      "research_question": "Trace the numerical inventory evidence."
+    },
+    "row_index_file_sha256": "1be4a506f187843a8c61acc50288428cbfeaff0a6264046cefa2315184cee7e3",
+    "row_index_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\difference-row-index.json"
+  },
+  "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+  "record_id": "9e0f25f5-7358-43fc-9786-7b63ba6a53f9",
+  "record_type": "evidence_closure_audit",
+  "schema_version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "commit": "3fe2618870808d8c20912ab8b5aff80af275a1de",
+  "source_executed": false,
+  "sources": [
+    {
+      "repository_path": "src/archon/commands/init/command.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Archon/3fe2618870808d8c20912ab8b5aff80af275a1de/src/archon/commands/init/command.py",
+      "sha256": "0e32e73ad93f24b759a1f4b8365be56183bc3a836ac23ccb2e86231df041c349"
+    },
+    {
+      "repository_path": "src/archon/commands/loop/command.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Archon/3fe2618870808d8c20912ab8b5aff80af275a1de/src/archon/commands/loop/command.py",
+      "sha256": "dcf4d7239d160a1adcc9511706c8b0acf28499385fdaa079ff8ef4e0327606e5"
+    }
+  ]
+}

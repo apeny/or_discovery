@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-28T09:44:22.739419+00:00",
+  "baseline_files_checked": 3257,
+  "changed": [],
+  "tested_new_sources_checked": 9,
+  "tested_sources_changed": [],
+  "all_unchanged": true,
+  "baseline_manifest_sha256": "e421d6b74be50a91e23f59bcfcd015925cf1c857e5a19e768370246010eb3cfc"
+}

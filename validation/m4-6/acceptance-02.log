@@ -1,0 +1,4 @@
+danus proof_kernel_verified None
+archon proof_kernel_verified None
+negative proof_compile_failed lean_compilation_or_kernel_failed
+ACCEPTANCE_PASSED: 2 real Lean attestations, 1 real compilation failure, 0 native/model executions

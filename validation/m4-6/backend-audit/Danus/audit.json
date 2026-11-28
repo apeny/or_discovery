@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-28T09:13:53.412350+00:00",
+  "repository_url": "https://github.com/frenzymath/Danus.git",
+  "branch": "codex",
+  "commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "sources": [
+    {
+      "repository_path": "README.md",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/README.md",
+      "sha256": "24abd1150deb8b94db7d65c3c8fc80f82d033d6472ac8c89833ad9fd4367a046"
+    },
+    {
+      "repository_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/LICENSE",
+      "sha256": "d51dbb6676bff13e23abd800608ec96bd6e637fd5b5194ef9ea8d848416d8ef3"
+    },
+    {
+      "repository_path": "pyproject.toml",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/pyproject.toml",
+      "sha256": "3d884d87bf27af2ac6c5a5a8ebfb549801bd9267f2210286ea9f8ea7ce127e85"
+    },
+    {
+      "repository_path": "danus/orchestration/cli.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/danus/orchestration/cli.py",
+      "sha256": "181934bdfc6ee50414716cf811b8f95a42edb4de2135d1e62d3bdf5fc3c1c62a",
+      "callables": [
+        "_read_pid",
+        "_alive",
+        "_read_status",
+        "do_assign",
+        "do_finalize",
+        "_start_one",
+        "do_start",
+        "worker_status",
+        "do_status",
+        "do_list",
+        "_fmt_list",
+        "_fmt_status",
+        "_stop_one",
+        "do_stop",
+        "_task_from_args",
+        "build_parser",
+        "main"
+      ]
+    },
+    {
+      "repository_path": "danus/execution/layout.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/danus/execution/layout.py",
+      "sha256": "f79023522af41c0961098444b0522d43e727469ae1e54046de2d81a028b4a4e8",
+      "callables": [
+        "repo_root",
+        "agents_root",
+        "worker_md",
+        "worker_skills_dir",
+        "project_dir",
+        "workers_dir",
+        "worker_dir",
+        "list_workers",
+        "list_projects",
+        "resolve_target",
+        "target_worker_dirs",
+        "parse_roles",
+        "name",
+        "project_dir",
+        "project",
+        "task",
+        "role",
+        "pid",
+        "lock",
+        "stop",
+        "status",
+        "logs",
+        "local_memory",
+        "codex_config"
+      ]
+    },
+    {
+      "repository_path": "danus/execution/scaffold.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/danus/execution/scaffold.py",
+      "sha256": "4771671a508e957d19ae59a118304a8ccacf003f3b920af7fa9a71b16953d225",
+      "callables": [
+        "atomic_write",
+        "_toml_str",
+        "symlink",
+        "_verify_url",
+        "_default_model",
+        "write_codex_config",
+        "do_new",
+        "spawn_loop"
+      ]
+    },
+    {
+      "repository_path": "danus/execution/loop.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/danus/execution/loop.py",
+      "sha256": "416526cf21775948787b6008a794c58f033a0ac7fdabc41bd1cbe48842f24f91",
+      "callables": [
+        "kickoff",
+        "_read_role",
+        "write_status",
+        "_deadline_passed",
+        "_parse_last_fact_id",
+        "run_round",
+        "_cleanup_pid",
+        "main",
+        "_on_term"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "path": "danus/verify/app.py",
+      "error_type": "HTTPError",
+      "http_status": 404
+    }
+  ],
+  "source_executed": false,
+  "agent_installed": false,
+  "paid_api_calls": 0
+}
