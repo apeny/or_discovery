@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "run_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-b4fd78f8-2c36-465d-9d3b-499990872136",
+  "project_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-b4fd78f8-2c36-465d-9d3b-499990872136\\project-with-data.json",
+  "session_id": null,
+  "experiment_id": null,
+  "property_id": null,
+  "proof_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-b4fd78f8-2c36-465d-9d3b-499990872136\\proof-handoff",
+  "guide_blocks": 9,
+  "provider": "mock",
+  "real_api_calls": 0
+}

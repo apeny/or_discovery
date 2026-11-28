@@ -1,0 +1,8 @@
+Handbook native commands did not create the required artifacts
+At C:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\documentation-20261128-204830-0f2bff\handbook-windows-powers
+hell\handbook.ps1:69 char:131
++ ... perty_id) { throw 'Handbook native commands did not create the requir ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Handbook native...uired artifacts:String) [], RuntimeException
+    + FullyQualifiedErrorId : Handbook native commands did not create the required artifacts
+ 

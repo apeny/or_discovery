@@ -1,0 +1,13 @@
+usage: or-discovery graph show [-h] --project-id PROJECT_ID
+                               [--related {definitions,papers,conjectures}]
+                               [--limit LIMIT]
+                               node_id
+
+positional arguments:
+  node_id
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --related {definitions,papers,conjectures}
+  --limit LIMIT

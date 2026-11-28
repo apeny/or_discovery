@@ -1,0 +1,14 @@
+[
+  {
+    "pathext_present": false,
+    "exit_code": 0,
+    "stdout": "native_exit=\r\n",
+    "stderr": ""
+  },
+  {
+    "pathext_present": true,
+    "exit_code": 0,
+    "stdout": "Python 3.12.9\r\nnative_exit=0\r\n",
+    "stderr": ""
+  }
+]

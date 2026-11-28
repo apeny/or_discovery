@@ -1,0 +1,23 @@
+usage: python -m or_discovery.conjectures.review critic [-h] --registry
+                                                        REGISTRY --project-id
+                                                        PROJECT_ID
+                                                        --conjecture-id
+                                                        CONJECTURE_ID --bundle
+                                                        BUNDLE
+                                                        [--approved-source-root APPROVED_SOURCE_ROOT]
+                                                        --expected-event-seq
+                                                        EXPECTED_EVENT_SEQ
+                                                        --idempotency-key
+                                                        IDEMPOTENCY_KEY
+                                                        [--output-root OUTPUT_ROOT]
+
+options:
+  -h, --help            show this help message and exit
+  --registry REGISTRY
+  --project-id PROJECT_ID
+  --conjecture-id CONJECTURE_ID
+  --bundle BUNDLE
+  --approved-source-root APPROVED_SOURCE_ROOT
+  --expected-event-seq EXPECTED_EVENT_SEQ
+  --idempotency-key IDEMPOTENCY_KEY
+  --output-root OUTPUT_ROOT

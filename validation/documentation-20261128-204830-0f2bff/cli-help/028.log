@@ -1,0 +1,8 @@
+usage: or-discovery graph snapshots [-h] --project-id PROJECT_ID
+                                    [--library-id LIBRARY_ID] [--limit LIMIT]
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --library-id LIBRARY_ID
+  --limit LIMIT

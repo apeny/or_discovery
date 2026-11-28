@@ -1,0 +1,17 @@
+usage: python -m or_discovery.discovery link [-h] [--memory MEMORY]
+                                             [--session-id SESSION_ID]
+                                             [--explain] [--graph-db GRAPH_DB]
+                                             [--review-file REVIEW_FILE]
+                                             property_id
+
+positional arguments:
+  property_id
+
+options:
+  -h, --help            show this help message and exit
+  --memory MEMORY
+  --session-id SESSION_ID
+  --explain             ask the existing Research Agent using offline Mock
+  --graph-db GRAPH_DB
+  --review-file REVIEW_FILE
+                        human approval JSON bound to this report's file SHA256

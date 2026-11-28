@@ -1,0 +1,13 @@
+usage: python -m or_discovery.experiments link [-h] [--memory MEMORY]
+                                               [--session-id SESSION_ID]
+                                               [--graph-db GRAPH_DB]
+                                               experiment_id
+
+positional arguments:
+  experiment_id
+
+options:
+  -h, --help            show this help message and exit
+  --memory MEMORY
+  --session-id SESSION_ID
+  --graph-db GRAPH_DB

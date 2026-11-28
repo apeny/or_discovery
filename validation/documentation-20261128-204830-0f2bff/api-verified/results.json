@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "utf8_mode": true,
+  "project_id": "fe8079bd-707b-44d5-9fd9-0bda01f59ab7",
+  "session_id": "25463d3d-33dd-44a3-9187-c904f812ee6e",
+  "turns": 2,
+  "experiment_id": "0422990a-36b7-4025-a7f8-fb0e811416b3",
+  "reproduction_matches": true,
+  "property_id": "59da03c8-7c1b-4d34-810f-314634243809",
+  "property_status": "holds_on_tested_domain",
+  "provider": "mock",
+  "real_api_calls": 0,
+  "formal_verification": false
+}

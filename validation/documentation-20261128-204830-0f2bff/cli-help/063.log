@@ -1,0 +1,24 @@
+usage: python -m or_discovery.discovery compare [-h] [--vary VARY]
+                                                [--property {monotonicity,convexity,submodularity,supermodularity,threshold}]
+                                                [--axis {0,1}]
+                                                [--tolerance TOLERANCE]
+                                                [--period PERIOD]
+                                                [--max-checks MAX_CHECKS]
+                                                [--direction {nonincreasing,nondecreasing}]
+                                                [--mode {order_threshold,own_order,cross_substitution,cross_complement}]
+                                                experiments [experiments ...]
+
+positional arguments:
+  experiments
+
+options:
+  -h, --help            show this help message and exit
+  --vary VARY
+  --property {monotonicity,convexity,submodularity,supermodularity,threshold}
+  --axis {0,1}
+  --tolerance TOLERANCE
+  --period PERIOD       repeat to select observed periods; default: decision
+                        periods only, terminal excluded
+  --max-checks MAX_CHECKS
+  --direction {nonincreasing,nondecreasing}
+  --mode {order_threshold,own_order,cross_substitution,cross_complement}

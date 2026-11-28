@@ -1,0 +1,16 @@
+usage: or-discovery agent create [-h] --project PROJECT [--paper PAPER]
+                                 [--research-record RESEARCH_RECORD]
+                                 [--library LIBRARY]
+                                 [--library-query LIBRARY_QUERY]
+                                 [--registry REGISTRY]
+
+options:
+  -h, --help            show this help message and exit
+  --project PROJECT
+  --paper PAPER
+  --research-record RESEARCH_RECORD
+  --library LIBRARY
+  --library-query LIBRARY_QUERY
+                        saved keyword query for the selected libraries;
+                        otherwise use each question
+  --registry REGISTRY

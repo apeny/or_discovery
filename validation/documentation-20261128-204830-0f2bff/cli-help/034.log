@@ -1,0 +1,6 @@
+usage: or-discovery llm [-h] --prompt PROMPT [--system SYSTEM]
+
+options:
+  -h, --help       show this help message and exit
+  --prompt PROMPT
+  --system SYSTEM  optional system instruction

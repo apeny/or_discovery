@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "record_type": "research_session",
+  "id": "e37f3e07-432f-4714-a13d-cca92aa2b4cc",
+  "created_at": "2026-11-28T13:16:43.183071+00:00",
+  "project": {
+    "schema_version": 1,
+    "id": "819a0017-8a59-49e9-966f-c2e7e2d4a273",
+    "name": "库存研究",
+    "description": "示例数据检查",
+    "created_at": "2026-11-28T13:16:42.250983+00:00",
+    "datasets": [
+      {
+        "schema_version": 1,
+        "id": "fb07f402-e8af-4f0b-b117-8d8dcbb0a1f4",
+        "name": "sample",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\sample.csv",
+        "format": "csv",
+        "size_bytes": 109,
+        "sha256": "33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3",
+        "row_count": 3,
+        "columns": [
+          "instance",
+          "facility",
+          "demand",
+          "unit_cost"
+        ],
+        "metadata": {
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "sample_rows": [
+            {
+              "instance": "case-01",
+              "facility": "Shanghai",
+              "demand": "120",
+              "unit_cost": "4.5"
+            },
+            {
+              "instance": "case-02",
+              "facility": "Beijing",
+              "demand": "90",
+              "unit_cost": "5.2"
+            },
+            {
+              "instance": "case-03",
+              "facility": "Shenzhen",
+              "demand": "150",
+              "unit_cost": "4.8"
+            }
+          ]
+        },
+        "created_at": "2026-11-28T13:16:42.463386+00:00"
+      }
+    ]
+  },
+  "papers": [],
+  "research_records": [],
+  "libraries": [],
+  "registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\library-registry"
+}

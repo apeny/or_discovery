@@ -1,0 +1,17 @@
+usage: python -m or_discovery.proof_preparation handoff [-h] --package PACKAGE
+                                                        --backend
+                                                        {danus,archon,fake}
+                                                        [--dry-run]
+                                                        --output-root
+                                                        OUTPUT_ROOT
+                                                        [--audit AUDIT]
+                                                        [--allow-test-fixture]
+
+options:
+  -h, --help            show this help message and exit
+  --package PACKAGE
+  --backend {danus,archon,fake}
+  --dry-run
+  --output-root OUTPUT_ROOT
+  --audit AUDIT
+  --allow-test-fixture

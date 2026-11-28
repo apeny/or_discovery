@@ -1,0 +1,974 @@
+{
+  "count": 106,
+  "all_passed": true,
+  "results": [
+    {
+      "entry": "or_discovery",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\000.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "library"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\001.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "library",
+        "list"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\002.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "library",
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\003.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "library",
+        "search"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\004.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "library",
+        "register"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\005.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "library",
+        "discover"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\006.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "library",
+        "retrieve"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\007.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "library",
+        "index"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\008.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\009.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "create"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\010.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "ask"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\011.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "continue"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\012.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "history"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\013.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\014.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "sessions"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\015.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "experiment-add"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\016.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "experiments"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\017.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "agent",
+        "experiment-show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\018.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\019.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "init"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\020.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "stats"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\021.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "list"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\022.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "search"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\023.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\024.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "neighbors"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\025.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "path"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\026.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "import-library"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\027.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "snapshots"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\028.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "check-snapshot"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\029.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "add-node"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\030.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "add-edge"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\031.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "graph",
+        "ask"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\032.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "doctor"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\033.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "llm"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\034.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "project"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\035.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "project",
+        "create"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\036.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "project",
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\037.log"
+    },
+    {
+      "entry": "or_discovery",
+      "command": [
+        "import"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\038.log"
+    },
+    {
+      "entry": "or_discovery.research",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\039.log"
+    },
+    {
+      "entry": "or_discovery.research",
+      "command": [
+        "run"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\040.log"
+    },
+    {
+      "entry": "or_discovery.research",
+      "command": [
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\041.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\042.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "run"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\043.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "batch"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\044.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\045.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "list"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\046.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "batch-show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\047.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "reproduce"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\048.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "reproduce-batch"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\049.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "export"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\050.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "export-batch"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\051.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "compare"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\052.log"
+    },
+    {
+      "entry": "or_discovery.experiments",
+      "command": [
+        "link"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\053.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\054.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "inspect"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\055.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "optimal-actions"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\056.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "monotonicity"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\057.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "convexity"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\058.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "submodularity"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\059.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "supermodularity"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\060.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "threshold"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\061.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "sensitivity"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\062.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "compare"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\063.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "counterexamples"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\064.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "report"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\065.log"
+    },
+    {
+      "entry": "or_discovery.discovery",
+      "command": [
+        "link"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\066.log"
+    },
+    {
+      "entry": "or_discovery.conjectures",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\067.log"
+    },
+    {
+      "entry": "or_discovery.conjectures",
+      "command": [
+        "evidence"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\068.log"
+    },
+    {
+      "entry": "or_discovery.conjectures",
+      "command": [
+        "evidence",
+        "inspect-report"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\069.log"
+    },
+    {
+      "entry": "or_discovery.conjectures",
+      "command": [
+        "evidence",
+        "close"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\070.log"
+    },
+    {
+      "entry": "or_discovery.conjectures",
+      "command": [
+        "evidence",
+        "verify"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\071.log"
+    },
+    {
+      "entry": "or_discovery.conjectures",
+      "command": [
+        "patterns"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\072.log"
+    },
+    {
+      "entry": "or_discovery.conjectures",
+      "command": [
+        "patterns",
+        "mine"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\073.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.generation",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\074.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.generation",
+      "command": [
+        "run"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\075.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.generation",
+      "command": [
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\076.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.generation",
+      "command": [
+        "runs"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\077.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.review",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\078.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.review",
+      "command": [
+        "migrate"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\079.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.review",
+      "command": [
+        "critic"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\080.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.review",
+      "command": [
+        "decide"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\081.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.review",
+      "command": [
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\082.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.search",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\083.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.search",
+      "command": [
+        "run"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\084.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.search",
+      "command": [
+        "verify"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\085.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.search",
+      "command": [
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\086.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.refine",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\087.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.refine",
+      "command": [
+        "run"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\088.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.refine",
+      "command": [
+        "analyze"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\089.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.refine",
+      "command": [
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\090.log"
+    },
+    {
+      "entry": "or_discovery.conjectures.refine",
+      "command": [
+        "verify"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\091.log"
+    },
+    {
+      "entry": "or_discovery.proof_preparation",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\092.log"
+    },
+    {
+      "entry": "or_discovery.proof_preparation",
+      "command": [
+        "inspect"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\093.log"
+    },
+    {
+      "entry": "or_discovery.proof_preparation",
+      "command": [
+        "prepare"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\094.log"
+    },
+    {
+      "entry": "or_discovery.proof_preparation",
+      "command": [
+        "export-lean"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\095.log"
+    },
+    {
+      "entry": "or_discovery.proof_preparation",
+      "command": [
+        "handoff"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\096.log"
+    },
+    {
+      "entry": "or_discovery.proof_preparation",
+      "command": [
+        "verify"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\097.log"
+    },
+    {
+      "entry": "or_discovery.proof_preparation",
+      "command": [
+        "attestation"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\098.log"
+    },
+    {
+      "entry": "or_discovery.proof_preparation",
+      "command": [
+        "attestation",
+        "show"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\099.log"
+    },
+    {
+      "entry": "or_discovery.proof_execution",
+      "command": [],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\100.log"
+    },
+    {
+      "entry": "or_discovery.proof_execution",
+      "command": [
+        "capabilities"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\101.log"
+    },
+    {
+      "entry": "or_discovery.proof_execution",
+      "command": [
+        "dispatch"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\102.log"
+    },
+    {
+      "entry": "or_discovery.proof_execution",
+      "command": [
+        "run"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\103.log"
+    },
+    {
+      "entry": "or_discovery.proof_execution",
+      "command": [
+        "receive"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\104.log"
+    },
+    {
+      "entry": "or_discovery.proof_execution",
+      "command": [
+        "collect"
+      ],
+      "exit_code": 0,
+      "matches_parser_help": true,
+      "log": "validation\\documentation-20261128-204830-0f2bff\\cli-help\\105.log"
+    }
+  ]
+}

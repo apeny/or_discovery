@@ -1,0 +1,13 @@
+usage: python -m or_discovery.conjectures.refine show [-h] --registry-root
+                                                      REGISTRY_ROOT
+                                                      --project-id PROJECT_ID
+                                                      --conjecture-id
+                                                      CONJECTURE_ID
+                                                      [--version VERSION]
+
+options:
+  -h, --help            show this help message and exit
+  --registry-root REGISTRY_ROOT
+  --project-id PROJECT_ID
+  --conjecture-id CONJECTURE_ID
+  --version VERSION

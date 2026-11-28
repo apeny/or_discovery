@@ -1,0 +1,21 @@
+usage: python -m or_discovery.research run [-h] --question QUESTION --output
+                                           OUTPUT
+                                           [--project PROJECT | --project-name PROJECT_NAME]
+                                           [--description DESCRIPTION]
+                                           [--encoding ENCODING]
+                                           [--delimiter DELIMITER]
+                                           csv
+
+positional arguments:
+  csv
+
+options:
+  -h, --help            show this help message and exit
+  --question QUESTION
+  --output OUTPUT       NEW research record JSON file
+  --project PROJECT     existing project manifest, read without modification
+  --project-name PROJECT_NAME
+                        name for a new project
+  --description DESCRIPTION
+  --encoding ENCODING
+  --delimiter DELIMITER

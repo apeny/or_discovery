@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "record_type": "research_session",
+  "id": "25463d3d-33dd-44a3-9187-c904f812ee6e",
+  "created_at": "2026-11-28T13:18:13.980766+00:00",
+  "project": {
+    "schema_version": 1,
+    "id": "fe8079bd-707b-44d5-9fd9-0bda01f59ab7",
+    "name": "Documentation API verification",
+    "description": "Offline fixture, not a mathematical conclusion",
+    "created_at": "2026-11-28T13:18:13.978761+00:00",
+    "datasets": [
+      {
+        "schema_version": 1,
+        "id": "378b17f9-23dd-4611-bebf-505a6693ef71",
+        "name": "sample",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\sample.csv",
+        "format": "csv",
+        "size_bytes": 109,
+        "sha256": "33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3",
+        "row_count": 3,
+        "columns": [
+          "instance",
+          "facility",
+          "demand",
+          "unit_cost"
+        ],
+        "metadata": {
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "sample_rows": [
+            {
+              "instance": "case-01",
+              "facility": "Shanghai",
+              "demand": "120",
+              "unit_cost": "4.5"
+            },
+            {
+              "instance": "case-02",
+              "facility": "Beijing",
+              "demand": "90",
+              "unit_cost": "5.2"
+            },
+            {
+              "instance": "case-03",
+              "facility": "Shenzhen",
+              "demand": "150",
+              "unit_cost": "4.8"
+            }
+          ]
+        },
+        "created_at": "2026-11-28T13:18:13.979759+00:00"
+      }
+    ]
+  },
+  "papers": [],
+  "research_records": [],
+  "libraries": [],
+  "registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\library-registry"
+}

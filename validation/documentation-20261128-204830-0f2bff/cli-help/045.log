@@ -1,0 +1,9 @@
+usage: python -m or_discovery.experiments show [-h] [--project-id PROJECT_ID]
+                                               experiment_id
+
+positional arguments:
+  experiment_id
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID

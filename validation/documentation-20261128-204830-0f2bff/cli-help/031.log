@@ -1,0 +1,6 @@
+usage: or-discovery graph add-edge [-h] --project-id PROJECT_ID --file FILE
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --file FILE

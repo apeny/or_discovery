@@ -1,0 +1,6 @@
+usage: python -m or_discovery.proof_execution capabilities [-h] --backend
+                                                           {danus,archon}
+
+options:
+  -h, --help            show this help message and exit
+  --backend {danus,archon}

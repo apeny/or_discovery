@@ -1,0 +1,7 @@
+usage: python -m or_discovery.proof_preparation attestation [-h] {show} ...
+
+positional arguments:
+  {show}
+
+options:
+  -h, --help  show this help message and exit

@@ -1,10 +1,37 @@
-# OR-Discovery MVP
+# OR-Discovery
 
-轻量的 Python 研究项目与数据集管理工具。默认使用离线 Mock；基础运行只依赖 Python 标准库。支持研究项目 JSON、CSV 导入，以及统一的 LLM Adapter。PDF 和 Parquet 为可选功能。
+本地运筹优化研究系统：项目与材料管理、多轮 Research Agent、Library Hub、项目隔离 Knowledge Graph、双产品库存动态规划、可复现实验、数值性质检测、受约束猜想迭代，以及 Lean 证明准备和文件交接核验。基础运行依赖保持 Python 标准库，默认 LLM 为离线 Mock，PDF / Parquet 依赖可选。
+
+**实际交付进度：M4.6 离线文件交接 MVP 已完成。** Danus / Archon 原生模型调度仍未接通；已保留的内核成功记录属于隔离算术测试样例，没有把数值库存性质升级为正式研究定理。软件包元数据版本仍为 `0.1.0`。
+
+## 文档导航
+
+| 主题 | 文档 |
+| --- | --- |
+| 全部文档 | [docs 索引](docs/README.md) |
+| 结构与实现 | [总体架构](docs/architecture.md) · [核心模块](docs/core-modules.md) · [M1–M4.5 技术设计与 M4.6 现状](docs/milestones.md) |
+| 使用与接口 | [Windows 用户手册](docs/windows-user-guide.md) · [完整 CLI 参考](docs/cli-reference.md) · [Python API](docs/python-api.md) |
+| 契约与维护 | [数据结构与契约](docs/data-contracts.md) · [开发维护](docs/development-maintenance.md) · [配置与安全](docs/configuration-security.md) |
+| 后续与验收 | [路线图](docs/roadmap.md) · [文档审计](DOCUMENTATION_AUDIT.md) · [M4.6 实施结果](M4_6_IMPLEMENTATION.md) |
+
+11 个模块入口的 106 个命令路径（含父命令和别名）均列入 CLI 参考。根 `or-discovery` 仅包含 project/import/llm/doctor/library/agent/graph；实验、性质、猜想与证明阶段使用独立 `python -m` 入口，不要把阶段名当作未经实现的根子命令。
+
+## 研究能力与证据边界
+
+| 阶段 | 当前能力 |
+| --- | --- |
+| M1 / M2 | CSV 单次研究兼容入口；独立多轮会话、总上下文预算、失败保存、规则 Critic |
+| Library Hub / M3 | 外部资源登记与类型隔离、Lean 只读索引、项目 KG 快照与有界检索 |
+| M4.1–M4.3 | 共享容量双产品库存 DP、完整价值函数/策略、网格实验/复现、实际 stencil 数值性质 |
+| M4.4 | 数值来源闭包、确定性 Pattern、Mock 结构化猜想、Critic、人工测试审核、反例与受约束新版本 |
+| M4.5 | 真实交接门禁、精确 AST/ProofObligation、受限 Lean 命题包、独立核验 Attestation |
+| M4.6 | 自动本地文件 dispatch/receive/collect，复用 M4.5 核验；原生 Agent 调用明确 unsupported |
+
+历史 M4.6 完整验收为 **711 项：709 通过、2 项原有可选跳过、0 失败**，见[机器记录](validation/m4-6/verification.json)。本次文档检查与重新运行结果见[文档审计](DOCUMENTATION_AUDIT.md)。`static_indexed`、`supports`、有限域数值成立、Critic 通过和人工同意测试都不等于数学证明。
 
 ## 环境与安装
 
-需要 Python 3.11+，当前工作区已验证 Python 3.12.9 / Windows 10。已有 `industrial-agent/` 和归档文件保留原样。本次复用了工作区已有的 `.venv` 并补齐 pip，没有重建或清空它。
+需要 Python 3.11+，当前工作区已验证 Python 3.12.9 / Windows。已有 `industrial-agent/` 和归档是独立资产，保留原样。复用工作区 `.venv`，不要重建或清空已有环境。本次文档任务没有安装依赖。
 
 在 PowerShell 中运行：
 
@@ -23,7 +50,7 @@ $env:PYTHONPATH = (Join-Path (Get-Location) 'src')
 & .\.venv\Scripts\python.exe -m or_discovery --help
 ```
 
-## 一次完整运行
+## 基础层：一次完整运行
 
 下面的输出路径必须尚不存在。命令返回 JSON；`--output` 会额外保存 UTF-8 JSON 文件。
 
@@ -87,6 +114,8 @@ PDF 使用 `pypdf` 记录页数，并抽取前 3 页中最多约 2000 字符的�
 
 ## 数据模型与工程结构
 
+下面列出 M1 基础层。后续模块为 `research_agent.py`、`research_context.py`、`research_memory.py`、`research_critic.py`，以及 `libraries/`、`knowledge_graph/`、`optimization/`、`experiments/`、`discovery/`、`conjectures/`、`proof_preparation/`、`proof_execution/`。完整依赖图见[架构文档](docs/architecture.md)，实际接口见[Python API](docs/python-api.md)。
+
 `ResearchProject` 包含 ID、名称、描述、带时区的创建时间以及 `DatasetAsset` 列表。`DatasetAsset` 包含来源路径、格式、SHA-256、字节大小、行数、列名和预览元数据。两个模型支持 `to_dict()` / `from_dict()`，manifest 使用 `schema_version=1`；同一项目拒绝重复 ID 或来源路径。
 
 ```text
@@ -116,5 +145,5 @@ examples/         可直接导入的示例 CSV
 
 Windows 受限沙箱可能阻止 `tempfile` 创建目录后的访问。遇到 `PermissionError` 时，先确认虚拟环境和当前目录，再在获得授权的非沙箱进程中重试安装或测试。无需清空已有环境。
 
-当前范围：本地 CLI、JSON manifest 与数据预览。没有引入 LangGraph、复杂多 Agent、数据库、Web 服务或自动研究流水线。
+当前系统使用本地 JSON、SQLite、多个独立 CLI 和受限研究工作流。没有引入 LangGraph、复杂多 Agent 或 Web 服务。它不提供任意 CSV 自动数学定理发现；M4.5/M4.6 核验仍受真实审批、精确定义、固定环境和安全执行边界约束。
 

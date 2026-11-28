@@ -1,0 +1,5 @@
+usage: or-discovery graph stats [-h] --project-id PROJECT_ID
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID

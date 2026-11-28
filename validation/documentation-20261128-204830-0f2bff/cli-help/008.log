@@ -1,0 +1,11 @@
+usage: or-discovery library index [-h] --output OUTPUT
+                                  [--include-experimental]
+                                  name
+
+positional arguments:
+  name
+
+options:
+  -h, --help            show this help message and exit
+  --output OUTPUT
+  --include-experimental

@@ -1,0 +1,10 @@
+usage: python -m or_discovery.experiments reproduce-batch [-h]
+                                                          [--allow-code-change]
+                                                          batch_id
+
+positional arguments:
+  batch_id
+
+options:
+  -h, --help           show this help message and exit
+  --allow-code-change

@@ -1,0 +1,17 @@
+usage: python -m or_discovery.conjectures evidence inspect-report
+       [-h] [--experiments-root EXPERIMENTS_ROOT] --project-id PROJECT_ID
+       --properties-root PROPERTIES_ROOT --property-id PROPERTY_ID
+       --approved-source-root APPROVED_SOURCE_ROOT
+       [--max-input-bytes MAX_INPUT_BYTES] [--max-report-rows MAX_REPORT_ROWS]
+
+options:
+  -h, --help            show this help message and exit
+  --experiments-root EXPERIMENTS_ROOT
+                        optional explicit stores for full inspection; omitted
+                        means report structure only
+  --project-id PROJECT_ID
+  --properties-root PROPERTIES_ROOT
+  --property-id PROPERTY_ID
+  --approved-source-root APPROVED_SOURCE_ROOT
+  --max-input-bytes MAX_INPUT_BYTES
+  --max-report-rows MAX_REPORT_ROWS

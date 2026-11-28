@@ -1,0 +1,6 @@
+usage: python -m or_discovery.conjectures.refine analyze [-h] --search-run
+                                                         SEARCH_RUN
+
+options:
+  -h, --help            show this help message and exit
+  --search-run SEARCH_RUN

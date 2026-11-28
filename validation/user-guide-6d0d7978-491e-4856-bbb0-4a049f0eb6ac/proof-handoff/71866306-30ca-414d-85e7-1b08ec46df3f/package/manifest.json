@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "record_type": "proof_package",
+  "obligation_id": "0fd01259-929d-4879-b09c-2d36e4ceff7f",
+  "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+  "candidate_ref": {
+    "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed",
+    "conjecture_id": "fbe53078-2f7d-4e31-992d-f81077169a14",
+    "version": 1
+  },
+  "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed",
+  "proof_obligation_hash": "3ca4770b766b30b11693ccf0c2d4e644f29e5ee1249b8049833495c84f3fb817",
+  "ast_hash": "29b6a9d2a8dd258b0264ee834bbaa20343640f2789f3bd2083495250ae0e1731",
+  "assumptions_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "model_scope_hash": "acd3244d5f1c3dde704effff3ebc83fb62884a0c066bd0476ba606f547c40e02",
+  "parameter_domain_hash": "2b663db6343efb6700ec78766e0b715e9c10d951dc70c88ef386d4394338ef19",
+  "statement_name": "ORDiscovery_0fd01259_929d_4879_b09c_2d36e4ceff7f.conjecture_statement",
+  "theorem_name": "ORDiscovery_0fd01259_929d_4879_b09c_2d36e4ceff7f.candidate_proof",
+  "lean_source_hash": "68c0997f25d2375c9c12855c8f952f55f2acff40cf948733d1ebd8f5b6f77d16",
+  "imports": [],
+  "backend_version": "lean4-restricted-exact-ast-v1",
+  "fixture_only": true,
+  "elaboration_status": "not_run",
+  "formal_verification": false
+}

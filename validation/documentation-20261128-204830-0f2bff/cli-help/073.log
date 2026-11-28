@@ -1,0 +1,11 @@
+usage: python -m or_discovery.conjectures patterns mine [-h] --bundle BUNDLE
+                                                        --output-root
+                                                        OUTPUT_ROOT
+                                                        [--varying-axis VARYING_AXIS]
+
+options:
+  -h, --help            show this help message and exit
+  --bundle BUNDLE
+  --output-root OUTPUT_ROOT
+  --varying-axis VARYING_AXIS
+                        explicit axes for saved parameter-sensitivity reports

@@ -1,0 +1,5183 @@
+{
+  "links": [
+    {
+      "source": "README.md",
+      "target": "docs/README.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/architecture.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/core-modules.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/milestones.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/windows-user-guide.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/cli-reference.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/python-api.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/development-maintenance.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/configuration-security.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/roadmap.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "DOCUMENTATION_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "M4_6_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "validation/m4-6/verification.json",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "DOCUMENTATION_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/architecture.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/python-api.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\architecture.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\architecture.md",
+      "target": "core-modules.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\architecture.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\architecture.md",
+      "target": "development-maintenance.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\architecture.md",
+      "target": "../src/or_discovery/research_agent.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\architecture.md",
+      "target": "../src/or_discovery/knowledge_graph/integration.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\architecture.md",
+      "target": "../src/or_discovery/experiments/engine.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\architecture.md",
+      "target": "../src/or_discovery/proof_execution/service.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "windows-user-guide.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/research.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/experiments/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/discovery/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/conjectures/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/conjectures/generation.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/conjectures/review.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/conjectures/refinement/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/proof_preparation/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\cli-reference.md",
+      "target": "../src/or_discovery/proof_execution/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\configuration-security.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\configuration-security.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\configuration-security.md",
+      "target": "development-maintenance.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\configuration-security.md",
+      "target": "../src/or_discovery/config.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\configuration-security.md",
+      "target": "../.env.example",
+      "exists": true
+    },
+    {
+      "source": "docs\\configuration-security.md",
+      "target": "../src/or_discovery/proof_execution/config.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "python-api.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "cli-reference.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/ingest.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/analysis.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/workflow.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/research_agent.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/research_context.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/research_memory.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/research_critic.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/llm.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/libraries/registry.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/knowledge_graph/store.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/optimization/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/experiments/engine.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/discovery/detectors.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/conjectures/evidence.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/conjectures/patterns.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/conjectures/workflow.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/conjectures/review.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/search.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/conjectures/refinement/workflow.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/proof_preparation/service.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "../src/or_discovery/proof_execution/service.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\core-modules.md",
+      "target": "python-api.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "python-api.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "milestones.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/config.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/optimizer.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/critic.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/prompts.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/discovery/actions.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/discovery/data.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/discovery/integration.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/discovery/reports.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/experiments/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/knowledge_graph/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/knowledge_graph/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/knowledge_graph/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/knowledge_graph/retrieval.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/libraries/adapters/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/libraries/adapters/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/libraries/adapters/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/libraries/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/llm.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/llm.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/optimization/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/optimization/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/optimization/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/optimization/distributions.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/optimization/dp.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/optimization/dp.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/optimization/inventory.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/optimization/inventory.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/proof_execution/config.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/records.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/validation.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/validation.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/patterns.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/patterns.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/proof_preparation/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/proof_preparation/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/proof_execution/transport.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/proof_execution/transport.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/generation_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/generation_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/generation_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/generation_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/review_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/review_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\data-contracts.md",
+      "target": "../src/or_discovery/conjectures/refinement/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\development-maintenance.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\development-maintenance.md",
+      "target": "python-api.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\development-maintenance.md",
+      "target": "configuration-security.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\development-maintenance.md",
+      "target": "../AGENTS.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\development-maintenance.md",
+      "target": "../DOCUMENTATION_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "architecture.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "roadmap.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../INITIALIZATION_REPORT.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../RESEARCH_WORKFLOW.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../MILESTONE_2_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../MILESTONE_2_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../LIBRARY_HUB_DESIGN.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../ECONCSLIB_REVIEW.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../KNOWLEDGE_GRAPH_DESIGN.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../MILESTONE_3_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../OPTIMIZATION_ENGINE_DESIGN.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../EXPERIMENT_ENGINE_DESIGN.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../MILESTONE_4_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../MATHEMATICAL_DISCOVERY_DESIGN.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../PROPERTY_TESTING_DESIGN.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../MILESTONE_4_3_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_4_ARCHITECTURE.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../CONJECTURE_DATA_CONTRACT.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../MATHEMATICAL_EXPRESSION_AST.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../CONJECTURE_LIFECYCLE.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_4_PHASE_1A_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_4_PHASE_1B_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_4_PHASE_2_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_4_PHASE_3_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_4_PHASE_4A_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_4_PHASE_4B_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_5_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../validation/m4-5/verification.json",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../M4_6_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../validation/m4-6/verification.json",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../DOCUMENTATION_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../src/or_discovery/optimization/inventory.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\milestones.md",
+      "target": "../src/or_discovery/optimization/dp.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "core-modules.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/agent_cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/agent_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/analysis.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/config.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/ast.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/contracts.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/domain.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/evaluator.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/optimizer.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/search.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/storage.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/counterexample_search/verifier.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/critic.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/evidence.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/generation.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/generation_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/mocks.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/paths.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/patterns.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/prompts.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/property_mapping.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/refinement/analysis.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/refinement/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/refinement/generator.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/refinement/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/refinement/registry.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/refinement/regression.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/refinement/workflow.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/registry.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/review.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/review_models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/review_registry.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/validation.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/conjectures/workflow.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/actions.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/counterexamples.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/data.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/detectors.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/integration.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/provenance.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/reports.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/sensitivity.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/storage.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/discovery/structure.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/errors.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/experiments/batch.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/experiments/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/experiments/engine.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/experiments/grid.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/experiments/integration.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/experiments/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/experiments/provenance.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/experiments/storage.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/ingest.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/knowledge_graph/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/knowledge_graph/integration.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/knowledge_graph/library_import.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/knowledge_graph/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/knowledge_graph/retrieval.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/knowledge_graph/store.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/adapters/__init__.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/adapters/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/adapters/lean_adapter.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/adapters/paper_adapter.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/adapters/python_adapter.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/catalog.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/discovery.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/libraries/registry.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/llm.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/optimization/base.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/optimization/distributions.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/optimization/dp.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/optimization/inventory.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_execution/backends.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_execution/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_execution/config.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_execution/service.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_execution/transport.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/attestation.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/backends.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/cli.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/environment.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/lean_backend.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/models.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/obligations.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/packages.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/process.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/readiness.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/registry.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/service.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/symbols.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/proof_preparation/verification.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/records.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/research.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/research_agent.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/research_context.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/research_critic.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/research_memory.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/storage.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\python-api.md",
+      "target": "../src/or_discovery/workflow.py",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "architecture.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "core-modules.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "milestones.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "windows-user-guide.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "cli-reference.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "python-api.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "development-maintenance.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "configuration-security.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "roadmap.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "windows-user-guide.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "core-modules.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "python-api.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "configuration-security.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "../M4_6_IMPLEMENTATION.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "../validation/m4-6/verification.json",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "../DOCUMENTATION_AUDIT.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\README.md",
+      "target": "../README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\roadmap.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\roadmap.md",
+      "target": "milestones.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\roadmap.md",
+      "target": "configuration-security.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "cli-reference.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "configuration-security.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "configuration-security.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "milestones.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "data-contracts.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "cli-reference.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "cli-reference.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\windows-user-guide.md",
+      "target": "development-maintenance.md",
+      "exists": true
+    }
+  ],
+  "broken_links": [],
+  "pending_audit_allowed": true,
+  "fenced_blocks": [
+    {
+      "path": "README.md",
+      "line": 38,
+      "language": "powershell"
+    },
+    {
+      "path": "README.md",
+      "line": 48,
+      "language": "powershell"
+    },
+    {
+      "path": "README.md",
+      "line": 57,
+      "language": "powershell"
+    },
+    {
+      "path": "README.md",
+      "line": 82,
+      "language": "powershell"
+    },
+    {
+      "path": "README.md",
+      "line": 92,
+      "language": "powershell"
+    },
+    {
+      "path": "README.md",
+      "line": 105,
+      "language": "powershell"
+    },
+    {
+      "path": "README.md",
+      "line": 121,
+      "language": "text"
+    },
+    {
+      "path": "README.md",
+      "line": 137,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\architecture.md",
+      "line": 13,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\architecture.md",
+      "line": 46,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 51,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 78,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 101,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 114,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 130,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 146,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 160,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 176,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 197,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 217,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 241,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 266,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 293,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 320,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 337,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 354,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 368,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 385,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 401,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 418,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 451,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 464,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 478,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 499,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 521,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 543,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 569,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 595,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 617,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 634,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 654,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 669,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 684,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 722,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 731,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 742,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 756,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 772,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 784,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 809,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 829,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 855,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 871,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 893,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 915,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 940,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 958,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 974,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 990,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1008,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1027,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1045,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1063,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1082,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1108,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1150,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1168,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1190,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1218,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1244,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1270,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1296,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1324,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1359,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1393,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1414,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1433,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1464,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1482,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1501,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1523,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1560,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1574,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1588,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1608,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1622,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1649,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1666,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1684,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1700,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1712,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1740,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1793,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1812,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1832,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1848,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1858,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1875,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1891,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1917,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1928,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1946,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1960,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 1977,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2002,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2028,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2040,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2062,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2082,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2094,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2109,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2127,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2138,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2159,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2181,
+      "language": "text"
+    },
+    {
+      "path": "docs\\cli-reference.md",
+      "line": 2195,
+      "language": "text"
+    },
+    {
+      "path": "docs\\configuration-security.md",
+      "line": 51,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\core-modules.md",
+      "line": 33,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\core-modules.md",
+      "line": 52,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\core-modules.md",
+      "line": 63,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 64,
+      "language": "json"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 108,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 751,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 759,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 767,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 775,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 783,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 791,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 799,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 807,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 815,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 823,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 831,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 839,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 847,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 855,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 863,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 871,
+      "language": "text"
+    },
+    {
+      "path": "docs\\data-contracts.md",
+      "line": 879,
+      "language": "text"
+    },
+    {
+      "path": "docs\\development-maintenance.md",
+      "line": 13,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\development-maintenance.md",
+      "line": 56,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\milestones.md",
+      "line": 39,
+      "language": "text"
+    },
+    {
+      "path": "docs\\milestones.md",
+      "line": 59,
+      "language": "text"
+    },
+    {
+      "path": "docs\\milestones.md",
+      "line": 73,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 9,
+      "language": "python"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 25,
+      "language": "python"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 54,
+      "language": "python"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 84,
+      "language": "python"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 109,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 113,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 143,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 161,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 165,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 177,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 189,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 195,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 199,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 217,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 221,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 233,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 237,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 249,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 253,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 259,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 263,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 267,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 271,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 275,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 279,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 283,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 289,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 299,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 315,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 331,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 337,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 341,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 359,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 363,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 367,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 371,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 375,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 379,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 383,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 387,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 402,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 406,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 440,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 446,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 452,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 458,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 470,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 484,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 514,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 518,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 522,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 532,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 536,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 540,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 549,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 563,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 583,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 587,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 603,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 613,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 621,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 625,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 629,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 643,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 647,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 661,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 665,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 669,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 673,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 677,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 691,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 702,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 723,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 733,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 737,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 741,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 758,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 766,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 770,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 774,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 778,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 782,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 790,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 794,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 798,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 802,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 806,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 820,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 828,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 832,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 836,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 842,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 864,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 868,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 872,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 876,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 880,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 884,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 888,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 892,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 896,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 900,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 904,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 908,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 912,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 916,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 930,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 948,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 956,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 964,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 968,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 972,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 976,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 980,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 998,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1002,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1006,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1012,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1016,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1038,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1046,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1050,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1062,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1066,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1082,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1090,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1094,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1100,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1104,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1114,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1128,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1136,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1140,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1144,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1150,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1154,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1171,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1175,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1179,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1183,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1187,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1191,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1195,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1199,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1203,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1207,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1224,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1228,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1232,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1236,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1240,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1244,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1248,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1252,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1256,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1260,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1264,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1282,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1290,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1294,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1308,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1312,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1326,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1330,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1334,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1338,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1342,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1346,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1350,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1354,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1358,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1362,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1366,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1380,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1384,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1388,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1392,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1414,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1418,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1422,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1426,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1430,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1434,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1438,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1442,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1456,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1460,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1466,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1470,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1474,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1478,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1482,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1486,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1490,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1494,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1498,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1502,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1515,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1521,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1525,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1531,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1535,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1539,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1543,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1547,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1551,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1555,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1559,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1563,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1567,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1581,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1585,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1601,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1605,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1609,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1613,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1623,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1627,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1631,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1641,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1645,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1649,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1653,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1657,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1661,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1675,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1679,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1683,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1703,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1707,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1711,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1723,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1727,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1731,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1735,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1741,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1755,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1759,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1767,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1779,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1783,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1799,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1805,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1809,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1813,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1817,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1825,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1841,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1845,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1851,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1855,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1869,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1873,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1877,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1881,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1895,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1899,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1903,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1907,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1911,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1915,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1921,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1925,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1939,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1943,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1947,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1983,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1987,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 1997,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2001,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2005,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2023,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2027,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2031,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2035,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2039,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2043,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2047,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2051,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2055,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2059,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2069,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2073,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2077,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2087,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2091,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2095,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2099,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2103,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2119,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2123,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2129,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2133,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2143,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2147,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2161,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2165,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2169,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2173,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2177,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2181,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2185,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2189,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2202,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2212,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2216,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2220,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2234,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2238,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2246,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2250,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2264,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2268,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2272,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2276,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2280,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2284,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2310,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2314,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2326,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2330,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2336,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2340,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2344,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2364,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2368,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2372,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2398,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2402,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2406,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2410,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2414,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2418,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2422,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2426,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2430,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2434,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2438,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2442,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2446,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2450,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2454,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2458,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2462,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2466,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2470,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2480,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2506,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2516,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2520,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2526,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2530,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2534,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2540,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2544,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2552,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2569,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2573,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2577,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2581,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2585,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2601,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2605,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2619,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2623,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2629,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2633,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2643,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2653,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2657,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2667,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2683,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2691,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2695,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2715,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2719,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2723,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2727,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2731,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2753,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2761,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2771,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2775,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2783,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2787,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2791,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2807,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2811,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2823,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2827,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2831,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2861,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2865,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2869,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2873,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2877,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2881,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2885,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2889,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2893,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2897,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2901,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2905,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2923,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2929,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2933,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2953,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2957,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2969,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2975,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2979,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2983,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2991,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 2995,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3017,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3023,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3029,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3035,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3041,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3045,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3049,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3053,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3057,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3061,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3065,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3069,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3073,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3083,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3087,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3097,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3101,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3117,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3131,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3135,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3139,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3143,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3147,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3151,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3164,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3168,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3172,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3176,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3180,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3184,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3188,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3192,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3196,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3200,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3204,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3214,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3228,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3232,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3236,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3240,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3256,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3260,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3264,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3268,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3272,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3282,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3286,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3300,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3304,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3308,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3312,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3316,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3332,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3336,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3350,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3362,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3366,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3370,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3374,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3378,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3382,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3396,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3400,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3410,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3414,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3418,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3428,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3432,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3446,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3450,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3454,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3458,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3464,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3468,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3482,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3486,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3494,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3498,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3512,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3516,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3530,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3534,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3538,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3542,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3559,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3563,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3567,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3571,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3587,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3591,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3597,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3601,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3611,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3625,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3629,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3643,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3647,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3661,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3679,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3683,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3687,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3691,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3695,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3701,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3705,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3709,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3713,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3717,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3721,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3731,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3735,
+      "language": "text"
+    },
+    {
+      "path": "docs\\python-api.md",
+      "line": 3745,
+      "language": "text"
+    },
+    {
+      "path": "docs\\roadmap.md",
+      "line": 26,
+      "language": "mermaid"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 9,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 24,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 38,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 52,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 63,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 78,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 95,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 108,
+      "language": "powershell"
+    },
+    {
+      "path": "docs\\windows-user-guide.md",
+      "line": 125,
+      "language": "powershell"
+    }
+  ],
+  "python_syntax_blocks": 4,
+  "json_syntax_blocks": 1,
+  "mermaid_structural_checks": 10,
+  "mermaid_rendered": false,
+  "powershell_blocks": 17
+}

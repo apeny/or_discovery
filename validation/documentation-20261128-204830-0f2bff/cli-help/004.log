@@ -1,0 +1,7 @@
+usage: or-discovery library search [-h] [--domain DOMAIN]
+                                   [--type {unknown,python,lean,paper,algorithm-code}]
+
+options:
+  -h, --help            show this help message and exit
+  --domain DOMAIN
+  --type {unknown,python,lean,paper,algorithm-code}

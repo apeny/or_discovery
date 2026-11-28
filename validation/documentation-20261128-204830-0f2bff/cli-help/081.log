@@ -1,0 +1,48 @@
+usage: python -m or_discovery.conjectures.review decide [-h] --registry
+                                                        REGISTRY --project-id
+                                                        PROJECT_ID
+                                                        --conjecture-id
+                                                        CONJECTURE_ID --bundle
+                                                        BUNDLE
+                                                        [--approved-source-root APPROVED_SOURCE_ROOT]
+                                                        --expected-event-seq
+                                                        EXPECTED_EVENT_SEQ
+                                                        --idempotency-key
+                                                        IDEMPOTENCY_KEY
+                                                        [--output-root OUTPUT_ROOT]
+                                                        --critic-id CRITIC_ID
+                                                        --critic-hash
+                                                        CRITIC_HASH
+                                                        --candidate-hash
+                                                        CANDIDATE_HASH
+                                                        --decision
+                                                        {accept,reject,request_changes}
+                                                        --reviewer-id
+                                                        REVIEWER_ID
+                                                        --reviewer-name
+                                                        REVIEWER_NAME
+                                                        --comments COMMENTS
+                                                        [--request-change REQUEST_CHANGE]
+                                                        --acknowledge-numerical-evidence-is-not-proof
+
+options:
+  -h, --help            show this help message and exit
+  --registry REGISTRY
+  --project-id PROJECT_ID
+  --conjecture-id CONJECTURE_ID
+  --bundle BUNDLE
+  --approved-source-root APPROVED_SOURCE_ROOT
+  --expected-event-seq EXPECTED_EVENT_SEQ
+  --idempotency-key IDEMPOTENCY_KEY
+  --output-root OUTPUT_ROOT
+  --critic-id CRITIC_ID
+  --critic-hash CRITIC_HASH
+  --candidate-hash CANDIDATE_HASH
+  --decision {accept,reject,request_changes}
+  --reviewer-id REVIEWER_ID
+  --reviewer-name REVIEWER_NAME
+  --comments COMMENTS
+  --request-change REQUEST_CHANGE
+                        JSON_POINTER=COMMENT; records a request, never edits
+                        the candidate
+  --acknowledge-numerical-evidence-is-not-proof

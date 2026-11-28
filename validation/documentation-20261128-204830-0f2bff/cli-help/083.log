@@ -1,0 +1,15 @@
+usage: python -m or_discovery.conjectures.search [-h] {run,verify,show} ...
+
+Bounded numerical counterexample search. Does not prove or change conjectures.
+
+positional arguments:
+  {run,verify,show}
+    run              Search an explicit finite domain and independently
+                     recompute witnesses
+    verify           Verify saved artifact integrity; no new optimization
+                     solve
+    show             Show a complete run, witness or audit including
+                     verification details
+
+options:
+  -h, --help         show this help message and exit

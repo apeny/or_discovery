@@ -1,0 +1,9 @@
+usage: python -m or_discovery.discovery report [-h] [--limit LIMIT]
+                                               [property_id]
+
+positional arguments:
+  property_id
+
+options:
+  -h, --help     show this help message and exit
+  --limit LIMIT

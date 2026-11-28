@@ -1,0 +1,9 @@
+usage: python -m or_discovery.conjectures.generation runs [-h] --registry
+                                                          REGISTRY
+                                                          --project-id
+                                                          PROJECT_ID
+
+options:
+  -h, --help            show this help message and exit
+  --registry REGISTRY
+  --project-id PROJECT_ID

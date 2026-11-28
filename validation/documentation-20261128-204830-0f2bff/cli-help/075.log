@@ -1,0 +1,22 @@
+usage: python -m or_discovery.conjectures.generation run [-h] --bundle BUNDLE
+                                                         --pattern PATTERN
+                                                         --registry REGISTRY
+                                                         --output-root
+                                                         OUTPUT_ROOT
+                                                         --question QUESTION
+                                                         [--max-total-chars MAX_TOTAL_CHARS]
+                                                         [--max-source-chars MAX_SOURCE_CHARS]
+                                                         [--max-attempts MAX_ATTEMPTS]
+                                                         [--max-candidates MAX_CANDIDATES]
+
+options:
+  -h, --help            show this help message and exit
+  --bundle BUNDLE
+  --pattern PATTERN
+  --registry REGISTRY
+  --output-root OUTPUT_ROOT
+  --question QUESTION
+  --max-total-chars MAX_TOTAL_CHARS
+  --max-source-chars MAX_SOURCE_CHARS
+  --max-attempts MAX_ATTEMPTS
+  --max-candidates MAX_CANDIDATES

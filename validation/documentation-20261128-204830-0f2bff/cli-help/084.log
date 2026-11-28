@@ -1,0 +1,11 @@
+usage: python -m or_discovery.conjectures.search run [-h] --candidate
+                                                     CANDIDATE --bundle BUNDLE
+                                                     --search-spec SEARCH_SPEC
+                                                     --output-root OUTPUT_ROOT
+
+options:
+  -h, --help            show this help message and exit
+  --candidate CANDIDATE
+  --bundle BUNDLE
+  --search-spec SEARCH_SPEC
+  --output-root OUTPUT_ROOT

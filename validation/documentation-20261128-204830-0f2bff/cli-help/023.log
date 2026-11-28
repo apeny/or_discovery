@@ -1,0 +1,13 @@
+usage: or-discovery graph search [-h] --project-id PROJECT_ID
+                                 [--type {ResearchQuestion,MathematicalModel,Definition,Theorem,Algorithm,Paper,Library,Experiment,Conjecture}]
+                                 [--domain DOMAIN] [--limit LIMIT]
+                                 [--offset OFFSET] [--keyword KEYWORD]
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --type {ResearchQuestion,MathematicalModel,Definition,Theorem,Algorithm,Paper,Library,Experiment,Conjecture}
+  --domain DOMAIN
+  --limit LIMIT
+  --offset OFFSET
+  --keyword KEYWORD, --query KEYWORD

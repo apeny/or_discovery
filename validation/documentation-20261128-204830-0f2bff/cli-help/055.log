@@ -1,0 +1,8 @@
+usage: python -m or_discovery.discovery inspect [-h] [--tables] experiment
+
+positional arguments:
+  experiment  existing ExperimentRecord JSON path or experiment UUID
+
+options:
+  -h, --help  show this help message and exit
+  --tables

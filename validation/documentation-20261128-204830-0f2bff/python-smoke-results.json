@@ -1,0 +1,12 @@
+{
+  "session_id": "fcdbad34-6b79-487b-bf63-1b5992a1e11d",
+  "turns": 2,
+  "provider": "mock",
+  "experiment_id": "4037bcaf-3e81-4b05-8a29-a99f55b2596f",
+  "reproduction_matches": true,
+  "property_id": "dc35b607-c5e4-4343-be51-de9b1e38522f",
+  "property_status": "holds_on_tested_domain",
+  "property_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\documentation-20261128-204830-0f2bff\\python-smoke\\properties\\reports\\dc35b607-c5e4-4343-be51-de9b1e38522f.json",
+  "formal_verification": false,
+  "real_api_calls": 0
+}

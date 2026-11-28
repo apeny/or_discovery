@@ -1,0 +1,18 @@
+usage: python -m or_discovery.discovery threshold [-h] [--axis {0,1}]
+                                                  [--tolerance TOLERANCE]
+                                                  [--period PERIOD]
+                                                  [--max-checks MAX_CHECKS]
+                                                  [--mode {order_threshold,own_order,cross_substitution,cross_complement}]
+                                                  experiment
+
+positional arguments:
+  experiment
+
+options:
+  -h, --help            show this help message and exit
+  --axis {0,1}
+  --tolerance TOLERANCE
+  --period PERIOD       repeat to select observed periods; default: decision
+                        periods only, terminal excluded
+  --max-checks MAX_CHECKS
+  --mode {order_threshold,own_order,cross_substitution,cross_complement}

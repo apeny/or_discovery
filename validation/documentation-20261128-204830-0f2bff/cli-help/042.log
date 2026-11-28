@@ -1,0 +1,17 @@
+usage: python -m or_discovery.experiments [-h] [--root ROOT]
+                                          {run,batch,show,list,batch-show,reproduce,reproduce-batch,export,export-batch,compare,link}
+                                          ...
+
+M4 finite inventory DP and reproducible numerical experiments
+
+positional arguments:
+  {run,batch,show,list,batch-show,reproduce,reproduce-batch,export,export-batch,compare,link}
+    run                 solve one explicit configuration and save a NEW
+                        numerical record
+    batch               validate and run a bounded Cartesian parameter grid
+    link                explicitly append numerical evidence to Research
+                        Memory and/or a chosen graph
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT

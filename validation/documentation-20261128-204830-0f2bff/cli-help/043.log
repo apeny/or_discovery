@@ -1,0 +1,13 @@
+usage: python -m or_discovery.experiments run [-h] --config CONFIG
+                                              [--experiment-id EXPERIMENT_ID]
+                                              [--project PROJECT]
+                                              [--solver-config SOLVER_CONFIG]
+                                              [--seed SEED]
+
+options:
+  -h, --help            show this help message and exit
+  --config CONFIG
+  --experiment-id EXPERIMENT_ID
+  --project PROJECT
+  --solver-config SOLVER_CONFIG
+  --seed SEED
