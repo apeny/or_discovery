@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-28T09:31:39.336771+00:00",
+  "checks": [
+    {
+      "label": "root module",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: or-discovery [-h] [--version] [--env-file ENV_FILE]\n                    {library,agent,graph,doctor,llm,project,import} ...\n\nOR-Discovery MVP: projects, datasets and LLMs\n\npositional arguments:\n  {library,agent,graph,doctor,llm,project,import}\n    library             register, inspect and retrieve external research\n                        resources\n    agent               multi-turn project research, memory and answer review\n    graph               project-scoped SQLite research evidence graph; edges\n                        are not proofs\n    doctor              show Python, safe configuration and optional\n                        dependency status\n    llm                 request a text completion (Mock by default)\n    project             create or inspect a project manifest\n    import              inspect CSV, PDF or Parquet and emit an asset manifest\n\noptions:\n  -h, --help            show this help message and exit\n  --version             show program's version number and exit\n  --env-file ENV_FILE   dotenv path (default: .env in current directory)\n",
+      "stderr": ""
+    },
+    {
+      "label": "root console",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: or-discovery [-h] [--version] [--env-file ENV_FILE]\n                    {library,agent,graph,doctor,llm,project,import} ...\n\nOR-Discovery MVP: projects, datasets and LLMs\n\npositional arguments:\n  {library,agent,graph,doctor,llm,project,import}\n    library             register, inspect and retrieve external research\n                        resources\n    agent               multi-turn project research, memory and answer review\n    graph               project-scoped SQLite research evidence graph; edges\n                        are not proofs\n    doctor              show Python, safe configuration and optional\n                        dependency status\n    llm                 request a text completion (Mock by default)\n    project             create or inspect a project manifest\n    import              inspect CSV, PDF or Parquet and emit an asset manifest\n\noptions:\n  -h, --help            show this help message and exit\n  --version             show program's version number and exit\n  --env-file ENV_FILE   dotenv path (default: .env in current directory)\n",
+      "stderr": ""
+    },
+    {
+      "label": "root doctor",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+        "doctor"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "{\n  \"version\": \"0.1.0\",\n  \"python\": \"3.12.9\",\n  \"executable\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\.venv\\\\Scripts\\\\python.exe\",\n  \"cwd\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\",\n  \"llm\": {\n    \"provider\": \"mock\",\n    \"model\": \"mock-v1\",\n    \"base_url\": \"https://api.openai.com/v1\",\n    \"timeout_seconds\": 30.0,\n    \"api_key_configured\": false\n  },\n  \"optional_dependencies\": {\n    \"pypdf\": false,\n    \"pyarrow\": false\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "M4.5 entry",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: python -m or_discovery.proof_preparation [-h]\n                                                {inspect,prepare,export-lean,handoff,verify,attestation}\n                                                ...\n\nRead-only preparation and independent Lean verification; never approves a\nresearch conjecture.\n\npositional arguments:\n  {inspect,prepare,export-lean,handoff,verify,attestation}\n\noptions:\n  -h, --help            show this help message and exit\n",
+      "stderr": ""
+    },
+    {
+      "label": "M4.6 entry",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: python -m or_discovery.proof_execution [-h] [--env-file ENV_FILE]\n                                              {capabilities,dispatch,run,receive,collect}\n                                              ...\n\nAutomatic local proof-file handoff and independent Lean checking; no model\ncalls.\n\npositional arguments:\n  {capabilities,dispatch,run,receive,collect}\n\noptions:\n  -h, --help            show this help message and exit\n  --env-file ENV_FILE\n",
+      "stderr": ""
+    },
+    {
+      "label": "capabilities help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "capabilities",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: python -m or_discovery.proof_execution capabilities [-h] --backend\n                                                           {danus,archon}\n\noptions:\n  -h, --help            show this help message and exit\n  --backend {danus,archon}\n",
+      "stderr": ""
+    },
+    {
+      "label": "dispatch help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "dispatch",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: python -m or_discovery.proof_execution dispatch [-h] --package PACKAGE\n                                                       --backend\n                                                       {danus,archon}\n                                                       --output-root\n                                                       OUTPUT_ROOT\n                                                       [--allow-test-fixture]\n                                                       [--native]\n\noptions:\n  -h, --help            show this help message and exit\n  --package PACKAGE\n  --backend {danus,archon}\n  --output-root OUTPUT_ROOT\n  --allow-test-fixture\n  --native              Request native execution (currently refused; model\n                        calls are disabled).\n",
+      "stderr": ""
+    },
+    {
+      "label": "receive help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "receive",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: python -m or_discovery.proof_execution receive [-h] --job JOB --proof\n                                                      PROOF\n                                                      [--allow-test-fixture]\n\noptions:\n  -h, --help            show this help message and exit\n  --job JOB\n  --proof PROOF\n  --allow-test-fixture\n",
+      "stderr": ""
+    },
+    {
+      "label": "collect help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "collect",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: python -m or_discovery.proof_execution collect [-h] --job JOB\n                                                      --environment\n                                                      ENVIRONMENT\n                                                      [--wait-seconds WAIT_SECONDS]\n                                                      [--allow-test-fixture]\n\noptions:\n  -h, --help            show this help message and exit\n  --job JOB\n  --environment ENVIRONMENT\n  --wait-seconds WAIT_SECONDS\n  --allow-test-fixture\n",
+      "stderr": ""
+    },
+    {
+      "label": "run help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "run",
+        "--help"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "usage: python -m or_discovery.proof_execution run [-h] --package PACKAGE\n                                                  --backend {danus,archon}\n                                                  --output-root OUTPUT_ROOT\n                                                  [--allow-test-fixture]\n                                                  [--native] --proof PROOF\n                                                  --environment ENVIRONMENT\n\noptions:\n  -h, --help            show this help message and exit\n  --package PACKAGE\n  --backend {danus,archon}\n  --output-root OUTPUT_ROOT\n  --allow-test-fixture\n  --native              Request native execution (currently refused; model\n                        calls are disabled).\n  --proof PROOF\n  --environment ENVIRONMENT\n",
+      "stderr": ""
+    },
+    {
+      "label": "danus capabilities",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "capabilities",
+        "--backend",
+        "danus"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "{\"repository_url\": \"https://github.com/frenzymath/Danus\", \"commit\": \"6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c\", \"branch\": \"codex\", \"input_file\": \"TASK.md\", \"native_interface\": \"danus assign <project>/<worker> --file <task-file>; danus start <project>/<worker>\", \"source_file\": \"danus/orchestration/cli.py\", \"native_limitations\": \"Not installed. CLI imports fcntl; assign replaces TASK.md; start launches Codex workers. No native Lean ProofPackage/result protocol confirmed.\", \"schema_version\": 1, \"backend\": \"danus\", \"transport\": \"local_file_spool_v1\", \"automatic_file_handoff\": true, \"automatic_proof_collection\": true, \"native_execution_supported\": false, \"native_execution_enabled\": false, \"agent_executed\": false, \"model_api_calls\": 0, \"source_url\": \"https://github.com/frenzymath/Danus/blob/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/danus/orchestration/cli.py\"}\n",
+      "stderr": ""
+    },
+    {
+      "label": "archon capabilities",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "capabilities",
+        "--backend",
+        "archon"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "{\"repository_url\": \"https://github.com/frenzymath/Archon\", \"commit\": \"3fe2618870808d8c20912ab8b5aff80af275a1de\", \"branch\": \"main\", \"input_file\": \"statement.md\", \"native_interface\": \"archon prove <statement-text> [new-empty-project-path] --max-iterations N --max-parallel N --serial\", \"source_file\": \"src/archon/commands/prove.py\", \"native_limitations\": \"Not installed. prove writes statement.md and calls init before loop, including with --dry-run. Model-backed proving is outside the no-paid-API execution policy.\", \"schema_version\": 1, \"backend\": \"archon\", \"transport\": \"local_file_spool_v1\", \"automatic_file_handoff\": true, \"automatic_proof_collection\": true, \"native_execution_supported\": false, \"native_execution_enabled\": false, \"agent_executed\": false, \"model_api_calls\": 0, \"source_url\": \"https://github.com/frenzymath/Archon/blob/3fe2618870808d8c20912ab8b5aff80af275a1de/src/archon/commands/prove.py\"}\n",
+      "stderr": ""
+    },
+    {
+      "label": "dispatch test package",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "dispatch",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f",
+        "--backend",
+        "archon",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\cli-smoke\\jobs",
+        "--allow-test-fixture"
+      ],
+      "expected_exit_code": 3,
+      "exit_code": 3,
+      "passed": true,
+      "stdout": "{\"schema_version\": 1, \"job_path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-6\\\\cli-smoke\\\\jobs\\\\7c844025-720f-4099-a496-6a8f015ae433\", \"job_id\": \"7c844025-720f-4099-a496-6a8f015ae433\", \"request_hash\": \"0b3020fb8766f746f2a8ef72400e8e14acad893f126ab9a2e77531105453a880\", \"status\": \"waiting_for_proof\", \"backend\": \"archon\", \"transport\": \"local_file_spool_v1\", \"native_agent_executed\": false, \"fixture_only\": true, \"kernel_checked\": false, \"formal_verification\": false}\n",
+      "stderr": ""
+    },
+    {
+      "label": "collect before response",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "collect",
+        "--job",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\cli-smoke\\jobs\\7c844025-720f-4099-a496-6a8f015ae433",
+        "--environment",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\lean-environment-final\\environment.json",
+        "--allow-test-fixture"
+      ],
+      "expected_exit_code": 3,
+      "exit_code": 3,
+      "passed": true,
+      "stdout": "{\"schema_version\": 1, \"record_type\": \"proof_execution_collection\", \"created_at\": \"2026-11-28T09:31:30.928632+00:00\", \"job_id\": \"7c844025-720f-4099-a496-6a8f015ae433\", \"request_hash\": \"0b3020fb8766f746f2a8ef72400e8e14acad893f126ab9a2e77531105453a880\", \"proof_package_hash\": \"0c339f70474ccff5da28c04c9f51e25939fb998dcace95e2e3d95c5f31c9f973\", \"backend\": \"archon\", \"transport\": \"local_file_spool_v1\", \"native_agent_executed\": false, \"model_api_calls\": 0, \"fixture_only\": true, \"status\": \"waiting_for_proof\", \"error\": null, \"kernel_checked\": false, \"formal_verification\": false, \"research_formal_verification\": false, \"timed_out\": false, \"attempt_path\": null, \"attestation_path\": null, \"verification_scope\": null, \"elapsed_seconds\": 1.422, \"record_path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-6\\\\cli-smoke\\\\jobs\\\\7c844025-720f-4099-a496-6a8f015ae433\\\\collections\\\\74cc6684-32c4-4719-9e31-fb0d0fbb5e78\\\\collection.json\", \"content_hash\": \"34457907fc6f7b694af9ec6a6d91acbfbc459350e83020ac6561e4733a1bd328\"}\n",
+      "stderr": ""
+    },
+    {
+      "label": "receive valid candidate",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "receive",
+        "--job",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\cli-smoke\\jobs\\7c844025-720f-4099-a496-6a8f015ae433",
+        "--proof",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY-returned-valid.lean",
+        "--allow-test-fixture"
+      ],
+      "expected_exit_code": 0,
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "{\"status\": \"proof_candidate_received\", \"response_path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-6\\\\cli-smoke\\\\jobs\\\\7c844025-720f-4099-a496-6a8f015ae433\\\\response\", \"proof_sha256\": \"fe1177114f7ca621dde1480cef60b726bb35fb646c82f18262fdbc3b86552b4c\", \"kernel_checked\": false, \"formal_verification\": false, \"native_agent_executed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "label": "duplicate receive refused",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "receive",
+        "--job",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\cli-smoke\\jobs\\7c844025-720f-4099-a496-6a8f015ae433",
+        "--proof",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY-returned-valid.lean",
+        "--allow-test-fixture"
+      ],
+      "expected_exit_code": 2,
+      "exit_code": 2,
+      "passed": true,
+      "stdout": "{\"status\": \"input_invalid\", \"error\": \"execution_input_invalid\", \"kernel_checked\": false, \"formal_verification\": false, \"native_agent_executed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "label": "native execution refused",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "dispatch",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f",
+        "--backend",
+        "danus",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\cli-smoke\\never-created",
+        "--native"
+      ],
+      "expected_exit_code": 4,
+      "exit_code": 4,
+      "passed": true,
+      "stdout": "{\"status\": \"unsupported\", \"error\": \"native_agent_execution_not_available_without_model_calls\", \"kernel_checked\": false, \"formal_verification\": false, \"native_agent_executed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "label": "invalid wait refused",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "collect",
+        "--job",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\cli-smoke\\jobs\\7c844025-720f-4099-a496-6a8f015ae433",
+        "--environment",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\lean-environment-final\\environment.json",
+        "--allow-test-fixture",
+        "--wait-seconds",
+        "nan"
+      ],
+      "expected_exit_code": 2,
+      "exit_code": 2,
+      "passed": true,
+      "stdout": "{\"status\": \"unsupported\", \"error\": \"execution_wait_limit_invalid\", \"kernel_checked\": false, \"formal_verification\": false, \"native_agent_executed\": false}\n",
+      "stderr": ""
+    }
+  ],
+  "all_passed": true,
+  "native_agent_executed": false,
+  "paid_api_calls": 0
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "record_type": "proof_execution_response",
+  "job_id": "e1e5c7d1-7a11-4a72-8578-60a2fb779a2e",
+  "created_at": "2026-11-28T09:29:29.568598+00:00",
+  "request_hash": "9b467d4a188531158c58f3935bd9588a7fa07fb7eb49fb35475b118a42fe673a",
+  "proof_package_hash": "0c339f70474ccff5da28c04c9f51e25939fb998dcace95e2e3d95c5f31c9f973",
+  "proof_file": "candidate.lean",
+  "proof_sha256": "6512cfd664a86da499e9cd1a6d4bb83e04522b7ce7c40ce75aefde6e918c1cc6",
+  "proof_origin": "external_file",
+  "fixture_only": true,
+  "kernel_checked": false,
+  "formal_verification": false,
+  "content_hash": "0ff29ad7e7b5da13877779e649f6e9bf1cd50c600dcae7ecee3e042a30f6953c"
+}

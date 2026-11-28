@@ -1,0 +1,62 @@
+{
+  "content_sha256": "31fae8704ba65e60d1f02b12f5615d16840cf55dfffd25ca5fae99511d49ff27",
+  "created_at": "2026-11-28T09:27:47.205484+00:00",
+  "payload": {
+    "bundle_id": "a85f8f98-ab66-4cbb-8e84-63a7425e2f57",
+    "reports": [
+      {
+        "completeness": "complete_for_explicit_request",
+        "decision_row_count": 3,
+        "difference_row_count": 3,
+        "omissions": [],
+        "original_file_sha256": "90ccc361896aa4a900a0af466941266cedf391a41077205e109ebd83cb2eb987",
+        "original_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\inputs\\properties\\reports\\873f2e71-e062-41ec-851a-1bad9493ada3.json",
+        "property_id": "873f2e71-e062-41ec-851a-1bad9493ada3",
+        "property_ref_id": "e:0de0a929b79df31dc57a119518056b10099bbb15713ac649922ceaf256e616d2",
+        "rows": [
+          {
+            "experiment_id": "3c40417a-03ab-4a1c-a18a-7d5110f9479a",
+            "json_pointer": "/difference_values/0",
+            "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+            "period": 1,
+            "period_role": "decision_period",
+            "row_index": 0,
+            "row_sha256": "9b30195c59846f0548da14e015256cc208715a13365975527a475913d7f28a74",
+            "state_locator": "/difference_values/0/states",
+            "status": "holds_on_tested_domain"
+          },
+          {
+            "experiment_id": "3c40417a-03ab-4a1c-a18a-7d5110f9479a",
+            "json_pointer": "/difference_values/1",
+            "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+            "period": 2,
+            "period_role": "decision_period",
+            "row_index": 1,
+            "row_sha256": "9674f70111327fb9e7d2afefafdefc5dd2ac8a4f32acf0d736d4a89a7315fdd2",
+            "state_locator": "/difference_values/1/states",
+            "status": "holds_on_tested_domain"
+          },
+          {
+            "experiment_id": "3c40417a-03ab-4a1c-a18a-7d5110f9479a",
+            "json_pointer": "/difference_values/2",
+            "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+            "period": 2,
+            "period_role": "decision_period",
+            "row_index": 2,
+            "row_sha256": "8ef414edc59c5a0c59ccf5f24cf63e10308de7ff4cadc74ac4bc551a5dd9de0e",
+            "state_locator": "/difference_values/2/states",
+            "status": "violated"
+          }
+        ],
+        "snapshot_file_sha256": "90ccc361896aa4a900a0af466941266cedf391a41077205e109ebd83cb2eb987",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\snapshots\\properties\\873f2e71-e062-41ec-851a-1bad9493ada3.json",
+        "terminal_row_count": 0,
+        "violated_row_count": 1
+      }
+    ]
+  },
+  "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+  "record_id": "b12d3c23-7920-4465-b28b-fa4185b2e153",
+  "record_type": "difference_row_index",
+  "schema_version": 1
+}

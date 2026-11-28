@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\m4-6\acceptance.py", line 11, in <module>
+    from tests.proof_fixtures import fixture
+ModuleNotFoundError: No module named 'tests'

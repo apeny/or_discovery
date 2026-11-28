@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-11-28T09:32:14.043086+00:00",
+  "file_sha256": {
+    "src/or_discovery/proof_execution/__init__.py": "65bc360bc8660c28c887d938dcc0e366a3ba307166a0b45b32fd400dd2797dff",
+    "src/or_discovery/proof_execution/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/or_discovery/proof_execution/backends.py": "182ca222b32609feaf3be201f5a3feddb322a4de77daa8dc9cb6e0db1020add8",
+    "src/or_discovery/proof_execution/cli.py": "67b7b660882bb098a6a19bfea9cd300c95c3ce81b139800f262890f7ba8406c2",
+    "src/or_discovery/proof_execution/config.py": "959b97c38f3be95ff346a82db2d727370d786288f3d7cfc30aaf81a09b464e44",
+    "src/or_discovery/proof_execution/service.py": "e0d847feba34dd605caa5f8cf8329054e7145d5dfbec90228f246345dd03289c",
+    "src/or_discovery/proof_execution/transport.py": "b2332240f844b56eb58894990f452fc5e834a273ba4350179121013e2fe0a34a",
+    "tests/test_proof_execution.py": "cab636710b9b1a32415d93ceeecdb4bdebd03c7fb51eec2707246fb8d436c06c",
+    "tests/test_proof_execution_native.py": "b4f350d5718ecc50db170f5ab05fef808203cb60c6fc6fb8ed4b9ef403fa9b52"
+  }
+}
