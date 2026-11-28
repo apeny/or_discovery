@@ -1,0 +1,37 @@
+usage: python -m or_discovery.discovery [-h] [--root ROOT]
+                                        [--experiments-root EXPERIMENTS_ROOT]
+                                        {inspect,optimal-actions,monotonicity,convexity,submodularity,supermodularity,threshold,sensitivity,compare,counterexamples,report,link}
+                                        ...
+
+M4.3 actual-point mathematical property checks; numerical evidence only, no
+theorem generation
+
+positional arguments:
+  {inspect,optimal-actions,monotonicity,convexity,submodularity,supermodularity,threshold,sensitivity,compare,counterexamples,report,link}
+    inspect             extract and audit the FULL reachable value function
+                        and saved policy
+    optimal-actions     recompute every feasible Q-value and save a NEW action
+                        analysis
+    monotonicity        check observed stencils and save a NEW numerical
+                        report
+    convexity           check observed stencils and save a NEW numerical
+                        report
+    submodularity       check observed stencils and save a NEW numerical
+                        report
+    supermodularity     check observed stencils and save a NEW numerical
+                        report
+    threshold           check observed stencils and save a NEW numerical
+                        report
+    sensitivity         compare explicit parameter points after checking fixed
+                        model conditions
+    compare             compare explicit parameter points after checking fixed
+                        model conditions
+    counterexamples     find/minimize witnesses among actually checked rows
+    report              show a saved report, or list report summaries
+    link                explicit Research Memory association; KG additionally
+                        requires concrete human review
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT
+  --experiments-root EXPERIMENTS_ROOT

@@ -1,0 +1,10 @@
+usage: python -m or_discovery.experiments compare [-h] [--output OUTPUT]
+                                                  experiment_ids
+                                                  [experiment_ids ...]
+
+positional arguments:
+  experiment_ids
+
+options:
+  -h, --help       show this help message and exit
+  --output OUTPUT

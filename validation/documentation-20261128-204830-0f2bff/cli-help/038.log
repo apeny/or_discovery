@@ -1,0 +1,16 @@
+usage: or-discovery import [-h] [--name NAME] [--encoding ENCODING]
+                           [--delimiter DELIMITER] [--project PROJECT]
+                           [--output OUTPUT]
+                           path
+
+positional arguments:
+  path
+
+options:
+  -h, --help            show this help message and exit
+  --name NAME
+  --encoding ENCODING   CSV text encoding
+  --delimiter DELIMITER
+                        CSV delimiter
+  --project PROJECT     attach the asset to this input project
+  --output OUTPUT       save to a NEW JSON file; otherwise only print JSON

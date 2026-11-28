@@ -1,0 +1,17 @@
+usage: or-discovery graph path [-h] --project-id PROJECT_ID
+                               [--max-depth MAX_DEPTH]
+                               [--max-visited MAX_VISITED] [--limit LIMIT]
+                               [--direction {in,out,both}]
+                               start_id end_id
+
+positional arguments:
+  start_id
+  end_id
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --max-depth MAX_DEPTH
+  --max-visited MAX_VISITED
+  --limit LIMIT
+  --direction {in,out,both}

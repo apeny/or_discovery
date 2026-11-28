@@ -1,0 +1,12 @@
+usage: or-discovery graph list [-h] --project-id PROJECT_ID
+                               [--type {ResearchQuestion,MathematicalModel,Definition,Theorem,Algorithm,Paper,Library,Experiment,Conjecture}]
+                               [--domain DOMAIN] [--limit LIMIT]
+                               [--offset OFFSET]
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --type {ResearchQuestion,MathematicalModel,Definition,Theorem,Algorithm,Paper,Library,Experiment,Conjecture}
+  --domain DOMAIN
+  --limit LIMIT
+  --offset OFFSET

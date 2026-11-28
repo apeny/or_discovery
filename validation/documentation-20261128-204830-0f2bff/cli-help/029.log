@@ -1,0 +1,11 @@
+usage: or-discovery graph check-snapshot [-h] --project-id PROJECT_ID
+                                         [--registry REGISTRY]
+                                         snapshot_id
+
+positional arguments:
+  snapshot_id
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --registry REGISTRY

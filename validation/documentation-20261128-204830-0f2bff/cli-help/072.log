@@ -1,0 +1,9 @@
+usage: python -m or_discovery.conjectures patterns [-h] {mine} ...
+
+positional arguments:
+  {mine}
+    mine      verify a Phase 1A Bundle and create NEW immutable pattern JSON
+              files
+
+options:
+  -h, --help  show this help message and exit

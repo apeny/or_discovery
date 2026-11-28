@@ -1,0 +1,87 @@
+[
+  {
+    "path": "README.md",
+    "line": 38,
+    "source": "# 仅在 .venv 不存在时创建，避免改写已有环境。\nif (-not (Test-Path -LiteralPath .venv)) { python -m venv .venv }\n& .\\.venv\\Scripts\\python.exe -m pip install -e .\n& .\\.venv\\Scripts\\python.exe -m or_discovery --help\n& .\\.venv\\Scripts\\or-discovery.exe doctor"
+  },
+  {
+    "path": "README.md",
+    "line": 48,
+    "source": "$env:PYTHONPATH = (Join-Path (Get-Location) 'src')\n& .\\.venv\\Scripts\\python.exe -m or_discovery --help"
+  },
+  {
+    "path": "README.md",
+    "line": 57,
+    "source": "& .\\.venv\\Scripts\\python.exe -m or_discovery project create \"供应链研究\" --description \"初始数据检查\" --output projects/demo.json\n& .\\.venv\\Scripts\\python.exe -m or_discovery import examples/sample.csv --project projects/demo.json --output projects/demo-with-data.json\n& .\\.venv\\Scripts\\python.exe -m or_discovery project show projects/demo-with-data.json\n& .\\.venv\\Scripts\\python.exe -m or_discovery llm --prompt \"为供应链研究列出三个待验证问题\""
+  },
+  {
+    "path": "README.md",
+    "line": 82,
+    "source": "if (-not (Test-Path -LiteralPath .env)) { Copy-Item -LiteralPath .env.example -Destination .env }"
+  },
+  {
+    "path": "README.md",
+    "line": 92,
+    "source": "# 默认 UTF-8（兼容 BOM），逗号分隔。\n& .\\.venv\\Scripts\\python.exe -m or_discovery import examples/sample.csv\n# GBK / GB18030 或其他分隔符。\n& .\\.venv\\Scripts\\python.exe -m or_discovery import path/to/input.csv --encoding gb18030 --delimiter \";\"\n# 保存独立的 DatasetAsset manifest。\n& .\\.venv\\Scripts\\python.exe -m or_discovery import examples/sample.csv --output assets/sample.json"
+  },
+  {
+    "path": "README.md",
+    "line": 105,
+    "source": "& .\\.venv\\Scripts\\python.exe -m pip install -e \".[pdf]\"\n& .\\.venv\\Scripts\\python.exe -m pip install -e \".[parquet]\"\n# 或一次安装两者：python -m pip install -e \".[all]\"\n& .\\.venv\\Scripts\\python.exe -m or_discovery import path/to/paper.pdf\n& .\\.venv\\Scripts\\python.exe -m or_discovery import path/to/table.parquet"
+  },
+  {
+    "path": "README.md",
+    "line": 137,
+    "source": "& .\\.venv\\Scripts\\python.exe -m unittest discover -s tests -v\n& .\\.venv\\Scripts\\python.exe -m or_discovery --help\n& .\\.venv\\Scripts\\or-discovery.exe --version\n& .\\.venv\\Scripts\\python.exe -m or_discovery doctor"
+  },
+  {
+    "path": "docs\\development-maintenance.md",
+    "line": 13,
+    "source": "& .\\.venv\\Scripts\\python.exe -m unittest discover -s tests -v\n& .\\.venv\\Scripts\\python.exe -m or_discovery --help\n& .\\.venv\\Scripts\\or-discovery.exe --version\n& .\\.venv\\Scripts\\python.exe -m or_discovery.proof_execution --help"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 9,
+    "source": "Set-Location -LiteralPath 'C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了'\n& .\\.venv\\Scripts\\python.exe --version\n& .\\.venv\\Scripts\\python.exe -m or_discovery --help\n& .\\.venv\\Scripts\\or-discovery.exe --version"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 24,
+    "source": "$env:OR_DISCOVERY_LLM_PROVIDER = 'mock'\n$env:OR_DISCOVERY_LLM_MODEL = 'mock-v1'\n$env:PYTHONUTF8 = '1'\n$run = Join-Path (Get-Location) ('validation/user-guide-' + [guid]::NewGuid().ToString())\nNew-Item -ItemType Directory -Path $run -ErrorAction Stop | Out-Null\n$noEnv = Join-Path $run 'absent.env'\n& .\\.venv\\Scripts\\python.exe -m or_discovery --env-file $noEnv doctor"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 38,
+    "source": "$project = Join-Path $run 'project.json'\n$withData = Join-Path $run 'project-with-data.json'\n& .\\.venv\\Scripts\\python.exe -m or_discovery project create '库存研究' --description '示例数据检查' --output $project\n& .\\.venv\\Scripts\\python.exe -m or_discovery import .\\examples\\sample.csv --project $project --output $withData\n& .\\.venv\\Scripts\\python.exe -m or_discovery project show $withData"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 52,
+    "source": "$single = Join-Path $run 'csv-research.json'\n& .\\.venv\\Scripts\\python.exe -m or_discovery.research --env-file $noEnv run `\n  .\\examples\\sample.csv --question '描述数值分布及局限' --project $withData --output $single\n& .\\.venv\\Scripts\\python.exe -m or_discovery.research show $single"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 63,
+    "source": "$memory = Join-Path $run 'memory'\n$created = & .\\.venv\\Scripts\\python.exe -m or_discovery agent --memory $memory create --project $withData\n$session = $created | ConvertFrom-Json\n& .\\.venv\\Scripts\\python.exe -m or_discovery --env-file $noEnv agent --memory $memory ask `\n  $session.id --question '数据能够支持什么研究问题？'\n& .\\.venv\\Scripts\\python.exe -m or_discovery --env-file $noEnv agent --memory $memory continue `\n  $session.id --question '请补充上一轮的假设和不确定性' --max-context-chars 24000\n& .\\.venv\\Scripts\\python.exe -m or_discovery agent --memory $memory history $session.id"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 78,
+    "source": "$experiments = Join-Path $run 'experiments'\n$recordJson = & .\\.venv\\Scripts\\python.exe -m or_discovery.experiments --root $experiments run `\n  --config .\\examples\\optimization\\two-product-minimal.json --project $withData\n$record = $recordJson | ConvertFrom-Json\n& .\\.venv\\Scripts\\python.exe -m or_discovery.experiments --root $experiments show $record.experiment_id\n& .\\.venv\\Scripts\\python.exe -m or_discovery.experiments --root $experiments export `\n  $record.experiment_id --output (Join-Path $run 'experiment-export')\n& .\\.venv\\Scripts\\python.exe -m or_discovery.experiments --root $experiments reproduce $record.experiment_id"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 95,
+    "source": "$properties = Join-Path $run 'properties'\n& .\\.venv\\Scripts\\python.exe -m or_discovery.discovery --root $properties --experiments-root $experiments inspect $record.experiment_id\n$propertyJson = & .\\.venv\\Scripts\\python.exe -m or_discovery.discovery --root $properties --experiments-root $experiments `\n  monotonicity $record.experiment_id --axis 0 --direction nonincreasing\n$property = $propertyJson | ConvertFrom-Json\n& .\\.venv\\Scripts\\python.exe -m or_discovery.discovery --root $properties counterexamples $property.property_id"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 108,
+    "source": "& .\\.venv\\Scripts\\python.exe -m or_discovery library list\n& .\\.venv\\Scripts\\python.exe -m or_discovery library show EconCSLib\n& .\\.venv\\Scripts\\python.exe -m or_discovery library search --type lean\n& .\\.venv\\Scripts\\python.exe -m or_discovery library retrieve EconCSLib --query Nash --limit 3"
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 125,
+    "source": "& .\\.venv\\Scripts\\python.exe -m or_discovery.proof_execution capabilities --backend archon\n# 只有保留的验收样例和固定 Lean 环境均存在时再执行：\n$accepted = Get-Content .\\validation\\m4-6\\acceptance\\results.json -Raw -Encoding UTF8 | ConvertFrom-Json\n$proofRun = Join-Path $run 'proof-handoff'\n& .\\.venv\\Scripts\\python.exe -m or_discovery.proof_execution --env-file $noEnv run `\n  --package $accepted.package_path --backend archon `\n  --proof .\\validation\\m4-6\\acceptance\\TEST_ONLY-returned-valid.lean `\n  --output-root $proofRun --environment $accepted.environment --allow-test-fixture"
+  }
+]

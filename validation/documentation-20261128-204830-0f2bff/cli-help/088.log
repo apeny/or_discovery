@@ -1,0 +1,21 @@
+usage: python -m or_discovery.conjectures.refine run [-h] --search-run
+                                                     SEARCH_RUN
+                                                     --registry-root
+                                                     REGISTRY_ROOT
+                                                     --output-root OUTPUT_ROOT
+                                                     [--max-iterations MAX_ITERATIONS]
+                                                     [--max-total-chars MAX_TOTAL_CHARS]
+                                                     [--max-evaluations MAX_EVALUATIONS]
+                                                     [--max-solver-runs MAX_SOLVER_RUNS]
+                                                     [--timeout-seconds TIMEOUT_SECONDS]
+
+options:
+  -h, --help            show this help message and exit
+  --search-run SEARCH_RUN
+  --registry-root REGISTRY_ROOT
+  --output-root OUTPUT_ROOT
+  --max-iterations MAX_ITERATIONS
+  --max-total-chars MAX_TOTAL_CHARS
+  --max-evaluations MAX_EVALUATIONS
+  --max-solver-runs MAX_SOLVER_RUNS
+  --timeout-seconds TIMEOUT_SECONDS

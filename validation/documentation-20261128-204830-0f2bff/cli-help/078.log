@@ -1,0 +1,11 @@
+usage: python -m or_discovery.conjectures.review [-h]
+                                                 {migrate,critic,decide,show}
+                                                 ...
+
+Conjecture Critic and local human decisions. Never proves a theorem.
+
+positional arguments:
+  {migrate,critic,decide,show}
+
+options:
+  -h, --help            show this help message and exit

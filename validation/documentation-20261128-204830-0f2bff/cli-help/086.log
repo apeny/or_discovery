@@ -1,0 +1,8 @@
+usage: python -m or_discovery.conjectures.search show [-h]
+                                                      (--run RUN | --witness WITNESS | --audit AUDIT)
+
+options:
+  -h, --help         show this help message and exit
+  --run RUN
+  --witness WITNESS
+  --audit AUDIT

@@ -1,0 +1,4 @@
+usage: or-discovery library list [-h]
+
+options:
+  -h, --help  show this help message and exit

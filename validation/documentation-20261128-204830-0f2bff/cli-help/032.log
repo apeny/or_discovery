@@ -1,0 +1,29 @@
+usage: or-discovery graph ask [-h] [--memory MEMORY] --question QUESTION
+                              [--project-id PROJECT_ID]
+                              [--max-context-chars MAX_CONTEXT_CHARS]
+                              [--max-source-chars MAX_SOURCE_CHARS]
+                              [--max-history-turns MAX_HISTORY_TURNS]
+                              [--graph-limit GRAPH_LIMIT]
+                              [--graph-depth GRAPH_DEPTH]
+                              [--graph-max-edges GRAPH_MAX_EDGES]
+                              [--domain DOMAIN] [--snapshot SNAPSHOT]
+                              [--no-graph]
+                              session_id
+
+positional arguments:
+  session_id
+
+options:
+  -h, --help            show this help message and exit
+  --memory MEMORY
+  --question QUESTION
+  --project-id PROJECT_ID
+  --max-context-chars MAX_CONTEXT_CHARS
+  --max-source-chars MAX_SOURCE_CHARS
+  --max-history-turns MAX_HISTORY_TURNS
+  --graph-limit GRAPH_LIMIT
+  --graph-depth GRAPH_DEPTH
+  --graph-max-edges GRAPH_MAX_EDGES
+  --domain DOMAIN
+  --snapshot SNAPSHOT
+  --no-graph

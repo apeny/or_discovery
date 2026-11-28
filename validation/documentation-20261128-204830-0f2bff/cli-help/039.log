@@ -1,0 +1,15 @@
+usage: python -m or_discovery.research [-h] [--version] [--env-file ENV_FILE]
+                                       {run,show} ...
+
+Run and inspect offline CSV research workflows
+
+positional arguments:
+  {run,show}
+    run                import CSV, analyze all rows, call Mock and save one
+                       research record
+    show               read and validate a saved research record
+
+options:
+  -h, --help           show this help message and exit
+  --version            show program's version number and exit
+  --env-file ENV_FILE

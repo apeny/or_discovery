@@ -1,0 +1,19 @@
+usage: or-discovery agent [-h] [--memory MEMORY]
+                          {create,ask,continue,history,show,sessions,experiment-add,experiments,experiment-show}
+                          ...
+
+positional arguments:
+  {create,ask,continue,history,show,sessions,experiment-add,experiments,experiment-show}
+    create              create an immutable project session and material
+                        associations
+    ask (continue)      ask or continue a saved session
+    history (show)      show turns including stored critiques and failures
+    sessions            list sessions, optionally restricted to a project
+    experiment-add      save structured experiment metadata; does not execute
+                        code
+    experiments         list experiments associated with the session
+    experiment-show     read one saved experiment
+
+options:
+  -h, --help            show this help message and exit
+  --memory MEMORY

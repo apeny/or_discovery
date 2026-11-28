@@ -1,0 +1,5 @@
+[31;1mException: [0mC:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\documentation-20261128-204830-0f2bff\handbook-confirmed\handbook.ps1:69[0m
+[31;1m[0m[36;1mLine |[0m
+[31;1m[0m[36;1m[36;1m  69 | [0m … perty_id) { [36;1mthrow 'Handbook native commands did not create the requir[0m …[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m     | [31;1m               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m     | [31;1mHandbook native commands did not create the required artifacts[0m

@@ -1,0 +1,15 @@
+{
+    "status":  "passed",
+    "run_root":  "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-6d0d7978-491e-4856-bbb0-4a049f0eb6ac",
+    "project_path":  "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-6d0d7978-491e-4856-bbb0-4a049f0eb6ac\\project-with-data.json",
+    "session_id":  "e37f3e07-432f-4714-a13d-cca92aa2b4cc",
+    "experiment_id":  "07725e50-a28f-4b10-9d3a-390b5c848cc2",
+    "property_id":  "b64fa92c-fef1-4926-b602-78e8df9e8a2c",
+    "proof_run":  "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-6d0d7978-491e-4856-bbb0-4a049f0eb6ac\\proof-handoff",
+    "guide_blocks":  9,
+    "provider":  "mock",
+    "real_api_calls":  0,
+    "proof_status":  "proof_kernel_verified",
+    "verification_scope":  "isolated_test_fixture",
+    "attestation_path":  "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-6d0d7978-491e-4856-bbb0-4a049f0eb6ac\\proof-handoff\\71866306-30ca-414d-85e7-1b08ec46df3f\\kernel\\9b74bd07-310f-4c47-bb52-f8c5ec515e6a\\attestations\\559d6d1c-9c60-4554-b2ba-3e7fbbf47e37.json"
+}

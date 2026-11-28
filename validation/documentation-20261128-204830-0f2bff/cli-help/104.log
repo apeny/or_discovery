@@ -1,0 +1,9 @@
+usage: python -m or_discovery.proof_execution receive [-h] --job JOB --proof
+                                                      PROOF
+                                                      [--allow-test-fixture]
+
+options:
+  -h, --help            show this help message and exit
+  --job JOB
+  --proof PROOF
+  --allow-test-fixture

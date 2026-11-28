@@ -1,0 +1,9 @@
+usage: python -m or_discovery.conjectures evidence verify [-h] --bundle BUNDLE
+                                                          [--approved-source-root APPROVED_SOURCE_ROOT]
+                                                          [--experiments-root EXPERIMENTS_ROOT]
+
+options:
+  -h, --help            show this help message and exit
+  --bundle BUNDLE
+  --approved-source-root APPROVED_SOURCE_ROOT
+  --experiments-root EXPERIMENTS_ROOT

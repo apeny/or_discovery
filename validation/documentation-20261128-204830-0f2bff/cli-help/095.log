@@ -1,0 +1,7 @@
+usage: python -m or_discovery.proof_preparation export-lean
+       [-h] --obligation OBLIGATION --output-root OUTPUT_ROOT
+
+options:
+  -h, --help            show this help message and exit
+  --obligation OBLIGATION
+  --output-root OUTPUT_ROOT

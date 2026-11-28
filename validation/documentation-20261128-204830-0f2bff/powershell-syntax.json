@@ -1,0 +1,104 @@
+[
+  {
+    "path": "README.md",
+    "line": 38,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "README.md",
+    "line": 48,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "README.md",
+    "line": 57,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "README.md",
+    "line": 82,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "README.md",
+    "line": 92,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "README.md",
+    "line": 105,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "README.md",
+    "line": 137,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\development-maintenance.md",
+    "line": 13,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 9,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 24,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 38,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 52,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 63,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 78,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 95,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 108,
+    "valid": true,
+    "errors": []
+  },
+  {
+    "path": "docs\\windows-user-guide.md",
+    "line": 125,
+    "valid": true,
+    "errors": []
+  }
+]

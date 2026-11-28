@@ -1,0 +1,4 @@
+usage: or-discovery graph init [-h]
+
+options:
+  -h, --help  show this help message and exit

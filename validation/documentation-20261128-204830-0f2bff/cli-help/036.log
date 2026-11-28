@@ -1,0 +1,11 @@
+usage: or-discovery project create [-h] [--description DESCRIPTION] --output
+                                   OUTPUT
+                                   name
+
+positional arguments:
+  name
+
+options:
+  -h, --help            show this help message and exit
+  --description DESCRIPTION
+  --output OUTPUT

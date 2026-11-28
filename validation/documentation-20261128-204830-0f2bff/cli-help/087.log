@@ -1,0 +1,11 @@
+usage: python -m or_discovery.conjectures.refine [-h]
+                                                 {run,analyze,show,verify} ...
+
+Evidence-grounded finite conjecture revisions with offline Mock and numerical
+regression; never a theorem.
+
+positional arguments:
+  {run,analyze,show,verify}
+
+options:
+  -h, --help            show this help message and exit

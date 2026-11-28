@@ -1,0 +1,11 @@
+usage: python -m or_discovery.discovery counterexamples [-h] [--limit LIMIT]
+                                                        [--shrink]
+                                                        property_id
+
+positional arguments:
+  property_id    saved report UUID or report JSON path
+
+options:
+  -h, --help     show this help message and exit
+  --limit LIMIT
+  --shrink

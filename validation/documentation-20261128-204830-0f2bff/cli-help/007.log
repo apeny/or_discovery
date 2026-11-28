@@ -1,0 +1,12 @@
+usage: or-discovery library retrieve [-h] --query QUERY [--limit LIMIT]
+                                     [--include-experimental]
+                                     name
+
+positional arguments:
+  name
+
+options:
+  -h, --help            show this help message and exit
+  --query QUERY
+  --limit LIMIT
+  --include-experimental

@@ -1,0 +1,7 @@
+usage: python -m or_discovery.conjectures.review migrate [-h] --source SOURCE
+                                                         --target TARGET
+
+options:
+  -h, --help       show this help message and exit
+  --source SOURCE
+  --target TARGET

@@ -1,0 +1,32 @@
+usage: python -m or_discovery.conjectures evidence close [-h] --project-id
+                                                         PROJECT_ID
+                                                         --properties-root
+                                                         PROPERTIES_ROOT
+                                                         --property-id
+                                                         PROPERTY_ID
+                                                         --approved-source-root
+                                                         APPROVED_SOURCE_ROOT
+                                                         [--max-input-bytes MAX_INPUT_BYTES]
+                                                         [--max-report-rows MAX_REPORT_ROWS]
+                                                         --experiments-root
+                                                         EXPERIMENTS_ROOT
+                                                         --output-root
+                                                         OUTPUT_ROOT
+                                                         --research-question
+                                                         RESEARCH_QUESTION
+                                                         [--project-manifest PROJECT_MANIFEST]
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --properties-root PROPERTIES_ROOT
+  --property-id PROPERTY_ID
+  --approved-source-root APPROVED_SOURCE_ROOT
+  --max-input-bytes MAX_INPUT_BYTES
+  --max-report-rows MAX_REPORT_ROWS
+  --experiments-root EXPERIMENTS_ROOT
+                        repeat for each explicitly permitted ExperimentStore;
+                        never searches other directories
+  --output-root OUTPUT_ROOT
+  --research-question RESEARCH_QUESTION
+  --project-manifest PROJECT_MANIFEST

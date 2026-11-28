@@ -1,0 +1,9 @@
+usage: python -m or_discovery.conjectures.generation [-h] {run,show,runs} ...
+
+Phase 2: structured offline Mock conjecture generation, never a proof.
+
+positional arguments:
+  {run,show,runs}
+
+options:
+  -h, --help       show this help message and exit

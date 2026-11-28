@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "record_type": "proof_verification_attempt",
+  "attempt_id": "9b74bd07-310f-4c47-bb52-f8c5ec515e6a",
+  "created_at": "2026-11-28T13:16:56.941958+00:00",
+  "status": "proof_kernel_verified",
+  "kernel_checked": true,
+  "formal_verification": true,
+  "error": null,
+  "attestation_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-6d0d7978-491e-4856-bbb0-4a049f0eb6ac\\proof-handoff\\71866306-30ca-414d-85e7-1b08ec46df3f\\kernel\\9b74bd07-310f-4c47-bb52-f8c5ec515e6a\\attestations\\559d6d1c-9c60-4554-b2ba-3e7fbbf47e37.json",
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-6d0d7978-491e-4856-bbb0-4a049f0eb6ac\\proof-handoff\\71866306-30ca-414d-85e7-1b08ec46df3f\\kernel\\9b74bd07-310f-4c47-bb52-f8c5ec515e6a",
+  "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f",
+  "proof_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-6d0d7978-491e-4856-bbb0-4a049f0eb6ac\\proof-handoff\\71866306-30ca-414d-85e7-1b08ec46df3f\\response\\candidate.lean",
+  "verification_policy_version": "lean-core-closed-tactics-native-axioms-v1",
+  "verification_command": [
+    "C:\\Users\\Administrator\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+    "--json",
+    "--memory=512",
+    "--threads=1",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\user-guide-6d0d7978-491e-4856-bbb0-4a049f0eb6ac\\proof-handoff\\71866306-30ca-414d-85e7-1b08ec46df3f\\kernel\\9b74bd07-310f-4c47-bb52-f8c5ec515e6a\\Verify.lean"
+  ],
+  "verification_exit_code": 0,
+  "proof_package_hash": "0c339f70474ccff5da28c04c9f51e25939fb998dcace95e2e3d95c5f31c9f973",
+  "proof_source_hash": "fe1177114f7ca621dde1480cef60b726bb35fb646c82f18262fdbc3b86552b4c",
+  "attestation_hash": "b8190281b54c7f551380111e4341a0663275118235f7e27049ef5f81a703f40c",
+  "verification_scope": "isolated_test_fixture"
+}

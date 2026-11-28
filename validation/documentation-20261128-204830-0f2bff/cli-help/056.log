@@ -1,0 +1,12 @@
+usage: python -m or_discovery.discovery optimal-actions [-h]
+                                                        [--tolerance TOLERANCE]
+                                                        [--max-evaluations MAX_EVALUATIONS]
+                                                        experiment
+
+positional arguments:
+  experiment
+
+options:
+  -h, --help            show this help message and exit
+  --tolerance TOLERANCE
+  --max-evaluations MAX_EVALUATIONS

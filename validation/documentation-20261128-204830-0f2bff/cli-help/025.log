@@ -1,0 +1,17 @@
+usage: or-discovery graph neighbors [-h] --project-id PROJECT_ID
+                                    [--relation {contains,imports,references,cites,related_to,tested_by,supports}]
+                                    [--direction {in,out,both}]
+                                    [--type {ResearchQuestion,MathematicalModel,Definition,Theorem,Algorithm,Paper,Library,Experiment,Conjecture}]
+                                    [--limit LIMIT]
+                                    node_id
+
+positional arguments:
+  node_id
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --relation {contains,imports,references,cites,related_to,tested_by,supports}
+  --direction {in,out,both}
+  --type {ResearchQuestion,MathematicalModel,Definition,Theorem,Algorithm,Paper,Library,Experiment,Conjecture}
+  --limit LIMIT

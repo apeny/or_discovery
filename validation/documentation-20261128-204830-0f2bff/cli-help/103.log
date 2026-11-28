@@ -1,0 +1,17 @@
+usage: python -m or_discovery.proof_execution run [-h] --package PACKAGE
+                                                  --backend {danus,archon}
+                                                  --output-root OUTPUT_ROOT
+                                                  [--allow-test-fixture]
+                                                  [--native] --proof PROOF
+                                                  --environment ENVIRONMENT
+
+options:
+  -h, --help            show this help message and exit
+  --package PACKAGE
+  --backend {danus,archon}
+  --output-root OUTPUT_ROOT
+  --allow-test-fixture
+  --native              Request native execution (currently refused; model
+                        calls are disabled).
+  --proof PROOF
+  --environment ENVIRONMENT

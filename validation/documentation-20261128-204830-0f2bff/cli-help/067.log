@@ -1,0 +1,13 @@
+usage: python -m or_discovery.conjectures [-h] {evidence,patterns} ...
+
+M4.4 Phase 1: read-only evidence closure and deterministic finite-evidence
+patterns
+
+positional arguments:
+  {evidence,patterns}
+    evidence           inspect, close and verify explicitly selected numerical
+                       sources
+    patterns           deterministic finite-evidence pattern mining
+
+options:
+  -h, --help           show this help message and exit

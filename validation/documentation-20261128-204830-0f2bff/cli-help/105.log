@@ -1,0 +1,12 @@
+usage: python -m or_discovery.proof_execution collect [-h] --job JOB
+                                                      --environment
+                                                      ENVIRONMENT
+                                                      [--wait-seconds WAIT_SECONDS]
+                                                      [--allow-test-fixture]
+
+options:
+  -h, --help            show this help message and exit
+  --job JOB
+  --environment ENVIRONMENT
+  --wait-seconds WAIT_SECONDS
+  --allow-test-fixture

@@ -1,0 +1,7 @@
+usage: python -m or_discovery.experiments list [-h] [--project-id PROJECT_ID]
+                                               [--limit LIMIT]
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --limit LIMIT

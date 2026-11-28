@@ -1,0 +1,14 @@
+usage: python -m or_discovery.conjectures evidence [-h]
+                                                   {inspect-report,close,verify}
+                                                   ...
+
+positional arguments:
+  {inspect-report,close,verify}
+    inspect-report      read one scoped PropertyReport without writing files
+    close               validate a complete source closure and exclusively
+                        create a NEW output root
+    verify              verify immutable snapshots; explicit source roots
+                        additionally enable current-source checks
+
+options:
+  -h, --help            show this help message and exit
