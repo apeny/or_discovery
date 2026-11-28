@@ -1,0 +1,199 @@
+{
+  "content_sha256": "76ddd26673be7b6e25da448b296edf4d31e725d8e102ddc534f8f17a33ae7524",
+  "created_at": "2026-11-28T04:58:10.558215+00:00",
+  "payload": {
+    "analysis_ref": {
+      "content_sha256": "ba96079f5fd090be157ffd75c8089d9734faf2b30e7755ba81190d581430b078",
+      "record_id": "2b7c121f-00a6-435d-b2cd-eed3cbc8290b",
+      "record_type": "counterexample_structure_analysis"
+    },
+    "critic_report_ref": null,
+    "error_code": "refinement_validation_or_storage_failed",
+    "evidence_level": "experimentally_observed",
+    "formal_verification": false,
+    "generation_outcome_ref": {
+      "content_sha256": "b77190fa61c7cd4b152ad4657c3dd283e644b6a32ba1b198567bf02321e63f39",
+      "record_id": "c05aefb1-e8fd-47a3-9ea5-50a51b6bc8b3",
+      "record_type": "conjecture_generation_run"
+    },
+    "human_approvals_created": 0,
+    "limitations": [
+      "A narrowed finite statement does not repair or prove the original claim.",
+      "Post-hoc structural conditions are hypotheses; no independent holdout or continuous parameter generalization.",
+      "Automatic regression is a bounded controller capability, not a human acceptance or proof-handoff authorization."
+    ],
+    "new_version": null,
+    "original_version": {
+      "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 1
+    },
+    "refinement_ref": {
+      "content_sha256": "187e586d06cc7503eef7a0ab982956fd693b7ea00f64de1e1d5f1fcc71326ac2",
+      "record_id": "a8c3295e-e9e2-4330-b449-5fdb1b06895e",
+      "record_type": "conjecture_refinement"
+    },
+    "registry_commit_path": null,
+    "regression_run_path": null,
+    "regression_status": null,
+    "restrictions": [
+      {
+        "basis_ref_ids": [
+          "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+        ],
+        "basis_source": {
+          "definitions": [
+            "TwoProductInventory.stage_cost",
+            "TwoProductInventory.transition",
+            "TwoProductInventory.terminal_cost"
+          ],
+          "file_sha256": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py"
+        },
+        "catalog_version": "model-identity-restrictions-v1",
+        "description": "Restrict listed stencils to nonincreasing no-order immediate holding/shortage cost.",
+        "eligible": true,
+        "epistemic_status": "proposed_domain_condition_not_sufficiency_proof",
+        "independent_of_observed_property_outcomes": true,
+        "kept_count": 2,
+        "kept_indices": [
+          0,
+          2
+        ],
+        "mathematical_basis": "For integer demand and zero order: C_i(x+1)-C_i(x) = h_i P(D_i <= x_i) - p_i P(D_i > x_i). This follows from max(x-d,0) and max(d-x,0) in the saved stage cost; it does NOT establish the optimized multi-period value inequality.",
+        "original_count": 3,
+        "parameter_scope": "Exact existing configurations only; no new cost/capacity/demand intervals.",
+        "post_hoc_selection": true,
+        "predicate_checks": {
+          "0": {
+            "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency.",
+            "axis": 1,
+            "base_inventory": [
+              0,
+              0
+            ],
+            "cdf": {
+              "denominator": "4",
+              "numerator": "1"
+            },
+            "marginal": {
+              "denominator": "4",
+              "numerator": "-5"
+            },
+            "passes": true,
+            "period": 1,
+            "predicate_ast": {
+              "expression": {
+                "left": {
+                  "denominator": "4",
+                  "kind": "rational",
+                  "node_type": "Constant",
+                  "numerator": "-5"
+                },
+                "node_type": "Inequality",
+                "operator": "le",
+                "right": {
+                  "kind": "integer",
+                  "node_type": "Constant",
+                  "value": "0"
+                }
+              },
+              "record_type": "mathematical_expression",
+              "schema_version": 1,
+              "symbols": []
+            }
+          },
+          "1": {
+            "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency.",
+            "axis": 1,
+            "base_inventory": [
+              0,
+              1
+            ],
+            "cdf": {
+              "denominator": "4",
+              "numerator": "3"
+            },
+            "marginal": {
+              "denominator": "4",
+              "numerator": "1"
+            },
+            "passes": false,
+            "period": 2,
+            "predicate_ast": {
+              "expression": {
+                "left": {
+                  "denominator": "4",
+                  "kind": "rational",
+                  "node_type": "Constant",
+                  "numerator": "1"
+                },
+                "node_type": "Inequality",
+                "operator": "le",
+                "right": {
+                  "kind": "integer",
+                  "node_type": "Constant",
+                  "value": "0"
+                }
+              },
+              "record_type": "mathematical_expression",
+              "schema_version": 1,
+              "symbols": []
+            }
+          },
+          "2": {
+            "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency.",
+            "axis": 1,
+            "base_inventory": [
+              0,
+              0
+            ],
+            "cdf": {
+              "denominator": "4",
+              "numerator": "1"
+            },
+            "marginal": {
+              "denominator": "4",
+              "numerator": "-5"
+            },
+            "passes": true,
+            "period": 2,
+            "predicate_ast": {
+              "expression": {
+                "left": {
+                  "denominator": "4",
+                  "kind": "rational",
+                  "node_type": "Constant",
+                  "numerator": "-5"
+                },
+                "node_type": "Inequality",
+                "operator": "le",
+                "right": {
+                  "kind": "integer",
+                  "node_type": "Constant",
+                  "value": "0"
+                }
+              },
+              "record_type": "mathematical_expression",
+              "schema_version": 1,
+              "symbols": []
+            }
+          }
+        },
+        "restriction_id": "restriction:fb674d9d87e53a5289ba08d3176ae3b303ab861783e8027df0b9c1f0702cc6af",
+        "rule_key": "no_order_stage_cost_nonincreasing"
+      }
+    ],
+    "retained_conflict_ref_ids": [
+      "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+      "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+    ],
+    "source_search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+    "status": "failed",
+    "witness_membership": []
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "08799764-5b47-4fc9-9aac-c3744c4504ad",
+  "record_type": "conjecture_refinement_report",
+  "schema_version": 1
+}

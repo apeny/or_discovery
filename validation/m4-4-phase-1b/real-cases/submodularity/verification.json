@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "pattern_count": 1,
+  "evidence_status_counts": {
+    "observed_support": 0,
+    "observed_conflict": 1,
+    "mixed": 0,
+    "inconclusive": 0
+  },
+  "patterns": [
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\submodularity\\patterns\\2a97294f-f894-4d05-86a2-19eac442216e.json",
+      "content_sha256": "5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707",
+      "pattern_fingerprint": "cb314f917fd3758b28c3c429c83ac381f5a4169466718155121a05899d889ed2"
+    }
+  ],
+  "bundle_ref": {
+    "record_type": "evidence_bundle",
+    "record_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+    "content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb"
+  },
+  "miner_version": "1.0.0",
+  "miner_source_hash": "4e09f7a626ab0c75fec345f650e74e4527b397f3acafba08a78cc860ab116ecc",
+  "unsupported": [],
+  "issues": [],
+  "evidence_level": "experimentally_observed",
+  "formal_verification": false
+}

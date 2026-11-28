@@ -1,0 +1,41 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "path",
+    "0741c2ec-ff05-501e-9cf1-7bf9e4a1dae7",
+    "c9690c17-6e25-5723-a745-8c89c05c5059",
+    "--max-depth",
+    "1",
+    "--direction",
+    "out",
+    "--limit",
+    "1",
+    "--project-id",
+    "ef028c81-ad7b-4b54-b272-dbede1be089a"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+    "paths": [
+      {
+        "node_ids": [
+          "0741c2ec-ff05-501e-9cf1-7bf9e4a1dae7",
+          "c9690c17-6e25-5723-a745-8c89c05c5059"
+        ],
+        "edge_ids": [
+          "356dcbfe-a8b1-5fad-92ee-6a78551f365d"
+        ]
+      }
+    ],
+    "expanded_states": 2,
+    "truncated": true,
+    "max_depth": 1,
+    "relationships_are_proofs": false
+  }
+}

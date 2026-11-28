@@ -1,0 +1,3 @@
+{
+  "text": "{\"schema_version\": 1, \"record_type\": \"conjecture_refinement_proposal\", \"restriction_ids\": [\"restriction:6690f1ae3a4746852d8e44c4bed4df5c0a4c0b2004b5ab1869b9652eeaaf1d7a\"], \"rationale\": \"Propose the supplied model-identity-based domain condition; sufficiency remains unproved and requires bounded regression.\", \"evidence_ref_ids\": [\"e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d\"], \"uncertainties\": [\"Post-hoc finite restriction; no independent parameter holdout or mathematical proof.\"]}"
+}

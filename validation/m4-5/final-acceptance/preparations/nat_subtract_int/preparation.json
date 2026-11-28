@@ -1,0 +1,8 @@
+{
+  "status": "ready_for_preparation",
+  "readiness_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\nat_subtract_int\\readiness.json",
+  "obligation_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\nat_subtract_int\\obligation.json",
+  "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\nat_subtract_int\\proof-packages\\5c110a3f-92fb-45ae-a1d8-003c2fc8bff4",
+  "formal_verification": false,
+  "proof_package_hash": "03d1ec59f63a8cb501db34b1f8a166f188eb84d00a689d0c76713563c64da2ca"
+}

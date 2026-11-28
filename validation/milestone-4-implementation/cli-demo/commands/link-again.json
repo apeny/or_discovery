@@ -1,0 +1,50 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.experiments",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "link",
+    "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+    "--memory",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory",
+    "--session-id",
+    "5ddbe298-108d-4420-b086-30418f0747a3",
+    "--graph-db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-knowledge.sqlite3"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+    "formal_verification": false,
+    "research": {
+      "schema_version": 1,
+      "record_type": "optimization_association",
+      "experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "source_artifact_sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+      "created_at": "2026-11-26T15:15:07.335088+00:00",
+      "formal_verification": false,
+      "already_present": true,
+      "session_id": "5ddbe298-108d-4420-b086-30418f0747a3",
+      "research_experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+      "memory_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory"
+    },
+    "graph": {
+      "schema_version": 1,
+      "record_type": "optimization_association",
+      "experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "source_artifact_sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+      "created_at": "2026-11-26T15:15:07.517356+00:00",
+      "formal_verification": false,
+      "already_present": true,
+      "graph_database": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-knowledge.sqlite3",
+      "model_node_id": "ae8b9c12-f144-5bda-b436-04b16fbd094a",
+      "algorithm_node_id": "d1615586-48cf-5db8-acf5-cb7822377cb9",
+      "experiment_node_id": "0be77bde-0025-58cd-919e-36f211caff3f"
+    }
+  }
+}

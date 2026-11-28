@@ -1,0 +1,29 @@
+--- milestone-2/src/or_discovery/cli.py
++++ milestone-3/src/or_discovery/cli.py
+@@ -19,6 +19,7 @@
+ from .storage import read_project, write_json_new
+ from .libraries.cli import configure_parser, execute_library
+ from .agent_cli import configure_parser as configure_agent_parser, execute_agent
++from .knowledge_graph.cli import configure_parser as configure_graph_parser, execute_graph
+ 
+ 
+ def _parser() -> argparse.ArgumentParser:
+@@ -28,6 +29,7 @@
+     commands = parser.add_subparsers(dest="command")
+     configure_parser(commands)
+     configure_agent_parser(commands)
++    configure_graph_parser(commands)
+     commands.add_parser("doctor", help="show Python, safe configuration and optional dependency status")
+     llm = commands.add_parser("llm", help="request a text completion (Mock by default)")
+     llm.add_argument("--prompt", required=True)
+@@ -66,7 +68,9 @@
+         parser.print_help()
+         return 0
+     try:
+-        if args.command == "agent":
++        if args.command == "graph":
++            _emit(execute_graph(args))
++        elif args.command == "agent":
+             _emit(execute_agent(args))
+         elif args.command == "library":
+             _emit(execute_library(args))

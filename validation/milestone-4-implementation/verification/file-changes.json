@@ -1,0 +1,1054 @@
+{
+  "baseline_files": 1124,
+  "unchanged": 1124,
+  "modified": [],
+  "deleted": [],
+  "added": [
+    {
+      "path": "examples/optimization/capacity-demand-base.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\optimization\\capacity-demand-base.json",
+      "sha256": "8b63d0d767ab12023cb2fec3a240b35895c2c7bdb07f72b4f6899808520d5e94",
+      "size_bytes": 309
+    },
+    {
+      "path": "examples/optimization/capacity-demand-grid.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\optimization\\capacity-demand-grid.json",
+      "sha256": "92a5b04513d79900f7ab9a90c11ba8b060d92386db59cdf728dfde174060b6be",
+      "size_bytes": 187
+    },
+    {
+      "path": "examples/optimization/two-product-minimal.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\optimization\\two-product-minimal.json",
+      "sha256": "cf50b5ada6644d7a91db589173525f47fc28ab6d44554dab68334f6f763219b5",
+      "size_bytes": 309
+    },
+    {
+      "path": "EXPERIMENT_ENGINE_DESIGN.md",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\EXPERIMENT_ENGINE_DESIGN.md",
+      "sha256": "df3c605b002ba58e7867c8d96e0e34a41b08f2fe75f5595bae5adf6615be1d97",
+      "size_bytes": 11508
+    },
+    {
+      "path": "MILESTONE_4_IMPLEMENTATION.md",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\MILESTONE_4_IMPLEMENTATION.md",
+      "sha256": "7e7404ccdc2ad3a05f2916bcbdecd5ecb1d44547f6277c1d2e4f8eac03b31242",
+      "size_bytes": 17493
+    },
+    {
+      "path": "OPTIMIZATION_ENGINE_DESIGN.md",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\OPTIMIZATION_ENGINE_DESIGN.md",
+      "sha256": "19295d3d1a79f26b0525277b77612b120b327050a8c3062d96fcc7ec4d70721c",
+      "size_bytes": 8956
+    },
+    {
+      "path": "src/or_discovery/experiments/__init__.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\__init__.py",
+      "sha256": "f0eb0b3f6449f08a16e60b82f4438a6963915e092a17e401bc070f25e423dead",
+      "size_bytes": 81
+    },
+    {
+      "path": "src/or_discovery/experiments/__main__.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "size_bytes": 48
+    },
+    {
+      "path": "src/or_discovery/experiments/batch.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\batch.py",
+      "sha256": "dc6c53aab9ec1dfb6b75411ef9539d7e3b87288851c870508e096fcba34cee62",
+      "size_bytes": 5630
+    },
+    {
+      "path": "src/or_discovery/experiments/cli.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\cli.py",
+      "sha256": "26e3ad0b2ea19b91ac6ed21e6da5816c3dc21d326932669f116a1ac25345b5fc",
+      "size_bytes": 6622
+    },
+    {
+      "path": "src/or_discovery/experiments/engine.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\engine.py",
+      "sha256": "7d8ecf52f1819a0a3ad9721a531f1e9849bef7813da51ad208768f022e1fe242",
+      "size_bytes": 10141
+    },
+    {
+      "path": "src/or_discovery/experiments/grid.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\grid.py",
+      "sha256": "5c83dfbff37b7474dc1eff1a943095d54f82b4d9321fde60befdf394581df4ad",
+      "size_bytes": 2598
+    },
+    {
+      "path": "src/or_discovery/experiments/integration.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\integration.py",
+      "sha256": "f39e6ffc5d98d640fd65a1c1f32d5c9c4854a10f14da4c9ff2ebd130102be8a7",
+      "size_bytes": 8757
+    },
+    {
+      "path": "src/or_discovery/experiments/models.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\models.py",
+      "sha256": "5e65202f674c779ec26b7d7cc7e16be9a2221875f251b0430049fd3fd5467c92",
+      "size_bytes": 9376
+    },
+    {
+      "path": "src/or_discovery/experiments/provenance.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\provenance.py",
+      "sha256": "8e08890d9269810193ff9c4c95283e6d56db921a1ed2b671628deebe1b79c9fa",
+      "size_bytes": 1832
+    },
+    {
+      "path": "src/or_discovery/experiments/storage.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\storage.py",
+      "sha256": "45fa11d6d5f94a2f45ce271254189d807bbe2b0fd7bea2a44c03c8307c64c1f9",
+      "size_bytes": 3040
+    },
+    {
+      "path": "src/or_discovery/optimization/__init__.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\__init__.py",
+      "sha256": "7440c6a45aa0a191df1b5eea47c1d7870ac26b681831cbc9a1061828f7c3c3fe",
+      "size_bytes": 79
+    },
+    {
+      "path": "src/or_discovery/optimization/base.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\base.py",
+      "sha256": "03bf105f3db85b126cec4d22208fa3e4deb73d18413925cce5b5b530466b0e14",
+      "size_bytes": 3017
+    },
+    {
+      "path": "src/or_discovery/optimization/distributions.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\distributions.py",
+      "sha256": "b081d673a109c37b3371da005c2255de6a85ed651f748399927c70f83df9b590",
+      "size_bytes": 4185
+    },
+    {
+      "path": "src/or_discovery/optimization/dp.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\dp.py",
+      "sha256": "42b763c803255f0e573ab50f83d0ce01cede145c4a55fc8d944bb1430b7e7cca",
+      "size_bytes": 7628
+    },
+    {
+      "path": "src/or_discovery/optimization/inventory.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py",
+      "sha256": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+      "size_bytes": 6658
+    },
+    {
+      "path": "tests/optimization_helpers.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\optimization_helpers.py",
+      "sha256": "9d556475d0fa5808a03ab51ab6bdcd3b0fd609d9b591b500d8e39f0aa076ce26",
+      "size_bytes": 407
+    },
+    {
+      "path": "tests/test_experiment_batch.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_experiment_batch.py",
+      "sha256": "d2692a4c6af7900979c8730cd0287d575225cc30527b709d4e6028628435c855",
+      "size_bytes": 5812
+    },
+    {
+      "path": "tests/test_experiment_cli.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_experiment_cli.py",
+      "sha256": "ec93f255371c362896d78c38a7ed89d7adc4220b86c215300352b5febc7e1ba0",
+      "size_bytes": 4308
+    },
+    {
+      "path": "tests/test_experiment_integration.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_experiment_integration.py",
+      "sha256": "cb9d124b53ef3cb72bb5d33b53930034ce7641163663faf30a2af9605464a268",
+      "size_bytes": 5735
+    },
+    {
+      "path": "tests/test_experiment_records.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_experiment_records.py",
+      "sha256": "1a84fc74cfc64f8b4e688f7755716dbe6b276e7d9c6dd4b89ed60049efe9a733",
+      "size_bytes": 8286
+    },
+    {
+      "path": "tests/test_optimization_dp.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_optimization_dp.py",
+      "sha256": "4b93c10eb6f9ae38fee83d2a8929a539dc35ed0e8d408a0cac8f275fab8bf85d",
+      "size_bytes": 5622
+    },
+    {
+      "path": "tests/test_optimization_model.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_optimization_model.py",
+      "sha256": "a9c88b04bfeea709343fecc20d79b57045b11feb6f33212b54156ddaa1ab4a9e",
+      "size_bytes": 6333
+    },
+    {
+      "path": "validation/milestone-4-implementation/baseline-files.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\baseline-files.json",
+      "sha256": "32266a1d43bd974afae205090d826a1554a6c8a7ab00afa1d1c2171609ebd24f",
+      "size_bytes": 214542
+    },
+    {
+      "path": "validation/milestone-4-implementation/baseline-tests.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\baseline-tests.log",
+      "sha256": "53fc73f62d8d5369a10cd1706c1853bca62003a548fde87466f04ec6144bea63",
+      "size_bytes": 36697
+    },
+    {
+      "path": "validation/milestone-4-implementation/batch-tests.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\batch-tests.log",
+      "sha256": "b640a1e082cb2826bbe1cd9a7ae5a8fd1a0c34bc8a46ddaa7221669fbc4c6447",
+      "size_bytes": 4352
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/batch.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\batch.json",
+      "sha256": "7027672586848e37df44ecc4b78a927315c48f23afbdab5a3e3f76a46a6627a4",
+      "size_bytes": 23662
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/comparison.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\comparison.csv",
+      "sha256": "fddf4ced383eb446be667686e74784cc4652b93c7a00cb00c246f671ce6dc473",
+      "size_bytes": 6055
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/comparison.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\comparison.json",
+      "sha256": "886771c20d8622dc99f7bcb59047522d921555c1e078e5ed01a5c98ea9863180",
+      "size_bytes": 9449
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/0b0725f2-5d2c-4016-bc68-60b2ea56f070/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\0b0725f2-5d2c-4016-bc68-60b2ea56f070\\policy.csv",
+      "sha256": "4e0b08a87e2353b1a65bd9e465d4f10abc4c8f0d13f6d1a89698a69f9f3b40b8",
+      "size_bytes": 283
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/0b0725f2-5d2c-4016-bc68-60b2ea56f070/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\0b0725f2-5d2c-4016-bc68-60b2ea56f070\\record.json",
+      "sha256": "6308952807de1d92650ca735f7501ccba75f4b5135ffd54a5bf7776804351ab1",
+      "size_bytes": 21005
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/0b0725f2-5d2c-4016-bc68-60b2ea56f070/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\0b0725f2-5d2c-4016-bc68-60b2ea56f070\\values.csv",
+      "sha256": "2bc9160863bbe4e2f6fa4ca79255d404c8bd7c09d1e1ba16552a9cd1d926ed28",
+      "size_bytes": 704
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/0f4173ff-cf17-4e39-9ec7-ef1352d50f66/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\0f4173ff-cf17-4e39-9ec7-ef1352d50f66\\policy.csv",
+      "sha256": "349aa7e0a61f04d975db2217957a950378624fa698785d03c5cc9e41786a1542",
+      "size_bytes": 74
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/0f4173ff-cf17-4e39-9ec7-ef1352d50f66/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\0f4173ff-cf17-4e39-9ec7-ef1352d50f66\\record.json",
+      "sha256": "67e43f42f4e2edc922eb0a3bc2a618cb3ca62b79ccee536ba7a2b02cc54a6bb9",
+      "size_bytes": 10861
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/0f4173ff-cf17-4e39-9ec7-ef1352d50f66/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\0f4173ff-cf17-4e39-9ec7-ef1352d50f66\\values.csv",
+      "sha256": "f9abc3b5acbfed127b7b132ce55956acf21931ecb1aa37860e2f19262f943420",
+      "size_bytes": 87
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd\\policy.csv",
+      "sha256": "d3de2aee71615b2fb8632a7e539ac08caa263ae9a3128186ae44de7ac20bd668",
+      "size_bytes": 151
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd\\record.json",
+      "sha256": "814a238e95b9bd7cc1601c71e193a3dff41a03449ced2f44e8a6c6feae893ab5",
+      "size_bytes": 14590
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd\\values.csv",
+      "sha256": "7012e44805942e06ab5655c7fbb122e1da577db117bfbecccf6308cb68bb0480",
+      "size_bytes": 407
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/93f43387-37c6-4c05-bca6-2a3d1107160e/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\93f43387-37c6-4c05-bca6-2a3d1107160e\\policy.csv",
+      "sha256": "d3de2aee71615b2fb8632a7e539ac08caa263ae9a3128186ae44de7ac20bd668",
+      "size_bytes": 151
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/93f43387-37c6-4c05-bca6-2a3d1107160e/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\93f43387-37c6-4c05-bca6-2a3d1107160e\\record.json",
+      "sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+      "size_bytes": 14350
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/93f43387-37c6-4c05-bca6-2a3d1107160e/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\93f43387-37c6-4c05-bca6-2a3d1107160e\\values.csv",
+      "sha256": "9ba0e9583a497e0e66532045ad8eaf27c14a0ed64a9527387b541c146279ef70",
+      "size_bytes": 277
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/978988aa-71c5-4aa8-8609-bb0c50f4c992/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\978988aa-71c5-4aa8-8609-bb0c50f4c992\\policy.csv",
+      "sha256": "347dd700f60c7e1ccd05d044c16bb7e10d0eb355feeb436e7a43e73917f7eae4",
+      "size_bytes": 107
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/978988aa-71c5-4aa8-8609-bb0c50f4c992/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\978988aa-71c5-4aa8-8609-bb0c50f4c992\\record.json",
+      "sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+      "size_bytes": 11888
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/978988aa-71c5-4aa8-8609-bb0c50f4c992/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\978988aa-71c5-4aa8-8609-bb0c50f4c992\\values.csv",
+      "sha256": "6d2c419f854ce2ee1c7f925e72abc66363254c4fbdfbbc19bd2a5e4001950877",
+      "size_bytes": 183
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666\\policy.csv",
+      "sha256": "4e0b08a87e2353b1a65bd9e465d4f10abc4c8f0d13f6d1a89698a69f9f3b40b8",
+      "size_bytes": 283
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666\\record.json",
+      "sha256": "1bf47645377e2e530e0859e0bcd6c40f45c055e91f7f203558bec0b9f4922932",
+      "size_bytes": 21205
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666\\values.csv",
+      "sha256": "d27f7511c8ed21cca0a0ad799dee1e09f292f3f3c690572e37fc2f4326c02041",
+      "size_bytes": 800
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/a8a932bb-d441-49bf-b213-e938a14f65d1/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\a8a932bb-d441-49bf-b213-e938a14f65d1\\policy.csv",
+      "sha256": "349aa7e0a61f04d975db2217957a950378624fa698785d03c5cc9e41786a1542",
+      "size_bytes": 74
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/a8a932bb-d441-49bf-b213-e938a14f65d1/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\a8a932bb-d441-49bf-b213-e938a14f65d1\\record.json",
+      "sha256": "a864f79db8948be1a7a95ca22744082899145bff23bac079476a3f6b44ececba",
+      "size_bytes": 10763
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/a8a932bb-d441-49bf-b213-e938a14f65d1/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\a8a932bb-d441-49bf-b213-e938a14f65d1\\values.csv",
+      "sha256": "f9abc3b5acbfed127b7b132ce55956acf21931ecb1aa37860e2f19262f943420",
+      "size_bytes": 87
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/c9c307df-19b9-4fca-ae7c-0e136b65770a/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\c9c307df-19b9-4fca-ae7c-0e136b65770a\\policy.csv",
+      "sha256": "97d820cc9e59894fba614a6286c046075e34b328e8b902a2d09cf451ef5a56c4",
+      "size_bytes": 195
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/c9c307df-19b9-4fca-ae7c-0e136b65770a/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\c9c307df-19b9-4fca-ae7c-0e136b65770a\\record.json",
+      "sha256": "2de1c0cdb03980a367dafb730877d7bf9020d9864d28823e20921adc4fd12e62",
+      "size_bytes": 16336
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/c9c307df-19b9-4fca-ae7c-0e136b65770a/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\c9c307df-19b9-4fca-ae7c-0e136b65770a\\values.csv",
+      "sha256": "6dc10d754f556e449ae171b62392adb45b64699247883e169e78a80e0f6ff433",
+      "size_bytes": 481
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/dcc393e8-c356-48bb-8f27-3f82ddcff955/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\dcc393e8-c356-48bb-8f27-3f82ddcff955\\policy.csv",
+      "sha256": "349aa7e0a61f04d975db2217957a950378624fa698785d03c5cc9e41786a1542",
+      "size_bytes": 74
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/dcc393e8-c356-48bb-8f27-3f82ddcff955/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\dcc393e8-c356-48bb-8f27-3f82ddcff955\\record.json",
+      "sha256": "6985f48b5b93dd9d58d06aa7f6bdb7e9b932bf45731c332d86dcdde87c82f22b",
+      "size_bytes": 10458
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/batch-export/experiments/dcc393e8-c356-48bb-8f27-3f82ddcff955/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export\\experiments\\dcc393e8-c356-48bb-8f27-3f82ddcff955\\values.csv",
+      "sha256": "f9abc3b5acbfed127b7b132ce55956acf21931ecb1aa37860e2f19262f943420",
+      "size_bytes": 87
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/batch-compare.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\batch-compare.json",
+      "sha256": "9560ae177161494196e3c12aa49f7268ed9489536f74ae4c8e67e33dae41df84",
+      "size_bytes": 10835
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/batch-export.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\batch-export.json",
+      "sha256": "0be1d834cc94c909198701a1084e7454f702cd8cf10ce92ea0fd2a457f92fd85",
+      "size_bytes": 799
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/batch-nine-cases.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\batch-nine-cases.json",
+      "sha256": "b0128a182725515aa45ede4d0e05cd417daa693965cce4f46517ce2622870da4",
+      "size_bytes": 26306
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/batch-reproduce.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\batch-reproduce.json",
+      "sha256": "787e68fd82016bbdd7a6ede9fbea479dcd0106e73e8017e5313624c379b4dee3",
+      "size_bytes": 1510
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/batch-show.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\batch-show.json",
+      "sha256": "8f1de39835c5931655948060037cc9db620791ae9e6bf91eba7a528e37b617b0",
+      "size_bytes": 25955
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/explicit-link.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\explicit-link.json",
+      "sha256": "d65d7b604d9c927164090d754f83f9b533b6def94104a6f75cfcbe88690188a5",
+      "size_bytes": 2399
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/export-collision.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\export-collision.json",
+      "sha256": "5b437d156f2eb7d608c2e37e591fe064014d517c798235f032a461d8cb6d848e",
+      "size_bytes": 762
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/frozen-console-help.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\frozen-console-help.json",
+      "sha256": "e80251e3c4a6652cc62a5ea01ab073c25bf19fe52f3b5b35b76481cffe776e07",
+      "size_bytes": 1419
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/frozen-graph-stats.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\frozen-graph-stats.json",
+      "sha256": "0f4636e8e0dbd2a381d817d16f912b391ada9a19da26e633393d15ef7b3308b5",
+      "size_bytes": 839
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/graph-agent-ask.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\graph-agent-ask.json",
+      "sha256": "6bff70e9d0387df1e146b41d904209871ffea59f174c016933210caa8c30d36e",
+      "size_bytes": 50046
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/library-list.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\library-list.json",
+      "sha256": "4daf0b345d860a630d23c856ee5d600f6b6ca3b39f0203084bff841e63b5514a",
+      "size_bytes": 3174
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/library-retrieve.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\library-retrieve.json",
+      "sha256": "f09b2799bbb4aafacb1d2d86eb4da994d4d3615b3fab26dd9743059531e42393",
+      "size_bytes": 2670
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/library-show.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\library-show.json",
+      "sha256": "fce2cacaaf273ba0ff47cda8e0c7590efc67b2b545f9fa611532430facd98582",
+      "size_bytes": 2934
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/link-again.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\link-again.json",
+      "sha256": "1bcb0e087decc915ec65a8ac428d179fa5a9a1331a96415c9e45fe976bdc060a",
+      "size_bytes": 2397
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/linked-research-experiments.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\linked-research-experiments.json",
+      "sha256": "80ae5332bb0fd3de75085647673ba681c799bfdcc03bdb98c8ef36507d699814",
+      "size_bytes": 3888
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/numerical-graph-search.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\numerical-graph-search.json",
+      "sha256": "d69a8e0cfc0bb54d2920452e96a6386421ffc4df64fe14e7e8c5001d934b369a",
+      "size_bytes": 2882
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/numerical-graph-stats.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\numerical-graph-stats.json",
+      "sha256": "f68c7d17a0a0dac301d40591659a52c0501f9c26a8d90c8239d166d0095b0854",
+      "size_bytes": 976
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/numerical-help.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\numerical-help.json",
+      "sha256": "6dd95e2b0b8301f348c61d07abb373996a7a511a726321654c5f687757d493bd",
+      "size_bytes": 1193
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/numerical-list.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\numerical-list.json",
+      "sha256": "bd9201804bc7d92a48b390770d55e24ec89049240aa4b444feeade92d731532a",
+      "size_bytes": 15188
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/old-csv-run.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\old-csv-run.json",
+      "sha256": "93ecbdb88111edddf79c06e3c72058e8e84fc4b09f6f1623f9f717949c7c50d9",
+      "size_bytes": 9424
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/old-csv-show.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\old-csv-show.json",
+      "sha256": "8d4bef1ac1807ea955df04b76e43d98528958f22dc2f58f7604fee6083c5bc54",
+      "size_bytes": 9202
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/original-agent-ask.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\original-agent-ask.json",
+      "sha256": "5e306e10092724dc316bc9db3713de3efe35da78b2c058d64395201e7ba333b2",
+      "size_bytes": 11704
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/partial-batch.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\partial-batch.json",
+      "sha256": "1bb8cef5954b6a5af7f2bd1f53636b5e8b668a3c6f81dd1dcbc4cc91c7e9d13e",
+      "size_bytes": 9885
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/research-history.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\research-history.json",
+      "sha256": "e1e75b09cae2dde651a94948814c666ce4170eb627df97b67aa3e7a5fe17a10d",
+      "size_bytes": 63899
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/research-session-create.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\research-session-create.json",
+      "sha256": "cb2ed0b816883b31f446058cfd1d951c9943f0a287d1636c4b5e746d96cbd680",
+      "size_bytes": 1335
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/single-collision.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\single-collision.json",
+      "sha256": "f955d3256e56c44375759e8af96664dbeda81e253a745520a5e45e58c99a12cb",
+      "size_bytes": 951
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/single-export.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\single-export.json",
+      "sha256": "041dbb8c561b3a73dc3a6b35eca9790b1610eee1bf4b1682b9fe18bbe07ac5fc",
+      "size_bytes": 793
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/single-reproduce.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\single-reproduce.json",
+      "sha256": "333c1785ad921928f5d6efdbdd6c430b42ff73ae03125950218ad61e3b6a017c",
+      "size_bytes": 801
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/single-run.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\single-run.json",
+      "sha256": "f0b80ee74438c4e5b7e8624e51af81695dc6864097a293fce605e26020177ab7",
+      "size_bytes": 13161
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/commands/single-show.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\commands\\single-show.json",
+      "sha256": "7210532240d8b08efd36cb7845c5a02ea906cae54081735f24dab14663333bc2",
+      "size_bytes": 12997
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/comparison-export/comparison.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\comparison-export\\comparison.csv",
+      "sha256": "fddf4ced383eb446be667686e74784cc4652b93c7a00cb00c246f671ce6dc473",
+      "size_bytes": 6055
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/comparison-export/comparison.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\comparison-export\\comparison.json",
+      "sha256": "886771c20d8622dc99f7bcb59047522d921555c1e078e5ed01a5c98ea9863180",
+      "size_bytes": 9449
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/legacy-csv.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\legacy-csv.json",
+      "sha256": "7731afdb2344054038df44cbef45cf2a862ea07f6b9477a8a841071ef3137be0",
+      "size_bytes": 8348
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/limited-solver.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\limited-solver.json",
+      "sha256": "bbae69c4cc832088e4a21e8fde70f1a42ecbbd7edac074777f8297ef8aad3935",
+      "size_bytes": 33
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-knowledge.sqlite3",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-knowledge.sqlite3",
+      "sha256": "f42670f1fb6874a68e738962810ea37a9d797cae862d780f1025e46bfbc1868d",
+      "size_bytes": 69632
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000000.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000000.json",
+      "sha256": "d805aac59d06abbae2b785a33e3ec31f19abd75533292102977fc3f5a9df9bb5",
+      "size_bytes": 1224
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000001.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000001.json",
+      "sha256": "91e2735e138303f09b99847840fbfb13826f5c8c9ce2f06b42dc6c816b92c903",
+      "size_bytes": 1240
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000002.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000002.json",
+      "sha256": "4c945291cc1c303de16178a4470d9e2a6a05f053fcf3337b545462c940294b3b",
+      "size_bytes": 1244
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000003.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000003.json",
+      "sha256": "e209bcf074c8197341799bca930ed1de242d71d3316131b2517c601858f31a6c",
+      "size_bytes": 1237
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000004.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000004.json",
+      "sha256": "6defb575ad5eb5052c17b449ffdc9b10d4ba1c6224ca298eb39f64125d45f1b7",
+      "size_bytes": 1242
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000005.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000005.json",
+      "sha256": "3a6a43b4b6dea74e0b7e220d8f300259091104131dd0da76e7fe1bf3f47a6744",
+      "size_bytes": 1258
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000006.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000006.json",
+      "sha256": "10b6c99542dafe17b9a3d2b412da5db2b753724fdeb8dd260e1bdc5390cd9de4",
+      "size_bytes": 1238
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000007.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000007.json",
+      "sha256": "f359db4ec5b5f2033d669d2441a53ee3f7708cc42e8ea9c41ae29dc1a28ee09c",
+      "size_bytes": 1247
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/events/000008.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\events\\000008.json",
+      "sha256": "c19c59c241aded0390bd3dcee318dd95484d66b0e48725298d8be1f6ea15bad7",
+      "size_bytes": 1257
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/manifest.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\manifest.json",
+      "sha256": "7027672586848e37df44ecc4b78a927315c48f23afbdab5a3e3f76a46a6627a4",
+      "size_bytes": 23662
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1/request.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1\\request.json",
+      "sha256": "f82fcc5f2b9d97644c08d7885a52178a19a214109d6c5eb658d0ce0d0f4beaf8",
+      "size_bytes": 9264
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/52097c02-b087-4bf5-b1e4-34323a4b1872/events/000000.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\52097c02-b087-4bf5-b1e4-34323a4b1872\\events\\000000.json",
+      "sha256": "2ea05e7d32044cdda686d76e54e8754a32ff5ebe388fd3c788f33c1cf3b22be5",
+      "size_bytes": 1157
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/52097c02-b087-4bf5-b1e4-34323a4b1872/events/000001.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\52097c02-b087-4bf5-b1e4-34323a4b1872\\events\\000001.json",
+      "sha256": "45736cd5186798a09e8c2b41afa23a4bac0cb1b15f3ae9a1673be6efc92b37f9",
+      "size_bytes": 947
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/52097c02-b087-4bf5-b1e4-34323a4b1872/manifest.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\52097c02-b087-4bf5-b1e4-34323a4b1872\\manifest.json",
+      "sha256": "5669640348e0c8de14318db39c768cfca36f28eaa8a769955604e74e3d308e91",
+      "size_bytes": 8310
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/52097c02-b087-4bf5-b1e4-34323a4b1872/request.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\52097c02-b087-4bf5-b1e4-34323a4b1872\\request.json",
+      "sha256": "c8cbc16f32c0afeec9b716576ac9f450e4f3970a7face0a215118ebf9400da95",
+      "size_bytes": 5088
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000000.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000000.json",
+      "sha256": "69e0a21099366439d3338e47b44dc1230a824c246a0444a2a9bed7bd946e5968",
+      "size_bytes": 1224
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000001.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000001.json",
+      "sha256": "0931945708a0526e961da28845fd4fa2cc0040f701e7d86b6f7c437bba93b315",
+      "size_bytes": 1240
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000002.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000002.json",
+      "sha256": "2c6b07d7b3fd560ba84866dbedd000808882b75adb1efe6dbe1599b53b900402",
+      "size_bytes": 1244
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000003.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000003.json",
+      "sha256": "a3f55749e32fa4d0404e2ddfab56f0c1f210c40656735addc2afd9d3c25996b3",
+      "size_bytes": 1237
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000004.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000004.json",
+      "sha256": "10ee50d694b3d4271b5f9e81d748e2bd9b1ab4bc9c7ee21c25087cd737a900e0",
+      "size_bytes": 1242
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000005.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000005.json",
+      "sha256": "e591cd5bdec3fc8e92f8b6abe200ddb4510ae2dcf81bc7a6820cf13fe0c69111",
+      "size_bytes": 1258
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000006.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000006.json",
+      "sha256": "6d8d9a31e5c6257f461521420250692e42c279a47e98c168c74505da0df7d5f0",
+      "size_bytes": 1238
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000007.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000007.json",
+      "sha256": "fa51e84a8f5d0ded38ae96d0a1589dd9665c1d9fedb7628505418f6216618a9f",
+      "size_bytes": 1247
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/events/000008.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\events\\000008.json",
+      "sha256": "e476865545e1a119a1da3f5035a3ee0e0bdb402911fa2313be6541da34ddc3d8",
+      "size_bytes": 1257
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/manifest.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\manifest.json",
+      "sha256": "41791067255d9898774ac566a9ae77e0348e612f6f1c90b103401ee6336dd94b",
+      "size_bytes": 23662
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/reproduction.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\reproduction.json",
+      "sha256": "cd41a303f3435d19efd4974944bd624f6de8df96f6b0e0ad2bd9975a94a648d3",
+      "size_bytes": 992
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/batches/f700fd91-250f-4091-b15f-924bff8818e5/request.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\batches\\f700fd91-250f-4091-b15f-924bff8818e5\\request.json",
+      "sha256": "b72173fe42f7bd234c18b41f378d58c327ec4fa68f8ae979d27789743f68448c",
+      "size_bytes": 9264
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/links/c7d9c889-b12b-4f76-ad7d-9970e7b82947/graph-6be5b6948288f1a123f2a724fc29e205abca275f3770780ca468aa110d9caf59.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\links\\c7d9c889-b12b-4f76-ad7d-9970e7b82947\\graph-6be5b6948288f1a123f2a724fc29e205abca275f3770780ca468aa110d9caf59.json",
+      "sha256": "fbdd8b81fd23fe67afefc738d1ff71f3e6b1782360a7b531787683305c98fa52",
+      "size_bytes": 738
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/links/c7d9c889-b12b-4f76-ad7d-9970e7b82947/research-bb16eaf1841b9d5793d3244bd02f462f05666922901082d089379719226ec7df.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\links\\c7d9c889-b12b-4f76-ad7d-9970e7b82947\\research-bb16eaf1841b9d5793d3244bd02f462f05666922901082d089379719226ec7df.json",
+      "sha256": "10018cc6048214b0c367c30391ad0de4cfc52d8b445d8578070ecdfc65de17c9",
+      "size_bytes": 661
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/03ccc4e0-5ba4-42fc-ac95-f33092de84d0.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\03ccc4e0-5ba4-42fc-ac95-f33092de84d0.json",
+      "sha256": "9ac9582ce204dd9af4ddb287b581162f290dce977ab3924ccb2b80ad1e6ccf61",
+      "size_bytes": 16336
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/0b0725f2-5d2c-4016-bc68-60b2ea56f070.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\0b0725f2-5d2c-4016-bc68-60b2ea56f070.json",
+      "sha256": "6308952807de1d92650ca735f7501ccba75f4b5135ffd54a5bf7776804351ab1",
+      "size_bytes": 21005
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/0f4173ff-cf17-4e39-9ec7-ef1352d50f66.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\0f4173ff-cf17-4e39-9ec7-ef1352d50f66.json",
+      "sha256": "67e43f42f4e2edc922eb0a3bc2a618cb3ca62b79ccee536ba7a2b02cc54a6bb9",
+      "size_bytes": 10861
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/3f5ba2f5-e3c6-4c0f-b164-f0777d665cee.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\3f5ba2f5-e3c6-4c0f-b164-f0777d665cee.json",
+      "sha256": "33a5b0ae213eb47518447fc4d833a8a53ab366352d3e99235e337f9184b16b95",
+      "size_bytes": 21205
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd.json",
+      "sha256": "814a238e95b9bd7cc1601c71e193a3dff41a03449ced2f44e8a6c6feae893ab5",
+      "size_bytes": 14590
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/685a2280-cb51-4d44-9aef-8f9fcc0749be.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\685a2280-cb51-4d44-9aef-8f9fcc0749be.json",
+      "sha256": "00ea0c28300682abb972b388d5104d5d563f5a4963a3da42b8aeba3ca5a9156a",
+      "size_bytes": 14590
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/6b67beca-5948-484b-85e8-7b7fcceb7ad2.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\6b67beca-5948-484b-85e8-7b7fcceb7ad2.json",
+      "sha256": "9946c0f164aa3b14924d4d7fed707a0e180c43fd2e56911467b0cba3a30ee6fc",
+      "size_bytes": 10861
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/786a60b4-8103-4aa8-9cb0-12c66626ae40.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\786a60b4-8103-4aa8-9cb0-12c66626ae40.json",
+      "sha256": "ad1f5431611323ca3f5baf5250ab58fa30e725f43480d0326f06a5cfe148a3bc",
+      "size_bytes": 14350
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/90c01e14-a7ab-4022-9fbb-ed37fa110a9f.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\90c01e14-a7ab-4022-9fbb-ed37fa110a9f.json",
+      "sha256": "31a973f2a456191aa495ade3411549cd3ade5757b72818ffd7356edac706c85b",
+      "size_bytes": 10065
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/93f43387-37c6-4c05-bca6-2a3d1107160e.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\93f43387-37c6-4c05-bca6-2a3d1107160e.json",
+      "sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+      "size_bytes": 14350
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/978988aa-71c5-4aa8-8609-bb0c50f4c992.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\978988aa-71c5-4aa8-8609-bb0c50f4c992.json",
+      "sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+      "size_bytes": 11888
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666.json",
+      "sha256": "1bf47645377e2e530e0859e0bcd6c40f45c055e91f7f203558bec0b9f4922932",
+      "size_bytes": 21205
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/a8a932bb-d441-49bf-b213-e938a14f65d1.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\a8a932bb-d441-49bf-b213-e938a14f65d1.json",
+      "sha256": "a864f79db8948be1a7a95ca22744082899145bff23bac079476a3f6b44ececba",
+      "size_bytes": 10763
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/b5d5eda0-9c2f-4be7-b8f1-c0971326f6b1.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\b5d5eda0-9c2f-4be7-b8f1-c0971326f6b1.json",
+      "sha256": "5c68ddadab33b017f451a364e80af75f54a3a4b75a0e1942127d3c902f0f352b",
+      "size_bytes": 10763
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/c7d9c889-b12b-4f76-ad7d-9970e7b82947.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\c7d9c889-b12b-4f76-ad7d-9970e7b82947.json",
+      "sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+      "size_bytes": 11444
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/c87a2429-2b89-4adb-86fb-bb30d6b73fd8.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\c87a2429-2b89-4adb-86fb-bb30d6b73fd8.json",
+      "sha256": "27dd828a6e13c6f6bd8674c63ceccbcefeaa993136d5fb9823ef278862459c4d",
+      "size_bytes": 11888
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/c9c307df-19b9-4fca-ae7c-0e136b65770a.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\c9c307df-19b9-4fca-ae7c-0e136b65770a.json",
+      "sha256": "2de1c0cdb03980a367dafb730877d7bf9020d9864d28823e20921adc4fd12e62",
+      "size_bytes": 16336
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/d55a59d8-6244-475c-98c1-d0963d85263a.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\d55a59d8-6244-475c-98c1-d0963d85263a.json",
+      "sha256": "dbf712a8d279a789e811de8d3bfc01e25415f730c793dbe0e8af660c9054378f",
+      "size_bytes": 21005
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/dcc393e8-c356-48bb-8f27-3f82ddcff955.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\dcc393e8-c356-48bb-8f27-3f82ddcff955.json",
+      "sha256": "6985f48b5b93dd9d58d06aa7f6bdb7e9b932bf45731c332d86dcdde87c82f22b",
+      "size_bytes": 10458
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/efe23c68-0d35-44b6-9d3f-21783803964a.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\efe23c68-0d35-44b6-9d3f-21783803964a.json",
+      "sha256": "e1f13828bc221b250a364fbf222f82e390efa8fc6e9ef06e87aeb03079638ffe",
+      "size_bytes": 10458
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/records/fa893425-ff87-4108-92e9-a6f69709335f.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\fa893425-ff87-4108-92e9-a6f69709335f.json",
+      "sha256": "0a9b8fd915d46bfec8baf7d376a4e168a3e661eae827ba5d848dfaa684152515",
+      "size_bytes": 11478
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/numerical-runs/reproductions/fa893425-ff87-4108-92e9-a6f69709335f.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\reproductions\\fa893425-ff87-4108-92e9-a6f69709335f.json",
+      "sha256": "7f2f363759c82c5b8e6f6314d17c62fca9b1a5c460fca94d38cb01694191538c",
+      "size_bytes": 375
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/partial-grid.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\partial-grid.json",
+      "sha256": "515694a501c2db7faa25c294bbfb0123e2abe9787214dced79f33ff93ab256d4",
+      "size_bytes": 37
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/project.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\project.json",
+      "sha256": "f89367efe11e4440acae97566e5e6bd5fc13b7f0c00eb63c592cf793b31becc2",
+      "size_bytes": 314
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/research-memory/sessions/5ddbe298-108d-4420-b086-30418f0747a3/experiments/c7d9c889-b12b-4f76-ad7d-9970e7b82947.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory\\sessions\\5ddbe298-108d-4420-b086-30418f0747a3\\experiments\\c7d9c889-b12b-4f76-ad7d-9970e7b82947.json",
+      "sha256": "9b94dd9c8bf140d6ac18a25775335744d17040c901f1e8ffc711f978b4b7c256",
+      "size_bytes": 2818
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/research-memory/sessions/5ddbe298-108d-4420-b086-30418f0747a3/session.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory\\sessions\\5ddbe298-108d-4420-b086-30418f0747a3\\session.json",
+      "sha256": "2a6dd842868efa2fd74efb1359dfe13429f8e997c3ebee3102ece2281be64241",
+      "size_bytes": 677
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/research-memory/sessions/5ddbe298-108d-4420-b086-30418f0747a3/turns/00000001.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory\\sessions\\5ddbe298-108d-4420-b086-30418f0747a3\\turns\\00000001.json",
+      "sha256": "e198953d418171e45e2f60198600d8d1718c66364334e78e21498f0d267c1c1a",
+      "size_bytes": 10840
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/research-memory/sessions/5ddbe298-108d-4420-b086-30418f0747a3/turns/00000002.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory\\sessions\\5ddbe298-108d-4420-b086-30418f0747a3\\turns\\00000002.json",
+      "sha256": "658e332d43c4ae2e4fa0f1697b716ee3e028716c6f5b7cc531aba6ecf13a8312",
+      "size_bytes": 48483
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/results.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\results.json",
+      "sha256": "cdbc0bfbecbdd8e0a4aa535b15d89f64f729cc206e4cd95a76344ce1fe80388c",
+      "size_bytes": 12834
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/single-export/policy.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\single-export\\policy.csv",
+      "sha256": "0f1d123e3dd87d91d00d491eb2e1974052ab2af1c57c97c5cda6a474c467a7e3",
+      "size_bytes": 85
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/single-export/record.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\single-export\\record.json",
+      "sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+      "size_bytes": 11444
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli-demo/single-export/values.csv",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\single-export\\values.csv",
+      "sha256": "53d85b82efb774c299ef53624508a3e3e11816d11133cc3f568502d62900648c",
+      "size_bytes": 152
+    },
+    {
+      "path": "validation/milestone-4-implementation/cli_smoke.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli_smoke.py",
+      "sha256": "9153cb67ff7b4c4ef095770b0beb174fc59e4e628d60acfcd41c2389503f29f1",
+      "size_bytes": 12431
+    },
+    {
+      "path": "validation/milestone-4-implementation/integration-cli-tests.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\integration-cli-tests.log",
+      "sha256": "76a69476f62ce2200dc2635cab4e3127953634a35e22fbb5b53715e9c6d2b755",
+      "size_bytes": 2752
+    },
+    {
+      "path": "validation/milestone-4-implementation/m4-tests.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\m4-tests.log",
+      "sha256": "084faa790325c4edcafc09c0c9db728213a2b343ffed587ee36ee121c00b3316",
+      "size_bytes": 11069
+    },
+    {
+      "path": "validation/milestone-4-implementation/model-dp-tests.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\model-dp-tests.log",
+      "sha256": "a1008829a656682d9543c159f9378ef6222890ccc34c79a8fc6bb440091c4807",
+      "size_bytes": 3636
+    },
+    {
+      "path": "validation/milestone-4-implementation/model-smoke.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\model-smoke.json",
+      "sha256": "ee5c922ca20041b0e819e6b2760eb17e03510027218edb0a7978bab6ebc89249",
+      "size_bytes": 5516
+    },
+    {
+      "path": "validation/milestone-4-implementation/record-tests.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\record-tests.log",
+      "sha256": "d28fccd9b2bcd47d11b220ca2d7493e7097cb5483013ba06a6fa4a41dfa64205",
+      "size_bytes": 2576
+    },
+    {
+      "path": "validation/milestone-4-implementation/tdd-batch-before.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\tdd-batch-before.log",
+      "sha256": "428d49e864c8ee1ef0562af373a3566e8efc336321fe0be6ae07bc6eec67bf9a",
+      "size_bytes": 969
+    },
+    {
+      "path": "validation/milestone-4-implementation/tdd-integration-cli-before.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\tdd-integration-cli-before.log",
+      "sha256": "c1b9fbe874174a2887736461fa3aff2fc390c109e5c0668d384b6427d60b6594",
+      "size_bytes": 1872
+    },
+    {
+      "path": "validation/milestone-4-implementation/tdd-model-dp-before.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\tdd-model-dp-before.log",
+      "sha256": "8681e2630758bc91070de04b1ce069f6ac503163cf3e0b01a113c93505c8630f",
+      "size_bytes": 1827
+    },
+    {
+      "path": "validation/milestone-4-implementation/tdd-numerical-edges.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\tdd-numerical-edges.log",
+      "sha256": "8a556fbc1bb0972020296847d60cc847572c990920fd440d38ba40a0ba2686b0",
+      "size_bytes": 3105
+    },
+    {
+      "path": "validation/milestone-4-implementation/tdd-records-before.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\tdd-records-before.log",
+      "sha256": "6ab33901f6613cc9a4e9c6d50d46089abd1041e31a8d05576b7ea5a9f93244b9",
+      "size_bytes": 1003
+    },
+    {
+      "path": "validation/milestone-4-implementation/unittest-results.log",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\unittest-results.log",
+      "sha256": "6875ec7c5469c63b9c399719b834bf4b89d6c7a3c927df2505e31beaa52b659d",
+      "size_bytes": 47288
+    },
+    {
+      "path": "validation/milestone-4-implementation/verification/graph-integrity-check.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\verification\\graph-integrity-check.json",
+      "sha256": "509bdab2322c621b4ed7290bee3ad56a13307d4820bed9fd4c08404a6a477a4e",
+      "size_bytes": 408
+    },
+    {
+      "path": "validation/milestone-4-implementation/verification/numerical-integrity-check.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\verification\\numerical-integrity-check.json",
+      "sha256": "d3f21b16efedeac42f05ad7cc32ec7d9b273e208de34a2a6c13199c8873a097b",
+      "size_bytes": 13205
+    },
+    {
+      "path": "validation/milestone-4-implementation/verification/preservation-check.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\verification\\preservation-check.json",
+      "sha256": "d81af5cea1eea77cdb5e4ff501f1fa0afbffda01cdf1387ddbb95c01e8286406",
+      "size_bytes": 430
+    },
+    {
+      "path": "validation/milestone-4-implementation/verification/source-test-inventory.json",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\verification\\source-test-inventory.json",
+      "sha256": "82f7062eb4f443b286dd96e57edd668880d4b00e5e4d0af0cd50f72888b9efc0",
+      "size_bytes": 130748
+    },
+    {
+      "path": "validation/milestone-4-implementation/verify_workspace.py",
+      "absolute_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\verify_workspace.py",
+      "sha256": "ce01b7ed53fd79170979abf411053ae6e88c18e482af12d506a0fb67473bf29b",
+      "size_bytes": 9559
+    }
+  ],
+  "manifest_self": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\verification\\file-changes.json",
+  "self_note": "Manifest lists itself separately to avoid circular self hashing."
+}

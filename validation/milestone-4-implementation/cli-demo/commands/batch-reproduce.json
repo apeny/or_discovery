@@ -1,0 +1,68 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.experiments",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "reproduce-batch",
+    "0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "original_batch_id": "0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1",
+    "batch_id": "f700fd91-250f-4091-b15f-924bff8818e5",
+    "matches": true,
+    "cases": [
+      {
+        "index": 0,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 1,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 2,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 3,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 4,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 5,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 6,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 7,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 8,
+        "matches": true,
+        "status": "completed"
+      }
+    ],
+    "same_code_fingerprint": true,
+    "code_change_override": false,
+    "formal_verification": false
+  }
+}

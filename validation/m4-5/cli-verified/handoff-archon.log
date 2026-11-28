@@ -1,0 +1,32 @@
+{
+  "request": {
+    "schema_version": 1,
+    "backend": "archon",
+    "dry_run": true,
+    "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+    "proof_package_hash": "301d09796a2b823825e0561187ae6fbf358a984abf65da89781944d2a50f1974",
+    "capabilities": {
+      "backend": "archon",
+      "backend_status": "unsupported",
+      "dry_run": true,
+      "native_proof_package_protocol": "unconfirmed",
+      "manual_package_export": true,
+      "installed_version": "unknown",
+      "executed": false,
+      "audited_commit": "3fe2618870808d8c20912ab8b5aff80af275a1de",
+      "reason": "Reviewed agent entrypoints do not establish a bounded secret-free native ProofPackage protocol. Native invocation is disabled."
+    },
+    "request_hash": "66e3e33b59afba2fcc1e9cac1ec9fa84a4c8ab46bc9959cbbd249d5a35f4f6ad"
+  },
+  "result": {
+    "backend": "archon",
+    "backend_status": "unsupported",
+    "dry_run": true,
+    "executed": false,
+    "exit_code": null,
+    "request_hash": "66e3e33b59afba2fcc1e9cac1ec9fa84a4c8ab46bc9959cbbd249d5a35f4f6ad",
+    "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+    "proof_path": null,
+    "kernel_checked": false
+  }
+}

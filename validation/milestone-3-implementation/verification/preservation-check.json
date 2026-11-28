@@ -1,0 +1,18 @@
+{
+  "baseline_files": 1004,
+  "unchanged": 1003,
+  "modified": [
+    {
+      "path": "src/or_discovery/cli.py",
+      "before_sha256": "0fa22a377ca4b2e2bba233fb00271394b6f3fc8ad88c94f1f33a66337b0a74b2",
+      "after_sha256": "cca028435e1c0dda8e8a4074c17167640ebbcbc9d509c9f56ca2dc3633e775d5"
+    }
+  ],
+  "deleted": [],
+  "frozen_milestone_2_sources_and_tests_unchanged": true,
+  "scope": "Registered public project source, tests, example data, Library Hub registry and references, historical reports and validation; excludes independent industrial-agent, archives, private config, venv and bytecode.",
+  "python": "3.12.9",
+  "sqlite": "3.45.3",
+  "venv": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv",
+  "cli_backup": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\original\\cli.py"
+}

@@ -1,0 +1,26 @@
+test_typed_integer_and_rational_domains_reject_inexact_float_assignments (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_typed_integer_and_rational_domains_reject_inexact_float_assignments) ... 
+  test_typed_integer_and_rational_domains_reject_inexact_float_assignments (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_typed_integer_and_rational_domains_reject_inexact_float_assignments) (sort='Int') ... FAIL
+  test_typed_integer_and_rational_domains_reject_inexact_float_assignments (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_typed_integer_and_rational_domains_reject_inexact_float_assignments) (sort='Rational') ... FAIL
+
+======================================================================
+FAIL: test_typed_integer_and_rational_domains_reject_inexact_float_assignments (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_typed_integer_and_rational_domains_reject_inexact_float_assignments) (sort='Int')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_search_evaluator.py", line 129, in test_typed_integer_and_rational_domains_reject_inexact_float_assignments
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_typed_integer_and_rational_domains_reject_inexact_float_assignments (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_typed_integer_and_rational_domains_reject_inexact_float_assignments) (sort='Rational')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_search_evaluator.py", line 129, in test_typed_integer_and_rational_domains_reject_inexact_float_assignments
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=2)

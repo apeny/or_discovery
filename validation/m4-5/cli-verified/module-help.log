@@ -1,0 +1,12 @@
+usage: python -m or_discovery.proof_preparation [-h]
+                                                {inspect,prepare,export-lean,handoff,verify,attestation}
+                                                ...
+
+Read-only preparation and independent Lean verification; never approves a
+research conjecture.
+
+positional arguments:
+  {inspect,prepare,export-lean,handoff,verify,attestation}
+
+options:
+  -h, --help            show this help message and exit

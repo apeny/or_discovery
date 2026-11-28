@@ -1,0 +1,22 @@
+test_ast_free_variable_is_rejected (tests.test_proof_symbols_and_types.LeanTypeTests.test_ast_free_variable_is_rejected) ... ok
+test_bool_and_prop_nested_equality_cannot_silently_change_types (tests.test_proof_symbols_and_types.LeanTypeTests.test_bool_and_prop_nested_equality_cannot_silently_change_types) ... ok
+test_bool_variable_is_converted_to_prop_explicitly (tests.test_proof_symbols_and_types.LeanTypeTests.test_bool_variable_is_converted_to_prop_explicitly) ... ok
+test_empty_quantifier_domain_is_not_positive_coverage (tests.test_proof_symbols_and_types.LeanTypeTests.test_empty_quantifier_domain_is_not_positive_coverage) ... ok
+test_observed_decimal_remains_tainted_and_not_rationalized (tests.test_proof_symbols_and_types.LeanTypeTests.test_observed_decimal_remains_tainted_and_not_rationalized) ... ok
+test_real_backend_never_substitutes_float (tests.test_proof_symbols_and_types.LeanTypeTests.test_real_backend_never_substitutes_float) ... ok
+test_vector_index_preserves_dimension_and_fin_bound (tests.test_proof_symbols_and_types.LeanTypeTests.test_vector_index_preserves_dimension_and_fin_bound) ... ok
+test_definition_cross_project_rejected (tests.test_proof_symbols_and_types.ProofSymbolTests.test_definition_cross_project_rejected) ... ok
+test_static_lean_reference_preserves_snapshot_provenance_and_unknown_license (tests.test_proof_symbols_and_types.ProofSymbolTests.test_static_lean_reference_preserves_snapshot_provenance_and_unknown_license) ... ok
+test_unknown_definition_and_numeric_model_are_unresolved (tests.test_proof_symbols_and_types.ProofSymbolTests.test_unknown_definition_and_numeric_model_are_unresolved) ... ok
+test_blocking_critic_prevents_handoff (tests.test_proof_readiness.ProofReadinessTests.test_blocking_critic_prevents_handoff) ... ok
+test_candidate_hash_cross_project_and_superseded_approval_are_rejected (tests.test_proof_readiness.ProofReadinessTests.test_candidate_hash_cross_project_and_superseded_approval_are_rejected) ... ok
+test_conflict_incomplete_inconclusive_and_zero_coverage_are_blocked (tests.test_proof_readiness.ProofReadinessTests.test_conflict_incomplete_inconclusive_and_zero_coverage_are_blocked) ... ok
+test_fixture_requires_explicit_test_acknowledgment (tests.test_proof_readiness.ProofReadinessTests.test_fixture_requires_explicit_test_acknowledgment) ... ok
+test_missing_proof_approval_and_testing_only_do_not_authorize (tests.test_proof_readiness.ProofReadinessTests.test_missing_proof_approval_and_testing_only_do_not_authorize) ... ok
+test_stale_evidence_is_not_ready (tests.test_proof_readiness.ProofReadinessTests.test_stale_evidence_is_not_ready) ... ok
+test_valid_isolated_handoff_is_ready_without_changing_source (tests.test_proof_readiness.ProofReadinessTests.test_valid_isolated_handoff_is_ready_without_changing_source) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 17.055s
+
+OK

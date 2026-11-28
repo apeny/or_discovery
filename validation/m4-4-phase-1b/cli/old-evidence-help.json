@@ -1,0 +1,14 @@
+{
+  "label": "old-evidence-help",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "evidence",
+    "--help"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "usage: python -m or_discovery.conjectures evidence [-h]\n                                                   {inspect-report,close,verify}\n                                                   ...\n\npositional arguments:\n  {inspect-report,close,verify}\n    inspect-report      read one scoped PropertyReport without writing files\n    close               validate a complete source closure and exclusively\n                        create a NEW output root\n    verify              verify immutable snapshots; explicit source roots\n                        additionally enable current-source checks\n\noptions:\n  -h, --help            show this help message and exit\n",
+  "stderr": ""
+}

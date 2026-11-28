@@ -1,0 +1,83 @@
+{
+  "status": "completed",
+  "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\refinement-report.json",
+  "report_sha256": "1f0b9c3a9304529bebd32c523215a2b666dae042c885c065781f309147d9234b",
+  "candidate": {
+    "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+    "version": 2,
+    "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+  },
+  "artifact_manifest": [
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\analysis.json",
+      "file_sha256": "f0aa6453aabdc7a7c0e65c7d86b0b015e784ce501678cd5f5de9f19e96147e64",
+      "kind": "counterexample_analysis"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\source-snapshot.json",
+      "file_sha256": "1965dbe6fae62a590ff0a4c25c29e2b1034240e65fc4c7164885f39071b6d9db",
+      "kind": "source_snapshot"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\restriction-catalog.json",
+      "file_sha256": "d53c6acc194f4130e7ccabbd381228f14e1f9b3517e51508ade7cc3964dd5b2c",
+      "kind": "restriction_catalog"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\generation\\started.json",
+      "file_sha256": "c3199e6311f4928db2fcfa478d133d867060fc3d359eed26adbcb599869aa788",
+      "kind": "generation_started"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\proposal-candidate.json",
+      "file_sha256": "b92e664f5371a7ac1ccedc9af6b6b365f18d523b1dfff76259636a220bf59a42",
+      "kind": "uncommitted_candidate_proposal"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\generation\\outcome.json",
+      "file_sha256": "c7eeedeb2dba046d9256782d37b4abf293d1b5bf1dbe7352c231f2081bda7b31",
+      "kind": "generation_outcome"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\critic.json",
+      "file_sha256": "978c78d34bb7f863a55642ee6d9bb311f9b6fa0aceb04063d65052b6ec437dcf",
+      "kind": "versioned_critic"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\candidate.json",
+      "file_sha256": "0d02e92697f4cbf53c213f0e3610678b44ac66910adadb224ec3fab5ec20dff2",
+      "kind": "new_candidate"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\refinement.json",
+      "file_sha256": "d371d5578b04acde10b4e8f99299869d47145304424bb113b31cef4e6f87ec4d",
+      "kind": "refinement_record"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\generation\\input.json",
+      "file_sha256": "90f4c58904c6922080c2dad7d025d3c5a1da5e4786eaeebb5f4886b261ac40dd",
+      "kind": "isolated_optimizer_artifact"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\generation\\output.json",
+      "file_sha256": "22e4be16d0503018f66ec9d6323a4305df0bea79f25cd5c334c02b5349c4b875",
+      "kind": "isolated_optimizer_artifact"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\generation\\snapshots\\input.json",
+      "file_sha256": "90f4c58904c6922080c2dad7d025d3c5a1da5e4786eaeebb5f4886b261ac40dd",
+      "kind": "isolated_optimizer_artifact"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\generation\\snapshots\\output.json",
+      "file_sha256": "22e4be16d0503018f66ec9d6323a4305df0bea79f25cd5c334c02b5349c4b875",
+      "kind": "isolated_optimizer_artifact"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\refinement-report.json",
+      "file_sha256": "1f0b9c3a9304529bebd32c523215a2b666dae042c885c065781f309147d9234b",
+      "kind": "refinement_report"
+    }
+  ],
+  "formal_verification": false
+}

@@ -1,0 +1,15 @@
+test_phase1a_numeric_refs_reject_unverified_line_or_page_locations (tests.test_conjecture_evidence_contracts.EvidenceContractTests.test_phase1a_numeric_refs_reject_unverified_line_or_page_locations) ... FAIL
+
+======================================================================
+FAIL: test_phase1a_numeric_refs_reject_unverified_line_or_page_locations (tests.test_conjecture_evidence_contracts.EvidenceContractTests.test_phase1a_numeric_refs_reject_unverified_line_or_page_locations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_evidence_contracts.py", line 130, in test_phase1a_numeric_refs_reject_unverified_line_or_page_locations
+    with self.assertRaises(ValueError): EvidenceRef.from_dict(invalid)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+FAILED (failures=1)

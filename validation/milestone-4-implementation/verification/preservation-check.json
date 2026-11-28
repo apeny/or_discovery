@@ -1,0 +1,10 @@
+{
+  "baseline_files": 1124,
+  "unchanged": 1124,
+  "modified": [],
+  "deleted": [],
+  "scope": "Registered public source, old tests, examples, Library Hub/Knowledge Graph data, third-party references and historical reports/validation; excludes industrial-agent, archives, private config, venv and bytecode.",
+  "python": "3.12.9",
+  "venv": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv",
+  "sqlite": "3.45.3"
+}

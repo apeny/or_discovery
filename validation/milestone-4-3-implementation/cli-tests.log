@@ -1,0 +1,14 @@
+test_all_numerical_property_commands_save_reports (test_discovery_cli.DiscoveryCliTests.test_all_numerical_property_commands_save_reports) ... ok
+test_bad_input_and_incompatible_comparison_return_no_traceback (test_discovery_cli.DiscoveryCliTests.test_bad_input_and_incompatible_comparison_return_no_traceback) ... ok
+test_id_resolution_with_explicit_experiments_root (test_discovery_cli.DiscoveryCliTests.test_id_resolution_with_explicit_experiments_root) ... ok
+test_inspect_reads_complete_value_and_policy_counts (test_discovery_cli.DiscoveryCliTests.test_inspect_reads_complete_value_and_policy_counts) ... ok
+test_link_to_research_memory_and_refuse_unreviewed_graph (test_discovery_cli.DiscoveryCliTests.test_link_to_research_memory_and_refuse_unreviewed_graph) ... ok
+test_module_help_from_another_directory_offline (test_discovery_cli.DiscoveryCliTests.test_module_help_from_another_directory_offline) ... ok
+test_optimal_actions_are_persisted_separately (test_discovery_cli.DiscoveryCliTests.test_optimal_actions_are_persisted_separately) ... ok
+test_sensitivity_compare_and_counterexamples (test_discovery_cli.DiscoveryCliTests.test_sensitivity_compare_and_counterexamples) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.455s
+
+OK
+

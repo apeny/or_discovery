@@ -1,0 +1,45 @@
+test_categorical_moments_do_not_identify_a_distribution (test_discovery_safety.DiscoverySafetyTests.test_categorical_moments_do_not_identify_a_distribution) ... ok
+test_distributions_have_no_artificial_ordered_failure_boundary (test_discovery_safety.DiscoverySafetyTests.test_distributions_have_no_artificial_ordered_failure_boundary) ... ok
+test_false_holds_status_cannot_hide_violating_rows (test_discovery_safety.DiscoverySafetyTests.test_false_holds_status_cannot_hide_violating_rows) ... FAIL
+test_horizon_and_initial_stock_changes_require_explicit_axes (test_discovery_safety.DiscoverySafetyTests.test_horizon_and_initial_stock_changes_require_explicit_axes) ... ok
+test_invalid_axes_and_nonfinite_values_are_rejected (test_discovery_safety.DiscoverySafetyTests.test_invalid_axes_and_nonfinite_values_are_rejected) ... ok
+test_mean_and_variance_axes_preserve_other_conditions (test_discovery_safety.DiscoverySafetyTests.test_mean_and_variance_axes_preserve_other_conditions) ... ok
+test_only_actual_nonterminal_states_have_action_sets (test_discovery_safety.DiscoverySafetyTests.test_only_actual_nonterminal_states_have_action_sets) ... ok
+test_policy_and_action_set_tolerances_cannot_diverge (test_discovery_safety.DiscoverySafetyTests.test_policy_and_action_set_tolerances_cannot_diverge) ... ok
+test_provenance_mutation_invalidates_observation_snapshot (test_discovery_safety.DiscoverySafetyTests.test_provenance_mutation_invalidates_observation_snapshot) ... FAIL
+test_tested_state_count_cannot_inflate_coverage (test_discovery_safety.DiscoverySafetyTests.test_tested_state_count_cannot_inflate_coverage) ... FAIL
+test_uniform_width_change_preserves_mean_and_records_variance (test_discovery_safety.DiscoverySafetyTests.test_uniform_width_change_preserves_mean_and_records_variance) ... ok
+test_uniform_width_is_not_assigned_to_binomial_distribution (test_discovery_safety.DiscoverySafetyTests.test_uniform_width_is_not_assigned_to_binomial_distribution) ... ok
+
+======================================================================
+FAIL: test_false_holds_status_cannot_hide_violating_rows (test_discovery_safety.DiscoverySafetyTests.test_false_holds_status_cannot_hide_violating_rows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_discovery_safety.py", line 31, in test_false_holds_status_cannot_hide_violating_rows
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_provenance_mutation_invalidates_observation_snapshot (test_discovery_safety.DiscoverySafetyTests.test_provenance_mutation_invalidates_observation_snapshot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_discovery_safety.py", line 25, in test_provenance_mutation_invalidates_observation_snapshot
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_tested_state_count_cannot_inflate_coverage (test_discovery_safety.DiscoverySafetyTests.test_tested_state_count_cannot_inflate_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_discovery_safety.py", line 37, in test_tested_state_count_cannot_inflate_coverage
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.804s
+
+FAILED (failures=3)
+

@@ -1,0 +1,34 @@
+test_experiment_integration (unittest.loader._FailedTest.test_experiment_integration) ... ERROR
+test_experiment_cli (unittest.loader._FailedTest.test_experiment_cli) ... ERROR
+
+======================================================================
+ERROR: test_experiment_integration (unittest.loader._FailedTest.test_experiment_integration)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_experiment_integration
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_experiment_integration.py", line 6, in <module>
+    from or_discovery.experiments.integration import link_graph, link_research_memory
+ModuleNotFoundError: No module named 'or_discovery.experiments.integration'
+
+
+======================================================================
+ERROR: test_experiment_cli (unittest.loader._FailedTest.test_experiment_cli)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_experiment_cli
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_experiment_cli.py", line 8, in <module>
+    from or_discovery.experiments.cli import main
+ModuleNotFoundError: No module named 'or_discovery.experiments.cli'
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (errors=2)
+

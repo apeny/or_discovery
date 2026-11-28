@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checked_existing_files": 2314,
+  "unchanged_files": 2314,
+  "changed_files": [],
+  "missing_files": [],
+  "source_manifest": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\frozen-files-before.json",
+  "scope": "Explicit previously delivered public file manifests including Phase 0, Phase 1A/1B and M1-M4.3; no whole-repository discovery and no private configuration reads."
+}

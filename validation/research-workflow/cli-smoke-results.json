@@ -1,0 +1,100 @@
+{
+  "passed": 10,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "research_help",
+      "entry": "research",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "research_version",
+      "entry": "research",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "complete_research_workflow",
+      "entry": "research",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "reopen_saved_research",
+      "entry": "research",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "refuse_existing_record",
+      "entry": "research",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true
+    },
+    {
+      "check": "research_with_existing_project",
+      "entry": "research",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "missing_csv_fails_without_record",
+      "entry": "research",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true
+    },
+    {
+      "check": "original_module_version",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "original_console_help",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "original_console_reads_project",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    }
+  ],
+  "source_rows": 3,
+  "source_columns": 4,
+  "demand": {
+    "count": 3,
+    "sum": 360.0,
+    "min": 90.0,
+    "max": 150.0,
+    "mean": 120.0,
+    "population_stddev": 24.49489742783178
+  },
+  "unit_cost": {
+    "count": 3,
+    "sum": 14.5,
+    "min": 4.5,
+    "max": 5.2,
+    "mean": 4.833333333333333,
+    "population_stddev": 0.28674417556808757
+  },
+  "original_files_checked": 28,
+  "original_files_changed": 0,
+  "research_records": [
+    "validation\\research-workflow\\sample-research.json",
+    "validation\\research-workflow\\existing-project-research.json"
+  ]
+}

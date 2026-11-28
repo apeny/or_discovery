@@ -1,0 +1,13 @@
+test_config_rejects_unbounded_queries (tests.test_graph_retrieval.GraphRetrievalTests.test_config_rejects_unbounded_queries) ... ok
+test_disabled_graph_never_accesses_database (tests.test_graph_retrieval.GraphRetrievalTests.test_disabled_graph_never_accesses_database) ... ok
+test_retrieval_is_read_only_and_reports_no_match (tests.test_graph_retrieval.GraphRetrievalTests.test_retrieval_is_read_only_and_reports_no_match) ... ok
+test_retrieval_respects_node_edge_depth_and_project_limits (tests.test_graph_retrieval.GraphRetrievalTests.test_retrieval_respects_node_edge_depth_and_project_limits) ... ok
+test_search_expands_related_definitions_papers_and_algorithms (tests.test_graph_retrieval.GraphRetrievalTests.test_search_expands_related_definitions_papers_and_algorithms) ... ok
+test_stale_library_nodes_are_excluded_and_explained (tests.test_graph_retrieval.GraphRetrievalTests.test_stale_library_nodes_are_excluded_and_explained) ... ok
+test_topics_are_deterministic_and_bounded (tests.test_graph_retrieval.GraphRetrievalTests.test_topics_are_deterministic_and_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.757s
+
+OK
+

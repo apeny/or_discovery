@@ -1,0 +1,431 @@
+{
+  "results": [
+    {
+      "name": "module-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\module-help.log"
+    },
+    {
+      "name": "inspect-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "inspect",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\inspect-help.log"
+    },
+    {
+      "name": "prepare-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "prepare",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\prepare-help.log"
+    },
+    {
+      "name": "export-lean-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "export-lean",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\export-lean-help.log"
+    },
+    {
+      "name": "handoff-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "handoff",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\handoff-help.log"
+    },
+    {
+      "name": "verify-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "verify",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\verify-help.log"
+    },
+    {
+      "name": "attestation-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "attestation",
+        "show",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\attestation-help.log"
+    },
+    {
+      "name": "root-module-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\root-module-help.log"
+    },
+    {
+      "name": "root-console-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+        "--help"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\console-help.log"
+    },
+    {
+      "name": "old-library-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery",
+        "library",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\old-library-help.log"
+    },
+    {
+      "name": "old-graph-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery",
+        "graph",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\old-graph-help.log"
+    },
+    {
+      "name": "old-project-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery",
+        "project",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\old-project-help.log"
+    },
+    {
+      "name": "old-agent-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery",
+        "agent",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\old-agent-help.log"
+    },
+    {
+      "name": "old-csv-workflow-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\old-csv-workflow-help.log"
+    },
+    {
+      "name": "inspect",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "inspect",
+        "--project-id",
+        "9710d6a8-2ea7-4b70-aa67-ca71bddfde11",
+        "--conjecture-id",
+        "3d8f4535-b3e7-4d94-a149-d23daed7cd6b",
+        "--version",
+        "1",
+        "--test-snapshot",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\finite_forall\\TEST_ONLY-proof-context.json",
+        "--allow-test-fixture"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\inspect.log"
+    },
+    {
+      "name": "prepare",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "prepare",
+        "--project-id",
+        "9710d6a8-2ea7-4b70-aa67-ca71bddfde11",
+        "--conjecture-id",
+        "3d8f4535-b3e7-4d94-a149-d23daed7cd6b",
+        "--version",
+        "1",
+        "--test-snapshot",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\finite_forall\\TEST_ONLY-proof-context.json",
+        "--allow-test-fixture",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\prepared"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\prepare.log"
+    },
+    {
+      "name": "prepare-conflict",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "prepare",
+        "--project-id",
+        "9710d6a8-2ea7-4b70-aa67-ca71bddfde11",
+        "--conjecture-id",
+        "3d8f4535-b3e7-4d94-a149-d23daed7cd6b",
+        "--version",
+        "1",
+        "--test-snapshot",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\finite_forall\\TEST_ONLY-proof-context.json",
+        "--allow-test-fixture",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\prepared"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\prepare-conflict.log"
+    },
+    {
+      "name": "export",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "export-lean",
+        "--obligation",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\prepared\\obligation.json",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\reexport"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\export.log"
+    },
+    {
+      "name": "handoff-danus",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "handoff",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+        "--backend",
+        "danus",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\danus",
+        "--audit",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Danus\\audit.json"
+      ],
+      "exit_code": 4,
+      "expected_exit_code": 4,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\handoff-danus.log"
+    },
+    {
+      "name": "handoff-archon",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "handoff",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+        "--backend",
+        "archon",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\archon",
+        "--audit",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Archon\\audit.json"
+      ],
+      "exit_code": 4,
+      "expected_exit_code": 4,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\handoff-archon.log"
+    },
+    {
+      "name": "handoff-fake",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "handoff",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+        "--backend",
+        "fake",
+        "--allow-test-fixture",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\fake"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\handoff-fake.log"
+    },
+    {
+      "name": "verify",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "verify",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+        "--proof",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\fake\\0362a003-3ed6-4b59-8f99-cf039354be4a\\candidate.lean",
+        "--environment",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\lean-environment-final\\environment.json",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\proof-attempts"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\verify.log"
+    },
+    {
+      "name": "attestation-show",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "attestation",
+        "show",
+        "--file",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\proof-attempts\\bf8b20db-f2ff-4587-8385-6ba9b9389f28\\attestations\\695550bb-c485-4fb4-9e0c-3cd0ee9bec2b.json"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\attestation-show.log"
+    },
+    {
+      "name": "real-inspect",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_preparation",
+        "inspect",
+        "--project-id",
+        "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "--conjecture-id",
+        "761b04a9-6219-4732-b378-ba15c34abd87",
+        "--version",
+        "2",
+        "--registry",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+        "--search-run",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\search-runs\\4201f283-18f5-470a-aa37-ca80083ebdb0.json"
+      ],
+      "exit_code": 3,
+      "expected_exit_code": 3,
+      "passed": true,
+      "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\real-inspect.log"
+    }
+  ],
+  "verification": {
+    "schema_version": 1,
+    "record_type": "proof_verification_attempt",
+    "attempt_id": "bf8b20db-f2ff-4587-8385-6ba9b9389f28",
+    "created_at": "2026-11-28T06:22:27.652272+00:00",
+    "status": "proof_kernel_verified",
+    "kernel_checked": true,
+    "formal_verification": true,
+    "error": null,
+    "attestation_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\proof-attempts\\bf8b20db-f2ff-4587-8385-6ba9b9389f28\\attestations\\695550bb-c485-4fb4-9e0c-3cd0ee9bec2b.json",
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\proof-attempts\\bf8b20db-f2ff-4587-8385-6ba9b9389f28",
+    "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+    "proof_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\fake\\0362a003-3ed6-4b59-8f99-cf039354be4a\\candidate.lean",
+    "verification_policy_version": "lean-core-closed-tactics-native-axioms-v1",
+    "verification_command": [
+      "C:\\Users\\Administrator\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+      "--json",
+      "--memory=512",
+      "--threads=1",
+      "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\proof-attempts\\bf8b20db-f2ff-4587-8385-6ba9b9389f28\\Verify.lean"
+    ],
+    "verification_exit_code": 0,
+    "proof_package_hash": "301d09796a2b823825e0561187ae6fbf358a984abf65da89781944d2a50f1974",
+    "proof_source_hash": "bf23383e946e59731f2e973be18281de537570bff446c3222514599798c8b1c7",
+    "attestation_hash": "af045d7ad15fa7d490d9269e82dc87c9dd136c781df3d1b3996a25cc249b11ba",
+    "verification_scope": "isolated_test_fixture"
+  },
+  "all_passed": true
+}

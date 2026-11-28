@@ -1,0 +1,23 @@
+test_ast_free_variable_is_rejected (tests.test_proof_symbols_and_types.LeanTypeTests.test_ast_free_variable_is_rejected) ... ok
+test_bool_and_prop_nested_equality_cannot_silently_change_types (tests.test_proof_symbols_and_types.LeanTypeTests.test_bool_and_prop_nested_equality_cannot_silently_change_types) ... ok
+test_bool_variable_is_converted_to_prop_explicitly (tests.test_proof_symbols_and_types.LeanTypeTests.test_bool_variable_is_converted_to_prop_explicitly) ... ok
+test_empty_quantifier_domain_is_not_positive_coverage (tests.test_proof_symbols_and_types.LeanTypeTests.test_empty_quantifier_domain_is_not_positive_coverage) ... FAIL
+test_observed_decimal_remains_tainted_and_not_rationalized (tests.test_proof_symbols_and_types.LeanTypeTests.test_observed_decimal_remains_tainted_and_not_rationalized) ... ok
+test_real_backend_never_substitutes_float (tests.test_proof_symbols_and_types.LeanTypeTests.test_real_backend_never_substitutes_float) ... ok
+test_vector_index_preserves_dimension_and_fin_bound (tests.test_proof_symbols_and_types.LeanTypeTests.test_vector_index_preserves_dimension_and_fin_bound) ... ok
+test_definition_cross_project_rejected (tests.test_proof_symbols_and_types.ProofSymbolTests.test_definition_cross_project_rejected) ... ok
+test_static_lean_reference_preserves_snapshot_provenance_and_unknown_license (tests.test_proof_symbols_and_types.ProofSymbolTests.test_static_lean_reference_preserves_snapshot_provenance_and_unknown_license) ... ok
+test_unknown_definition_and_numeric_model_are_unresolved (tests.test_proof_symbols_and_types.ProofSymbolTests.test_unknown_definition_and_numeric_model_are_unresolved) ... ok
+
+======================================================================
+FAIL: test_empty_quantifier_domain_is_not_positive_coverage (tests.test_proof_symbols_and_types.LeanTypeTests.test_empty_quantifier_domain_is_not_positive_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_proof_symbols_and_types.py", line 71, in test_empty_quantifier_domain_is_not_positive_coverage
+    self.assertNotEqual(ProofReadinessValidator(registry).inspect(data['project_id'],data['conjecture_id'],1)['payload']['status'],'ready_for_preparation')
+AssertionError: 'ready_for_preparation' == 'ready_for_preparation'
+
+----------------------------------------------------------------------
+Ran 10 tests in 6.381s
+
+FAILED (failures=1)

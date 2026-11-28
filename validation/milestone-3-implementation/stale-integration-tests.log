@@ -1,0 +1,27 @@
+test_newly_resolved_local_import_marks_snapshot_stale (tests.test_graph_library.GraphLibraryTests.test_newly_resolved_local_import_marks_snapshot_stale) ... ok
+test_config_rejects_unbounded_queries (tests.test_graph_retrieval.GraphRetrievalTests.test_config_rejects_unbounded_queries) ... ok
+test_disabled_graph_never_accesses_database (tests.test_graph_retrieval.GraphRetrievalTests.test_disabled_graph_never_accesses_database) ... ok
+test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms (tests.test_graph_retrieval.GraphRetrievalTests.test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms) ... ok
+test_retrieval_is_read_only_and_reports_no_match (tests.test_graph_retrieval.GraphRetrievalTests.test_retrieval_is_read_only_and_reports_no_match) ... ok
+test_retrieval_respects_node_edge_depth_and_project_limits (tests.test_graph_retrieval.GraphRetrievalTests.test_retrieval_respects_node_edge_depth_and_project_limits) ... ok
+test_search_expands_related_definitions_papers_and_algorithms (tests.test_graph_retrieval.GraphRetrievalTests.test_search_expands_related_definitions_papers_and_algorithms) ... ok
+test_stale_library_nodes_are_excluded_and_explained (tests.test_graph_retrieval.GraphRetrievalTests.test_stale_library_nodes_are_excluded_and_explained) ... ok
+test_topics_are_deterministic_and_bounded (tests.test_graph_retrieval.GraphRetrievalTests.test_topics_are_deterministic_and_bounded) ... ok
+test_disabling_graph_is_identical_to_frozen_context_builder (tests.test_graph_agent.GraphAgentTests.test_disabling_graph_is_identical_to_frozen_context_builder) ... ok
+test_existing_research_agent_can_use_graph_and_resume (tests.test_graph_agent.GraphAgentTests.test_existing_research_agent_can_use_graph_and_resume) ... ok
+test_foreign_project_graph_material_never_enters_context (tests.test_graph_agent.GraphAgentTests.test_foreign_project_graph_material_never_enters_context) ... ok
+test_graph_context_preserves_node_ids_levels_hashes_and_locations (tests.test_graph_agent.GraphAgentTests.test_graph_context_preserves_node_ids_levels_hashes_and_locations) ... ok
+test_graph_long_material_history_and_system_all_fit_final_budget (tests.test_graph_agent.GraphAgentTests.test_graph_long_material_history_and_system_all_fit_final_budget) ... ok
+test_graph_mandatory_overflow_stops_before_adapter (tests.test_graph_agent.GraphAgentTests.test_graph_mandatory_overflow_stops_before_adapter) ... ok
+test_graph_mode_mock_is_offline_and_needs_no_key (tests.test_graph_agent.GraphAgentTests.test_graph_mode_mock_is_offline_and_needs_no_key) ... ok
+test_graph_relation_is_not_a_proof_critic_finding_is_saved (tests.test_graph_agent.GraphAgentTests.test_graph_relation_is_not_a_proof_critic_finding_is_saved) ... ok
+test_honest_graph_uncertainty_is_not_mistaken_for_a_proof_claim (tests.test_graph_agent.GraphAgentTests.test_honest_graph_uncertainty_is_not_mistaken_for_a_proof_claim) ... ok
+test_missing_graph_is_recorded_without_creating_database (tests.test_graph_agent.GraphAgentTests.test_missing_graph_is_recorded_without_creating_database) ... ok
+test_stale_graph_evidence_has_an_explained_context_source (tests.test_graph_agent.GraphAgentTests.test_stale_graph_evidence_has_an_explained_context_source) ... ok
+test_static_graph_source_cannot_be_claimed_formally_verified (tests.test_graph_agent.GraphAgentTests.test_static_graph_source_cannot_be_claimed_formally_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 8.290s
+
+OK
+

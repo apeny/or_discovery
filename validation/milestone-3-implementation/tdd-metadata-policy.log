@@ -1,0 +1,57 @@
+test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) ... 
+  test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'evidence_level': 'formally_verified'}) ... FAIL
+  test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'proof_status': 'verified'}) ... FAIL
+  test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'relationship_is_proof': True}) ... FAIL
+  test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'formal_verification': True}) ... FAIL
+  test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'evidence_level': 'formally_verified'}) ... FAIL
+
+======================================================================
+FAIL: test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'evidence_level': 'formally_verified'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_graph_store.py", line 52, in test_metadata_cannot_override_evidence_or_claim_edges_are_proofs
+    with self.subTest(metadata=metadata), self.assertRaises(ValueError):
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'proof_status': 'verified'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_graph_store.py", line 52, in test_metadata_cannot_override_evidence_or_claim_edges_are_proofs
+    with self.subTest(metadata=metadata), self.assertRaises(ValueError):
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'relationship_is_proof': True})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_graph_store.py", line 56, in test_metadata_cannot_override_evidence_or_claim_edges_are_proofs
+    with self.subTest(metadata=metadata), self.assertRaises(ValueError):
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'formal_verification': True})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_graph_store.py", line 56, in test_metadata_cannot_override_evidence_or_claim_edges_are_proofs
+    with self.subTest(metadata=metadata), self.assertRaises(ValueError):
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) (metadata={'evidence_level': 'formally_verified'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_graph_store.py", line 56, in test_metadata_cannot_override_evidence_or_claim_edges_are_proofs
+    with self.subTest(metadata=metadata), self.assertRaises(ValueError):
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+FAILED (failures=5)
+

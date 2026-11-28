@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "proof_obligation_hash": "629cc5b629e542c05de46c573e10daf67dcfa2707ac29e20674d8628662d9cdd",
+  "file_hashes": {
+    "obligation.json": "93dcc19c3dd1afc68d2359f7b1adc8a4a5cb357c1d79442d79b0a8e64621e466",
+    "assumptions.json": "d99980f4fadcb9b06ea54b10d40fdc4bca6ccc5891a6cded00bf7a408ba2a8fd",
+    "symbol-bindings.json": "806e4281c5b6cd1d29b27f49261afd5c707339c1d7f9ecd5e0d9602c33946579",
+    "source-references.json": "815f6b2ec3708492a51ad150e4f0719990b234a3a73335028e7c7d368d674bc3",
+    "theorem-statement.lean": "7772e28c832ae579f956cdcc687650f7c458bacd7792d3dec2cac3d8fbe99cb6",
+    "proof-task.json": "96bb4efa1009a1c2d7371efd42025fed291952c46b72c209d637d85c1f37aa0e",
+    "manifest.json": "bc50949bc8981be3cce0bb44dbcdb986ab574cead999847601e645bce665fa81",
+    "README.md": "75c8e59b483d4828cbe05ff199a9bdbfcb8e93fde876c7a17037689ae69e46d9"
+  },
+  "proof_package_hash": "03d1ec59f63a8cb501db34b1f8a166f188eb84d00a689d0c76713563c64da2ca"
+}

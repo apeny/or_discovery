@@ -1,0 +1,25 @@
+test_all_nine_node_and_seven_relation_types_are_supported (tests.test_graph_store.GraphStoreTests.test_all_nine_node_and_seven_relation_types_are_supported) ... ok
+test_cross_project_edges_are_rejected (tests.test_graph_store.GraphStoreTests.test_cross_project_edges_are_rejected) ... ok
+test_database_creation_refuses_existing_file (tests.test_graph_store.GraphStoreTests.test_database_creation_refuses_existing_file) ... ok
+test_database_refuses_other_sqlite_schema (tests.test_graph_store.GraphStoreTests.test_database_refuses_other_sqlite_schema) ... ok
+test_duplicate_ids_cannot_replace_existing_records (tests.test_graph_store.GraphStoreTests.test_duplicate_ids_cannot_replace_existing_records) ... ok
+test_every_node_and_edge_requires_project_and_provenance (tests.test_graph_store.GraphStoreTests.test_every_node_and_edge_requires_project_and_provenance) ... ok
+test_evidence_categories_are_explicit_and_never_promoted (tests.test_graph_store.GraphStoreTests.test_evidence_categories_are_explicit_and_never_promoted) ... ok
+test_metadata_cannot_override_evidence_or_claim_edges_are_proofs (tests.test_graph_store.GraphStoreTests.test_metadata_cannot_override_evidence_or_claim_edges_are_proofs) ... ok
+test_model_roundtrip_keeps_unknowns_and_json_finite (tests.test_graph_store.GraphStoreTests.test_model_roundtrip_keeps_unknowns_and_json_finite) ... ok
+test_neighbors_are_bounded_and_keep_relation_provenance (tests.test_graph_store.GraphStoreTests.test_neighbors_are_bounded_and_keep_relation_provenance) ... ok
+test_paths_respect_depth_direction_and_cycles (tests.test_graph_store.GraphStoreTests.test_paths_respect_depth_direction_and_cycles) ... ok
+test_projects_are_isolated_in_every_query (tests.test_graph_store.GraphStoreTests.test_projects_are_isolated_in_every_query) ... ok
+test_query_limits_are_enforced_before_access (tests.test_graph_store.GraphStoreTests.test_query_limits_are_enforced_before_access) ... ok
+test_read_operations_never_create_database (tests.test_graph_store.GraphStoreTests.test_read_operations_never_create_database) ... ok
+test_rows_are_append_only_even_through_sql (tests.test_graph_store.GraphStoreTests.test_rows_are_append_only_even_through_sql) ... ok
+test_sqlite_nodes_and_edges_survive_reopening (tests.test_graph_store.GraphStoreTests.test_sqlite_nodes_and_edges_survive_reopening) ... ok
+test_theorem_definitions_algorithm_papers_and_question_conjectures (tests.test_graph_store.GraphStoreTests.test_theorem_definitions_algorithm_papers_and_question_conjectures) ... ok
+test_type_domain_and_literal_keyword_filters (tests.test_graph_store.GraphStoreTests.test_type_domain_and_literal_keyword_filters) ... ok
+test_unverified_claims_cannot_enter_formal_theorem_knowledge (tests.test_graph_store.GraphStoreTests.test_unverified_claims_cannot_enter_formal_theorem_knowledge) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 6.417s
+
+OK
+

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "pattern_count": 1,
+  "evidence_status_counts": {
+    "observed_support": 0,
+    "observed_conflict": 1,
+    "mixed": 0,
+    "inconclusive": 0
+  },
+  "patterns": [
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\monotonicity\\patterns\\45aa81b6-01f9-43a3-8b91-4071fa369fa7.json",
+      "content_sha256": "488b59d943288ef231c89033d87bfa280af648b2826d27a7d5dd6cd1b03857da",
+      "pattern_fingerprint": "62d518a7f955a3e3a10a2091e340c406681758a8c888026399474af8b995a692"
+    }
+  ],
+  "bundle_ref": {
+    "record_type": "evidence_bundle",
+    "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+    "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b"
+  },
+  "miner_version": "1.0.0",
+  "miner_source_hash": "4e09f7a626ab0c75fec345f650e74e4527b397f3acafba08a78cc860ab116ecc",
+  "unsupported": [],
+  "issues": [],
+  "evidence_level": "experimentally_observed",
+  "formal_verification": false
+}

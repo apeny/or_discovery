@@ -1,0 +1,22 @@
+test_discovery_cli (unittest.loader._FailedTest.test_discovery_cli) ... ERROR
+
+======================================================================
+ERROR: test_discovery_cli (unittest.loader._FailedTest.test_discovery_cli)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_discovery_cli
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_discovery_cli.py", line 8, in <module>
+    from or_discovery.discovery.cli import main
+ModuleNotFoundError: No module named 'or_discovery.discovery.cli'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+

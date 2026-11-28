@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\validation\m4-5\check_cli.py", line 36, in <module>
+    run('old-'+old+'-help',['-m','or_discovery',old,'--help'])
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\validation\m4-5\check_cli.py", line 21, in run
+    assert item['passed'],item
+           ~~~~^^^^^^^^^^
+AssertionError: {'name': 'old-research-help', 'command': ['C:\\Users\\Administrator\\Documents\\ChatGPT\\�Է���\\.venv\\Scripts\\python.exe', '-m', 'or_discovery', 'research', '--help'], 'exit_code': 2, 'expected_exit_code': 0, 'passed': False, 'log_path': 'C:\\Users\\Administrator\\Documents\\ChatGPT\\�Է���\\validation\\m4-5\\cli\\old-research-help.log'}

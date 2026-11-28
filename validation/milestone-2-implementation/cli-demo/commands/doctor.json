@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\absent.env",
+    "doctor"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "version": "0.1.0",
+    "python": "3.12.9",
+    "executable": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "cwd": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了",
+    "llm": {
+      "provider": "mock",
+      "model": "mock-v1",
+      "base_url": "https://api.openai.com/v1",
+      "timeout_seconds": 30.0,
+      "api_key_configured": false
+    },
+    "optional_dependencies": {
+      "pypdf": false,
+      "pyarrow": false
+    }
+  }
+}

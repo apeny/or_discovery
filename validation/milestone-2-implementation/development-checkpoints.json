@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "evidence_type": "Development tool observations; summaries are not raw test logs.",
+  "runs": [
+    {
+      "phase": "baseline",
+      "tests": 143,
+      "passed": 141,
+      "skipped": 2,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "phase": "acceptance-tests-before-implementation",
+      "tests": 148,
+      "skipped": 2,
+      "failures": 0,
+      "errors": 5,
+      "note": "The five new acceptance modules failed to import the not-yet-implemented Agent components."
+    },
+    {
+      "phase": "initial-implementation",
+      "tests": 184,
+      "passed": 182,
+      "skipped": 2,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "phase": "edge-cases-before-fixes",
+      "tests": 192,
+      "skipped": 2,
+      "failures": 3,
+      "errors": 2,
+      "issues": [
+        "Invalid experiment reference type raised an uncaught TypeError.",
+        "Context budget failure omitted requested_budget.",
+        "Clipped history lacked a visible truncation marker.",
+        "Malformed source citation was not flagged.",
+        "Not-just phrasing masked a universal optimality claim."
+      ]
+    },
+    {
+      "phase": "final",
+      "tests": 192,
+      "passed": 190,
+      "skipped": 2,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 2.808,
+      "raw_log": "unittest-results.log"
+    }
+  ]
+}

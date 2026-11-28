@@ -1,0 +1,90 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "library",
+    "retrieve",
+    "EconCSLib",
+    "--query",
+    "Nash",
+    "--limit",
+    "2"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "resource": "EconCSLib",
+    "count": 2,
+    "adapter_capabilities": {
+      "can_read": true,
+      "can_search": true,
+      "can_execute": false,
+      "can_verify": false
+    },
+    "items": [
+      {
+        "resource_name": "EconCSLib",
+        "kind": "def",
+        "name": "ExtensiveGame.IsBehaviorNashEq",
+        "path": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean",
+        "line_start": 612,
+        "line_end": 622,
+        "text": "def IsBehaviorNashEq (G : ExtensiveGame iota Real)\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota] (beta : G.BehaviorProfile) (fuel : Nat) : Prop :=\n  forall (who : iota) (beta' : G.BehaviorStrategy who),\n    expectedPayoff G (beta.deviate who beta') fuel who <=\n      expectedPayoff G beta fuel who\n\n/-- A finite-fuel behavioral subgame-perfect equilibrium: at every subgame root,\nthe restricted behavior profile is a finite-fuel behavioral Nash equilibrium of\nthat subgame. -/",
+        "signature": "def IsBehaviorNashEq (G : ExtensiveGame iota Real)\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota] (beta : G.BehaviorProfile) (fuel : Nat) : Prop",
+        "source_sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+        "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+        "license": "Apache-2.0",
+        "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean#L612",
+        "proof_status": "not-checked",
+        "surface": "stable",
+        "truncated": false,
+        "context": {
+          "imports": [
+            "EconCSLib.GameTheory.ExtensiveGame.Subgame",
+            "Mathlib.Analysis.Convex.StdSimplex",
+            "Mathlib.Logic.Function.Basic",
+            "Mathlib.Tactic.Linarith"
+          ],
+          "namespace": "ExtensiveGame",
+          "scope_declarations": [
+            "variable {iota U : Type*}"
+          ],
+          "visibility": "source-declaration",
+          "parser": "lexical source scanner; not Lean elaboration"
+        }
+      },
+      {
+        "resource_name": "EconCSLib",
+        "kind": "theorem",
+        "name": "ExtensiveGame.IsBehaviorNashEq.restrictSubgame_of_reachProb_pos",
+        "path": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean",
+        "line_start": 641,
+        "line_end": 669,
+        "text": "theorem IsBehaviorNashEq.restrictSubgame_of_reachProb_pos\n    {G : ExtensiveGame iota Real}\n    [DecidableEq G.State]\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota]\n    {beta : G.BehaviorProfile} {root : G.State} {fuel : Nat}\n    (hNash : IsBehaviorNashEq G beta fuel)\n    (hreach : 0 < reachProb G beta root fuel)\n    (hpay : ReachedSubgamePayoffTransfer G beta root fuel) :\n    IsBehaviorNashEq (G.subgameAt root) (beta.restrictSubgame root) fuel := by\n  intro who beta'\n  obtain ⟨outside, scale, hscale, hdev, hbase⟩ := hpay hreach who beta'\n  have hglobal := hNash who beta'.liftSubgame\n  rw [hdev, hbase] at hglobal\n  have hscaled :\n      scale *\n          expectedPayoff (G.subgameAt root)\n            ((beta.restrictSubgame root).deviate who beta') fuel who ≤\n        scale *\n          expectedPayoff (G.subgameAt root) (beta.restrictSubgame root) fuel who := by\n    linarith\n  nlinarith [hscale, hscaled]\n\n/-- If every subgame root is reached with positive finite-fuel probability, a\nbehavioral Nash equilibrium restricts to a Nash equilibrium in every subgame.\n\nThis packages repeated applications of\n`IsBehaviorNashEq.restrictSubgame_of_reachProb_pos`. -/",
+        "signature": "theorem IsBehaviorNashEq.restrictSubgame_of_reachProb_pos\n    {G : ExtensiveGame iota Real}\n    [DecidableEq G.State]\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota]\n    {beta : G.BehaviorProfile} {root : G.State} {fuel : Nat}\n    (hNash : IsBehaviorNashEq G beta fuel)\n    (hreach : 0 < reachProb G beta root fuel)\n    (hpay : ReachedSubgamePayoffTransfer G beta root fuel) :\n    IsBehaviorNashEq (G.subgameAt root) (beta.restrictSubgame root) fuel",
+        "source_sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+        "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+        "license": "Apache-2.0",
+        "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean#L641",
+        "proof_status": "not-checked",
+        "surface": "stable",
+        "truncated": false,
+        "context": {
+          "imports": [
+            "EconCSLib.GameTheory.ExtensiveGame.Subgame",
+            "Mathlib.Analysis.Convex.StdSimplex",
+            "Mathlib.Logic.Function.Basic",
+            "Mathlib.Tactic.Linarith"
+          ],
+          "namespace": "ExtensiveGame",
+          "scope_declarations": [
+            "variable {iota U : Type*}"
+          ],
+          "visibility": "source-declaration",
+          "parser": "lexical source scanner; not Lean elaboration"
+        }
+      }
+    ]
+  }
+}

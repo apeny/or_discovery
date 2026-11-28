@@ -1,0 +1,53 @@
+{
+  "content_sha256": "5226e9e20a4604d04d81cf0c3af7efd11fd61bd10f760b1e5b6f786c89559b1d",
+  "created_at": "2026-11-27T08:23:53.878822+00:00",
+  "payload": {
+    "bundle_content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb",
+    "bundle_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+    "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+    "completeness": "complete_for_explicit_request",
+    "counts": {
+      "counterexample_refs": 1,
+      "difference_rows": 1,
+      "violated_rows": 1
+    },
+    "errors": [],
+    "formal_verification": false,
+    "freshness": "current",
+    "hash_authentication": "File hashes establish byte identity, not an external signature or proof.",
+    "numerical_evidence_only": true,
+    "omissions": [],
+    "request": {
+      "approved_source_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo"
+      ],
+      "experiments_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs"
+      ],
+      "limits": {
+        "max_counterexamples": 10000,
+        "max_experiments": 100,
+        "max_refs": 12000,
+        "max_report_rows": 100000,
+        "max_reports": 1000,
+        "max_total_bytes": 134217728
+      },
+      "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "project_manifest_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\project.json",
+      "properties_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+      "property_ids": [
+        "9cd1d300-e092-4d3a-abdb-59839cbcb839"
+      ],
+      "research_question": "Trace the complete original inventory property evidence and every stored violation"
+    },
+    "row_index_file_sha256": "523053c7b1d84667c4142f370853827d28c28058c623ca6723ac7b7aaff2e3a8",
+    "row_index_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\difference-row-index.json"
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "6072edf3-9015-49fb-9c93-eeb8bcc493ce",
+  "record_type": "evidence_closure_audit",
+  "schema_version": 1
+}

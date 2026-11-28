@@ -1,0 +1,6 @@
+test_modified_goal_or_assumptions_invalidates_package (tests.test_proof_handoff.ProofHandoffTests.test_modified_goal_or_assumptions_invalidates_package) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.205s
+
+OK

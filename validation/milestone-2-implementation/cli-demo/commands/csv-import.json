@@ -1,0 +1,54 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\absent.env",
+    "import",
+    "examples/sample.csv"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "schema_version": 1,
+    "id": "b693337d-56a7-48f3-b7ca-dd90076747cb",
+    "name": "sample",
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\sample.csv",
+    "format": "csv",
+    "size_bytes": 109,
+    "sha256": "33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3",
+    "row_count": 3,
+    "columns": [
+      "instance",
+      "facility",
+      "demand",
+      "unit_cost"
+    ],
+    "metadata": {
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "sample_rows": [
+        {
+          "instance": "case-01",
+          "facility": "Shanghai",
+          "demand": "120",
+          "unit_cost": "4.5"
+        },
+        {
+          "instance": "case-02",
+          "facility": "Beijing",
+          "demand": "90",
+          "unit_cost": "5.2"
+        },
+        {
+          "instance": "case-03",
+          "facility": "Shenzhen",
+          "demand": "150",
+          "unit_cost": "4.8"
+        }
+      ]
+    },
+    "created_at": "2026-11-26T11:43:54.371035+00:00"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "content_sha256": "bc60235edd4219d191275601136cd9580f7dcf08c97b8d0041e075beca67746f",
+  "created_at": "2026-11-27T08:23:53.760898+00:00",
+  "payload": {
+    "bundle_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+    "reports": [
+      {
+        "completeness": "complete_for_explicit_request",
+        "decision_row_count": 1,
+        "difference_row_count": 1,
+        "omissions": [],
+        "original_file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+        "original_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json",
+        "property_id": "9cd1d300-e092-4d3a-abdb-59839cbcb839",
+        "property_ref_id": "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+        "rows": [
+          {
+            "experiment_id": "93f43387-37c6-4c05-bca6-2a3d1107160e",
+            "json_pointer": "/difference_values/0",
+            "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+            "period": 2,
+            "period_role": "decision_period",
+            "row_index": 0,
+            "row_sha256": "361a6c65d05a4263064d2609ca1ae4277105f50d483c0c1eea71841ea5cd3e1a",
+            "state_locator": "/difference_values/0/states",
+            "status": "violated"
+          }
+        ],
+        "snapshot_file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\snapshots\\properties\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json",
+        "terminal_row_count": 0,
+        "violated_row_count": 1
+      }
+    ]
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "fa9622b2-53b6-4981-8262-88b367874b6b",
+  "record_type": "difference_row_index",
+  "schema_version": 1
+}

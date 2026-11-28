@@ -1,0 +1,230 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "show",
+    "0741c2ec-ff05-501e-9cf1-7bf9e4a1dae7",
+    "--related",
+    "definitions",
+    "--limit",
+    "3",
+    "--project-id",
+    "ef028c81-ad7b-4b54-b272-dbede1be089a"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "node": {
+      "schema_version": 1,
+      "record_type": "graph_node",
+      "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+      "node_type": "Theorem",
+      "title": "ExtensiveGame.IsBehaviorNashEq.restrictSubgame_init",
+      "sources": [
+        {
+          "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\ExtensiveGame\\BehaviorStrategy.lean",
+          "sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+          "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+          "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+          "locator": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean:L709-L721",
+          "license": "Apache-2.0",
+          "source_url": "unknown"
+        }
+      ],
+      "evidence_level": "static_indexed",
+      "content": "theorem IsBehaviorNashEq.restrictSubgame_init\n    {G : ExtensiveGame iota Real}\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota]\n    {beta : G.BehaviorProfile} {fuel : Nat}\n    (hNash : IsBehaviorNashEq G beta fuel) :\n    IsBehaviorNashEq (G.subgameAt G.init) (beta.restrictSubgame G.init) fuel := by\n  intro who beta'\n  have hglobal := hNash who beta'.liftSubgame\n  simpa [expectedPayoff, BehaviorProfile.restrictSubgame_deviate_liftSubgame] using hglobal\n\nend ExtensiveGame",
+      "domain": [
+        "game-theory",
+        "computational-economics",
+        "mechanism-design",
+        "matching",
+        "social-choice",
+        "fair-division",
+        "mathematical-optimization"
+      ],
+      "proof_status": "not-checked",
+      "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+      "metadata": {
+        "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+        "declaration_name": "ExtensiveGame.IsBehaviorNashEq.restrictSubgame_init",
+        "evidence_level": "static_indexed",
+        "kind": "theorem",
+        "knowledge_status": "unverified-source-declaration",
+        "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+        "license": "Apache-2.0",
+        "line_range": [
+          709,
+          721
+        ],
+        "module_name": "EconCSLib.GameTheory.ExtensiveGame.BehaviorStrategy",
+        "proof_status": "not-checked",
+        "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+        "scope_context": {
+          "imports": [
+            "EconCSLib.GameTheory.ExtensiveGame.Subgame",
+            "Mathlib.Analysis.Convex.StdSimplex",
+            "Mathlib.Logic.Function.Basic",
+            "Mathlib.Tactic.Linarith"
+          ],
+          "namespace": "ExtensiveGame",
+          "parser": "lexical source scanner; not Lean elaboration",
+          "scope_declarations": [
+            "variable {iota U : Type*}"
+          ],
+          "visibility": "source-declaration"
+        },
+        "signature": "theorem IsBehaviorNashEq.restrictSubgame_init\n    {G : ExtensiveGame iota Real}\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota]\n    {beta : G.BehaviorProfile} {fuel : Nat}\n    (hNash : IsBehaviorNashEq G beta fuel) :\n    IsBehaviorNashEq (G.subgameAt G.init) (beta.restrictSubgame G.init) fuel",
+        "source_file": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean",
+        "source_hash": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+        "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean#L709",
+        "surface": "stable",
+        "truncated": false
+      },
+      "id": "0741c2ec-ff05-501e-9cf1-7bf9e4a1dae7",
+      "created_at": "2026-11-26T12:33:52.937760+00:00"
+    },
+    "related": [
+      {
+        "schema_version": 1,
+        "record_type": "graph_node",
+        "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+        "node_type": "Definition",
+        "title": "ExtensiveGame",
+        "sources": [
+          {
+            "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\ExtensiveGame\\Basic.lean",
+            "sha256": "a09fcc9a1bc3f9e2fb29a0a8dc6cdb5dff5cba104fb3c9f966bbbbdcacd73846",
+            "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+            "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+            "locator": "EconCSLib/GameTheory/ExtensiveGame/Basic.lean:L43-L55",
+            "license": "Apache-2.0",
+            "source_url": "unknown"
+          }
+        ],
+        "evidence_level": "static_indexed",
+        "content": "structure ExtensiveGame (N : Type*) (U : Type*) extends ControlledGame N where\n  /-- Payoff at each state for each player.\n      Meaningful at terminal states; may be arbitrary elsewhere. -/\n  payoff : State → N → U\n\nnamespace ExtensiveGame\n\nvariable {N : Type*} {U : Type*}\n\n/-- Add a state-based payoff interpretation to a payoff-free controlled game.\n\nForgetting the result with `ExtensiveGame.toControlledGame` recovers `base`\ndefinitionally. -/",
+        "domain": [
+          "game-theory",
+          "computational-economics",
+          "mechanism-design",
+          "matching",
+          "social-choice",
+          "fair-division",
+          "mathematical-optimization"
+        ],
+        "proof_status": "not-checked",
+        "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+        "metadata": {
+          "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+          "declaration_name": "ExtensiveGame",
+          "evidence_level": "static_indexed",
+          "kind": "structure",
+          "knowledge_status": "unverified-source-declaration",
+          "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "license": "Apache-2.0",
+          "line_range": [
+            43,
+            55
+          ],
+          "module_name": "EconCSLib.GameTheory.ExtensiveGame.Basic",
+          "proof_status": "not-checked",
+          "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+          "scope_context": {
+            "imports": [
+              "EconCSLib.GameTheory.ExtensiveGame.Structural.Basic"
+            ],
+            "namespace": "",
+            "parser": "lexical source scanner; not Lean elaboration",
+            "scope_declarations": [],
+            "visibility": "source-declaration"
+          },
+          "signature": "structure ExtensiveGame (N : Type*) (U : Type*) extends ControlledGame N",
+          "source_file": "EconCSLib/GameTheory/ExtensiveGame/Basic.lean",
+          "source_hash": "a09fcc9a1bc3f9e2fb29a0a8dc6cdb5dff5cba104fb3c9f966bbbbdcacd73846",
+          "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/Basic.lean#L43",
+          "surface": "stable",
+          "truncated": false
+        },
+        "id": "c9690c17-6e25-5723-a745-8c89c05c5059",
+        "created_at": "2026-11-26T12:33:52.937760+00:00"
+      },
+      {
+        "schema_version": 1,
+        "record_type": "graph_node",
+        "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+        "node_type": "Definition",
+        "title": "ExtensiveGame.IsBehaviorNashEq",
+        "sources": [
+          {
+            "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\ExtensiveGame\\BehaviorStrategy.lean",
+            "sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+            "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+            "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+            "locator": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean:L612-L622",
+            "license": "Apache-2.0",
+            "source_url": "unknown"
+          }
+        ],
+        "evidence_level": "static_indexed",
+        "content": "def IsBehaviorNashEq (G : ExtensiveGame iota Real)\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota] (beta : G.BehaviorProfile) (fuel : Nat) : Prop :=\n  forall (who : iota) (beta' : G.BehaviorStrategy who),\n    expectedPayoff G (beta.deviate who beta') fuel who <=\n      expectedPayoff G beta fuel who\n\n/-- A finite-fuel behavioral subgame-perfect equilibrium: at every subgame root,\nthe restricted behavior profile is a finite-fuel behavioral Nash equilibrium of\nthat subgame. -/",
+        "domain": [
+          "game-theory",
+          "computational-economics",
+          "mechanism-design",
+          "matching",
+          "social-choice",
+          "fair-division",
+          "mathematical-optimization"
+        ],
+        "proof_status": "not-checked",
+        "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+        "metadata": {
+          "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+          "declaration_name": "ExtensiveGame.IsBehaviorNashEq",
+          "evidence_level": "static_indexed",
+          "kind": "def",
+          "knowledge_status": "unverified-source-declaration",
+          "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "license": "Apache-2.0",
+          "line_range": [
+            612,
+            622
+          ],
+          "module_name": "EconCSLib.GameTheory.ExtensiveGame.BehaviorStrategy",
+          "proof_status": "not-checked",
+          "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+          "scope_context": {
+            "imports": [
+              "EconCSLib.GameTheory.ExtensiveGame.Subgame",
+              "Mathlib.Analysis.Convex.StdSimplex",
+              "Mathlib.Logic.Function.Basic",
+              "Mathlib.Tactic.Linarith"
+            ],
+            "namespace": "ExtensiveGame",
+            "parser": "lexical source scanner; not Lean elaboration",
+            "scope_declarations": [
+              "variable {iota U : Type*}"
+            ],
+            "visibility": "source-declaration"
+          },
+          "signature": "def IsBehaviorNashEq (G : ExtensiveGame iota Real)\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota] (beta : G.BehaviorProfile) (fuel : Nat) : Prop",
+          "source_file": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean",
+          "source_hash": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+          "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean#L612",
+          "surface": "stable",
+          "truncated": false
+        },
+        "id": "84e98d33-73f7-5659-99fb-a9ee23084883",
+        "created_at": "2026-11-26T12:33:52.937760+00:00"
+      }
+    ],
+    "formal_verification": false
+  }
+}

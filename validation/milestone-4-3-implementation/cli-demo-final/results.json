@@ -1,0 +1,167 @@
+{
+  "status": "passed",
+  "commands": [
+    {
+      "label": "discovery-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "inspect",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "optimal-actions",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "property-monotonicity",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "property-convexity",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "property-submodularity",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "property-supermodularity",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "property-threshold",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "cross-substitution",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "show-report",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "list-reports",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "counterexamples",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "shrink-counterexample",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "capacity-sensitivity",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "capacity-demand-compare",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "reject-incompatible-compare",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "frozen-console-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "frozen-module-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-list",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "frozen-graph-stats",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "agent-session",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "link-property-agent",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "agent-continue-after-restart",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "agent-history",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "legacy-csv-run",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "legacy-csv-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "frozen-dp-reproduce",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "reject-unreviewed-graph",
+      "returncode": 2,
+      "expected": 2
+    }
+  ],
+  "original_records_audited": 22,
+  "original_maximum_bellman_residual": 0.0,
+  "base_property_reports": 140,
+  "sensitivity_reports": 35,
+  "new_parameter_experiments": 24,
+  "report_count": 183,
+  "study_status_counts": {
+    "holds_on_tested_domain": 66,
+    "inconclusive": 54,
+    "violated": 20
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "session_id": "7bc4cecd-83d4-4544-952c-e4b89905dcef",
+  "sample_property_id": "7a2361df-eb51-4c0e-bd01-66e8a6f7a75d",
+  "original_record_collision_preserved": true,
+  "unreviewed_graph_created": false,
+  "formal_verification": false
+}

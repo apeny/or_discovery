@@ -1,0 +1,10 @@
+{
+  "args": [
+    "-m",
+    "or_discovery.conjectures.search",
+    "--help"
+  ],
+  "exit_code": 0,
+  "stdout": "usage: python -m or_discovery.conjectures.search [-h] {run,verify,show} ...\n\nBounded numerical counterexample search. Does not prove or change conjectures.\n\npositional arguments:\n  {run,verify,show}\n    run              Search an explicit finite domain and independently\n                     recompute witnesses\n    verify           Verify saved artifact integrity; no new optimization\n                     solve\n    show             Show a complete run, witness or audit including\n                     verification details\n\noptions:\n  -h, --help         show this help message and exit\n",
+  "stderr": ""
+}

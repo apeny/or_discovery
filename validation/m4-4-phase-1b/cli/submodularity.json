@@ -1,0 +1,18 @@
+{
+  "label": "submodularity",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "patterns",
+    "mine",
+    "--bundle",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+    "--output-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\submodularity"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "{\n  \"status\": \"passed\",\n  \"pattern_count\": 1,\n  \"evidence_status_counts\": {\n    \"observed_support\": 0,\n    \"observed_conflict\": 1,\n    \"mixed\": 0,\n    \"inconclusive\": 0\n  },\n  \"patterns\": [\n    {\n      \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-1b\\\\real-cases\\\\submodularity\\\\patterns\\\\2a97294f-f894-4d05-86a2-19eac442216e.json\",\n      \"content_sha256\": \"5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707\",\n      \"pattern_fingerprint\": \"cb314f917fd3758b28c3c429c83ac381f5a4169466718155121a05899d889ed2\"\n    }\n  ],\n  \"bundle_ref\": {\n    \"record_type\": \"evidence_bundle\",\n    \"record_id\": \"05bbf34f-75fe-4f4a-886a-8e70263849a5\",\n    \"content_sha256\": \"a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb\"\n  },\n  \"miner_version\": \"1.0.0\",\n  \"miner_source_hash\": \"4e09f7a626ab0c75fec345f650e74e4527b397f3acafba08a78cc860ab116ecc\",\n  \"unsupported\": [],\n  \"issues\": [],\n  \"evidence_level\": \"experimentally_observed\",\n  \"formal_verification\": false\n}\n",
+  "stderr": ""
+}

@@ -1,0 +1,304 @@
+{
+  "status": "passed",
+  "commands": [
+    {
+      "label": "console-help",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "module-help",
+      "entry": "module",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "agent-help",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "doctor",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "csv-run",
+      "entry": "research",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "csv-show",
+      "entry": "research",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "session-create",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "first-ask",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "second-continue",
+      "entry": "module",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "experiment-add",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "experiment-show",
+      "entry": "module",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "experiments",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "experiment-collision",
+      "entry": "console",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "third-resumed-ask",
+      "entry": "module",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "mandatory-budget-failure",
+      "entry": "console",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "bounded-retry",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "history",
+      "entry": "module",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "sessions",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-list",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-show",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-domain",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-type",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-retrieve",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "project-show",
+      "entry": "console",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "csv-import",
+      "entry": "module",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "csv-output-collision",
+      "entry": "research",
+      "returncode": 2,
+      "expected": 2
+    }
+  ],
+  "checks": {
+    "console-help exit": true,
+    "module-help exit": true,
+    "agent-help exit": true,
+    "doctor exit": true,
+    "default offline provider": true,
+    "csv-run exit": true,
+    "csv-show exit": true,
+    "legacy record stays readable": true,
+    "computed full CSV mean": true,
+    "session-create exit": true,
+    "first-ask exit": true,
+    "second-continue exit": true,
+    "second process restores first question and response": true,
+    "parent chain": true,
+    "project metadata and documents included": true,
+    "dataset statistics in context": true,
+    "EconCSLib evidence selected with provenance": true,
+    "Lean stays unchecked and read only": true,
+    "experiment-add exit": true,
+    "experiment-show exit": true,
+    "experiments exit": true,
+    "experiment saved and queryable": true,
+    "experiment-collision exit": true,
+    "experiment collision preserves bytes": true,
+    "third-resumed-ask exit": true,
+    "experiment is restored into context": true,
+    "mandatory-budget-failure exit": true,
+    "bounded-retry exit": true,
+    "final complete messages fit hard budget": true,
+    "clipped and omitted sources have explanations": true,
+    "history exit": true,
+    "complete and failed turns recovered": true,
+    "failed budget is recorded": true,
+    "critic saved for every completed turn": true,
+    "sessions exit": true,
+    "project session query": true,
+    "library-list exit": true,
+    "library-show exit": true,
+    "EconCSLib remains a Lean resource": true,
+    "library-domain exit": true,
+    "library-type exit": true,
+    "library-retrieve exit": true,
+    "library executable and verifier stay disabled": true,
+    "project-show exit": true,
+    "csv-import exit": true,
+    "csv-output-collision exit": true,
+    "legacy record collision preserves bytes": true,
+    "existing project remains unchanged": true
+  },
+  "session_id": "ede4925f-1720-4640-92a7-1d6429844563",
+  "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+  "experiment_id": "0ebd14cb-bd51-4a17-8abf-5e5a83dfb09d",
+  "memory": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\memory",
+  "turn_count": 5,
+  "providers": [
+    "mock"
+  ],
+  "bounded_context": {
+    "used_chars": 2290,
+    "max_chars": 2600,
+    "source_statuses": [
+      {
+        "id": "src:project:d6f30e5b8654971d99035faf",
+        "status": "included",
+        "reason": ""
+      },
+      {
+        "id": "src:dataset:34739ebcaca48e43a12e46ad",
+        "status": "truncated",
+        "reason": "Source/context budget or upstream excerpt shortened this evidence; inspect the full source."
+      },
+      {
+        "id": "src:paper:e60854b9b4dcfdb7b7c6db51",
+        "status": "omitted",
+        "reason": "Source header/content does not fit the remaining context budget."
+      },
+      {
+        "id": "src:paper:ee1e71980f94c9f4026acddb",
+        "status": "omitted",
+        "reason": "Source header/content does not fit the remaining context budget."
+      },
+      {
+        "id": "src:record:174bfabb7f38c245a7a8d155",
+        "status": "omitted",
+        "reason": "Source header/content does not fit the remaining context budget."
+      },
+      {
+        "id": "src:experiment:a818bfe4accc41823b06940d",
+        "status": "omitted",
+        "reason": "Source header/content does not fit the remaining context budget."
+      },
+      {
+        "id": "src:library:54d9ffd91864f8fe4338177b",
+        "status": "omitted",
+        "reason": "Source header/content does not fit the remaining context budget."
+      },
+      {
+        "id": "src:library:c7b3d8571db20ae1e58bfce3",
+        "status": "omitted",
+        "reason": "Source header/content does not fit the remaining context budget."
+      },
+      {
+        "id": "src:library:61b110eb1e47390df1959159",
+        "status": "omitted",
+        "reason": "Source header/content does not fit the remaining context budget."
+      }
+    ]
+  },
+  "critic_verdicts": [
+    "warn",
+    "warn",
+    "warn",
+    "warn"
+  ],
+  "lean_sources": [
+    {
+      "id": "src:library:54d9ffd91864f8fe4338177b",
+      "title": "ExtensiveGame.IsBehaviorNashEq",
+      "sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+      "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "locator": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean:L612-L622",
+      "proof_status": "not-checked"
+    },
+    {
+      "id": "src:library:c7b3d8571db20ae1e58bfce3",
+      "title": "ExtensiveGame.IsBehaviorNashEq.restrictSubgame_of_reachProb_pos",
+      "sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+      "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "locator": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean:L641-L669",
+      "proof_status": "not-checked"
+    },
+    {
+      "id": "src:library:61b110eb1e47390df1959159",
+      "title": "ExtensiveGame.IsBehaviorNashEq.toSubgamePerfect_of_reachProb_pos",
+      "sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+      "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "locator": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean:L670-L689",
+      "proof_status": "not-checked"
+    }
+  ],
+  "external_network_calls": 0,
+  "installed_dependencies": []
+}

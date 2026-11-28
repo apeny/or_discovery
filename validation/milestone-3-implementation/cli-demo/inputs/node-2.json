@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "record_type": "graph_node",
+  "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+  "node_type": "Algorithm",
+  "title": "CSV descriptive profiling",
+  "sources": [
+    {
+      "source_id": "or-discovery:analyze_csv",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\analysis.py",
+      "sha256": "8c0bba4b5fde4dd04026c040ab04e1c77600f67cf461a783cb09db244a2ed936",
+      "repository_url": "unknown",
+      "commit_hash": "unknown",
+      "locator": "analyze_csv definition",
+      "license": "unknown",
+      "source_url": "unknown"
+    }
+  ],
+  "evidence_level": "source_declared",
+  "content": "",
+  "domain": [
+    "inventory-management"
+  ],
+  "proof_status": "not-applicable",
+  "snapshot_id": null,
+  "metadata": {
+    "validation_fixture": true,
+    "not_an_established_theorem": true
+  },
+  "id": "6364bee9-60b8-4694-963b-d45452467b70",
+  "created_at": "2026-11-26T12:34:08.325586+00:00"
+}

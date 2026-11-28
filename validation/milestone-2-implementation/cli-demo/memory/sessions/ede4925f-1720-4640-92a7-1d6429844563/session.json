@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "record_type": "research_session",
+  "id": "ede4925f-1720-4640-92a7-1d6429844563",
+  "created_at": "2026-11-26T11:43:34.707300+00:00",
+  "project": {
+    "schema_version": 1,
+    "id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+    "name": "OR-Discovery 示例研究",
+    "description": "CSV import smoke test",
+    "created_at": "2026-11-26T06:57:28.180073+00:00",
+    "datasets": [
+      {
+        "schema_version": 1,
+        "id": "85326eca-fe1b-4d73-bc15-0e42a93f444a",
+        "name": "sample",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\sample.csv",
+        "format": "csv",
+        "size_bytes": 109,
+        "sha256": "33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3",
+        "row_count": 3,
+        "columns": [
+          "instance",
+          "facility",
+          "demand",
+          "unit_cost"
+        ],
+        "metadata": {
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "sample_rows": [
+            {
+              "instance": "case-01",
+              "facility": "Shanghai",
+              "demand": "120",
+              "unit_cost": "4.5"
+            },
+            {
+              "instance": "case-02",
+              "facility": "Beijing",
+              "demand": "90",
+              "unit_cost": "5.2"
+            },
+            {
+              "instance": "case-03",
+              "facility": "Shenzhen",
+              "demand": "150",
+              "unit_cost": "4.8"
+            }
+          ]
+        },
+        "created_at": "2026-11-26T06:57:28.330697+00:00"
+      }
+    ]
+  },
+  "papers": [
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\associated-note.md",
+      "sha256": "0a776e8422b18f691da38eca714dbd9420e418e4022271d3d4a856d4347aed36"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\long-note.md",
+      "sha256": "cad3f81a7065504be92888720e0860a3a5fbd56ee99fbfb873f31fab74d5cfd4"
+    }
+  ],
+  "research_records": [
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\legacy-csv.json",
+      "sha256": "e44484bbed732d753f2fa35ac66f89fc45de17d2d8ec6bde5c9828616701e695"
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EconCSLib",
+      "query": "Nash"
+    }
+  ],
+  "registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\library-registry"
+}

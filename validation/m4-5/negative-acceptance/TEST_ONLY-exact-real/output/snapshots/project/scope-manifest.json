@@ -1,0 +1,17 @@
+{
+  "content_sha256": "6d8acee72b5e084e2659277f9e669128d946cdec1b70502850576fc76c45b2f4",
+  "created_at": "2026-11-28T06:24:21.872881+00:00",
+  "payload": {
+    "approved_source_roots": [
+      "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\negative-acceptance\\TEST_ONLY-exact-real"
+    ],
+    "description": "Generated collection scope only; this is not a historical ResearchProject manifest.",
+    "origin": "explicit_user_scope",
+    "project_id": "0a285a62-d70c-4b28-a60b-96d5f6ae0a36",
+    "scope_kind": "application_generated_scope_manifest"
+  },
+  "project_id": "0a285a62-d70c-4b28-a60b-96d5f6ae0a36",
+  "record_id": "2d75b7cf-bf06-4101-9712-49f61ce2bcc9",
+  "record_type": "evidence_scope_manifest",
+  "schema_version": 1
+}

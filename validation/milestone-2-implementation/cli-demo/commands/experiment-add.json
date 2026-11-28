@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\absent.env",
+    "agent",
+    "--memory",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\memory",
+    "experiment-add",
+    "ede4925f-1720-4640-92a7-1d6429844563",
+    "--file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\experiment-input.json"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "schema_version": 1,
+    "record_type": "research_experiment",
+    "session_id": "ede4925f-1720-4640-92a7-1d6429844563",
+    "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+    "hypothesis": "这三条示例需求记录的均值为 120。",
+    "method": "Full CSV descriptive statistics; no optimizer or external code executed.",
+    "parameters": {
+      "column": "demand",
+      "rows": 3
+    },
+    "metrics": {
+      "mean": 120.0,
+      "sum": 360.0
+    },
+    "result": "Descriptive values match the linked CSV ResearchRecord v1.",
+    "limitations": [
+      "Only three illustrative rows; no general optimality or causal conclusion."
+    ],
+    "seed": null,
+    "research_record": {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\legacy-csv.json",
+      "sha256": "e44484bbed732d753f2fa35ac66f89fc45de17d2d8ec6bde5c9828616701e695"
+    },
+    "id": "0ebd14cb-bd51-4a17-8abf-5e5a83dfb09d",
+    "created_at": "2026-11-26T11:43:42.257452+00:00"
+  }
+}

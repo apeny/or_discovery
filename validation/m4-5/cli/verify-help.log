@@ -1,0 +1,15 @@
+usage: python -m or_discovery.proof_preparation verify [-h] --package PACKAGE
+                                                       --proof PROOF
+                                                       --environment
+                                                       ENVIRONMENT
+                                                       --output-root
+                                                       OUTPUT_ROOT
+                                                       [--timeout TIMEOUT]
+
+options:
+  -h, --help            show this help message and exit
+  --package PACKAGE
+  --proof PROOF
+  --environment ENVIRONMENT
+  --output-root OUTPUT_ROOT
+  --timeout TIMEOUT

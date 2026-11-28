@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures.review",
+    "--help"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "usage: python -m or_discovery.conjectures.review [-h]\n                                                 {migrate,critic,decide,show}\n                                                 ...\n\nConjecture Critic and local human decisions. Never proves a theorem.\n\npositional arguments:\n  {migrate,critic,decide,show}\n\noptions:\n  -h, --help            show this help message and exit\n",
+  "stderr": ""
+}

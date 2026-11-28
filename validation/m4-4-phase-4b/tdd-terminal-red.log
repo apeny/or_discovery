@@ -1,0 +1,14 @@
+test_stage_cost_rule_keeps_terminal_values_separate (tests.test_conjecture_refinement.RefinementTests.test_stage_cost_rule_keeps_terminal_values_separate) ... FAIL
+
+======================================================================
+FAIL: test_stage_cost_rule_keeps_terminal_values_separate (tests.test_conjecture_refinement.RefinementTests.test_stage_cost_rule_keeps_terminal_values_separate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_refinement.py", line 69, in test_stage_cost_rule_keeps_terminal_values_separate
+    self.assertEqual(rule['kept_count'],0)
+AssertionError: 2 != 0
+
+----------------------------------------------------------------------
+Ran 1 test in 1.739s
+
+FAILED (failures=1)

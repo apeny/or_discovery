@@ -1,0 +1,84 @@
+{
+  "label": "monotonicity-inspect",
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "evidence",
+    "inspect-report",
+    "--project-id",
+    "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "--properties-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--property-id",
+    "9e4f4757-0f22-4186-8107-8bfbba92c425",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": {
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "property_id": "9e4f4757-0f22-4186-8107-8bfbba92c425",
+    "property_type": "monotonicity",
+    "experiment_ids": [
+      "978988aa-71c5-4aa8-8609-bb0c50f4c992"
+    ],
+    "model_hashes": [
+      "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+    ],
+    "source_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9e4f4757-0f22-4186-8107-8bfbba92c425.json",
+    "source_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+    "freshness": "current",
+    "inspection_scope": "full_source_closure",
+    "source_closure_validated": true,
+    "rows": [
+      {
+        "row_index": 0,
+        "json_pointer": "/difference_values/0",
+        "row_sha256": "20d9e77683a3300c5dc3be22550c50da1921f81a0dc0e90fc80e4304976d2b2f",
+        "period": 1,
+        "period_role": "decision_period",
+        "state_locator": "/difference_values/0/states",
+        "status": "holds_on_tested_domain",
+        "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+      },
+      {
+        "row_index": 1,
+        "json_pointer": "/difference_values/1",
+        "row_sha256": "e0ccbb76f10c3afc1057a0ac28cc13a515cff83bf2c5f237dec62bd282f8c93c",
+        "period": 2,
+        "period_role": "decision_period",
+        "state_locator": "/difference_values/1/states",
+        "status": "holds_on_tested_domain",
+        "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+      },
+      {
+        "row_index": 2,
+        "json_pointer": "/difference_values/2",
+        "row_sha256": "4d9f5cbed501fbc73ae0aeb698549d52c167db0860717cb451406f9bea58e11c",
+        "period": 2,
+        "period_role": "decision_period",
+        "state_locator": "/difference_values/2/states",
+        "status": "violated",
+        "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+      }
+    ],
+    "difference_row_count": 3,
+    "violated_row_count": 1,
+    "decision_row_count": 3,
+    "terminal_row_count": 0,
+    "omissions": [],
+    "completeness": "complete_for_explicit_request"
+  },
+  "stderr": ""
+}

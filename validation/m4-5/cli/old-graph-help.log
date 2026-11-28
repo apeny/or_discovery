@@ -1,0 +1,28 @@
+usage: or-discovery graph [-h] [--db DB]
+                          {init,stats,list,search,show,neighbors,path,import-library,snapshots,check-snapshot,add-node,add-edge,ask}
+                          ...
+
+positional arguments:
+  {init,stats,list,search,show,neighbors,path,import-library,snapshots,check-snapshot,add-node,add-edge,ask}
+    init                create a NEW graph database
+    stats               count records and evidence categories for one project
+    list                list or filter bounded node results
+    search              list or filter bounded node results
+    show                show a node, optionally query its explicit typed links
+    neighbors           bounded sourced relationships and adjacent nodes
+    path                bounded simple paths; associations do not prove
+                        conclusions
+    import-library      pin an actual Lean index and link it to a project
+    snapshots           inspect immutable project/resource versions
+    check-snapshot      check pinned source hashes, index and registry
+                        metadata
+    add-node            append explicit sourced JSON; no automatic evidence
+                        promotion
+    add-edge            append explicit sourced JSON; no automatic evidence
+                        promotion
+    ask                 use the frozen ResearchAgent with optional graph
+                        context and critic
+
+options:
+  -h, --help            show this help message and exit
+  --db DB

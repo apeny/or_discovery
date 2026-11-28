@@ -1,0 +1,32 @@
+{
+  "label": "output-collision",
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "evidence",
+    "close",
+    "--project-id",
+    "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "--properties-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--property-id",
+    "9e4f4757-0f22-4186-8107-8bfbba92c425",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--output-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity",
+    "--research-question",
+    "Trace the evidence"
+  ],
+  "returncode": 2,
+  "expected": 2,
+  "stdout": "",
+  "stderr": "error: [WinError 183] 当文件已存在时，无法创建该文件。: 'C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-1a\\\\real-cases\\\\monotonicity'\n"
+}

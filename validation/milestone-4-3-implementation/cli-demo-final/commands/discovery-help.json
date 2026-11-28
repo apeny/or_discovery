@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.discovery",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-final\\properties",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--help"
+  ],
+  "returncode": 0,
+  "expected_returncode": 0,
+  "stdout": "usage: python -m or_discovery.discovery [-h] [--root ROOT]\n                                        [--experiments-root EXPERIMENTS_ROOT]\n                                        {inspect,optimal-actions,monotonicity,convexity,submodularity,supermodularity,threshold,sensitivity,compare,counterexamples,report,link}\n                                        ...\n\nM4.3 actual-point mathematical property checks; numerical evidence only, no\ntheorem generation\n\npositional arguments:\n  {inspect,optimal-actions,monotonicity,convexity,submodularity,supermodularity,threshold,sensitivity,compare,counterexamples,report,link}\n    inspect             extract and audit the FULL reachable value function\n                        and saved policy\n    optimal-actions     recompute every feasible Q-value and save a NEW action\n                        analysis\n    monotonicity        check observed stencils and save a NEW numerical\n                        report\n    convexity           check observed stencils and save a NEW numerical\n                        report\n    submodularity       check observed stencils and save a NEW numerical\n                        report\n    supermodularity     check observed stencils and save a NEW numerical\n                        report\n    threshold           check observed stencils and save a NEW numerical\n                        report\n    sensitivity         compare explicit parameter points after checking fixed\n                        model conditions\n    compare             compare explicit parameter points after checking fixed\n                        model conditions\n    counterexamples     find/minimize witnesses among actually checked rows\n    report              show a saved report, or list report summaries\n    link                explicit Research Memory association; KG additionally\n                        requires concrete human review\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT\n  --experiments-root EXPERIMENTS_ROOT\n",
+  "stderr": ""
+}

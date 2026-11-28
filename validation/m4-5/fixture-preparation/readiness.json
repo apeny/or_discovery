@@ -1,0 +1,26 @@
+{
+  "content_sha256": "bab41ea9741918af2affde7f3650fbd527709293fdd3a5fbb8a25212dbfd8a4a",
+  "created_at": "2026-11-28T06:08:55.913706+00:00",
+  "payload": {
+    "candidate": {
+      "candidate_content_hash": "3debf35417370c2f1a32808496edf538447bf5fd91740126aa32ae741f8552ec",
+      "conjecture_id": "4513507d-3e4d-4663-a4d9-dcf4976ff9e9",
+      "version": 1
+    },
+    "findings": [],
+    "fixture_only": true,
+    "formal_verification": false,
+    "observation_taint": false,
+    "source_context": {
+      "file_sha256": "f17e00ce649a014b8bb13b4940409ec5fe1dd1b62a144fe39f07bcece26e9f4d",
+      "kind": "test_snapshot",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\TEST_ONLY-fixture\\TEST_ONLY-proof-context.json"
+    },
+    "source_context_hash": "6fd581bbab8dad6913593de65f914e6ed9b79ad5c8fdd0c20e1e18136c5f3683",
+    "status": "ready_for_preparation"
+  },
+  "project_id": "d3aec7b7-1a47-4231-beab-263821d857f2",
+  "record_id": "94ed3b87-4787-4a4a-b5a3-3a4aa749ad61",
+  "record_type": "proof_readiness_report",
+  "schema_version": 1
+}

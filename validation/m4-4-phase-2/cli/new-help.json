@@ -1,0 +1,13 @@
+{
+  "label": "new-help",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures.generation",
+    "--help"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "usage: python -m or_discovery.conjectures.generation [-h] {run,show,runs} ...\n\nPhase 2: structured offline Mock conjecture generation, never a proof.\n\npositional arguments:\n  {run,show,runs}\n\noptions:\n  -h, --help       show this help message and exit\n",
+  "stderr": ""
+}

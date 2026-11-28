@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.discovery",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "link",
+    "fd9f1324-70ab-4bfa-81bb-07bf1fa814e9",
+    "--graph-db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\unreviewed-never-created.sqlite3"
+  ],
+  "returncode": 2,
+  "expected_returncode": 2,
+  "stdout": "",
+  "stderr": "error: Graph append requires an explicit human --review-file for this saved report.\n"
+}

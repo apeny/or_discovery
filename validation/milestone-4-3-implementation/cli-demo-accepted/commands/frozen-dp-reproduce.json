@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.experiments",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\isolated-reproduction",
+    "reproduce",
+    "c7d9c889-b12b-4f76-ad7d-9970e7b82947"
+  ],
+  "returncode": 0,
+  "expected_returncode": 0,
+  "stdout": {
+    "original_experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+    "experiment_id": "0b0edbaf-a18b-407e-8442-4ec48f137d7e",
+    "matches": true,
+    "same_reachable_states": true,
+    "same_policy": true,
+    "max_absolute_value_difference": 0.0,
+    "numerical_tolerance": 1e-09,
+    "same_code_fingerprint": true,
+    "code_change_override": false,
+    "formal_verification": false
+  },
+  "stderr": ""
+}

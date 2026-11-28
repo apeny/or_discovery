@@ -1,0 +1,34 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\absent.env",
+    "graph",
+    "stats",
+    "--project-id",
+    "ef028c81-ad7b-4b54-b272-dbede1be089a"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+    "nodes": 2296,
+    "edges": 5781,
+    "node_types": {
+      "Definition": 912,
+      "Library": 121,
+      "Theorem": 1263
+    },
+    "relations": {
+      "contains": 2295,
+      "imports": 257,
+      "references": 3229
+    },
+    "evidence_levels": {
+      "static_indexed": 2296
+    },
+    "snapshots": 1,
+    "formally_verified": 0,
+    "relationships_are_proofs": false
+  }
+}

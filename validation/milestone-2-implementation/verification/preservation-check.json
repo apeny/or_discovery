@@ -1,0 +1,18 @@
+{
+  "baseline_files": 943,
+  "unchanged": 942,
+  "modified": [
+    {
+      "path": "src/or_discovery/cli.py",
+      "before_sha256": "03a6ed2476cdaafeb3f1f3140b545837759e746978362b9605bbbc87f5e5ba94",
+      "after_sha256": "0fa22a377ca4b2e2bba233fb00271394b6f3fc8ad88c94f1f33a66337b0a74b2"
+    }
+  ],
+  "missing": [],
+  "scope": "Public project source, tests, examples, registry, third-party reference material, reports and validation files registered before this implementation; excludes venv/bytecode, independent industrial-agent and archives, private config.",
+  "python": "3.12.9",
+  "executable": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+  "venv": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv",
+  "approved_modified_source": "src/or_discovery/cli.py",
+  "backup": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\original\\cli.py"
+}

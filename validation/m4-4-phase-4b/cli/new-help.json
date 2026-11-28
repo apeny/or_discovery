@@ -1,0 +1,10 @@
+{
+  "args": [
+    "-m",
+    "or_discovery.conjectures.refine",
+    "--help"
+  ],
+  "exit_code": 0,
+  "stdout": "usage: python -m or_discovery.conjectures.refine [-h]\n                                                 {run,analyze,show,verify} ...\n\nEvidence-grounded finite conjecture revisions with offline Mock and numerical\nregression; never a theorem.\n\npositional arguments:\n  {run,analyze,show,verify}\n\noptions:\n  -h, --help            show this help message and exit\n",
+  "stderr": ""
+}

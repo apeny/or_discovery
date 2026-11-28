@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "backend": "fake",
+  "status": "proof_candidate_received",
+  "dry_run": true,
+  "executed": false,
+  "exit_code": null,
+  "kernel_checked": false,
+  "fixture_only": true,
+  "request_hash": "d0371fbf0941b36a5a874ce7d4685b163f41ea3c0c487782bcafea5484ffe698",
+  "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+  "proof_package_hash": "301d09796a2b823825e0561187ae6fbf358a984abf65da89781944d2a50f1974",
+  "proof_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fake-backend\\886ed859-7bf0-445a-9bb3-a211ef4e32a2\\candidate.lean",
+  "proof_source_hash": "bf23383e946e59731f2e973be18281de537570bff446c3222514599798c8b1c7"
+}

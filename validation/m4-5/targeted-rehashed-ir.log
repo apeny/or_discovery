@@ -1,0 +1,6 @@
+test_rehashed_ir_cannot_drop_source_references_or_unresolved_dependencies (tests.test_proof_handoff.ProofHandoffTests.test_rehashed_ir_cannot_drop_source_references_or_unresolved_dependencies) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.257s
+
+OK

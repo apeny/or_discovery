@@ -1,0 +1,5059 @@
+{
+  "files": [
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\__init__.py",
+      "sha256": "e8c3c4acbab878d7cc155ef88e7903bdb5616d22e42487883feb510dfe38e061",
+      "definitions": [],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\__main__.py",
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7",
+      "definitions": [],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\agent_cli.py",
+      "sha256": "60cf11f0cff0929f18acb109a37ec26b6530612e5003593e8fa08687fd508dc6",
+      "definitions": [
+        {
+          "name": "configure_parser",
+          "line": 18
+        },
+        {
+          "name": "execute_agent",
+          "line": 53
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\agent_models.py",
+      "sha256": "c172b6f7cbe19585cbfbd991747977fb3d69da96a57fe2bea162a1e1942c637c",
+      "definitions": [
+        {
+          "name": "ContextBudgetExceeded",
+          "line": 20
+        },
+        {
+          "name": "AgentTurnFailed",
+          "line": 24
+        },
+        {
+          "name": "now",
+          "line": 28
+        },
+        {
+          "name": "identifier",
+          "line": 32
+        },
+        {
+          "name": "timestamp",
+          "line": 38
+        },
+        {
+          "name": "text",
+          "line": 45
+        },
+        {
+          "name": "clone",
+          "line": 50
+        },
+        {
+          "name": "fingerprint",
+          "line": 54
+        },
+        {
+          "name": "message_chars",
+          "line": 62
+        },
+        {
+          "name": "_object",
+          "line": 67
+        },
+        {
+          "name": "validate_response",
+          "line": 73
+        },
+        {
+          "name": "ContextBudget",
+          "line": 82
+        },
+        {
+          "name": "FileReference",
+          "line": 95
+        },
+        {
+          "name": "LibraryReference",
+          "line": 117
+        },
+        {
+          "name": "ResearchSession",
+          "line": 128
+        },
+        {
+          "name": "ContextSource",
+          "line": 165
+        },
+        {
+          "name": "ResearchContext",
+          "line": 196
+        },
+        {
+          "name": "CriticFinding",
+          "line": 244
+        },
+        {
+          "name": "Critique",
+          "line": 258
+        },
+        {
+          "name": "ResearchTurn",
+          "line": 279
+        },
+        {
+          "name": "ExperimentRecord",
+          "line": 347
+        },
+        {
+          "name": "__post_init__",
+          "line": 87
+        },
+        {
+          "name": "__post_init__",
+          "line": 99
+        },
+        {
+          "name": "from_path",
+          "line": 105
+        },
+        {
+          "name": "__post_init__",
+          "line": 121
+        },
+        {
+          "name": "__post_init__",
+          "line": 137
+        },
+        {
+          "name": "to_dict",
+          "line": 147
+        },
+        {
+          "name": "from_dict",
+          "line": 154
+        },
+        {
+          "name": "__post_init__",
+          "line": 181
+        },
+        {
+          "name": "used_chars",
+          "line": 191
+        },
+        {
+          "name": "__post_init__",
+          "line": 205
+        },
+        {
+          "name": "used_chars",
+          "line": 219
+        },
+        {
+          "name": "to_dict",
+          "line": 222
+        },
+        {
+          "name": "from_dict",
+          "line": 231
+        },
+        {
+          "name": "__post_init__",
+          "line": 250
+        },
+        {
+          "name": "__post_init__",
+          "line": 263
+        },
+        {
+          "name": "to_dict",
+          "line": 268
+        },
+        {
+          "name": "from_dict",
+          "line": 272
+        },
+        {
+          "name": "__post_init__",
+          "line": 296
+        },
+        {
+          "name": "to_dict",
+          "line": 321
+        },
+        {
+          "name": "from_dict",
+          "line": 332
+        },
+        {
+          "name": "__post_init__",
+          "line": 361
+        },
+        {
+          "name": "to_dict",
+          "line": 373
+        },
+        {
+          "name": "from_dict",
+          "line": 377
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\analysis.py",
+      "sha256": "8c0bba4b5fde4dd04026c040ab04e1c77600f67cf461a783cb09db244a2ed936",
+      "definitions": [
+        {
+          "name": "_fingerprint",
+          "line": 17
+        },
+        {
+          "name": "_finite_number",
+          "line": 25
+        },
+        {
+          "name": "_ColumnStats",
+          "line": 31
+        },
+        {
+          "name": "analyze_csv",
+          "line": 98
+        },
+        {
+          "name": "add",
+          "line": 43
+        },
+        {
+          "name": "to_dict",
+          "line": 71
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\cli.py",
+      "sha256": "cca028435e1c0dda8e8a4074c17167640ebbcbc9d509c9f56ca2dc3633e775d5",
+      "definitions": [
+        {
+          "name": "_parser",
+          "line": 25
+        },
+        {
+          "name": "_emit",
+          "line": 55
+        },
+        {
+          "name": "main",
+          "line": 61
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\config.py",
+      "sha256": "41c16b3852addc98977495dfb2b1bcc4467fb4d0f0dbfa39778c166739f13773",
+      "definitions": [
+        {
+          "name": "read_env_file",
+          "line": 16
+        },
+        {
+          "name": "Settings",
+          "line": 43
+        },
+        {
+          "name": "__post_init__",
+          "line": 50
+        },
+        {
+          "name": "from_env",
+          "line": 79
+        },
+        {
+          "name": "safe_dict",
+          "line": 100
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\errors.py",
+      "sha256": "91a099fc3b33ec2592cb810e18deba289bd070cae56a6894a32935901476b8a8",
+      "definitions": [
+        {
+          "name": "ORDiscoveryError",
+          "line": 4
+        },
+        {
+          "name": "ConfigurationError",
+          "line": 8
+        },
+        {
+          "name": "DataImportError",
+          "line": 12
+        },
+        {
+          "name": "OptionalDependencyError",
+          "line": 16
+        },
+        {
+          "name": "LLMError",
+          "line": 20
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\__init__.py",
+      "sha256": "f0eb0b3f6449f08a16e60b82f4438a6963915e092a17e401bc070f25e423dead",
+      "definitions": [],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "definitions": [],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\batch.py",
+      "sha256": "dc6c53aab9ec1dfb6b75411ef9539d7e3b87288851c870508e096fcba34cee62",
+      "definitions": [
+        {
+          "name": "run_batch",
+          "line": 16
+        },
+        {
+          "name": "reproduce_batch",
+          "line": 55
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\cli.py",
+      "sha256": "26e3ad0b2ea19b91ac6ed21e6da5816c3dc21d326932669f116a1ac25345b5fc",
+      "definitions": [
+        {
+          "name": "parser",
+          "line": 20
+        },
+        {
+          "name": "read_json",
+          "line": 65
+        },
+        {
+          "name": "main",
+          "line": 69
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\engine.py",
+      "sha256": "7d8ecf52f1819a0a3ad9721a531f1e9849bef7813da51ad208768f022e1fe242",
+      "definitions": [
+        {
+          "name": "ReproductionMismatch",
+          "line": 21
+        },
+        {
+          "name": "write_csv_new",
+          "line": 25
+        },
+        {
+          "name": "ExperimentEngine",
+          "line": 32
+        },
+        {
+          "name": "__init__",
+          "line": 33
+        },
+        {
+          "name": "run",
+          "line": 36
+        },
+        {
+          "name": "reproduce",
+          "line": 65
+        },
+        {
+          "name": "export",
+          "line": 87
+        },
+        {
+          "name": "run_grid",
+          "line": 98
+        },
+        {
+          "name": "reproduce_batch",
+          "line": 102
+        },
+        {
+          "name": "compare",
+          "line": 106
+        },
+        {
+          "name": "export_comparison",
+          "line": 125
+        },
+        {
+          "name": "_write_comparison",
+          "line": 133
+        },
+        {
+          "name": "export_batch",
+          "line": 138
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\grid.py",
+      "sha256": "5c83dfbff37b7474dc1eff1a943095d54f82b4d9321fde60befdf394581df4ad",
+      "definitions": [
+        {
+          "name": "valid_path",
+          "line": 14
+        },
+        {
+          "name": "value_at",
+          "line": 21
+        },
+        {
+          "name": "generate_grid",
+          "line": 27
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\integration.py",
+      "sha256": "f39e6ffc5d98d640fd65a1c1f32d5c9c4854a10f14da4c9ff2ebd130102be8a7",
+      "definitions": [
+        {
+          "name": "identity",
+          "line": 14
+        },
+        {
+          "name": "owned_record",
+          "line": 18
+        },
+        {
+          "name": "receipt",
+          "line": 26
+        },
+        {
+          "name": "link_research_memory",
+          "line": 40
+        },
+        {
+          "name": "link_graph",
+          "line": 67
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\models.py",
+      "sha256": "5e65202f674c779ec26b7d7cc7e16be9a2221875f251b0430049fd3fd5467c92",
+      "definitions": [
+        {
+          "name": "action_space",
+          "line": 16
+        },
+        {
+          "name": "calculate_result_hash",
+          "line": 22
+        },
+        {
+          "name": "ExperimentRecord",
+          "line": 27
+        },
+        {
+          "name": "__post_init__",
+          "line": 57
+        },
+        {
+          "name": "_tables",
+          "line": 101
+        },
+        {
+          "name": "to_dict",
+          "line": 146
+        },
+        {
+          "name": "from_dict",
+          "line": 150
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\provenance.py",
+      "sha256": "8e08890d9269810193ff9c4c95283e6d56db921a1ed2b671628deebe1b79c9fa",
+      "definitions": [
+        {
+          "name": "read_git_revision",
+          "line": 14
+        },
+        {
+          "name": "capture_provenance",
+          "line": 28
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\experiments\\storage.py",
+      "sha256": "45fa11d6d5f94a2f45ce271254189d807bbe2b0fd7bea2a44c03c8307c64c1f9",
+      "definitions": [
+        {
+          "name": "ExperimentStore",
+          "line": 11
+        },
+        {
+          "name": "__init__",
+          "line": 12
+        },
+        {
+          "name": "safe",
+          "line": 15
+        },
+        {
+          "name": "path",
+          "line": 25
+        },
+        {
+          "name": "save",
+          "line": 28
+        },
+        {
+          "name": "load",
+          "line": 33
+        },
+        {
+          "name": "list",
+          "line": 42
+        },
+        {
+          "name": "batch_directory",
+          "line": 54
+        },
+        {
+          "name": "load_batch",
+          "line": 57
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\ingest.py",
+      "sha256": "97b28beae78d4cb5db0687b64f41cfa714d7b6fcf5d905cad997456095462501",
+      "definitions": [
+        {
+          "name": "_optional",
+          "line": 22
+        },
+        {
+          "name": "_csv_metadata",
+          "line": 32
+        },
+        {
+          "name": "_pdf_metadata",
+          "line": 55
+        },
+        {
+          "name": "_json_preview",
+          "line": 72
+        },
+        {
+          "name": "_parquet_metadata",
+          "line": 85
+        },
+        {
+          "name": "import_dataset",
+          "line": 97
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\knowledge_graph\\__init__.py",
+      "sha256": "34c0cc153e5a8673ebf247b25b6655708ca30cd7eb6f77d4cfc117eb177f9e3d",
+      "definitions": [],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\knowledge_graph\\cli.py",
+      "sha256": "ba40d8d7bd2ef211b857cc1bdf73db09c13ca93a488a35fcfb2a99f742012402",
+      "definitions": [
+        {
+          "name": "configure_parser",
+          "line": 22
+        },
+        {
+          "name": "serializable",
+          "line": 94
+        },
+        {
+          "name": "execute_graph",
+          "line": 104
+        },
+        {
+          "name": "action",
+          "line": 28
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\knowledge_graph\\integration.py",
+      "sha256": "30f2833754b1b867da018808fc4e4d291b19aba0b5b687500a4d5dfadb04840d",
+      "definitions": [
+        {
+          "name": "graph_source",
+          "line": 25
+        },
+        {
+          "name": "_MaterialBuilder",
+          "line": 44
+        },
+        {
+          "name": "GraphContextBuilder",
+          "line": 73
+        },
+        {
+          "name": "GraphResearchCritic",
+          "line": 96
+        },
+        {
+          "name": "__init__",
+          "line": 45
+        },
+        {
+          "name": "_library_sources",
+          "line": 49
+        },
+        {
+          "name": "__init__",
+          "line": 74
+        },
+        {
+          "name": "build",
+          "line": 79
+        },
+        {
+          "name": "evaluate",
+          "line": 97
+        },
+        {
+          "name": "add",
+          "line": 105
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\knowledge_graph\\library_import.py",
+      "sha256": "3d914f88c21987339fc7631964b900b0f28fd3374c6098eb444ae78de6e709b7",
+      "definitions": [
+        {
+          "name": "digest",
+          "line": 22
+        },
+        {
+          "name": "identity",
+          "line": 26
+        },
+        {
+          "name": "read_snapshot_file",
+          "line": 33
+        },
+        {
+          "name": "LibraryGraphImporter",
+          "line": 41
+        },
+        {
+          "name": "__init__",
+          "line": 42
+        },
+        {
+          "name": "import_library",
+          "line": 46
+        },
+        {
+          "name": "_result",
+          "line": 195
+        },
+        {
+          "name": "check_snapshot",
+          "line": 200
+        },
+        {
+          "name": "source",
+          "line": 113
+        },
+        {
+          "name": "link",
+          "line": 124
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\knowledge_graph\\models.py",
+      "sha256": "93661eb7c46140d6a0bf11e95a9798688b4db2b000f03beefa9cd36d0bcec9d4",
+      "definitions": [
+        {
+          "name": "EvidencePolicyError",
+          "line": 17
+        },
+        {
+          "name": "bounded",
+          "line": 21
+        },
+        {
+          "name": "evidence",
+          "line": 27
+        },
+        {
+          "name": "Provenance",
+          "line": 35
+        },
+        {
+          "name": "common",
+          "line": 56
+        },
+        {
+          "name": "GraphNode",
+          "line": 73
+        },
+        {
+          "name": "GraphEdge",
+          "line": 121
+        },
+        {
+          "name": "__post_init__",
+          "line": 45
+        },
+        {
+          "name": "__post_init__",
+          "line": 87
+        },
+        {
+          "name": "to_dict",
+          "line": 105
+        },
+        {
+          "name": "from_dict",
+          "line": 109
+        },
+        {
+          "name": "__post_init__",
+          "line": 132
+        },
+        {
+          "name": "to_dict",
+          "line": 139
+        },
+        {
+          "name": "from_dict",
+          "line": 143
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\knowledge_graph\\retrieval.py",
+      "sha256": "3d36e0efe689eccece4d0a47d40159f3a2b4f8ed9da4e4a411b5fadd66376251",
+      "definitions": [
+        {
+          "name": "analyze_topics",
+          "line": 18
+        },
+        {
+          "name": "RetrievalConfig",
+          "line": 34
+        },
+        {
+          "name": "GraphRetriever",
+          "line": 56
+        },
+        {
+          "name": "__post_init__",
+          "line": 42
+        },
+        {
+          "name": "__init__",
+          "line": 57
+        },
+        {
+          "name": "retrieve",
+          "line": 61
+        },
+        {
+          "name": "admit",
+          "line": 79
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\knowledge_graph\\store.py",
+      "sha256": "8310ee64ddc7e87432f389e7c18717727c57a16babed9170dcef1306c6b740de",
+      "definitions": [
+        {
+          "name": "GraphError",
+          "line": 50
+        },
+        {
+          "name": "GraphNotFound",
+          "line": 54
+        },
+        {
+          "name": "GraphConflict",
+          "line": 58
+        },
+        {
+          "name": "encode",
+          "line": 62
+        },
+        {
+          "name": "direction_sql",
+          "line": 66
+        },
+        {
+          "name": "GraphStore",
+          "line": 72
+        },
+        {
+          "name": "__init__",
+          "line": 73
+        },
+        {
+          "name": "initialize",
+          "line": 76
+        },
+        {
+          "name": "_connect",
+          "line": 92
+        },
+        {
+          "name": "add_bundle",
+          "line": 112
+        },
+        {
+          "name": "add_node",
+          "line": 128
+        },
+        {
+          "name": "add_edge",
+          "line": 132
+        },
+        {
+          "name": "get_node",
+          "line": 136
+        },
+        {
+          "name": "search",
+          "line": 145
+        },
+        {
+          "name": "list_nodes",
+          "line": 169
+        },
+        {
+          "name": "list_edges",
+          "line": 172
+        },
+        {
+          "name": "stats",
+          "line": 181
+        },
+        {
+          "name": "neighbors",
+          "line": 190
+        },
+        {
+          "name": "_linked",
+          "line": 212
+        },
+        {
+          "name": "definitions_for_theorem",
+          "line": 222
+        },
+        {
+          "name": "papers_for_algorithm",
+          "line": 225
+        },
+        {
+          "name": "conjectures_for_question",
+          "line": 228
+        },
+        {
+          "name": "find_paths",
+          "line": 231
+        },
+        {
+          "name": "get_snapshot",
+          "line": 259
+        },
+        {
+          "name": "snapshots",
+          "line": 268
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\__init__.py",
+      "sha256": "c4d7c7ae0a901c667b7d1206d64e3bd5533c6715ed7fe8c550e943254a2127b9",
+      "definitions": [],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\adapters\\__init__.py",
+      "sha256": "458c51cc765082cbe17f391d60352a7afaa35e246e2fb4998c7c7d3d60dcf235",
+      "definitions": [
+        {
+          "name": "get_adapter",
+          "line": 10
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\adapters\\base.py",
+      "sha256": "5ad9a0a8b0c88d7e9946d989b585b43ec9bd71f4b87f1e0c69ce54d41757b209",
+      "definitions": [
+        {
+          "name": "UnsupportedCapability",
+          "line": 17
+        },
+        {
+          "name": "AdapterCapabilities",
+          "line": 22
+        },
+        {
+          "name": "KnowledgeItem",
+          "line": 30
+        },
+        {
+          "name": "ResourceAdapter",
+          "line": 52
+        },
+        {
+          "name": "SourceAdapter",
+          "line": 155
+        },
+        {
+          "name": "to_dict",
+          "line": 48
+        },
+        {
+          "name": "__init__",
+          "line": 58
+        },
+        {
+          "name": "capabilities",
+          "line": 62
+        },
+        {
+          "name": "describe",
+          "line": 65
+        },
+        {
+          "name": "_location",
+          "line": 68
+        },
+        {
+          "name": "_path",
+          "line": 77
+        },
+        {
+          "name": "_paths",
+          "line": 95
+        },
+        {
+          "name": "_read",
+          "line": 108
+        },
+        {
+          "name": "read_source",
+          "line": 114
+        },
+        {
+          "name": "_item",
+          "line": 120
+        },
+        {
+          "name": "index",
+          "line": 135
+        },
+        {
+          "name": "search",
+          "line": 138
+        },
+        {
+          "name": "execute",
+          "line": 151
+        },
+        {
+          "name": "index",
+          "line": 159
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\adapters\\lean_adapter.py",
+      "sha256": "d6c3bebad32d95e551a2d6a6b17fc22b348a41c4c6c35b106412310599322090",
+      "definitions": [
+        {
+          "name": "mask_lean",
+          "line": 18
+        },
+        {
+          "name": "signature_end",
+          "line": 64
+        },
+        {
+          "name": "LeanAdapter",
+          "line": 95
+        },
+        {
+          "name": "__init__",
+          "line": 98
+        },
+        {
+          "name": "stable_files",
+          "line": 104
+        },
+        {
+          "name": "index",
+          "line": 125
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\adapters\\paper_adapter.py",
+      "sha256": "4c769589f5c228f15006e20cf148c3880422d6ca90f9f2df6647f46e0200d351",
+      "definitions": [
+        {
+          "name": "PaperAdapter",
+          "line": 11
+        },
+        {
+          "name": "__init__",
+          "line": 14
+        },
+        {
+          "name": "_read",
+          "line": 19
+        },
+        {
+          "name": "index",
+          "line": 39
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\adapters\\python_adapter.py",
+      "sha256": "c17944054913bc2ddc0e1aaf22b8ee24b4cce1491394e142fb4546c1127b1a3f",
+      "definitions": [
+        {
+          "name": "PythonAdapter",
+          "line": 12
+        },
+        {
+          "name": "__init__",
+          "line": 15
+        },
+        {
+          "name": "capabilities",
+          "line": 24
+        },
+        {
+          "name": "index",
+          "line": 27
+        },
+        {
+          "name": "execute",
+          "line": 48
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\catalog.py",
+      "sha256": "fcea71a6942a7ec750d10ea46bf797292aa192411ceffe275abb79f0db33d179",
+      "definitions": [
+        {
+          "name": "econcslib_resource",
+          "line": 11
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\cli.py",
+      "sha256": "8419477e944dd752db409e09bea740a35ae52c7e0aad16c70b5ba566190b0e03",
+      "definitions": [
+        {
+          "name": "configure_parser",
+          "line": 20
+        },
+        {
+          "name": "execute_library",
+          "line": 53
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\discovery.py",
+      "sha256": "ac92ed9833773ddeae2bbb0e9e9b4ab2be7cd07d31f5c0fbfec09515385cd87c",
+      "definitions": [
+        {
+          "name": "discover_local",
+          "line": 12
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\models.py",
+      "sha256": "9dcdaba188326c3f511cbf0483edb7b8d99a01aa46f522043fdcc02ca23d0e14",
+      "definitions": [
+        {
+          "name": "LibraryResource",
+          "line": 15
+        },
+        {
+          "name": "__post_init__",
+          "line": 36
+        },
+        {
+          "name": "reuse_permitted",
+          "line": 73
+        },
+        {
+          "name": "to_dict",
+          "line": 77
+        },
+        {
+          "name": "from_dict",
+          "line": 81
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\libraries\\registry.py",
+      "sha256": "e591697deb2df6da6f0b3143b4928aa7f35f8d48331aca771f4654a40931a830",
+      "definitions": [
+        {
+          "name": "ResourceNotFound",
+          "line": 15
+        },
+        {
+          "name": "_key",
+          "line": 19
+        },
+        {
+          "name": "LibraryRegistry",
+          "line": 26
+        },
+        {
+          "name": "__init__",
+          "line": 27
+        },
+        {
+          "name": "register",
+          "line": 30
+        },
+        {
+          "name": "_read",
+          "line": 36
+        },
+        {
+          "name": "get",
+          "line": 44
+        },
+        {
+          "name": "list",
+          "line": 50
+        },
+        {
+          "name": "search",
+          "line": 55
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\llm.py",
+      "sha256": "6c3884ab3e6a5852fe523502d9c6331b8f7db2cbd6c974eeffb2260d0499dcbb",
+      "definitions": [
+        {
+          "name": "ChatMessage",
+          "line": 16
+        },
+        {
+          "name": "LLMResponse",
+          "line": 28
+        },
+        {
+          "name": "LLMAdapter",
+          "line": 38
+        },
+        {
+          "name": "_messages",
+          "line": 44
+        },
+        {
+          "name": "MockLLMAdapter",
+          "line": 50
+        },
+        {
+          "name": "_NoRedirect",
+          "line": 62
+        },
+        {
+          "name": "OpenAICompatibleAdapter",
+          "line": 68
+        },
+        {
+          "name": "create_adapter",
+          "line": 106
+        },
+        {
+          "name": "__post_init__",
+          "line": 20
+        },
+        {
+          "name": "to_dict",
+          "line": 34
+        },
+        {
+          "name": "complete",
+          "line": 39
+        },
+        {
+          "name": "__init__",
+          "line": 53
+        },
+        {
+          "name": "complete",
+          "line": 56
+        },
+        {
+          "name": "redirect_request",
+          "line": 63
+        },
+        {
+          "name": "__init__",
+          "line": 71
+        },
+        {
+          "name": "complete",
+          "line": 76
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\models.py",
+      "sha256": "d7a8a2d57b1b174fc2bf9083c162dcc1de011639a3691bcd74be0cbd796cda7a",
+      "definitions": [
+        {
+          "name": "_now",
+          "line": 13
+        },
+        {
+          "name": "_text",
+          "line": 17
+        },
+        {
+          "name": "_timestamp",
+          "line": 22
+        },
+        {
+          "name": "_manifest",
+          "line": 27
+        },
+        {
+          "name": "DatasetAsset",
+          "line": 34
+        },
+        {
+          "name": "ResearchProject",
+          "line": 99
+        },
+        {
+          "name": "__post_init__",
+          "line": 46
+        },
+        {
+          "name": "to_dict",
+          "line": 69
+        },
+        {
+          "name": "from_dict",
+          "line": 85
+        },
+        {
+          "name": "__post_init__",
+          "line": 106
+        },
+        {
+          "name": "add_dataset",
+          "line": 117
+        },
+        {
+          "name": "to_dict",
+          "line": 124
+        },
+        {
+          "name": "from_dict",
+          "line": 132
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\__init__.py",
+      "sha256": "7440c6a45aa0a191df1b5eea47c1d7870ac26b681831cbc9a1061828f7c3c3fe",
+      "definitions": [],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\base.py",
+      "sha256": "03bf105f3db85b126cec4d22208fa3e4deb73d18413925cce5b5b530466b0e14",
+      "definitions": [
+        {
+          "name": "canonical",
+          "line": 15
+        },
+        {
+          "name": "digest",
+          "line": 19
+        },
+        {
+          "name": "integer",
+          "line": 23
+        },
+        {
+          "name": "number",
+          "line": 29
+        },
+        {
+          "name": "vector",
+          "line": 41
+        },
+        {
+          "name": "Variable",
+          "line": 48
+        },
+        {
+          "name": "Outcome",
+          "line": 62
+        },
+        {
+          "name": "FiniteHorizonModel",
+          "line": 67
+        },
+        {
+          "name": "model_hash",
+          "line": 81
+        },
+        {
+          "name": "__post_init__",
+          "line": 54
+        },
+        {
+          "name": "feasible_actions",
+          "line": 73
+        },
+        {
+          "name": "outcomes",
+          "line": 74
+        },
+        {
+          "name": "transition",
+          "line": 75
+        },
+        {
+          "name": "stage_cost",
+          "line": 76
+        },
+        {
+          "name": "terminal_cost",
+          "line": 77
+        },
+        {
+          "name": "describe",
+          "line": 78
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\distributions.py",
+      "sha256": "b081d673a109c37b3371da005c2255de6a85ed651f748399927c70f83df9b590",
+      "definitions": [
+        {
+          "name": "FiniteDemand",
+          "line": 13
+        },
+        {
+          "name": "__post_init__",
+          "line": 17
+        },
+        {
+          "name": "from_spec",
+          "line": 28
+        },
+        {
+          "name": "to_spec",
+          "line": 73
+        },
+        {
+          "name": "to_dict",
+          "line": 76
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\dp.py",
+      "sha256": "42b763c803255f0e573ab50f83d0ce01cede145c4a55fc8d944bb1430b7e7cca",
+      "definitions": [
+        {
+          "name": "SolverLimitExceeded",
+          "line": 14
+        },
+        {
+          "name": "SolverConfig",
+          "line": 19
+        },
+        {
+          "name": "DPSolution",
+          "line": 53
+        },
+        {
+          "name": "_bounded_items",
+          "line": 74
+        },
+        {
+          "name": "FiniteHorizonDP",
+          "line": 83
+        },
+        {
+          "name": "__post_init__",
+          "line": 28
+        },
+        {
+          "name": "to_dict",
+          "line": 37
+        },
+        {
+          "name": "from_dict",
+          "line": 43
+        },
+        {
+          "name": "initial_value",
+          "line": 60
+        },
+        {
+          "name": "value_rows",
+          "line": 63
+        },
+        {
+          "name": "policy_rows",
+          "line": 66
+        },
+        {
+          "name": "state_space",
+          "line": 69
+        },
+        {
+          "name": "__init__",
+          "line": 84
+        },
+        {
+          "name": "solve",
+          "line": 87
+        },
+        {
+          "name": "state_key",
+          "line": 95
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py",
+      "sha256": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+      "definitions": [
+        {
+          "name": "InventoryParameters",
+          "line": 17
+        },
+        {
+          "name": "TwoProductInventory",
+          "line": 38
+        },
+        {
+          "name": "create_inventory",
+          "line": 125
+        },
+        {
+          "name": "__post_init__",
+          "line": 26
+        },
+        {
+          "name": "__post_init__",
+          "line": 42
+        },
+        {
+          "name": "horizon",
+          "line": 47
+        },
+        {
+          "name": "initial_state",
+          "line": 50
+        },
+        {
+          "name": "state_variables",
+          "line": 53
+        },
+        {
+          "name": "decision_variables",
+          "line": 57
+        },
+        {
+          "name": "_period_state",
+          "line": 60
+        },
+        {
+          "name": "is_feasible_action",
+          "line": 66
+        },
+        {
+          "name": "feasible_actions",
+          "line": 74
+        },
+        {
+          "name": "outcomes",
+          "line": 80
+        },
+        {
+          "name": "transition",
+          "line": 89
+        },
+        {
+          "name": "stage_cost",
+          "line": 95
+        },
+        {
+          "name": "terminal_cost",
+          "line": 104
+        },
+        {
+          "name": "configuration",
+          "line": 112
+        },
+        {
+          "name": "describe",
+          "line": 115
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\records.py",
+      "sha256": "d09d7d44cb41d133770e00a484cf9d0205a07bf65d5ff4fd5a0c2f78e2572257",
+      "definitions": [
+        {
+          "name": "_aware",
+          "line": 24
+        },
+        {
+          "name": "ResearchRecord",
+          "line": 29
+        },
+        {
+          "name": "save_record",
+          "line": 131
+        },
+        {
+          "name": "read_record",
+          "line": 137
+        },
+        {
+          "name": "__post_init__",
+          "line": 41
+        },
+        {
+          "name": "to_dict",
+          "line": 91
+        },
+        {
+          "name": "from_dict",
+          "line": 109
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\research.py",
+      "sha256": "d8404469cb99c07326c231b556c8bb16ba71775e02b679441c585da9306f2e59",
+      "definitions": [
+        {
+          "name": "_parser",
+          "line": 19
+        },
+        {
+          "name": "main",
+          "line": 39
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\research_agent.py",
+      "sha256": "47dbff1480f962a829720cabe6085dc624d90c320e28dd4bfa747f9a57dbb785",
+      "definitions": [
+        {
+          "name": "ResearchAgent",
+          "line": 15
+        },
+        {
+          "name": "__init__",
+          "line": 16
+        },
+        {
+          "name": "ask",
+          "line": 25
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\research_context.py",
+      "sha256": "cccd7b97df5e6837e5aaa564c794742ca72715bcd6e76f3636eaa476cc9ad0bb",
+      "definitions": [
+        {
+          "name": "_id",
+          "line": 27
+        },
+        {
+          "name": "_json",
+          "line": 31
+        },
+        {
+          "name": "ResearchContextBuilder",
+          "line": 35
+        },
+        {
+          "name": "__init__",
+          "line": 36
+        },
+        {
+          "name": "_file_state",
+          "line": 41
+        },
+        {
+          "name": "_finish_read",
+          "line": 59
+        },
+        {
+          "name": "_dataset_sources",
+          "line": 66
+        },
+        {
+          "name": "_paper_source",
+          "line": 91
+        },
+        {
+          "name": "_record_source",
+          "line": 103
+        },
+        {
+          "name": "_library_sources",
+          "line": 128
+        },
+        {
+          "name": "_render",
+          "line": 157
+        },
+        {
+          "name": "build",
+          "line": 164
+        },
+        {
+          "name": "messages",
+          "line": 183
+        },
+        {
+          "name": "select",
+          "line": 186
+        },
+        {
+          "name": "excerpt",
+          "line": 217
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\research_critic.py",
+      "sha256": "b354c1ba26f877824af44c9db5b56af35b57becf4d856e10c6e88e3d8b1af930",
+      "definitions": [
+        {
+          "name": "_sections",
+          "line": 18
+        },
+        {
+          "name": "ResearchCritic",
+          "line": 33
+        },
+        {
+          "name": "evaluate",
+          "line": 34
+        },
+        {
+          "name": "add",
+          "line": 40
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\research_memory.py",
+      "sha256": "563f6d91cd6e8c1a0a7c2021a156f5d2e081e9d0152bab2e78767ff403f9a8b2",
+      "definitions": [
+        {
+          "name": "SessionBusy",
+          "line": 20
+        },
+        {
+          "name": "ResearchMemory",
+          "line": 24
+        },
+        {
+          "name": "__init__",
+          "line": 25
+        },
+        {
+          "name": "_safe",
+          "line": 28
+        },
+        {
+          "name": "_directory",
+          "line": 38
+        },
+        {
+          "name": "create_session",
+          "line": 41
+        },
+        {
+          "name": "_check_record_project",
+          "line": 62
+        },
+        {
+          "name": "load_session",
+          "line": 69
+        },
+        {
+          "name": "sessions",
+          "line": 76
+        },
+        {
+          "name": "session_lock",
+          "line": 84
+        },
+        {
+          "name": "turn_path",
+          "line": 99
+        },
+        {
+          "name": "turns",
+          "line": 104
+        },
+        {
+          "name": "save_turn",
+          "line": 120
+        },
+        {
+          "name": "save_experiment",
+          "line": 133
+        },
+        {
+          "name": "experiments",
+          "line": 152
+        },
+        {
+          "name": "get_experiment",
+          "line": 163
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\storage.py",
+      "sha256": "fb6d57f746e551745cb0ec107540cf2185f59235f9b922dab7f7317755718c78",
+      "definitions": [
+        {
+          "name": "write_json_new",
+          "line": 12
+        },
+        {
+          "name": "read_project",
+          "line": 22
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\workflow.py",
+      "sha256": "7ebae3ad8f7c24b3403cc65162ce0636ba78f688cfa1dc823880a487ff8c6a7c",
+      "definitions": [
+        {
+          "name": "_now",
+          "line": 19
+        },
+        {
+          "name": "run_research",
+          "line": 23
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\__init__.py",
+      "sha256": "cfb68c3ceb4a346c6f13bc8524b29d9dea6b3090eaee94f71810aa2290d450ce",
+      "definitions": [],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\agent_helpers.py",
+      "sha256": "5ca3cd924eecc303f63a8d6f9bed3865050b4870aaa510adefd5b8d81340865c",
+      "definitions": [
+        {
+          "name": "SpyAdapter",
+          "line": 12
+        },
+        {
+          "name": "AgentFileTestCase",
+          "line": 27
+        },
+        {
+          "name": "__init__",
+          "line": 13
+        },
+        {
+          "name": "complete",
+          "line": 18
+        },
+        {
+          "name": "setUp",
+          "line": 28
+        },
+        {
+          "name": "session",
+          "line": 35
+        },
+        {
+          "name": "agent",
+          "line": 38
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\graph_helpers.py",
+      "sha256": "ee9a031346c24f35e95dcca22d2787137543e78d4b3c711ef91ba0961d5f697f",
+      "definitions": [
+        {
+          "name": "GraphFileTestCase",
+          "line": 8
+        },
+        {
+          "name": "new_store",
+          "line": 9
+        },
+        {
+          "name": "node",
+          "line": 14
+        },
+        {
+          "name": "edge",
+          "line": 21
+        },
+        {
+          "name": "lean_registry",
+          "line": 28
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\helpers.py",
+      "sha256": "c992b1a6f74d0b51b29aed9004fd74f265c15b3cabb4752af77b21231e7ef3ee",
+      "definitions": [
+        {
+          "name": "FileTestCase",
+          "line": 10
+        },
+        {
+          "name": "asset",
+          "line": 23
+        },
+        {
+          "name": "setUp",
+          "line": 11
+        },
+        {
+          "name": "write",
+          "line": 16
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\library_helpers.py",
+      "sha256": "22e80a9c693145609ff5d7b8cbdbc503af634c95dc0a4082078d9c1c7ca209ab",
+      "definitions": [
+        {
+          "name": "resource",
+          "line": 4
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\optimization_helpers.py",
+      "sha256": "9d556475d0fa5808a03ab51ab6bdcd3b0fd609d9b591b500d8e39f0aa076ce26",
+      "definitions": [
+        {
+          "name": "inventory_spec",
+          "line": 1
+        }
+      ],
+      "tests": []
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_agent_cli.py",
+      "sha256": "83232d034304a372d302c8bd9064023610dfbd74aa47597d5d606f12b518f544",
+      "definitions": [
+        {
+          "name": "AgentCliTests",
+          "line": 14
+        },
+        {
+          "name": "setUp",
+          "line": 15
+        },
+        {
+          "name": "cli",
+          "line": 25
+        },
+        {
+          "name": "create",
+          "line": 34
+        },
+        {
+          "name": "test_create_ask_continue_history_and_sessions",
+          "line": 39
+        },
+        {
+          "name": "test_save_and_view_experiments",
+          "line": 52
+        },
+        {
+          "name": "test_input_project_is_not_modified",
+          "line": 64
+        },
+        {
+          "name": "test_budget_failure_is_clean_and_saved",
+          "line": 70
+        },
+        {
+          "name": "test_invalid_session_and_experiment_arguments_are_clean_errors",
+          "line": 77
+        },
+        {
+          "name": "test_console_can_resume_in_a_new_process",
+          "line": 83
+        },
+        {
+          "name": "test_wrong_experiment_reference_type_has_no_traceback",
+          "line": 93
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_create_ask_continue_history_and_sessions",
+          "line": 39
+        },
+        {
+          "name": "test_save_and_view_experiments",
+          "line": 52
+        },
+        {
+          "name": "test_input_project_is_not_modified",
+          "line": 64
+        },
+        {
+          "name": "test_budget_failure_is_clean_and_saved",
+          "line": 70
+        },
+        {
+          "name": "test_invalid_session_and_experiment_arguments_are_clean_errors",
+          "line": 77
+        },
+        {
+          "name": "test_console_can_resume_in_a_new_process",
+          "line": 83
+        },
+        {
+          "name": "test_wrong_experiment_reference_type_has_no_traceback",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_agent_context.py",
+      "sha256": "aa1412f2ae3ff049d0fe8a2aa47f4f536f4b75085c0cb83e9d83d23ac182ccd2",
+      "definitions": [
+        {
+          "name": "AgentContextTests",
+          "line": 14
+        },
+        {
+          "name": "test_project_datasets_statistics_and_associated_paper_are_assembled",
+          "line": 15
+        },
+        {
+          "name": "test_related_legacy_research_record_is_loaded",
+          "line": 27
+        },
+        {
+          "name": "test_library_retrieval_is_read_only_and_preserves_proof_status",
+          "line": 34
+        },
+        {
+          "name": "test_global_budget_and_per_source_caps_are_enforced",
+          "line": 47
+        },
+        {
+          "name": "test_mandatory_question_overflow_fails_before_model",
+          "line": 59
+        },
+        {
+          "name": "test_missing_and_stale_materials_are_recorded_explicitly",
+          "line": 69
+        },
+        {
+          "name": "test_history_from_another_session_is_rejected",
+          "line": 79
+        },
+        {
+          "name": "test_wide_csv_does_not_bypass_total_budget",
+          "line": 85
+        },
+        {
+          "name": "test_budget_values_are_validated_and_tokens_are_only_estimates",
+          "line": 92
+        },
+        {
+          "name": "test_agent_turn_can_be_explicitly_associated_with_a_new_session",
+          "line": 99
+        },
+        {
+          "name": "test_missing_optional_pdf_dependency_is_recorded_without_installing",
+          "line": 107
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_project_datasets_statistics_and_associated_paper_are_assembled",
+          "line": 15
+        },
+        {
+          "name": "test_related_legacy_research_record_is_loaded",
+          "line": 27
+        },
+        {
+          "name": "test_library_retrieval_is_read_only_and_preserves_proof_status",
+          "line": 34
+        },
+        {
+          "name": "test_global_budget_and_per_source_caps_are_enforced",
+          "line": 47
+        },
+        {
+          "name": "test_mandatory_question_overflow_fails_before_model",
+          "line": 59
+        },
+        {
+          "name": "test_missing_and_stale_materials_are_recorded_explicitly",
+          "line": 69
+        },
+        {
+          "name": "test_history_from_another_session_is_rejected",
+          "line": 79
+        },
+        {
+          "name": "test_wide_csv_does_not_bypass_total_budget",
+          "line": 85
+        },
+        {
+          "name": "test_budget_values_are_validated_and_tokens_are_only_estimates",
+          "line": 92
+        },
+        {
+          "name": "test_agent_turn_can_be_explicitly_associated_with_a_new_session",
+          "line": 99
+        },
+        {
+          "name": "test_missing_optional_pdf_dependency_is_recorded_without_installing",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_agent_memory.py",
+      "sha256": "8cb34c65716d2db50906d70e9f2206374d5dc42d97d1b22a14b562ba6300abfa",
+      "definitions": [
+        {
+          "name": "AgentMemoryTests",
+          "line": 11
+        },
+        {
+          "name": "test_sessions_are_persisted_and_filtered_by_project",
+          "line": 12
+        },
+        {
+          "name": "test_duplicate_session_id_preserves_original",
+          "line": 21
+        },
+        {
+          "name": "test_duplicate_turn_cannot_overwrite_history",
+          "line": 28
+        },
+        {
+          "name": "test_experiment_fields_persist_and_are_available_to_context",
+          "line": 36
+        },
+        {
+          "name": "test_duplicate_experiment_id_is_refused",
+          "line": 44
+        },
+        {
+          "name": "test_existing_csv_record_can_be_linked_without_modification",
+          "line": 53
+        },
+        {
+          "name": "test_cross_project_research_record_is_not_associated",
+          "line": 62
+        },
+        {
+          "name": "test_session_lock_prevents_concurrent_turns_and_is_released",
+          "line": 68
+        },
+        {
+          "name": "test_invalid_session_paths_are_rejected",
+          "line": 75
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_sessions_are_persisted_and_filtered_by_project",
+          "line": 12
+        },
+        {
+          "name": "test_duplicate_session_id_preserves_original",
+          "line": 21
+        },
+        {
+          "name": "test_duplicate_turn_cannot_overwrite_history",
+          "line": 28
+        },
+        {
+          "name": "test_experiment_fields_persist_and_are_available_to_context",
+          "line": 36
+        },
+        {
+          "name": "test_duplicate_experiment_id_is_refused",
+          "line": 44
+        },
+        {
+          "name": "test_existing_csv_record_can_be_linked_without_modification",
+          "line": 53
+        },
+        {
+          "name": "test_cross_project_research_record_is_not_associated",
+          "line": 62
+        },
+        {
+          "name": "test_session_lock_prevents_concurrent_turns_and_is_released",
+          "line": 68
+        },
+        {
+          "name": "test_invalid_session_paths_are_rejected",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_analysis.py",
+      "sha256": "0dd98b7e1fd6e1aec9bd09766625c3c8ed51f0ecc53f17c6cb72770daba96026",
+      "definitions": [
+        {
+          "name": "AnalysisTests",
+          "line": 12
+        },
+        {
+          "name": "profile",
+          "line": 13
+        },
+        {
+          "name": "test_statistics_use_all_rows_beyond_import_preview",
+          "line": 17
+        },
+        {
+          "name": "test_missing_cells_and_mixed_types_are_explicit",
+          "line": 31
+        },
+        {
+          "name": "test_all_missing_columns",
+          "line": 41
+        },
+        {
+          "name": "test_header_only_csv_is_valid_with_warning",
+          "line": 48
+        },
+        {
+          "name": "test_negative_decimal_and_scientific_values",
+          "line": 54
+        },
+        {
+          "name": "test_non_finite_and_out_of_range_values_are_counted_and_excluded",
+          "line": 61
+        },
+        {
+          "name": "test_large_sum_overflow_does_not_corrupt_json",
+          "line": 71
+        },
+        {
+          "name": "test_variance_is_stable_for_large_integers_with_small_differences",
+          "line": 80
+        },
+        {
+          "name": "test_changed_source_after_import_is_rejected",
+          "line": 84
+        },
+        {
+          "name": "test_source_change_during_analysis_is_rejected",
+          "line": 91
+        },
+        {
+          "name": "test_inconsistent_import_preview_is_rejected",
+          "line": 97
+        },
+        {
+          "name": "test_import_encoding_and_delimiter_are_reused",
+          "line": 103
+        },
+        {
+          "name": "test_pdf_analysis_is_rejected_without_optional_dependencies",
+          "line": 107
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_statistics_use_all_rows_beyond_import_preview",
+          "line": 17
+        },
+        {
+          "name": "test_missing_cells_and_mixed_types_are_explicit",
+          "line": 31
+        },
+        {
+          "name": "test_all_missing_columns",
+          "line": 41
+        },
+        {
+          "name": "test_header_only_csv_is_valid_with_warning",
+          "line": 48
+        },
+        {
+          "name": "test_negative_decimal_and_scientific_values",
+          "line": 54
+        },
+        {
+          "name": "test_non_finite_and_out_of_range_values_are_counted_and_excluded",
+          "line": 61
+        },
+        {
+          "name": "test_large_sum_overflow_does_not_corrupt_json",
+          "line": 71
+        },
+        {
+          "name": "test_variance_is_stable_for_large_integers_with_small_differences",
+          "line": 80
+        },
+        {
+          "name": "test_changed_source_after_import_is_rejected",
+          "line": 84
+        },
+        {
+          "name": "test_source_change_during_analysis_is_rejected",
+          "line": 91
+        },
+        {
+          "name": "test_inconsistent_import_preview_is_rejected",
+          "line": 97
+        },
+        {
+          "name": "test_import_encoding_and_delimiter_are_reused",
+          "line": 103
+        },
+        {
+          "name": "test_pdf_analysis_is_rejected_without_optional_dependencies",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_cli.py",
+      "sha256": "df38397d29d9a910e62f31dca9366645b744657401514e4abc73c1b30491bd1f",
+      "definitions": [
+        {
+          "name": "CliTests",
+          "line": 15
+        },
+        {
+          "name": "setUp",
+          "line": 16
+        },
+        {
+          "name": "cli",
+          "line": 26
+        },
+        {
+          "name": "test_no_command_help_and_version_start",
+          "line": 35
+        },
+        {
+          "name": "test_doctor_hides_secret_value",
+          "line": 41
+        },
+        {
+          "name": "test_mock_llm_from_cli",
+          "line": 49
+        },
+        {
+          "name": "test_create_import_and_read_project_preserves_input",
+          "line": 54
+        },
+        {
+          "name": "test_output_collision_returns_error_without_overwriting",
+          "line": 69
+        },
+        {
+          "name": "test_import_cannot_overwrite_source_or_project",
+          "line": 77
+        },
+        {
+          "name": "test_import_and_manifest_errors_return_exit_two",
+          "line": 85
+        },
+        {
+          "name": "test_bad_llm_configuration_does_not_block_dataset_import",
+          "line": 93
+        },
+        {
+          "name": "test_bad_arguments_return_exit_two",
+          "line": 102
+        },
+        {
+          "name": "test_module_entry_point_from_another_directory",
+          "line": 107
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_no_command_help_and_version_start",
+          "line": 35
+        },
+        {
+          "name": "test_doctor_hides_secret_value",
+          "line": 41
+        },
+        {
+          "name": "test_mock_llm_from_cli",
+          "line": 49
+        },
+        {
+          "name": "test_create_import_and_read_project_preserves_input",
+          "line": 54
+        },
+        {
+          "name": "test_output_collision_returns_error_without_overwriting",
+          "line": 69
+        },
+        {
+          "name": "test_import_cannot_overwrite_source_or_project",
+          "line": 77
+        },
+        {
+          "name": "test_import_and_manifest_errors_return_exit_two",
+          "line": 85
+        },
+        {
+          "name": "test_bad_llm_configuration_does_not_block_dataset_import",
+          "line": 93
+        },
+        {
+          "name": "test_bad_arguments_return_exit_two",
+          "line": 102
+        },
+        {
+          "name": "test_module_entry_point_from_another_directory",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_config.py",
+      "sha256": "a8430b12d39c0cbb5da0083c66496f930ec34effbc8b83376e38a03f7dea5065",
+      "definitions": [
+        {
+          "name": "ConfigTests",
+          "line": 10
+        },
+        {
+          "name": "test_defaults_are_mock_without_credentials",
+          "line": 11
+        },
+        {
+          "name": "test_dotenv_supports_bom_quotes_and_environment_precedence",
+          "line": 15
+        },
+        {
+          "name": "test_missing_dotenv_is_allowed",
+          "line": 21
+        },
+        {
+          "name": "test_dotenv_does_not_execute_or_expand_values",
+          "line": 24
+        },
+        {
+          "name": "test_dotenv_errors_hide_assignment_values",
+          "line": 28
+        },
+        {
+          "name": "test_invalid_timeout_is_rejected",
+          "line": 36
+        },
+        {
+          "name": "test_invalid_provider_is_rejected",
+          "line": 41
+        },
+        {
+          "name": "test_real_provider_requires_explicit_model_and_key",
+          "line": 45
+        },
+        {
+          "name": "test_invalid_urls_are_rejected",
+          "line": 50
+        },
+        {
+          "name": "test_key_is_hidden_from_repr_and_safe_configuration",
+          "line": 55
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_defaults_are_mock_without_credentials",
+          "line": 11
+        },
+        {
+          "name": "test_dotenv_supports_bom_quotes_and_environment_precedence",
+          "line": 15
+        },
+        {
+          "name": "test_missing_dotenv_is_allowed",
+          "line": 21
+        },
+        {
+          "name": "test_dotenv_does_not_execute_or_expand_values",
+          "line": 24
+        },
+        {
+          "name": "test_dotenv_errors_hide_assignment_values",
+          "line": 28
+        },
+        {
+          "name": "test_invalid_timeout_is_rejected",
+          "line": 36
+        },
+        {
+          "name": "test_invalid_provider_is_rejected",
+          "line": 41
+        },
+        {
+          "name": "test_real_provider_requires_explicit_model_and_key",
+          "line": 45
+        },
+        {
+          "name": "test_invalid_urls_are_rejected",
+          "line": 50
+        },
+        {
+          "name": "test_key_is_hidden_from_repr_and_safe_configuration",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_experiment_batch.py",
+      "sha256": "d2692a4c6af7900979c8730cd0287d575225cc30527b709d4e6028628435c855",
+      "definitions": [
+        {
+          "name": "ExperimentBatchTests",
+          "line": 13
+        },
+        {
+          "name": "setUp",
+          "line": 14
+        },
+        {
+          "name": "test_cartesian_grid_is_deterministic_and_detaches_parameters",
+          "line": 19
+        },
+        {
+          "name": "test_grid_compares_demand_families_and_capacities",
+          "line": 29
+        },
+        {
+          "name": "test_grid_rejects_empty_unknown_overlapping_and_oversized_axes",
+          "line": 40
+        },
+        {
+          "name": "test_all_model_configurations_are_validated_before_batch_writes",
+          "line": 45
+        },
+        {
+          "name": "test_batch_manifest_preserves_full_request_and_each_record",
+          "line": 50
+        },
+        {
+          "name": "test_solver_limit_failure_is_recorded_without_fake_completed_results",
+          "line": 60
+        },
+        {
+          "name": "test_existing_batch_is_not_overwritten_or_rerun",
+          "line": 69
+        },
+        {
+          "name": "test_batch_reproduction_needs_no_original_request_files",
+          "line": 77
+        },
+        {
+          "name": "test_batch_csv_and_json_exports_preserve_all_tables",
+          "line": 83
+        },
+        {
+          "name": "test_empty_grid_runs_one_base_case_and_comparison_groups_different_horizons",
+          "line": 93
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_cartesian_grid_is_deterministic_and_detaches_parameters",
+          "line": 19
+        },
+        {
+          "name": "test_grid_compares_demand_families_and_capacities",
+          "line": 29
+        },
+        {
+          "name": "test_grid_rejects_empty_unknown_overlapping_and_oversized_axes",
+          "line": 40
+        },
+        {
+          "name": "test_all_model_configurations_are_validated_before_batch_writes",
+          "line": 45
+        },
+        {
+          "name": "test_batch_manifest_preserves_full_request_and_each_record",
+          "line": 50
+        },
+        {
+          "name": "test_solver_limit_failure_is_recorded_without_fake_completed_results",
+          "line": 60
+        },
+        {
+          "name": "test_existing_batch_is_not_overwritten_or_rerun",
+          "line": 69
+        },
+        {
+          "name": "test_batch_reproduction_needs_no_original_request_files",
+          "line": 77
+        },
+        {
+          "name": "test_batch_csv_and_json_exports_preserve_all_tables",
+          "line": 83
+        },
+        {
+          "name": "test_empty_grid_runs_one_base_case_and_comparison_groups_different_horizons",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_experiment_cli.py",
+      "sha256": "ec93f255371c362896d78c38a7ed89d7adc4220b86c215300352b5febc7e1ba0",
+      "definitions": [
+        {
+          "name": "ExperimentCliTests",
+          "line": 14
+        },
+        {
+          "name": "setUp",
+          "line": 15
+        },
+        {
+          "name": "cli",
+          "line": 21
+        },
+        {
+          "name": "good",
+          "line": 30
+        },
+        {
+          "name": "test_run_show_list_reproduce_and_export",
+          "line": 35
+        },
+        {
+          "name": "test_batch_show_compare_reproduce_and_export",
+          "line": 43
+        },
+        {
+          "name": "test_bad_input_and_unknown_ids_have_no_traceback",
+          "line": 51
+        },
+        {
+          "name": "test_export_collision_is_reported_without_overwrite",
+          "line": 57
+        },
+        {
+          "name": "test_solver_limits_use_explicit_config_and_return_failure",
+          "line": 66
+        },
+        {
+          "name": "test_partial_batch_returns_nonzero_and_preserves_manifest",
+          "line": 72
+        },
+        {
+          "name": "test_module_entrypoint_runs_from_another_directory_without_api",
+          "line": 79
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_run_show_list_reproduce_and_export",
+          "line": 35
+        },
+        {
+          "name": "test_batch_show_compare_reproduce_and_export",
+          "line": 43
+        },
+        {
+          "name": "test_bad_input_and_unknown_ids_have_no_traceback",
+          "line": 51
+        },
+        {
+          "name": "test_export_collision_is_reported_without_overwrite",
+          "line": 57
+        },
+        {
+          "name": "test_solver_limits_use_explicit_config_and_return_failure",
+          "line": 66
+        },
+        {
+          "name": "test_partial_batch_returns_nonzero_and_preserves_manifest",
+          "line": 72
+        },
+        {
+          "name": "test_module_entrypoint_runs_from_another_directory_without_api",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_experiment_integration.py",
+      "sha256": "cb9d124b53ef3cb72bb5d33b53930034ce7641163663faf30a2af9605464a268",
+      "definitions": [
+        {
+          "name": "ExperimentIntegrationTests",
+          "line": 18
+        },
+        {
+          "name": "setUp",
+          "line": 19
+        },
+        {
+          "name": "test_numerical_record_links_to_existing_research_experiment_schema",
+          "line": 28
+        },
+        {
+          "name": "test_linked_experiment_automatically_enters_frozen_agent_context",
+          "line": 35
+        },
+        {
+          "name": "test_foreign_project_session_is_rejected",
+          "line": 40
+        },
+        {
+          "name": "test_graph_links_model_algorithm_and_observed_experiment_only",
+          "line": 46
+        },
+        {
+          "name": "test_links_are_idempotent_and_preserve_original_record",
+          "line": 56
+        },
+        {
+          "name": "test_unassociated_numerical_result_cannot_invent_project_ownership",
+          "line": 68
+        },
+        {
+          "name": "test_graph_enriched_agent_reads_numerical_evidence_offline",
+          "line": 76
+        },
+        {
+          "name": "test_running_numerical_experiments_does_not_automatically_publish_knowledge",
+          "line": 84
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_numerical_record_links_to_existing_research_experiment_schema",
+          "line": 28
+        },
+        {
+          "name": "test_linked_experiment_automatically_enters_frozen_agent_context",
+          "line": 35
+        },
+        {
+          "name": "test_foreign_project_session_is_rejected",
+          "line": 40
+        },
+        {
+          "name": "test_graph_links_model_algorithm_and_observed_experiment_only",
+          "line": 46
+        },
+        {
+          "name": "test_links_are_idempotent_and_preserve_original_record",
+          "line": 56
+        },
+        {
+          "name": "test_unassociated_numerical_result_cannot_invent_project_ownership",
+          "line": 68
+        },
+        {
+          "name": "test_graph_enriched_agent_reads_numerical_evidence_offline",
+          "line": 76
+        },
+        {
+          "name": "test_running_numerical_experiments_does_not_automatically_publish_knowledge",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_experiment_records.py",
+      "sha256": "1a84fc74cfc64f8b4e688f7755716dbe6b276e7d9c6dd4b89ed60049efe9a733",
+      "definitions": [
+        {
+          "name": "ExperimentRecordTests",
+          "line": 15
+        },
+        {
+          "name": "setUp",
+          "line": 16
+        },
+        {
+          "name": "run_case",
+          "line": 22
+        },
+        {
+          "name": "test_required_fields_and_full_configuration_are_saved",
+          "line": 25
+        },
+        {
+          "name": "test_persisted_record_reopens_with_all_values_and_policies",
+          "line": 34
+        },
+        {
+          "name": "test_existing_experiment_is_not_overwritten_or_solved_again",
+          "line": 41
+        },
+        {
+          "name": "test_reproduction_recomputes_and_saves_an_independent_record",
+          "line": 49
+        },
+        {
+          "name": "test_code_changes_require_explicit_reproduction_override",
+          "line": 59
+        },
+        {
+          "name": "test_model_hash_matches_across_experiment_ids_and_restart",
+          "line": 70
+        },
+        {
+          "name": "test_record_rejects_corrupt_model_hash_and_nonfinite_results",
+          "line": 77
+        },
+        {
+          "name": "test_infeasible_policy_is_rejected_even_after_rehashing",
+          "line": 89
+        },
+        {
+          "name": "test_csv_and_json_export_full_tables",
+          "line": 96
+        },
+        {
+          "name": "test_export_collision_preserves_existing_files",
+          "line": 110
+        },
+        {
+          "name": "test_missing_git_revision_and_unused_random_seed_are_not_fabricated",
+          "line": 120
+        },
+        {
+          "name": "test_project_filter_and_expected_project_guard",
+          "line": 129
+        },
+        {
+          "name": "test_input_configuration_is_detached_and_reproduction_needs_no_input_file",
+          "line": 137
+        },
+        {
+          "name": "test_categorical_input_and_effective_probabilities_survive_reproduction",
+          "line": 145
+        },
+        {
+          "name": "test_completed_record_cannot_claim_violated_solver_limits",
+          "line": 150
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_required_fields_and_full_configuration_are_saved",
+          "line": 25
+        },
+        {
+          "name": "test_persisted_record_reopens_with_all_values_and_policies",
+          "line": 34
+        },
+        {
+          "name": "test_existing_experiment_is_not_overwritten_or_solved_again",
+          "line": 41
+        },
+        {
+          "name": "test_reproduction_recomputes_and_saves_an_independent_record",
+          "line": 49
+        },
+        {
+          "name": "test_code_changes_require_explicit_reproduction_override",
+          "line": 59
+        },
+        {
+          "name": "test_model_hash_matches_across_experiment_ids_and_restart",
+          "line": 70
+        },
+        {
+          "name": "test_record_rejects_corrupt_model_hash_and_nonfinite_results",
+          "line": 77
+        },
+        {
+          "name": "test_infeasible_policy_is_rejected_even_after_rehashing",
+          "line": 89
+        },
+        {
+          "name": "test_csv_and_json_export_full_tables",
+          "line": 96
+        },
+        {
+          "name": "test_export_collision_preserves_existing_files",
+          "line": 110
+        },
+        {
+          "name": "test_missing_git_revision_and_unused_random_seed_are_not_fabricated",
+          "line": 120
+        },
+        {
+          "name": "test_project_filter_and_expected_project_guard",
+          "line": 129
+        },
+        {
+          "name": "test_input_configuration_is_detached_and_reproduction_needs_no_input_file",
+          "line": 137
+        },
+        {
+          "name": "test_categorical_input_and_effective_probabilities_survive_reproduction",
+          "line": 145
+        },
+        {
+          "name": "test_completed_record_cannot_claim_violated_solver_limits",
+          "line": 150
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_graph_agent.py",
+      "sha256": "de34c65519cd7894ee6da2f042fb47e884eeb3c673dbd4cbb6b5b02abcd2f8a7",
+      "definitions": [
+        {
+          "name": "GraphAgentTests",
+          "line": 18
+        },
+        {
+          "name": "setup_graph",
+          "line": 19
+        },
+        {
+          "name": "test_graph_context_preserves_node_ids_levels_hashes_and_locations",
+          "line": 25
+        },
+        {
+          "name": "test_disabling_graph_is_identical_to_frozen_context_builder",
+          "line": 38
+        },
+        {
+          "name": "test_graph_long_material_history_and_system_all_fit_final_budget",
+          "line": 46
+        },
+        {
+          "name": "test_graph_mandatory_overflow_stops_before_adapter",
+          "line": 59
+        },
+        {
+          "name": "test_existing_research_agent_can_use_graph_and_resume",
+          "line": 68
+        },
+        {
+          "name": "test_graph_mode_mock_is_offline_and_needs_no_key",
+          "line": 80
+        },
+        {
+          "name": "test_foreign_project_graph_material_never_enters_context",
+          "line": 87
+        },
+        {
+          "name": "test_graph_relation_is_not_a_proof_critic_finding_is_saved",
+          "line": 93
+        },
+        {
+          "name": "test_static_graph_source_cannot_be_claimed_formally_verified",
+          "line": 103
+        },
+        {
+          "name": "test_missing_graph_is_recorded_without_creating_database",
+          "line": 111
+        },
+        {
+          "name": "test_stale_graph_evidence_has_an_explained_context_source",
+          "line": 117
+        },
+        {
+          "name": "test_honest_graph_uncertainty_is_not_mistaken_for_a_proof_claim",
+          "line": 123
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_graph_context_preserves_node_ids_levels_hashes_and_locations",
+          "line": 25
+        },
+        {
+          "name": "test_disabling_graph_is_identical_to_frozen_context_builder",
+          "line": 38
+        },
+        {
+          "name": "test_graph_long_material_history_and_system_all_fit_final_budget",
+          "line": 46
+        },
+        {
+          "name": "test_graph_mandatory_overflow_stops_before_adapter",
+          "line": 59
+        },
+        {
+          "name": "test_existing_research_agent_can_use_graph_and_resume",
+          "line": 68
+        },
+        {
+          "name": "test_graph_mode_mock_is_offline_and_needs_no_key",
+          "line": 80
+        },
+        {
+          "name": "test_foreign_project_graph_material_never_enters_context",
+          "line": 87
+        },
+        {
+          "name": "test_graph_relation_is_not_a_proof_critic_finding_is_saved",
+          "line": 93
+        },
+        {
+          "name": "test_static_graph_source_cannot_be_claimed_formally_verified",
+          "line": 103
+        },
+        {
+          "name": "test_missing_graph_is_recorded_without_creating_database",
+          "line": 111
+        },
+        {
+          "name": "test_stale_graph_evidence_has_an_explained_context_source",
+          "line": 117
+        },
+        {
+          "name": "test_honest_graph_uncertainty_is_not_mistaken_for_a_proof_claim",
+          "line": 123
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_graph_cli.py",
+      "sha256": "177f68f8dc83f3379d265012add7d167ece392da7530e0e29d242d4a2c9539c1",
+      "definitions": [
+        {
+          "name": "GraphCliTests",
+          "line": 16
+        },
+        {
+          "name": "setUp",
+          "line": 17
+        },
+        {
+          "name": "cli",
+          "line": 27
+        },
+        {
+          "name": "successful",
+          "line": 36
+        },
+        {
+          "name": "scoped",
+          "line": 41
+        },
+        {
+          "name": "test_init_stats_and_empty_list",
+          "line": 44
+        },
+        {
+          "name": "test_add_show_search_neighbors_and_path",
+          "line": 49
+        },
+        {
+          "name": "test_import_library_and_snapshot_commands",
+          "line": 65
+        },
+        {
+          "name": "test_graph_ask_uses_existing_agent_and_can_continue_old_session",
+          "line": 75
+        },
+        {
+          "name": "test_no_graph_option_keeps_original_context",
+          "line": 87
+        },
+        {
+          "name": "test_init_collision_does_not_overwrite_database",
+          "line": 94
+        },
+        {
+          "name": "test_all_queries_require_explicit_project_scope",
+          "line": 100
+        },
+        {
+          "name": "test_invalid_input_and_limits_have_clean_errors",
+          "line": 105
+        },
+        {
+          "name": "test_foreign_project_node_is_not_exposed",
+          "line": 112
+        },
+        {
+          "name": "test_formal_grade_cannot_be_injected_through_json",
+          "line": 120
+        },
+        {
+          "name": "test_console_and_module_graph_entrypoints",
+          "line": 129
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_init_stats_and_empty_list",
+          "line": 44
+        },
+        {
+          "name": "test_add_show_search_neighbors_and_path",
+          "line": 49
+        },
+        {
+          "name": "test_import_library_and_snapshot_commands",
+          "line": 65
+        },
+        {
+          "name": "test_graph_ask_uses_existing_agent_and_can_continue_old_session",
+          "line": 75
+        },
+        {
+          "name": "test_no_graph_option_keeps_original_context",
+          "line": 87
+        },
+        {
+          "name": "test_init_collision_does_not_overwrite_database",
+          "line": 94
+        },
+        {
+          "name": "test_all_queries_require_explicit_project_scope",
+          "line": 100
+        },
+        {
+          "name": "test_invalid_input_and_limits_have_clean_errors",
+          "line": 105
+        },
+        {
+          "name": "test_foreign_project_node_is_not_exposed",
+          "line": 112
+        },
+        {
+          "name": "test_formal_grade_cannot_be_injected_through_json",
+          "line": 120
+        },
+        {
+          "name": "test_console_and_module_graph_entrypoints",
+          "line": 129
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_graph_library.py",
+      "sha256": "544d3b93d4622a968270bd489ab96613ae6cf0e955a4bbd6334958d87b52c6eb",
+      "definitions": [
+        {
+          "name": "GraphLibraryTests",
+          "line": 16
+        },
+        {
+          "name": "setup_import",
+          "line": 17
+        },
+        {
+          "name": "test_lean_import_has_all_real_declaration_fields",
+          "line": 22
+        },
+        {
+          "name": "test_contains_imports_and_lexical_definition_references",
+          "line": 37
+        },
+        {
+          "name": "test_unknown_license_stays_unknown_and_does_not_grant_reuse",
+          "line": 48
+        },
+        {
+          "name": "test_repeat_import_is_idempotent_and_preserves_snapshot",
+          "line": 56
+        },
+        {
+          "name": "test_snapshot_detects_changed_missing_and_registry_metadata",
+          "line": 67
+        },
+        {
+          "name": "test_new_version_is_appended_without_replacing_old_nodes",
+          "line": 83
+        },
+        {
+          "name": "test_newly_resolved_local_import_marks_snapshot_stale",
+          "line": 94
+        },
+        {
+          "name": "test_project_library_associations_do_not_cross_projects",
+          "line": 103
+        },
+        {
+          "name": "test_saved_export_is_validated_against_real_index",
+          "line": 112
+        },
+        {
+          "name": "test_tampered_export_cannot_invent_verification_or_statements",
+          "line": 120
+        },
+        {
+          "name": "test_placeholder_keeps_source_declaration_status",
+          "line": 130
+        },
+        {
+          "name": "test_import_is_transactional_if_an_edge_cannot_be_inserted",
+          "line": 138
+        },
+        {
+          "name": "test_real_econcslib_imports_all_2175_declarations_without_execution",
+          "line": 151
+        },
+        {
+          "name": "invalid_bundle",
+          "line": 142
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_lean_import_has_all_real_declaration_fields",
+          "line": 22
+        },
+        {
+          "name": "test_contains_imports_and_lexical_definition_references",
+          "line": 37
+        },
+        {
+          "name": "test_unknown_license_stays_unknown_and_does_not_grant_reuse",
+          "line": 48
+        },
+        {
+          "name": "test_repeat_import_is_idempotent_and_preserves_snapshot",
+          "line": 56
+        },
+        {
+          "name": "test_snapshot_detects_changed_missing_and_registry_metadata",
+          "line": 67
+        },
+        {
+          "name": "test_new_version_is_appended_without_replacing_old_nodes",
+          "line": 83
+        },
+        {
+          "name": "test_newly_resolved_local_import_marks_snapshot_stale",
+          "line": 94
+        },
+        {
+          "name": "test_project_library_associations_do_not_cross_projects",
+          "line": 103
+        },
+        {
+          "name": "test_saved_export_is_validated_against_real_index",
+          "line": 112
+        },
+        {
+          "name": "test_tampered_export_cannot_invent_verification_or_statements",
+          "line": 120
+        },
+        {
+          "name": "test_placeholder_keeps_source_declaration_status",
+          "line": 130
+        },
+        {
+          "name": "test_import_is_transactional_if_an_edge_cannot_be_inserted",
+          "line": 138
+        },
+        {
+          "name": "test_real_econcslib_imports_all_2175_declarations_without_execution",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_graph_retrieval.py",
+      "sha256": "871ddd59784cd1514a8e54cc9ac6febce9374a8ecf98e8eb4980753575c52ecf",
+      "definitions": [
+        {
+          "name": "GraphRetrievalTests",
+          "line": 9
+        },
+        {
+          "name": "test_topics_are_deterministic_and_bounded",
+          "line": 10
+        },
+        {
+          "name": "test_search_expands_related_definitions_papers_and_algorithms",
+          "line": 16
+        },
+        {
+          "name": "test_retrieval_respects_node_edge_depth_and_project_limits",
+          "line": 30
+        },
+        {
+          "name": "test_stale_library_nodes_are_excluded_and_explained",
+          "line": 47
+        },
+        {
+          "name": "test_disabled_graph_never_accesses_database",
+          "line": 55
+        },
+        {
+          "name": "test_retrieval_is_read_only_and_reports_no_match",
+          "line": 62
+        },
+        {
+          "name": "test_config_rejects_unbounded_queries",
+          "line": 70
+        },
+        {
+          "name": "test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms",
+          "line": 75
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_topics_are_deterministic_and_bounded",
+          "line": 10
+        },
+        {
+          "name": "test_search_expands_related_definitions_papers_and_algorithms",
+          "line": 16
+        },
+        {
+          "name": "test_retrieval_respects_node_edge_depth_and_project_limits",
+          "line": 30
+        },
+        {
+          "name": "test_stale_library_nodes_are_excluded_and_explained",
+          "line": 47
+        },
+        {
+          "name": "test_disabled_graph_never_accesses_database",
+          "line": 55
+        },
+        {
+          "name": "test_retrieval_is_read_only_and_reports_no_match",
+          "line": 62
+        },
+        {
+          "name": "test_config_rejects_unbounded_queries",
+          "line": 70
+        },
+        {
+          "name": "test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_graph_store.py",
+      "sha256": "0bb39abf198632c6d3542800cb8bb54acedf8a12777342af3d32c56fab15aeda",
+      "definitions": [
+        {
+          "name": "GraphStoreTests",
+          "line": 12
+        },
+        {
+          "name": "test_sqlite_nodes_and_edges_survive_reopening",
+          "line": 13
+        },
+        {
+          "name": "test_all_nine_node_and_seven_relation_types_are_supported",
+          "line": 25
+        },
+        {
+          "name": "test_evidence_categories_are_explicit_and_never_promoted",
+          "line": 35
+        },
+        {
+          "name": "test_unverified_claims_cannot_enter_formal_theorem_knowledge",
+          "line": 45
+        },
+        {
+          "name": "test_metadata_cannot_override_evidence_or_claim_edges_are_proofs",
+          "line": 50
+        },
+        {
+          "name": "test_every_node_and_edge_requires_project_and_provenance",
+          "line": 59
+        },
+        {
+          "name": "test_projects_are_isolated_in_every_query",
+          "line": 67
+        },
+        {
+          "name": "test_cross_project_edges_are_rejected",
+          "line": 82
+        },
+        {
+          "name": "test_duplicate_ids_cannot_replace_existing_records",
+          "line": 91
+        },
+        {
+          "name": "test_type_domain_and_literal_keyword_filters",
+          "line": 99
+        },
+        {
+          "name": "test_neighbors_are_bounded_and_keep_relation_provenance",
+          "line": 107
+        },
+        {
+          "name": "test_theorem_definitions_algorithm_papers_and_question_conjectures",
+          "line": 120
+        },
+        {
+          "name": "test_paths_respect_depth_direction_and_cycles",
+          "line": 131
+        },
+        {
+          "name": "test_query_limits_are_enforced_before_access",
+          "line": 142
+        },
+        {
+          "name": "test_database_creation_refuses_existing_file",
+          "line": 151
+        },
+        {
+          "name": "test_read_operations_never_create_database",
+          "line": 158
+        },
+        {
+          "name": "test_database_refuses_other_sqlite_schema",
+          "line": 164
+        },
+        {
+          "name": "test_rows_are_append_only_even_through_sql",
+          "line": 172
+        },
+        {
+          "name": "test_model_roundtrip_keeps_unknowns_and_json_finite",
+          "line": 182
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_sqlite_nodes_and_edges_survive_reopening",
+          "line": 13
+        },
+        {
+          "name": "test_all_nine_node_and_seven_relation_types_are_supported",
+          "line": 25
+        },
+        {
+          "name": "test_evidence_categories_are_explicit_and_never_promoted",
+          "line": 35
+        },
+        {
+          "name": "test_unverified_claims_cannot_enter_formal_theorem_knowledge",
+          "line": 45
+        },
+        {
+          "name": "test_metadata_cannot_override_evidence_or_claim_edges_are_proofs",
+          "line": 50
+        },
+        {
+          "name": "test_every_node_and_edge_requires_project_and_provenance",
+          "line": 59
+        },
+        {
+          "name": "test_projects_are_isolated_in_every_query",
+          "line": 67
+        },
+        {
+          "name": "test_cross_project_edges_are_rejected",
+          "line": 82
+        },
+        {
+          "name": "test_duplicate_ids_cannot_replace_existing_records",
+          "line": 91
+        },
+        {
+          "name": "test_type_domain_and_literal_keyword_filters",
+          "line": 99
+        },
+        {
+          "name": "test_neighbors_are_bounded_and_keep_relation_provenance",
+          "line": 107
+        },
+        {
+          "name": "test_theorem_definitions_algorithm_papers_and_question_conjectures",
+          "line": 120
+        },
+        {
+          "name": "test_paths_respect_depth_direction_and_cycles",
+          "line": 131
+        },
+        {
+          "name": "test_query_limits_are_enforced_before_access",
+          "line": 142
+        },
+        {
+          "name": "test_database_creation_refuses_existing_file",
+          "line": 151
+        },
+        {
+          "name": "test_read_operations_never_create_database",
+          "line": 158
+        },
+        {
+          "name": "test_database_refuses_other_sqlite_schema",
+          "line": 164
+        },
+        {
+          "name": "test_rows_are_append_only_even_through_sql",
+          "line": 172
+        },
+        {
+          "name": "test_model_roundtrip_keeps_unknowns_and_json_finite",
+          "line": 182
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_ingest.py",
+      "sha256": "1521f1fea502b0fdac876a2a2d8a49b92a9ebd4894dd2dd28026f5c8998a6ddc",
+      "definitions": [
+        {
+          "name": "CsvImportTests",
+          "line": 14
+        },
+        {
+          "name": "OptionalImportTests",
+          "line": 84
+        },
+        {
+          "name": "test_bom_unicode_quotes_newlines_and_fingerprint",
+          "line": 15
+        },
+        {
+          "name": "test_preview_is_bounded_but_all_rows_are_counted",
+          "line": 27
+        },
+        {
+          "name": "test_crlf_inside_quoted_fields_is_preserved",
+          "line": 34
+        },
+        {
+          "name": "test_empty_and_duplicate_headers_are_rejected",
+          "line": 39
+        },
+        {
+          "name": "test_ragged_records_and_broken_quotes_are_rejected",
+          "line": 44
+        },
+        {
+          "name": "test_header_only_and_empty_records",
+          "line": 49
+        },
+        {
+          "name": "test_gb18030_and_custom_delimiter",
+          "line": 57
+        },
+        {
+          "name": "test_invalid_delimiter_or_encoding",
+          "line": 64
+        },
+        {
+          "name": "test_missing_directory_or_unsupported_file",
+          "line": 72
+        },
+        {
+          "name": "test_csv_does_not_import_optional_dependencies",
+          "line": 77
+        },
+        {
+          "name": "test_missing_dependencies_have_install_hints",
+          "line": 85
+        },
+        {
+          "name": "test_pdf_metadata_and_text_preview_with_parser_double",
+          "line": 92
+        },
+        {
+          "name": "test_encrypted_pdf_and_optional_parser_failures_are_handled",
+          "line": 104
+        },
+        {
+          "name": "test_parquet_metadata_and_non_json_preview_with_parser_double",
+          "line": 114
+        },
+        {
+          "name": "test_parquet_non_finite_preview_is_normalized_to_null",
+          "line": 127
+        },
+        {
+          "name": "test_real_pdf_when_dependency_is_installed",
+          "line": 138
+        },
+        {
+          "name": "test_real_parquet_when_dependency_is_installed",
+          "line": 149
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_bom_unicode_quotes_newlines_and_fingerprint",
+          "line": 15
+        },
+        {
+          "name": "test_preview_is_bounded_but_all_rows_are_counted",
+          "line": 27
+        },
+        {
+          "name": "test_crlf_inside_quoted_fields_is_preserved",
+          "line": 34
+        },
+        {
+          "name": "test_empty_and_duplicate_headers_are_rejected",
+          "line": 39
+        },
+        {
+          "name": "test_ragged_records_and_broken_quotes_are_rejected",
+          "line": 44
+        },
+        {
+          "name": "test_header_only_and_empty_records",
+          "line": 49
+        },
+        {
+          "name": "test_gb18030_and_custom_delimiter",
+          "line": 57
+        },
+        {
+          "name": "test_invalid_delimiter_or_encoding",
+          "line": 64
+        },
+        {
+          "name": "test_missing_directory_or_unsupported_file",
+          "line": 72
+        },
+        {
+          "name": "test_csv_does_not_import_optional_dependencies",
+          "line": 77
+        },
+        {
+          "name": "test_missing_dependencies_have_install_hints",
+          "line": 85
+        },
+        {
+          "name": "test_pdf_metadata_and_text_preview_with_parser_double",
+          "line": 92
+        },
+        {
+          "name": "test_encrypted_pdf_and_optional_parser_failures_are_handled",
+          "line": 104
+        },
+        {
+          "name": "test_parquet_metadata_and_non_json_preview_with_parser_double",
+          "line": 114
+        },
+        {
+          "name": "test_parquet_non_finite_preview_is_normalized_to_null",
+          "line": 127
+        },
+        {
+          "name": "test_real_pdf_when_dependency_is_installed",
+          "line": 138
+        },
+        {
+          "name": "test_real_parquet_when_dependency_is_installed",
+          "line": 149
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_library_adapters.py",
+      "sha256": "893f986d271718023aff963536a04e7931ddb7f69de2d302e2a72fe326ab43ab",
+      "definitions": [
+        {
+          "name": "LibraryAdapterTests",
+          "line": 14
+        },
+        {
+          "name": "setUp",
+          "line": 15
+        },
+        {
+          "name": "item",
+          "line": 21
+        },
+        {
+          "name": "test_all_adapters_share_the_interface_and_default_to_no_execution",
+          "line": 24
+        },
+        {
+          "name": "test_lean_declarations_retain_namespace_context_and_provenance",
+          "line": 33
+        },
+        {
+          "name": "test_nested_comments_and_strings_cannot_invent_declarations",
+          "line": 46
+        },
+        {
+          "name": "test_scope_end_does_not_leak_namespace_or_variables",
+          "line": 56
+        },
+        {
+          "name": "test_placeholder_and_axiom_are_not_marked_as_verified",
+          "line": 63
+        },
+        {
+          "name": "test_named_argument_assignment_does_not_truncate_theorem_signature",
+          "line": 69
+        },
+        {
+          "name": "test_single_command_context_does_not_leak_to_later_theorems",
+          "line": 77
+        },
+        {
+          "name": "test_stable_root_imports_exclude_experimental_and_example_modules",
+          "line": 85
+        },
+        {
+          "name": "test_python_is_ast_only_until_host_supplies_approved_callables",
+          "line": 94
+        },
+        {
+          "name": "test_execution_review_alone_does_not_enable_loading_python",
+          "line": 106
+        },
+        {
+          "name": "test_wrong_adapter_type_is_rejected",
+          "line": 112
+        },
+        {
+          "name": "test_paper_retrieval_reads_text_without_importing_code",
+          "line": 117
+        },
+        {
+          "name": "test_types_share_no_source_execution_or_file_extensions",
+          "line": 122
+        },
+        {
+          "name": "test_source_path_traversal_and_unknown_location_are_rejected",
+          "line": 131
+        },
+        {
+          "name": "test_non_python_algorithm_source_is_read_only",
+          "line": 139
+        },
+        {
+          "name": "test_empty_queries_and_invalid_limits_are_rejected",
+          "line": 145
+        },
+        {
+          "name": "test_invalid_python_and_pdf_sources_have_clean_parser_errors",
+          "line": 151
+        },
+        {
+          "name": "failing_reader",
+          "line": 157
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_all_adapters_share_the_interface_and_default_to_no_execution",
+          "line": 24
+        },
+        {
+          "name": "test_lean_declarations_retain_namespace_context_and_provenance",
+          "line": 33
+        },
+        {
+          "name": "test_nested_comments_and_strings_cannot_invent_declarations",
+          "line": 46
+        },
+        {
+          "name": "test_scope_end_does_not_leak_namespace_or_variables",
+          "line": 56
+        },
+        {
+          "name": "test_placeholder_and_axiom_are_not_marked_as_verified",
+          "line": 63
+        },
+        {
+          "name": "test_named_argument_assignment_does_not_truncate_theorem_signature",
+          "line": 69
+        },
+        {
+          "name": "test_single_command_context_does_not_leak_to_later_theorems",
+          "line": 77
+        },
+        {
+          "name": "test_stable_root_imports_exclude_experimental_and_example_modules",
+          "line": 85
+        },
+        {
+          "name": "test_python_is_ast_only_until_host_supplies_approved_callables",
+          "line": 94
+        },
+        {
+          "name": "test_execution_review_alone_does_not_enable_loading_python",
+          "line": 106
+        },
+        {
+          "name": "test_wrong_adapter_type_is_rejected",
+          "line": 112
+        },
+        {
+          "name": "test_paper_retrieval_reads_text_without_importing_code",
+          "line": 117
+        },
+        {
+          "name": "test_types_share_no_source_execution_or_file_extensions",
+          "line": 122
+        },
+        {
+          "name": "test_source_path_traversal_and_unknown_location_are_rejected",
+          "line": 131
+        },
+        {
+          "name": "test_non_python_algorithm_source_is_read_only",
+          "line": 139
+        },
+        {
+          "name": "test_empty_queries_and_invalid_limits_are_rejected",
+          "line": 145
+        },
+        {
+          "name": "test_invalid_python_and_pdf_sources_have_clean_parser_errors",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_library_cli.py",
+      "sha256": "a45de7d51eb152e14c4a386c16d4324feebd2be6692ff346802beba1a0deba5a",
+      "definitions": [
+        {
+          "name": "LibraryCliTests",
+          "line": 16
+        },
+        {
+          "name": "setUp",
+          "line": 17
+        },
+        {
+          "name": "cli",
+          "line": 21
+        },
+        {
+          "name": "test_register_list_show_and_filter",
+          "line": 30
+        },
+        {
+          "name": "test_duplicate_registration_returns_error_and_preserves_data",
+          "line": 45
+        },
+        {
+          "name": "test_register_requires_metadata_and_unknown_name_is_clean_error",
+          "line": 54
+        },
+        {
+          "name": "test_unknown_license_is_not_reported_as_reusable",
+          "line": 60
+        },
+        {
+          "name": "test_invalid_metadata_and_filter_are_rejected",
+          "line": 67
+        },
+        {
+          "name": "test_local_theorem_retrieval_and_exclusive_index_export",
+          "line": 74
+        },
+        {
+          "name": "test_actual_econcslib_registration_metadata",
+          "line": 86
+        },
+        {
+          "name": "test_console_entry_point_supports_library_commands",
+          "line": 92
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_register_list_show_and_filter",
+          "line": 30
+        },
+        {
+          "name": "test_duplicate_registration_returns_error_and_preserves_data",
+          "line": 45
+        },
+        {
+          "name": "test_register_requires_metadata_and_unknown_name_is_clean_error",
+          "line": 54
+        },
+        {
+          "name": "test_unknown_license_is_not_reported_as_reusable",
+          "line": 60
+        },
+        {
+          "name": "test_invalid_metadata_and_filter_are_rejected",
+          "line": 67
+        },
+        {
+          "name": "test_local_theorem_retrieval_and_exclusive_index_export",
+          "line": 74
+        },
+        {
+          "name": "test_actual_econcslib_registration_metadata",
+          "line": 86
+        },
+        {
+          "name": "test_console_entry_point_supports_library_commands",
+          "line": 92
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_library_discovery.py",
+      "sha256": "286e9593793a321ecec0b22bede988e1cbd7630e44a1cec6b693d382a4ce825a",
+      "definitions": [
+        {
+          "name": "LibraryDiscoveryTests",
+          "line": 7
+        },
+        {
+          "name": "test_lean_toolchain_and_direct_dependencies_are_read_statically",
+          "line": 8
+        },
+        {
+          "name": "test_python_configuration_is_never_imported",
+          "line": 17
+        },
+        {
+          "name": "test_license_presence_does_not_imply_verified_permission",
+          "line": 26
+        },
+        {
+          "name": "test_paper_and_unknown_sources_are_distinguished",
+          "line": 34
+        },
+        {
+          "name": "test_missing_path_is_rejected",
+          "line": 41
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_lean_toolchain_and_direct_dependencies_are_read_statically",
+          "line": 8
+        },
+        {
+          "name": "test_python_configuration_is_never_imported",
+          "line": 17
+        },
+        {
+          "name": "test_license_presence_does_not_imply_verified_permission",
+          "line": 26
+        },
+        {
+          "name": "test_paper_and_unknown_sources_are_distinguished",
+          "line": 34
+        },
+        {
+          "name": "test_missing_path_is_rejected",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_library_econcslib.py",
+      "sha256": "0333f185842f0d30bd8fd2c3730d516a960f97a1881757a90fd051cb8dcf8abf",
+      "definitions": [
+        {
+          "name": "EconCSLibMetadataTests",
+          "line": 8
+        },
+        {
+          "name": "test_repository_identity_and_pinned_revision_are_verified",
+          "line": 9
+        },
+        {
+          "name": "test_lean_library_is_not_a_python_solver",
+          "line": 15
+        },
+        {
+          "name": "test_license_is_verified_with_pinned_evidence",
+          "line": 23
+        },
+        {
+          "name": "test_toolchain_dependencies_and_scope_are_explicit",
+          "line": 31
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_repository_identity_and_pinned_revision_are_verified",
+          "line": 9
+        },
+        {
+          "name": "test_lean_library_is_not_a_python_solver",
+          "line": 15
+        },
+        {
+          "name": "test_license_is_verified_with_pinned_evidence",
+          "line": 23
+        },
+        {
+          "name": "test_toolchain_dependencies_and_scope_are_explicit",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_library_models.py",
+      "sha256": "fe6726e26c820cda4d6616e1d416667a99ad52695b0b7ba2f31bbcdbfe0c5837",
+      "definitions": [
+        {
+          "name": "LibraryModelTests",
+          "line": 8
+        },
+        {
+          "name": "test_minimal_unknown_metadata_is_explicit",
+          "line": 9
+        },
+        {
+          "name": "test_all_required_fields_and_json_round_trip",
+          "line": 16
+        },
+        {
+          "name": "test_unknown_license_cannot_claim_reuse",
+          "line": 22
+        },
+        {
+          "name": "test_named_license_needs_verification_and_evidence",
+          "line": 27
+        },
+        {
+          "name": "test_invalid_names_types_and_commits_are_rejected",
+          "line": 34
+        },
+        {
+          "name": "test_invalid_schema_and_unknown_fields_are_rejected",
+          "line": 39
+        },
+        {
+          "name": "test_known_python_and_lean_languages_cannot_be_interchanged",
+          "line": 44
+        },
+        {
+          "name": "test_metadata_snapshots_are_independent",
+          "line": 49
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_minimal_unknown_metadata_is_explicit",
+          "line": 9
+        },
+        {
+          "name": "test_all_required_fields_and_json_round_trip",
+          "line": 16
+        },
+        {
+          "name": "test_unknown_license_cannot_claim_reuse",
+          "line": 22
+        },
+        {
+          "name": "test_named_license_needs_verification_and_evidence",
+          "line": 27
+        },
+        {
+          "name": "test_invalid_names_types_and_commits_are_rejected",
+          "line": 34
+        },
+        {
+          "name": "test_invalid_schema_and_unknown_fields_are_rejected",
+          "line": 39
+        },
+        {
+          "name": "test_known_python_and_lean_languages_cannot_be_interchanged",
+          "line": 44
+        },
+        {
+          "name": "test_metadata_snapshots_are_independent",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_library_registry.py",
+      "sha256": "028d9f79010f9c48a21c8afd02fb1566dedb1baac703d686bcff5f61f8fc28b4",
+      "definitions": [
+        {
+          "name": "LibraryRegistryTests",
+          "line": 8
+        },
+        {
+          "name": "setUp",
+          "line": 9
+        },
+        {
+          "name": "test_registration_persists_across_instances",
+          "line": 14
+        },
+        {
+          "name": "test_empty_registry_is_read_only",
+          "line": 21
+        },
+        {
+          "name": "test_duplicate_case_insensitive_name_cannot_overwrite",
+          "line": 25
+        },
+        {
+          "name": "test_query_and_combined_domain_type_filtering",
+          "line": 32
+        },
+        {
+          "name": "test_unknown_resource_raises_clear_error",
+          "line": 42
+        },
+        {
+          "name": "test_corrupt_registry_file_is_not_silently_ignored",
+          "line": 46
+        },
+        {
+          "name": "test_unknown_license_survives_persistence_without_permission",
+          "line": 52
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_registration_persists_across_instances",
+          "line": 14
+        },
+        {
+          "name": "test_empty_registry_is_read_only",
+          "line": 21
+        },
+        {
+          "name": "test_duplicate_case_insensitive_name_cannot_overwrite",
+          "line": 25
+        },
+        {
+          "name": "test_query_and_combined_domain_type_filtering",
+          "line": 32
+        },
+        {
+          "name": "test_unknown_resource_raises_clear_error",
+          "line": 42
+        },
+        {
+          "name": "test_corrupt_registry_file_is_not_silently_ignored",
+          "line": 46
+        },
+        {
+          "name": "test_unknown_license_survives_persistence_without_permission",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_llm.py",
+      "sha256": "aa5012ecf08e6ca1765fcc5ad4fbd0fb0c7edac5f504d48434a60ade38b9b1bc",
+      "definitions": [
+        {
+          "name": "LLMTests",
+          "line": 13
+        },
+        {
+          "name": "setUp",
+          "line": 14
+        },
+        {
+          "name": "test_mock_is_deterministic_and_uses_last_user_message",
+          "line": 18
+        },
+        {
+          "name": "test_invalid_messages_are_rejected",
+          "line": 30
+        },
+        {
+          "name": "test_factory_selects_real_adapter",
+          "line": 38
+        },
+        {
+          "name": "test_http_request_and_unified_response",
+          "line": 41
+        },
+        {
+          "name": "test_http_and_connection_errors_do_not_leak_secrets",
+          "line": 55
+        },
+        {
+          "name": "test_bad_responses_are_rejected",
+          "line": 63
+        },
+        {
+          "name": "test_response_size_limit_is_enforced",
+          "line": 70
+        },
+        {
+          "name": "test_redirect_handler_refuses_forwarding_credentials",
+          "line": 76
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_mock_is_deterministic_and_uses_last_user_message",
+          "line": 18
+        },
+        {
+          "name": "test_invalid_messages_are_rejected",
+          "line": 30
+        },
+        {
+          "name": "test_factory_selects_real_adapter",
+          "line": 38
+        },
+        {
+          "name": "test_http_request_and_unified_response",
+          "line": 41
+        },
+        {
+          "name": "test_http_and_connection_errors_do_not_leak_secrets",
+          "line": 55
+        },
+        {
+          "name": "test_bad_responses_are_rejected",
+          "line": 63
+        },
+        {
+          "name": "test_response_size_limit_is_enforced",
+          "line": 70
+        },
+        {
+          "name": "test_redirect_handler_refuses_forwarding_credentials",
+          "line": 76
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_models.py",
+      "sha256": "bafe410dc5f08e8163b24da52a43e3e598c9c6f850efc4ecfa7a1b8086df2ff8",
+      "definitions": [
+        {
+          "name": "ModelTests",
+          "line": 10
+        },
+        {
+          "name": "test_project_and_asset_round_trip_through_json",
+          "line": 11
+        },
+        {
+          "name": "test_default_ids_and_lists_are_independent",
+          "line": 20
+        },
+        {
+          "name": "test_duplicate_asset_path_or_id_is_rejected",
+          "line": 26
+        },
+        {
+          "name": "test_invalid_project_values_are_rejected",
+          "line": 33
+        },
+        {
+          "name": "test_invalid_dataset_values_are_rejected",
+          "line": 38
+        },
+        {
+          "name": "test_invalid_manifests_are_rejected",
+          "line": 43
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_project_and_asset_round_trip_through_json",
+          "line": 11
+        },
+        {
+          "name": "test_default_ids_and_lists_are_independent",
+          "line": 20
+        },
+        {
+          "name": "test_duplicate_asset_path_or_id_is_rejected",
+          "line": 26
+        },
+        {
+          "name": "test_invalid_project_values_are_rejected",
+          "line": 33
+        },
+        {
+          "name": "test_invalid_dataset_values_are_rejected",
+          "line": 38
+        },
+        {
+          "name": "test_invalid_manifests_are_rejected",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_optimization_dp.py",
+      "sha256": "4b93c10eb6f9ae38fee83d2a8929a539dc35ed0e8d408a0cac8f275fab8bf85d",
+      "definitions": [
+        {
+          "name": "OptimizationDPTests",
+          "line": 10
+        },
+        {
+          "name": "test_one_period_instance_matches_hand_calculation",
+          "line": 11
+        },
+        {
+          "name": "test_two_period_stochastic_bellman_recursion_matches_hand_values",
+          "line": 17
+        },
+        {
+          "name": "test_values_match_independent_small_brute_force_recursion",
+          "line": 26
+        },
+        {
+          "name": "test_terminal_boundary_and_zero_capacity",
+          "line": 45
+        },
+        {
+          "name": "test_exact_reachable_state_layers_are_closed_under_all_actions",
+          "line": 52
+        },
+        {
+          "name": "test_deterministic_lexicographic_ties_do_not_use_a_tolerance_to_worsen_cost",
+          "line": 63
+        },
+        {
+          "name": "test_solver_is_not_hardwired_to_two_product_inventory",
+          "line": 70
+        },
+        {
+          "name": "test_resource_limits_fail_explicitly_without_truncating_a_solution",
+          "line": 85
+        },
+        {
+          "name": "test_invalid_solver_config_is_rejected",
+          "line": 90
+        },
+        {
+          "name": "oracle",
+          "line": 29
+        },
+        {
+          "name": "OneDimensionModel",
+          "line": 71
+        },
+        {
+          "name": "feasible_actions",
+          "line": 77
+        },
+        {
+          "name": "outcomes",
+          "line": 78
+        },
+        {
+          "name": "transition",
+          "line": 79
+        },
+        {
+          "name": "stage_cost",
+          "line": 80
+        },
+        {
+          "name": "terminal_cost",
+          "line": 81
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_one_period_instance_matches_hand_calculation",
+          "line": 11
+        },
+        {
+          "name": "test_two_period_stochastic_bellman_recursion_matches_hand_values",
+          "line": 17
+        },
+        {
+          "name": "test_values_match_independent_small_brute_force_recursion",
+          "line": 26
+        },
+        {
+          "name": "test_terminal_boundary_and_zero_capacity",
+          "line": 45
+        },
+        {
+          "name": "test_exact_reachable_state_layers_are_closed_under_all_actions",
+          "line": 52
+        },
+        {
+          "name": "test_deterministic_lexicographic_ties_do_not_use_a_tolerance_to_worsen_cost",
+          "line": 63
+        },
+        {
+          "name": "test_solver_is_not_hardwired_to_two_product_inventory",
+          "line": 70
+        },
+        {
+          "name": "test_resource_limits_fail_explicitly_without_truncating_a_solution",
+          "line": 85
+        },
+        {
+          "name": "test_invalid_solver_config_is_rejected",
+          "line": 90
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_optimization_model.py",
+      "sha256": "a9c88b04bfeea709343fecc20d79b57045b11feb6f33212b54156ddaa1ab4a9e",
+      "definitions": [
+        {
+          "name": "OptimizationModelTests",
+          "line": 9
+        },
+        {
+          "name": "test_shared_capacity_and_nonnegative_integer_feasible_domain",
+          "line": 10
+        },
+        {
+          "name": "test_zero_order_capacity_is_valid",
+          "line": 18
+        },
+        {
+          "name": "test_lost_sales_transition_has_no_hidden_inventory_truncation",
+          "line": 22
+        },
+        {
+          "name": "test_cost_uses_order_end_inventory_and_lost_units",
+          "line": 27
+        },
+        {
+          "name": "test_terminal_cost_and_variable_descriptors",
+          "line": 32
+        },
+        {
+          "name": "test_invalid_inventory_parameters_are_rejected",
+          "line": 38
+        },
+        {
+          "name": "test_independent_joint_probabilities",
+          "line": 43
+        },
+        {
+          "name": "test_supported_distributions_are_finite_and_reproducible",
+          "line": 50
+        },
+        {
+          "name": "test_bad_probability_mass_duplicate_values_and_nonfinite_laws_fail",
+          "line": 60
+        },
+        {
+          "name": "test_hash_is_order_independent_and_tracks_model_parameters",
+          "line": 65
+        },
+        {
+          "name": "test_configuration_is_detached_from_mutable_inputs",
+          "line": 71
+        },
+        {
+          "name": "test_model_and_parameters_can_be_constructed_without_a_solver",
+          "line": 79
+        },
+        {
+          "name": "test_categorical_roundoff_normalization_is_idempotent",
+          "line": 85
+        },
+        {
+          "name": "test_terminal_cost_overflow_is_an_explicit_validation_error",
+          "line": 92
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_shared_capacity_and_nonnegative_integer_feasible_domain",
+          "line": 10
+        },
+        {
+          "name": "test_zero_order_capacity_is_valid",
+          "line": 18
+        },
+        {
+          "name": "test_lost_sales_transition_has_no_hidden_inventory_truncation",
+          "line": 22
+        },
+        {
+          "name": "test_cost_uses_order_end_inventory_and_lost_units",
+          "line": 27
+        },
+        {
+          "name": "test_terminal_cost_and_variable_descriptors",
+          "line": 32
+        },
+        {
+          "name": "test_invalid_inventory_parameters_are_rejected",
+          "line": 38
+        },
+        {
+          "name": "test_independent_joint_probabilities",
+          "line": 43
+        },
+        {
+          "name": "test_supported_distributions_are_finite_and_reproducible",
+          "line": 50
+        },
+        {
+          "name": "test_bad_probability_mass_duplicate_values_and_nonfinite_laws_fail",
+          "line": 60
+        },
+        {
+          "name": "test_hash_is_order_independent_and_tracks_model_parameters",
+          "line": 65
+        },
+        {
+          "name": "test_configuration_is_detached_from_mutable_inputs",
+          "line": 71
+        },
+        {
+          "name": "test_model_and_parameters_can_be_constructed_without_a_solver",
+          "line": 79
+        },
+        {
+          "name": "test_categorical_roundoff_normalization_is_idempotent",
+          "line": 85
+        },
+        {
+          "name": "test_terminal_cost_overflow_is_an_explicit_validation_error",
+          "line": 92
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_research_agent.py",
+      "sha256": "3788defc6eb92b11a8a8432463cff3bb76003df9cc21b8f78f006c700d4987b8",
+      "definitions": [
+        {
+          "name": "ResearchAgentTests",
+          "line": 18
+        },
+        {
+          "name": "test_second_turn_receives_first_question_and_answer",
+          "line": 19
+        },
+        {
+          "name": "test_restart_recovers_history",
+          "line": 31
+        },
+        {
+          "name": "test_projects_and_sessions_do_not_share_conversations",
+          "line": 38
+        },
+        {
+          "name": "test_default_mock_needs_no_key_and_never_connects",
+          "line": 46
+        },
+        {
+          "name": "test_simulated_openai_compatible_response_persists_and_resumes",
+          "line": 54
+        },
+        {
+          "name": "test_llm_failure_is_saved_without_secret_or_fake_completion",
+          "line": 78
+        },
+        {
+          "name": "test_history_limit_and_long_answers_stay_within_global_budget",
+          "line": 94
+        },
+        {
+          "name": "test_history_count_omissions_are_reported",
+          "line": 104
+        },
+        {
+          "name": "test_unfounded_reply_has_saved_critic_findings",
+          "line": 112
+        },
+        {
+          "name": "test_legacy_csv_workflow_and_record_contract_remain_unchanged",
+          "line": 120
+        },
+        {
+          "name": "test_invalid_model_response_is_persisted_as_failure",
+          "line": 131
+        },
+        {
+          "name": "test_critic_failure_is_saved_with_its_model_response",
+          "line": 139
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_second_turn_receives_first_question_and_answer",
+          "line": 19
+        },
+        {
+          "name": "test_restart_recovers_history",
+          "line": 31
+        },
+        {
+          "name": "test_projects_and_sessions_do_not_share_conversations",
+          "line": 38
+        },
+        {
+          "name": "test_default_mock_needs_no_key_and_never_connects",
+          "line": 46
+        },
+        {
+          "name": "test_simulated_openai_compatible_response_persists_and_resumes",
+          "line": 54
+        },
+        {
+          "name": "test_llm_failure_is_saved_without_secret_or_fake_completion",
+          "line": 78
+        },
+        {
+          "name": "test_history_limit_and_long_answers_stay_within_global_budget",
+          "line": 94
+        },
+        {
+          "name": "test_history_count_omissions_are_reported",
+          "line": 104
+        },
+        {
+          "name": "test_unfounded_reply_has_saved_critic_findings",
+          "line": 112
+        },
+        {
+          "name": "test_legacy_csv_workflow_and_record_contract_remain_unchanged",
+          "line": 120
+        },
+        {
+          "name": "test_invalid_model_response_is_persisted_as_failure",
+          "line": 131
+        },
+        {
+          "name": "test_critic_failure_is_saved_with_its_model_response",
+          "line": 139
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_research_cli.py",
+      "sha256": "c00b1ad7074bf42a79e9f20d905d1bc290e99aabbe2f2e79019c6ed39717db3c",
+      "definitions": [
+        {
+          "name": "ResearchCliTests",
+          "line": 17
+        },
+        {
+          "name": "setUp",
+          "line": 18
+        },
+        {
+          "name": "cli",
+          "line": 29
+        },
+        {
+          "name": "test_no_command_help_and_version_start",
+          "line": 38
+        },
+        {
+          "name": "test_run_and_show_research_record",
+          "line": 44
+        },
+        {
+          "name": "test_existing_project_manifest_is_read_without_modification",
+          "line": 55
+        },
+        {
+          "name": "test_existing_output_is_refused",
+          "line": 64
+        },
+        {
+          "name": "test_invalid_inputs_and_bad_record_return_clean_errors",
+          "line": 72
+        },
+        {
+          "name": "test_question_output_and_project_options_are_validated",
+          "line": 82
+        },
+        {
+          "name": "test_real_provider_configuration_does_not_trigger_network",
+          "line": 88
+        },
+        {
+          "name": "test_installed_module_runs_from_another_directory_and_record_reopens",
+          "line": 98
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_no_command_help_and_version_start",
+          "line": 38
+        },
+        {
+          "name": "test_run_and_show_research_record",
+          "line": 44
+        },
+        {
+          "name": "test_existing_project_manifest_is_read_without_modification",
+          "line": 55
+        },
+        {
+          "name": "test_existing_output_is_refused",
+          "line": 64
+        },
+        {
+          "name": "test_invalid_inputs_and_bad_record_return_clean_errors",
+          "line": 72
+        },
+        {
+          "name": "test_question_output_and_project_options_are_validated",
+          "line": 82
+        },
+        {
+          "name": "test_real_provider_configuration_does_not_trigger_network",
+          "line": 88
+        },
+        {
+          "name": "test_installed_module_runs_from_another_directory_and_record_reopens",
+          "line": 98
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_research_critic.py",
+      "sha256": "1ca185fefd831e1efb68b96a9d676c7c113c8b10ad9af46be1df2096235b70c6",
+      "definitions": [
+        {
+          "name": "ResearchCriticTests",
+          "line": 6
+        },
+        {
+          "name": "setUp",
+          "line": 7
+        },
+        {
+          "name": "evaluate",
+          "line": 12
+        },
+        {
+          "name": "test_explicit_assumptions_valid_evidence_and_limits_pass",
+          "line": 15
+        },
+        {
+          "name": "test_missing_assumptions_evidence_and_uncertainty_are_flagged",
+          "line": 20
+        },
+        {
+          "name": "test_nonexistent_citation_requires_review",
+          "line": 24
+        },
+        {
+          "name": "test_obvious_metric_conflict_is_detected",
+          "line": 29
+        },
+        {
+          "name": "test_universal_claim_from_finite_data_requires_review",
+          "line": 33
+        },
+        {
+          "name": "test_honest_insufficient_evidence_is_not_a_correctness_failure",
+          "line": 37
+        },
+        {
+          "name": "test_blank_section_headings_do_not_count_as_checks",
+          "line": 42
+        },
+        {
+          "name": "test_malformed_source_citation_is_reported_as_invalid",
+          "line": 47
+        },
+        {
+          "name": "test_not_just_does_not_negate_a_universal_claim",
+          "line": 51
+        },
+        {
+          "name": "test_unchecked_lean_source_cannot_be_claimed_as_kernel_verified",
+          "line": 55
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_explicit_assumptions_valid_evidence_and_limits_pass",
+          "line": 15
+        },
+        {
+          "name": "test_missing_assumptions_evidence_and_uncertainty_are_flagged",
+          "line": 20
+        },
+        {
+          "name": "test_nonexistent_citation_requires_review",
+          "line": 24
+        },
+        {
+          "name": "test_obvious_metric_conflict_is_detected",
+          "line": 29
+        },
+        {
+          "name": "test_universal_claim_from_finite_data_requires_review",
+          "line": 33
+        },
+        {
+          "name": "test_honest_insufficient_evidence_is_not_a_correctness_failure",
+          "line": 37
+        },
+        {
+          "name": "test_blank_section_headings_do_not_count_as_checks",
+          "line": 42
+        },
+        {
+          "name": "test_malformed_source_citation_is_reported_as_invalid",
+          "line": 47
+        },
+        {
+          "name": "test_not_just_does_not_negate_a_universal_claim",
+          "line": 51
+        },
+        {
+          "name": "test_unchecked_lean_source_cannot_be_claimed_as_kernel_verified",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_research_records.py",
+      "sha256": "430a324d3292fc004e68ea176705ccdfe41c4696005bbfc595df490f280c79c6",
+      "definitions": [
+        {
+          "name": "ResearchRecordTests",
+          "line": 10
+        },
+        {
+          "name": "setUp",
+          "line": 11
+        },
+        {
+          "name": "test_full_record_round_trip",
+          "line": 17
+        },
+        {
+          "name": "test_saved_record_can_be_read_without_the_original_csv",
+          "line": 25
+        },
+        {
+          "name": "test_to_dict_returns_an_independent_snapshot",
+          "line": 31
+        },
+        {
+          "name": "test_record_json_object_key_order_is_not_significant",
+          "line": 38
+        },
+        {
+          "name": "test_bad_schemas_and_provenance_are_rejected",
+          "line": 43
+        },
+        {
+          "name": "test_reordered_steps_and_out_of_order_timestamps_are_rejected",
+          "line": 64
+        },
+        {
+          "name": "test_non_json_mutation_cannot_create_a_saved_record",
+          "line": 74
+        },
+        {
+          "name": "test_saving_existing_output_preserves_the_original_record",
+          "line": 81
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_full_record_round_trip",
+          "line": 17
+        },
+        {
+          "name": "test_saved_record_can_be_read_without_the_original_csv",
+          "line": 25
+        },
+        {
+          "name": "test_to_dict_returns_an_independent_snapshot",
+          "line": 31
+        },
+        {
+          "name": "test_record_json_object_key_order_is_not_significant",
+          "line": 38
+        },
+        {
+          "name": "test_bad_schemas_and_provenance_are_rejected",
+          "line": 43
+        },
+        {
+          "name": "test_reordered_steps_and_out_of_order_timestamps_are_rejected",
+          "line": 64
+        },
+        {
+          "name": "test_non_json_mutation_cannot_create_a_saved_record",
+          "line": 74
+        },
+        {
+          "name": "test_saving_existing_output_preserves_the_original_record",
+          "line": 81
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_research_workflow.py",
+      "sha256": "afa466f063377ef47ee1600d144381cbfb4a2ff470991ae5930985e5ae35d6de",
+      "definitions": [
+        {
+          "name": "ResearchWorkflowTests",
+          "line": 15
+        },
+        {
+          "name": "setUp",
+          "line": 16
+        },
+        {
+          "name": "run_flow",
+          "line": 21
+        },
+        {
+          "name": "test_end_to_end_saved_record_contains_data_analysis_and_interaction",
+          "line": 26
+        },
+        {
+          "name": "test_existing_project_is_cloned_and_unchanged_asset_id_is_reused",
+          "line": 39
+        },
+        {
+          "name": "test_changed_dataset_version_in_existing_project_is_rejected",
+          "line": 50
+        },
+        {
+          "name": "test_output_collision_is_detected_before_import_or_llm",
+          "line": 57
+        },
+        {
+          "name": "test_bad_input_leaves_no_completed_record",
+          "line": 66
+        },
+        {
+          "name": "test_llm_failure_leaves_no_completed_record",
+          "line": 72
+        },
+        {
+          "name": "test_real_provider_is_rejected_before_model_or_import",
+          "line": 79
+        },
+        {
+          "name": "test_config_secret_is_not_saved",
+          "line": 88
+        },
+        {
+          "name": "test_repeated_input_has_same_statistics_and_mock_reply",
+          "line": 93
+        },
+        {
+          "name": "test_empty_question_or_conflicting_project_options_are_rejected",
+          "line": 100
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_end_to_end_saved_record_contains_data_analysis_and_interaction",
+          "line": 26
+        },
+        {
+          "name": "test_existing_project_is_cloned_and_unchanged_asset_id_is_reused",
+          "line": 39
+        },
+        {
+          "name": "test_changed_dataset_version_in_existing_project_is_rejected",
+          "line": 50
+        },
+        {
+          "name": "test_output_collision_is_detected_before_import_or_llm",
+          "line": 57
+        },
+        {
+          "name": "test_bad_input_leaves_no_completed_record",
+          "line": 66
+        },
+        {
+          "name": "test_llm_failure_leaves_no_completed_record",
+          "line": 72
+        },
+        {
+          "name": "test_real_provider_is_rejected_before_model_or_import",
+          "line": 79
+        },
+        {
+          "name": "test_config_secret_is_not_saved",
+          "line": 88
+        },
+        {
+          "name": "test_repeated_input_has_same_statistics_and_mock_reply",
+          "line": 93
+        },
+        {
+          "name": "test_empty_question_or_conflicting_project_options_are_rejected",
+          "line": 100
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\tests\\test_storage.py",
+      "sha256": "12fd6194bef6d5ca31f8b75da7544016c113b58a1d8154fd028ed8ebbf9f1d58",
+      "definitions": [
+        {
+          "name": "StorageTests",
+          "line": 7
+        },
+        {
+          "name": "test_new_json_can_be_loaded_as_project",
+          "line": 8
+        },
+        {
+          "name": "test_existing_file_is_never_overwritten",
+          "line": 14
+        },
+        {
+          "name": "test_bad_serialization_does_not_create_an_output",
+          "line": 20
+        },
+        {
+          "name": "test_bad_project_json_is_rejected",
+          "line": 26
+        }
+      ],
+      "tests": [
+        {
+          "name": "test_new_json_can_be_loaded_as_project",
+          "line": 8
+        },
+        {
+          "name": "test_existing_file_is_never_overwritten",
+          "line": 14
+        },
+        {
+          "name": "test_bad_serialization_does_not_create_an_output",
+          "line": 20
+        },
+        {
+          "name": "test_bad_project_json_is_rejected",
+          "line": 26
+        }
+      ]
+    }
+  ],
+  "test_count": 318
+}

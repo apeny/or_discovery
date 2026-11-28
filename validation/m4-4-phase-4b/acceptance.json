@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "case": "monotonicity",
+      "status": "completed",
+      "parent": {
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "version": 1,
+        "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c"
+      },
+      "new_version": {
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "version": 2,
+        "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+      },
+      "candidate_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\candidate.json",
+      "commit_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry\\projects\\85720e4a-767f-4ea2-9688-a336ab0b6e75\\conjectures\\761b04a9-6219-4732-b378-ba15c34abd87\\versions\\002.json",
+      "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\refinement-report.json",
+      "critic_verdict": "pass_with_limits",
+      "restriction": "no_order_stage_cost_nonincreasing",
+      "original_stencils": 3,
+      "retained_stencils": 2,
+      "witness_membership": [
+        {
+          "assignment": {
+            "stencil": 1
+          },
+          "formal_verification": false,
+          "in_new_domain": false,
+          "reason": "Exact finite stencil index membership; model, predicate, quantifiers and tolerance unchanged.",
+          "source_artifact": {
+            "file_sha256": "4ea2f984705406c054c14c0103fb6a47ba4a15f8b672318d25cafcfa65414bd5",
+            "kind": "counterexample_witness",
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json"
+          },
+          "witness_id": "da08639b-e9b9-43d2-b462-f426954ba433"
+        }
+      ],
+      "regression_run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\search-runs\\4201f283-18f5-470a-aa37-ca80083ebdb0.json",
+      "regression_status": "no_counterexample_in_tested_domain",
+      "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+      "new_real_dp_solves": 1,
+      "source_search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json"
+    },
+    {
+      "case": "submodularity",
+      "status": "no_supported_refinement",
+      "new_version": null,
+      "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\submodularity\\iteration-01\\refinement-report.json",
+      "reason": "no_nonvacuous_model_condition",
+      "new_real_dp_solves": 0,
+      "source_search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\search-runs\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json"
+    }
+  ],
+  "registry_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+  "new_candidate_versions": 1,
+  "new_real_dp_solves": 1,
+  "all_conflicts_retained": true,
+  "human_approvals_created": 0,
+  "formal_verification": false,
+  "real_llm_api_calls": 0,
+  "cli_checks_passed": true,
+  "patch_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\counterexample-search.patch"
+}

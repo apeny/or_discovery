@@ -1,0 +1,41 @@
+{
+  "proof_obligation_hash": "a0588ed3d7a70f2f9c4b5d29280383e4f054e14fe5314d2b39baa30995ce7c82",
+  "assumptions": [
+    {
+      "content_sha256": "83870051d64a7a5b69ba3e79f53a7163ed38fe1dc0ed8438a6c5684e927ed627",
+      "created_at": "2026-11-28T06:18:43.906348+00:00",
+      "payload": {
+        "assumption_content_hash": "4b73e1c30a0020f63b1b641a48da063c1515cf949dda886f794292f9e8fd1e60",
+        "assumption_id": "c0559428-0ea5-4865-a59e-8c7072a37722",
+        "category": "model",
+        "confirmation_record_ref": null,
+        "confirmation_status": "human_confirmed",
+        "formal_ast": {
+          "left": {
+            "node_type": "Variable",
+            "symbol_id": "x"
+          },
+          "node_type": "Inequality",
+          "operator": "ge",
+          "right": {
+            "kind": "integer",
+            "node_type": "Constant",
+            "value": "0"
+          }
+        },
+        "introduced_by": "human",
+        "limitations": [
+          "TEST ONLY synthetic confirmed assumption, not a user review."
+        ],
+        "model_scope_hash": "0c584a04fdb0412ca69257e1f28152fe10a48ace3ade5ef1fb43c88c4dc1a208",
+        "source_claim_locator": null,
+        "source_ref_ids": [],
+        "statement": "TEST ONLY x is nonnegative in the scoped implication."
+      },
+      "project_id": "670be2d8-2eef-4740-9e2c-e53cae330c56",
+      "record_id": "c0559428-0ea5-4865-a59e-8c7072a37722",
+      "record_type": "mathematical_assumption",
+      "schema_version": 1
+    }
+  ]
+}

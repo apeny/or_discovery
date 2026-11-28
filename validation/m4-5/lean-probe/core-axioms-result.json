@@ -1,0 +1,5 @@
+{
+  "exit_code": 0,
+  "stdout": "{\"caption\":\"\",\"data\":\"'proof' does not depend on any axioms\",\"endPos\":{\"column\":6,\"line\":2},\"fileName\":\"<stdin>\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":2},\"severity\":\"information\"}\n{\"caption\":\"\",\"data\":\"proof : 1 = 1\",\"endPos\":{\"column\":6,\"line\":3},\"fileName\":\"<stdin>\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":3},\"severity\":\"information\"}\n",
+  "stderr": ""
+}

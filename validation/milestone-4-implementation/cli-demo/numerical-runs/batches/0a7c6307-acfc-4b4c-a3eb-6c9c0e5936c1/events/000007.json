@@ -1,0 +1,55 @@
+{
+  "index": 7,
+  "configuration": {
+    "capacity": 2,
+    "horizon": 3,
+    "initial_inventory": [
+      0,
+      0
+    ],
+    "order_cost": [
+      0.1,
+      0.1
+    ],
+    "holding_cost": [
+      1.0,
+      1.0
+    ],
+    "lost_sales_cost": [
+      4.0,
+      2.0
+    ],
+    "terminal_inventory_cost": [
+      0.0,
+      0.0
+    ],
+    "demand": [
+      {
+        "family": "binomial",
+        "n": 2,
+        "p": 0.5
+      },
+      {
+        "family": "binomial",
+        "n": 2,
+        "p": 0.5
+      }
+    ]
+  },
+  "grid_parameters": {
+    "capacity": 2,
+    "demand.0": {
+      "family": "binomial",
+      "n": 2,
+      "p": 0.5
+    }
+  },
+  "model_hash": "6a8d2d5a141370932d7c9c6d90d004dc1d78fdaa8821f6e3b2a29de927e71a7d",
+  "started_at": "2026-11-26T15:15:05.330809+00:00",
+  "status": "completed",
+  "experiment_id": "0b0725f2-5d2c-4016-bc68-60b2ea56f070",
+  "record_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\0b0725f2-5d2c-4016-bc68-60b2ea56f070.json",
+  "record_sha256": "6308952807de1d92650ca735f7501ccba75f4b5135ffd54a5bf7776804351ab1",
+  "initial_expected_cost": 6.311328125,
+  "completed_at": "2026-11-26T15:15:05.371697+00:00"
+}

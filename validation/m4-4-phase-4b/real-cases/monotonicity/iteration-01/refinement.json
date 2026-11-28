@@ -1,0 +1,87 @@
+{
+  "content_sha256": "0b83803f02581b91231cfd96c2806451b8c131b292c059cd9a7c4c87b17adb8f",
+  "created_at": "2026-11-28T05:11:52.095327+00:00",
+  "payload": {
+    "author": {
+      "identifier": "phase4b-offline-refinement",
+      "kind": "system"
+    },
+    "changes": [
+      {
+        "after_subtree_hash": "4d8e4e5e847d1943e19db5e40fb1d57cd4389fddc9608e3b5e5e3b8a84d42918",
+        "before_subtree_hash": "58c64ceeb6ca45187f42bcc474bbbd2782c8026644c2200ad3777484fd1d98e6",
+        "change_kind": "quantifier",
+        "path": "/formal_ast",
+        "reason": "Select the exact finite domain of supplied model-derived conditions; retain the complete original predicate and all evidence."
+      },
+      {
+        "after_subtree_hash": "4b7b0761fadca0e66c581b30f4af12f45adf46ddb0fa6042ca955903deee6332",
+        "before_subtree_hash": "63d40fcec70e523e855acd8f839c2f46359943a56f642e936e045b730daf3ba8",
+        "change_kind": "wording",
+        "path": "/mathematical_statement",
+        "reason": "Select the exact finite domain of supplied model-derived conditions; retain the complete original predicate and all evidence."
+      },
+      {
+        "after_subtree_hash": "9d46ab78dc3f350de89c657ad40b2e8ce4280c0002e409da99ee43a9944ff24b",
+        "before_subtree_hash": "75c5a4834f31783a5536267af1e769a42c2af2ecbe2a88d33c028adb19c7e0a8",
+        "change_kind": "wording",
+        "path": "/natural_language",
+        "reason": "Select the exact finite domain of supplied model-derived conditions; retain the complete original predicate and all evidence."
+      },
+      {
+        "after_subtree_hash": "ae4827781e2bb87f993ae5b79ffa44d3ee6ef6595d8de01ad11f7bd4695b361d",
+        "before_subtree_hash": "2dc2c5194db92e87971bb814ac7d20696aa3b8315f57b695cdad45f9eb270c7b",
+        "change_kind": "quantifier",
+        "path": "/quantifiers",
+        "reason": "Select the exact finite domain of supplied model-derived conditions; retain the complete original predicate and all evidence."
+      }
+    ],
+    "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+    "generation_run_id": "97d59cf2-ba3d-4821-a855-19bb9295ef3f",
+    "new_bundle_ref": {
+      "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+      "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+      "record_type": "evidence_bundle"
+    },
+    "new_evidence_ref_ids": [],
+    "new_status": "draft",
+    "new_version": {
+      "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500",
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 2
+    },
+    "original_bundle_ref": {
+      "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+      "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+      "record_type": "evidence_bundle"
+    },
+    "original_version": {
+      "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 1
+    },
+    "reason": "Propose the supplied model-identity-based domain condition; sufficiency remains unproved and requires bounded regression.",
+    "refinement_id": "531a6feb-628f-4338-bcd7-bad0b3e0cd8e",
+    "retained_conflict_ref_ids": [
+      "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+      "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+    ],
+    "trigger": "counterexample",
+    "triggering_record_refs": [
+      {
+        "content_sha256": "04ee2d0fc5941e26d3978af4a05decec503b17cdc499d51019c9bf9c39ccb3c2",
+        "record_id": "198ad4d2-25b4-435b-9517-d312a7072f4a",
+        "record_type": "refinement_counterexample_snapshot"
+      },
+      {
+        "content_sha256": "eb7989bb4ceb79185c7461c62dd83a7e7d001eef389955345141e67ff1ac900f",
+        "record_id": "94d82993-8d67-43e2-98d7-1cd774e003f3",
+        "record_type": "counterexample_structure_analysis"
+      }
+    ]
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "531a6feb-628f-4338-bcd7-bad0b3e0cd8e",
+  "record_type": "conjecture_refinement",
+  "schema_version": 1
+}

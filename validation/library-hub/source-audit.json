@@ -1,0 +1,32 @@
+{
+  "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+  "source_files": 848,
+  "lean_files_total": 220,
+  "stable_files_including_root": 120,
+  "stable_declarations": 2175,
+  "stable_kinds": {
+    "structure": 53,
+    "def": 719,
+    "theorem": 890,
+    "abbrev": 79,
+    "instance": 43,
+    "class": 3,
+    "inductive": 15,
+    "lemma": 373
+  },
+  "stable_proof_status": {
+    "not-checked": 2175
+  },
+  "all_declarations": 4209,
+  "declarations_by_surface": {
+    "stable": 2175,
+    "example": 352,
+    "unexported": 130,
+    "experimental": 1552
+  },
+  "all_proof_status": {
+    "not-checked": 4167,
+    "contains-placeholder": 42
+  },
+  "review_method": "static source scanning and selected manual reading; no Lean build or external script execution"
+}

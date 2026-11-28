@@ -1,0 +1,8 @@
+{
+  "primary_cases": 2,
+  "runs": 3,
+  "historical_rechecks": 3,
+  "new_original_conjecture_witnesses": 0,
+  "determinism": true,
+  "cli": true
+}

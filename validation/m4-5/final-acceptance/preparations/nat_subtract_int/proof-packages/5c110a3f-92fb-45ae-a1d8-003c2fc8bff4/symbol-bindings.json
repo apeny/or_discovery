@@ -1,0 +1,53 @@
+{
+  "proof_obligation_hash": "629cc5b629e542c05de46c573e10daf67dcfa2707ac29e20674d8628662d9cdd",
+  "functions": [],
+  "definitions": [
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Bool"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Int"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Nat"
+    }
+  ],
+  "type_map": {
+    "/expression": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Int"
+      }
+    },
+    "/expression/left/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/left/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Int"
+      }
+    }
+  }
+}

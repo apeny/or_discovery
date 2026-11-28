@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.experiments",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--help"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": "usage: python -m or_discovery.experiments [-h] [--root ROOT]\n                                          {run,batch,show,list,batch-show,reproduce,reproduce-batch,export,export-batch,compare,link}\n                                          ...\n\nM4 finite inventory DP and reproducible numerical experiments\n\npositional arguments:\n  {run,batch,show,list,batch-show,reproduce,reproduce-batch,export,export-batch,compare,link}\n    run                 solve one explicit configuration and save a NEW\n                        numerical record\n    batch               validate and run a bounded Cartesian parameter grid\n    link                explicitly append numerical evidence to Research\n                        Memory and/or a chosen graph\n\noptions:\n  -h, --help            show this help message and exit\n  --root ROOT\n"
+}

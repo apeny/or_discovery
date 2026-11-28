@@ -1,0 +1,103 @@
+{
+  "content_sha256": "a18116d0da467e28c292886e973a25ad80b43ba4dd30032041d805d60253f0d1",
+  "created_at": "2026-11-28T01:09:21.877106+00:00",
+  "payload": {
+    "advisory_generation_run_ref": null,
+    "bundle_ref": {
+      "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+      "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+      "record_type": "evidence_bundle"
+    },
+    "candidate": {
+      "candidate_content_hash": "3b9a1b5ffe6967a5aa0f5e0a0b6da413a8a93256036955c2d3ed32bc0db12565",
+      "conjecture_id": "ca506327-70a2-402f-bc76-b2fad530a102",
+      "version": 1
+    },
+    "checks": {
+      "assumption_completeness": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "counterexample_conflict": {
+        "finding_ids": [
+          "f:8231f1958d856b2b05b2e134"
+        ],
+        "reason": "At least one listed case has supporting saved data; another case failing does not refute this existential statement.",
+        "status": "pass"
+      },
+      "coverage_and_precision": {
+        "finding_ids": [
+          "f:ac7f1955344b223d5bc1b1e6"
+        ],
+        "reason": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+        "status": "pass"
+      },
+      "evidence_consistency": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "mathematical_expression": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "model_compatibility": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "provenance_and_freshness": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "quantifiers": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "structure": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      }
+    },
+    "counterexample_result_ref": null,
+    "critic_report_id": "fa6e9235-0a4b-4b1e-85c8-afb939b8f352",
+    "critic_source_hash": "32f4d1c48ac1ef77de8aaf39c27713d9546f2e5f53fbbc85b4b7c9dd5d6c4d32",
+    "critic_version": "1.0.0",
+    "evidence_level": "experimentally_observed",
+    "findings": [
+      {
+        "ast_path": null,
+        "code": "finite_numerical_evidence_only",
+        "evidence_ref_ids": [],
+        "finding_id": "f:ac7f1955344b223d5bc1b1e6",
+        "message": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+        "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+        "severity": "info"
+      },
+      {
+        "ast_path": null,
+        "code": "single_violation_does_not_refute_exists",
+        "evidence_ref_ids": [
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+        ],
+        "finding_id": "f:8231f1958d856b2b05b2e134",
+        "message": "At least one listed case has supporting saved data; another case failing does not refute this existential statement.",
+        "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+        "severity": "info"
+      }
+    ],
+    "formal_verification": false,
+    "method": "deterministic_rules",
+    "recommendation": "Retain all evidence. Resolve failed/undecided checks in a new version; acceptance only permits bounded future testing.",
+    "verdict": "pass_with_limits"
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "fa6e9235-0a4b-4b1e-85c8-afb939b8f352",
+  "record_type": "conjecture_critic_report",
+  "schema_version": 1
+}

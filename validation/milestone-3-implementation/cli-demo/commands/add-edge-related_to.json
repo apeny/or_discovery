@@ -1,0 +1,44 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "add-edge",
+    "--file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\inputs\\edge-1.json",
+    "--project-id",
+    "4869d9a3-6856-4465-9d93-cc24c6c736bf"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "schema_version": 1,
+    "record_type": "graph_edge",
+    "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+    "source_id": "d87caa04-94e6-43a5-84fb-6146811bd6ab",
+    "target_id": "5b061c5d-cf85-4aad-a52e-0924ecf6eb94",
+    "relation": "related_to",
+    "sources": [
+      {
+        "source_id": "validation:technical-note",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\associated-note.md",
+        "sha256": "70a4fcb91e12c2152ada1f15a5211ad2783a47ab78759007f8f1d3be77158492",
+        "repository_url": "unknown",
+        "commit_hash": "unknown",
+        "locator": "local technical validation note; not a publication",
+        "license": "unknown",
+        "source_url": "unknown"
+      }
+    ],
+    "evidence_level": "source_declared",
+    "metadata": {
+      "validation_fixture": true,
+      "relationship_is_proof": false
+    },
+    "id": "d9afdab2-8a4d-4f1c-bb9d-0f2255dfc054",
+    "created_at": "2026-11-26T12:34:09.936977+00:00"
+  }
+}

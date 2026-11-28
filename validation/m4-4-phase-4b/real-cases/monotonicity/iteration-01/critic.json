@@ -1,0 +1,214 @@
+{
+  "report": {
+    "content_sha256": "bd301301ae125758379bd8801455963b78ac88e3afbc37be1023ee4e32ba5a7f",
+    "created_at": "2026-11-28T05:11:52.112283+00:00",
+    "payload": {
+      "advisory_generation_run_ref": null,
+      "bundle_ref": {
+        "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+        "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+        "record_type": "evidence_bundle"
+      },
+      "candidate": {
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "version": 2,
+        "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+      },
+      "checks": {
+        "assumption_completeness": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "counterexample_conflict": {
+          "finding_ids": [
+            "f:cfe061cd565e0c6c59c29fff",
+            "f:30ad05527dcc4626678c46b4"
+          ],
+          "reason": "The matched saved finite comparisons do not contain an applicable numerical conflict.",
+          "status": "pass"
+        },
+        "coverage_and_precision": {
+          "finding_ids": [
+            "f:ac7f1955344b223d5bc1b1e6"
+          ],
+          "reason": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+          "status": "pass"
+        },
+        "evidence_consistency": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "mathematical_expression": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "model_compatibility": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "provenance_and_freshness": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "quantifiers": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "structure": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        }
+      },
+      "counterexample_result_ref": {
+        "record_type": "refinement_counterexample_snapshot",
+        "record_id": "198ad4d2-25b4-435b-9517-d312a7072f4a",
+        "content_sha256": "04ee2d0fc5941e26d3978af4a05decec503b17cdc499d51019c9bf9c39ccb3c2"
+      },
+      "critic_report_id": "b2e43eac-bded-47ee-8786-22f2218cacdb",
+      "critic_source_hash": "32f4d1c48ac1ef77de8aaf39c27713d9546f2e5f53fbbc85b4b7c9dd5d6c4d32",
+      "critic_version": "1.0.0",
+      "evidence_level": "experimentally_observed",
+      "findings": [
+        {
+          "ast_path": null,
+          "code": "finite_numerical_evidence_only",
+          "evidence_ref_ids": [],
+          "finding_id": "f:ac7f1955344b223d5bc1b1e6",
+          "message": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+          "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+          "severity": "info"
+        },
+        {
+          "ast_path": null,
+          "code": "witness_outside_candidate_domain",
+          "evidence_ref_ids": [
+            "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+          ],
+          "finding_id": "f:cfe061cd565e0c6c59c29fff",
+          "message": "Retained witnesses outside the actual candidate stencil domain/predicate are not declared counterexamples to it.",
+          "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+          "severity": "info"
+        },
+        {
+          "ast_path": null,
+          "code": "no_applicable_conflict_in_saved_domain",
+          "evidence_ref_ids": [
+            "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+          ],
+          "finding_id": "f:30ad05527dcc4626678c46b4",
+          "message": "The matched saved finite comparisons do not contain an applicable numerical conflict.",
+          "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+          "severity": "info"
+        }
+      ],
+      "formal_verification": false,
+      "method": "deterministic_rules",
+      "recommendation": "Retain all evidence. Resolve failed/undecided checks in a new version; acceptance only permits bounded future testing.",
+      "verdict": "pass_with_limits"
+    },
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "record_id": "b2e43eac-bded-47ee-8786-22f2218cacdb",
+    "record_type": "conjecture_critic_report",
+    "schema_version": 1
+  },
+  "quality": {
+    "schema_version": 1,
+    "critic_report_ref": {
+      "record_type": "conjecture_critic_report",
+      "record_id": "b2e43eac-bded-47ee-8786-22f2218cacdb",
+      "content_sha256": "bd301301ae125758379bd8801455963b78ac88e3afbc37be1023ee4e32ba5a7f"
+    },
+    "candidate": {
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 2,
+      "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+    },
+    "rubric_version": "nine-check-completeness-v1",
+    "components": {
+      "structure": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "mathematical_expression": {
+        "weight": 15,
+        "status": "pass",
+        "points": 15
+      },
+      "assumption_completeness": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "quantifiers": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "evidence_consistency": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "counterexample_conflict": {
+        "weight": 20,
+        "status": "pass",
+        "points": 20
+      },
+      "model_compatibility": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "coverage_and_precision": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "provenance_and_freshness": {
+        "weight": 5,
+        "status": "pass",
+        "points": 5
+      }
+    },
+    "score": 100,
+    "classification": "ready_for_human_review",
+    "score_interpretation": "rule_completeness_not_probability_of_truth",
+    "formal_verification": false,
+    "limitations": [
+      "A quality score cannot authorize acceptance or prove a conjecture."
+    ]
+  },
+  "witness_membership": [
+    {
+      "witness_id": "da08639b-e9b9-43d2-b462-f426954ba433",
+      "assignment": {
+        "stencil": 1
+      },
+      "in_new_domain": false,
+      "reason": "Exact finite stencil index membership; model, predicate, quantifiers and tolerance unchanged.",
+      "source_artifact": {
+        "file_sha256": "4ea2f984705406c054c14c0103fb6a47ba4a15f8b672318d25cafcfa65414bd5",
+        "kind": "counterexample_witness",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json"
+      },
+      "formal_verification": false
+    }
+  ],
+  "rule_compatibility_view": {
+    "candidate_version": 1,
+    "actual_candidate": {
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 2,
+      "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+    },
+    "persisted_as_version_one": false
+  }
+}

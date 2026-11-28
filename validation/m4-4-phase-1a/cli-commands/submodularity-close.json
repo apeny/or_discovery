@@ -1,0 +1,346 @@
+{
+  "label": "submodularity-close",
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "evidence",
+    "close",
+    "--project-id",
+    "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "--properties-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--property-id",
+    "9cd1d300-e092-4d3a-abdb-59839cbcb839",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--output-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity",
+    "--project-manifest",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\project.json",
+    "--research-question",
+    "Trace the complete original inventory property evidence and every stored violation"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": {
+    "completeness": "complete_for_explicit_request",
+    "freshness": "current",
+    "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+    "audit_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\audits\\closure\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+    "bundle": {
+      "content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb",
+      "created_at": "2026-11-27T08:23:53.756909+00:00",
+      "payload": {
+        "assumption_records": [],
+        "bundle_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+        "collection_purpose": "generation",
+        "collection_request_hash": "c8e3da672e3517ab6b6b46b302920303287aeb8536f29d20a77778ca98a6488a",
+        "collector_source_hash": "c95e7e6f4f31b181c4465bb389e0dab2a4c3d2ce505cc316eab0073cd01557ea",
+        "collector_version": "1.0.0",
+        "completeness": "complete_for_explicit_request",
+        "confirmed_material_refs": [],
+        "counterexample_refs": [
+          "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+        ],
+        "evidence_level": "experimentally_observed",
+        "experiment_refs": [
+          "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+        ],
+        "formal_verification": false,
+        "freshness": "current",
+        "knowledge_graph_refs": [],
+        "model_hashes": [
+          "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+        ],
+        "omissions": [],
+        "parameter_domain": {
+          "compatibility": {
+            "groups": [
+              {
+                "experiment_ref_ids": [
+                  "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+                ],
+                "fixed_condition_hash": "cf7e804ac911fd3f920d0de2a94e993ba8cb1402586a0058177a40e48a29bcf8",
+                "group_id": "config:cf7e804ac911fd3f920d0de2a94e993ba8cb1402586a0058177a40e48a29bcf8",
+                "varying_axes": []
+              }
+            ],
+            "reason": "Source-identity closure only: exact saved configurations are partitioned without mining a cross-experiment pattern.",
+            "status": "compatible"
+          },
+          "domain_kind": "finite_tested_points",
+          "extrapolation": {
+            "proposed": false,
+            "reason": null,
+            "verified": false
+          },
+          "proposed_domain": null,
+          "tested_points": [
+            {
+              "configuration": {
+                "capacity": 1,
+                "demand": [
+                  {
+                    "family": "binomial",
+                    "n": 2,
+                    "p": 0.5
+                  },
+                  {
+                    "family": "binomial",
+                    "n": 2,
+                    "p": 0.5
+                  }
+                ],
+                "holding_cost": [
+                  1.0,
+                  1.0
+                ],
+                "horizon": 3,
+                "initial_inventory": [
+                  0,
+                  0
+                ],
+                "lost_sales_cost": [
+                  4.0,
+                  2.0
+                ],
+                "order_cost": [
+                  0.1,
+                  0.1
+                ],
+                "terminal_inventory_cost": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "experiment_ref_id": "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da",
+              "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+            }
+          ],
+          "varying_axes": []
+        },
+        "parent_bundle_ref": null,
+        "project_manifest": {
+          "file_sha256": "f89367efe11e4440acae97566e5e6bd5fc13b7f0c00eb63c592cf793b31becc2",
+          "hash_kind": "file_bytes",
+          "media_type": "application/json",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\project.json",
+          "snapshot_file_sha256": "f89367efe11e4440acae97566e5e6bd5fc13b7f0c00eb63c592cf793b31becc2",
+          "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\snapshots\\project\\project-manifest.json"
+        },
+        "property_report_refs": [
+          "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff"
+        ],
+        "refs": [
+          {
+            "artifact": {
+              "file_sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+              "hash_kind": "file_bytes",
+              "media_type": "application/json",
+              "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\93f43387-37c6-4c05-bca6-2a3d1107160e.json",
+              "snapshot_file_sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+              "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\snapshots\\experiments\\93f43387-37c6-4c05-bca6-2a3d1107160e.json"
+            },
+            "binding": {
+              "experiment_id": "93f43387-37c6-4c05-bca6-2a3d1107160e",
+              "kind": "experiment",
+              "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+              "model_id": "two-product-stochastic-inventory",
+              "model_version": "1.0.0",
+              "result_hash": "17ec907fb47b07fc7789806f31b3d151300a5289469804e0cfdfd5b7a3209294",
+              "source_schema_version": 1
+            },
+            "commit_hash": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "evidence_level": "experimentally_observed",
+            "kind": "experiment",
+            "license": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "locator": {
+              "description": "Complete optimization_experiment v1 JSON",
+              "json_pointer": "",
+              "line_end": null,
+              "line_start": null,
+              "page_end": null,
+              "page_start": null
+            },
+            "parent_ref_ids": [],
+            "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+            "proof_status": "not-applicable",
+            "ref_id": "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da",
+            "repository_url": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "selected_payload_sha256": "bbc8fdf1a570f3615f552505ff50a6035c68f61166f78f0deb386373c2d2d25c"
+          },
+          {
+            "artifact": {
+              "file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+              "hash_kind": "file_bytes",
+              "media_type": "application/json",
+              "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json",
+              "snapshot_file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+              "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\snapshots\\properties\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json"
+            },
+            "binding": {
+              "kind": "property_report",
+              "model_hashes": [
+                "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+              ],
+              "property_id": "9cd1d300-e092-4d3a-abdb-59839cbcb839",
+              "source_schema_version": 1
+            },
+            "commit_hash": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "evidence_level": "experimentally_observed",
+            "kind": "property_report",
+            "license": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "locator": {
+              "description": "Complete numerical_property_report v1 JSON",
+              "json_pointer": "",
+              "line_end": null,
+              "line_start": null,
+              "page_end": null,
+              "page_start": null
+            },
+            "parent_ref_ids": [
+              "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+            ],
+            "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+            "proof_status": "not-applicable",
+            "ref_id": "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+            "repository_url": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "selected_payload_sha256": "00c247acf4873d5c9d28f0f4f40ae89d1a7db5a29c08f973acd09e011c575112"
+          },
+          {
+            "artifact": {
+              "file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+              "hash_kind": "file_bytes",
+              "media_type": "application/json",
+              "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json",
+              "snapshot_file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+              "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\snapshots\\properties\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json"
+            },
+            "binding": {
+              "experiment_id": "93f43387-37c6-4c05-bca6-2a3d1107160e",
+              "kind": "counterexample",
+              "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+              "property_id": "9cd1d300-e092-4d3a-abdb-59839cbcb839",
+              "row_index": 0,
+              "row_sha256": "361a6c65d05a4263064d2609ca1ae4277105f50d483c0c1eea71841ea5cd3e1a"
+            },
+            "commit_hash": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "evidence_level": "experimentally_observed",
+            "kind": "counterexample",
+            "license": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "locator": {
+              "description": "Actual violated difference_values row",
+              "json_pointer": "/difference_values/0",
+              "line_end": null,
+              "line_start": null,
+              "page_end": null,
+              "page_start": null
+            },
+            "parent_ref_ids": [
+              "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+              "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+            ],
+            "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+            "proof_status": "not-applicable",
+            "ref_id": "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b",
+            "repository_url": {
+              "knowledge": "unknown",
+              "reason": "The numerical source does not declare this metadata."
+            },
+            "selected_payload_sha256": "361a6c65d05a4263064d2609ca1ae4277105f50d483c0c1eea71841ea5cd3e1a"
+          }
+        ],
+        "research_question": {
+          "origin": "user",
+          "question_id": "0cb881a1-85f4-48fa-9983-a9520fada014",
+          "session_id": null,
+          "text": "Trace the complete original inventory property evidence and every stored violation",
+          "turn_id": null
+        },
+        "selection_policy": {
+          "default_period_scope": "decision_periods_only",
+          "include_contradictions": true,
+          "policy_id": "explicit-numerical-source-closure-v1"
+        },
+        "source_manifest": [
+          {
+            "expected_sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+            "hash_kind": "file_bytes",
+            "observed_at": "2026-11-27T08:23:53.506541+00:00",
+            "observed_sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+            "original_location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\93f43387-37c6-4c05-bca6-2a3d1107160e.json",
+            "ref_id": "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da",
+            "snapshot_sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+            "source_identity": "upstream_report_declared_file_sha256:experiment:{\"experiment_id\":\"93f43387-37c6-4c05-bca6-2a3d1107160e\",\"kind\":\"experiment\",\"model_hash\":\"4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db\",\"model_id\":\"two-product-stochastic-inventory\",\"model_version\":\"1.0.0\",\"result_hash\":\"17ec907fb47b07fc7789806f31b3d151300a5289469804e0cfdfd5b7a3209294\",\"source_schema_version\":1}",
+            "status": "current"
+          },
+          {
+            "expected_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "hash_kind": "file_bytes",
+            "observed_at": "2026-11-27T08:23:53.617956+00:00",
+            "observed_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "original_location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json",
+            "ref_id": "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+            "snapshot_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "source_identity": "collection_first_read_file_sha256; not an external signature:property_report:{\"kind\":\"property_report\",\"model_hashes\":[\"4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db\"],\"property_id\":\"9cd1d300-e092-4d3a-abdb-59839cbcb839\",\"source_schema_version\":1}",
+            "status": "current"
+          },
+          {
+            "expected_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "hash_kind": "file_bytes",
+            "observed_at": "2026-11-27T08:23:53.617956+00:00",
+            "observed_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "original_location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json",
+            "ref_id": "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b",
+            "snapshot_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "source_identity": "collection_first_read_file_sha256; not an external signature:counterexample:{\"experiment_id\":\"93f43387-37c6-4c05-bca6-2a3d1107160e\",\"kind\":\"counterexample\",\"model_hash\":\"4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db\",\"property_id\":\"9cd1d300-e092-4d3a-abdb-59839cbcb839\",\"row_index\":0,\"row_sha256\":\"361a6c65d05a4263064d2609ca1ae4277105f50d483c0c1eea71841ea5cd3e1a\"}",
+            "status": "current"
+          }
+        ]
+      },
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "record_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+      "record_type": "evidence_bundle",
+      "schema_version": 1
+    },
+    "counts": {
+      "difference_rows": 1,
+      "violated_rows": 1,
+      "counterexample_refs": 1
+    },
+    "errors": [],
+    "row_index_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\difference-row-index.json"
+  },
+  "stderr": ""
+}

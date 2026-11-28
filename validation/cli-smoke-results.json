@@ -1,0 +1,123 @@
+{
+  "passed": 14,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "module_startup",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "module_help",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "console_help",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "module_version",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "console_version",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "doctor",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "module_mock_llm",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "console_mock_llm",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "create_project",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "import_and_attach_csv",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "show_project",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "standalone_csv_import",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "refuse_existing_output",
+      "entry": "module",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true
+    },
+    {
+      "check": "missing_source_returns_error",
+      "entry": "console",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true
+    }
+  ],
+  "doctor": {
+    "version": "0.1.0",
+    "python": "3.12.9",
+    "executable": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "cwd": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了",
+    "llm": {
+      "provider": "mock",
+      "model": "mock-v1",
+      "base_url": "https://api.openai.com/v1",
+      "timeout_seconds": 30.0,
+      "api_key_configured": false
+    },
+    "optional_dependencies": {
+      "pypdf": false,
+      "pyarrow": false
+    }
+  },
+  "original_project_preserved": true,
+  "source_csv_preserved": true
+}

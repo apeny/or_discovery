@@ -1,0 +1,32 @@
+{
+  "request": {
+    "schema_version": 1,
+    "backend": "danus",
+    "dry_run": true,
+    "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+    "proof_package_hash": "301d09796a2b823825e0561187ae6fbf358a984abf65da89781944d2a50f1974",
+    "capabilities": {
+      "backend": "danus",
+      "backend_status": "unsupported",
+      "dry_run": true,
+      "native_proof_package_protocol": "unconfirmed",
+      "manual_package_export": true,
+      "installed_version": "unknown",
+      "executed": false,
+      "audited_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+      "reason": "Reviewed agent entrypoints do not establish a bounded secret-free native ProofPackage protocol. Native invocation is disabled."
+    },
+    "request_hash": "21a111ce7d56cc1c5627459effaf6f94e1356b2a6c62e416018e991b1a2827a0"
+  },
+  "result": {
+    "backend": "danus",
+    "backend_status": "unsupported",
+    "dry_run": true,
+    "executed": false,
+    "exit_code": null,
+    "request_hash": "21a111ce7d56cc1c5627459effaf6f94e1356b2a6c62e416018e991b1a2827a0",
+    "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+    "proof_path": null,
+    "kernel_checked": false
+  }
+}

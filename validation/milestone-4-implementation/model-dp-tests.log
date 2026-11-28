@@ -1,0 +1,27 @@
+test_bad_probability_mass_duplicate_values_and_nonfinite_laws_fail (tests.test_optimization_model.OptimizationModelTests.test_bad_probability_mass_duplicate_values_and_nonfinite_laws_fail) ... ok
+test_configuration_is_detached_from_mutable_inputs (tests.test_optimization_model.OptimizationModelTests.test_configuration_is_detached_from_mutable_inputs) ... ok
+test_cost_uses_order_end_inventory_and_lost_units (tests.test_optimization_model.OptimizationModelTests.test_cost_uses_order_end_inventory_and_lost_units) ... ok
+test_hash_is_order_independent_and_tracks_model_parameters (tests.test_optimization_model.OptimizationModelTests.test_hash_is_order_independent_and_tracks_model_parameters) ... ok
+test_independent_joint_probabilities (tests.test_optimization_model.OptimizationModelTests.test_independent_joint_probabilities) ... ok
+test_invalid_inventory_parameters_are_rejected (tests.test_optimization_model.OptimizationModelTests.test_invalid_inventory_parameters_are_rejected) ... ok
+test_lost_sales_transition_has_no_hidden_inventory_truncation (tests.test_optimization_model.OptimizationModelTests.test_lost_sales_transition_has_no_hidden_inventory_truncation) ... ok
+test_model_and_parameters_can_be_constructed_without_a_solver (tests.test_optimization_model.OptimizationModelTests.test_model_and_parameters_can_be_constructed_without_a_solver) ... ok
+test_shared_capacity_and_nonnegative_integer_feasible_domain (tests.test_optimization_model.OptimizationModelTests.test_shared_capacity_and_nonnegative_integer_feasible_domain) ... ok
+test_supported_distributions_are_finite_and_reproducible (tests.test_optimization_model.OptimizationModelTests.test_supported_distributions_are_finite_and_reproducible) ... ok
+test_terminal_cost_and_variable_descriptors (tests.test_optimization_model.OptimizationModelTests.test_terminal_cost_and_variable_descriptors) ... ok
+test_zero_order_capacity_is_valid (tests.test_optimization_model.OptimizationModelTests.test_zero_order_capacity_is_valid) ... ok
+test_deterministic_lexicographic_ties_do_not_use_a_tolerance_to_worsen_cost (tests.test_optimization_dp.OptimizationDPTests.test_deterministic_lexicographic_ties_do_not_use_a_tolerance_to_worsen_cost) ... ok
+test_exact_reachable_state_layers_are_closed_under_all_actions (tests.test_optimization_dp.OptimizationDPTests.test_exact_reachable_state_layers_are_closed_under_all_actions) ... ok
+test_invalid_solver_config_is_rejected (tests.test_optimization_dp.OptimizationDPTests.test_invalid_solver_config_is_rejected) ... ok
+test_one_period_instance_matches_hand_calculation (tests.test_optimization_dp.OptimizationDPTests.test_one_period_instance_matches_hand_calculation) ... ok
+test_resource_limits_fail_explicitly_without_truncating_a_solution (tests.test_optimization_dp.OptimizationDPTests.test_resource_limits_fail_explicitly_without_truncating_a_solution) ... ok
+test_solver_is_not_hardwired_to_two_product_inventory (tests.test_optimization_dp.OptimizationDPTests.test_solver_is_not_hardwired_to_two_product_inventory) ... ok
+test_terminal_boundary_and_zero_capacity (tests.test_optimization_dp.OptimizationDPTests.test_terminal_boundary_and_zero_capacity) ... ok
+test_two_period_stochastic_bellman_recursion_matches_hand_values (tests.test_optimization_dp.OptimizationDPTests.test_two_period_stochastic_bellman_recursion_matches_hand_values) ... ok
+test_values_match_independent_small_brute_force_recursion (tests.test_optimization_dp.OptimizationDPTests.test_values_match_independent_small_brute_force_recursion) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.021s
+
+OK
+

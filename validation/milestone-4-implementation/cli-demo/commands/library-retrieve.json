@@ -1,0 +1,59 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\absent.env",
+    "library",
+    "retrieve",
+    "EconCSLib",
+    "--query",
+    "Nash",
+    "--limit",
+    "1"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "resource": "EconCSLib",
+    "count": 1,
+    "adapter_capabilities": {
+      "can_read": true,
+      "can_search": true,
+      "can_execute": false,
+      "can_verify": false
+    },
+    "items": [
+      {
+        "resource_name": "EconCSLib",
+        "kind": "def",
+        "name": "ExtensiveGame.IsBehaviorNashEq",
+        "path": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean",
+        "line_start": 612,
+        "line_end": 622,
+        "text": "def IsBehaviorNashEq (G : ExtensiveGame iota Real)\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota] (beta : G.BehaviorProfile) (fuel : Nat) : Prop :=\n  forall (who : iota) (beta' : G.BehaviorStrategy who),\n    expectedPayoff G (beta.deviate who beta') fuel who <=\n      expectedPayoff G beta fuel who\n\n/-- A finite-fuel behavioral subgame-perfect equilibrium: at every subgame root,\nthe restricted behavior profile is a finite-fuel behavioral Nash equilibrium of\nthat subgame. -/",
+        "signature": "def IsBehaviorNashEq (G : ExtensiveGame iota Real)\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota] (beta : G.BehaviorProfile) (fuel : Nat) : Prop",
+        "source_sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+        "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+        "license": "Apache-2.0",
+        "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean#L612",
+        "proof_status": "not-checked",
+        "surface": "stable",
+        "truncated": false,
+        "context": {
+          "imports": [
+            "EconCSLib.GameTheory.ExtensiveGame.Subgame",
+            "Mathlib.Analysis.Convex.StdSimplex",
+            "Mathlib.Logic.Function.Basic",
+            "Mathlib.Tactic.Linarith"
+          ],
+          "namespace": "ExtensiveGame",
+          "scope_declarations": [
+            "variable {iota U : Type*}"
+          ],
+          "visibility": "source-declaration",
+          "parser": "lexical source scanner; not Lean elaboration"
+        }
+      }
+    ]
+  }
+}

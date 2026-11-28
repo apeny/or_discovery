@@ -1,0 +1,40 @@
+{
+  "label": "submodularity-verify",
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "evidence",
+    "verify",
+    "--bundle",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": {
+    "valid": true,
+    "completeness": "complete_for_explicit_request",
+    "freshness": "current",
+    "original_source_checks": "performed",
+    "errors": [],
+    "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+    "bundle_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+    "bundle_content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb",
+    "counts": {
+      "difference_rows": 1,
+      "violated_rows": 1,
+      "counterexample_refs": 1
+    },
+    "evidence_level": "experimentally_observed",
+    "formal_verification": false
+  },
+  "stderr": ""
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "426e56f3-02da-429a-ba50-5beaf648e8ea",
+  "search_status": "witness_validated",
+  "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\real-cases\\submodularity\\search-runs\\426e56f3-02da-429a-ba50-5beaf648e8ea.json",
+  "run_file_sha256": "b8ce10005e3a991b86d07e776d8cb1b2ab0aff23a697cc1691890d97ff40cb2b",
+  "witnesses_found": 1,
+  "witnesses_validated": 1,
+  "formal_verification": false
+}

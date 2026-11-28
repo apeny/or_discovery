@@ -1,0 +1,19 @@
+test_agent_can_explain_property_offline_without_detecting_it (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_agent_can_explain_property_offline_without_detecting_it) ... ok
+test_changed_original_experiment_blocks_linking (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_changed_original_experiment_blocks_linking) ... ok
+test_corrupted_or_promoted_saved_report_is_rejected (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_corrupted_or_promoted_saved_report_is_rejected) ... ok
+test_exclusive_property_storage_round_trip (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_exclusive_property_storage_round_trip) ... ok
+test_explanation_receives_actual_counterexample_and_finite_domain (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_explanation_receives_actual_counterexample_and_finite_domain) ... ok
+test_foreign_project_memory_is_rejected (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_foreign_project_memory_is_rejected) ... ok
+test_graph_rejects_no_review_without_any_nodes (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_graph_rejects_no_review_without_any_nodes) ... ok
+test_property_explanation_keeps_frozen_total_context_budget (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_property_explanation_keeps_frozen_total_context_budget) ... ok
+test_property_link_preserves_source_and_is_idempotent (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_property_link_preserves_source_and_is_idempotent) ... ok
+test_review_cannot_authorize_formal_theorem_or_pending_decision (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_review_cannot_authorize_formal_theorem_or_pending_decision) ... ok
+test_review_must_bind_exact_report_hash (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_review_must_bind_exact_report_hash) ... ok
+test_reviewed_graph_adds_only_numerical_experiment_nodes (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_reviewed_graph_adds_only_numerical_experiment_nodes) ... ok
+test_unowned_property_cannot_invent_project (test_discovery_storage_integration.DiscoveryStorageIntegrationTests.test_unowned_property_cannot_invent_project) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.783s
+
+OK
+

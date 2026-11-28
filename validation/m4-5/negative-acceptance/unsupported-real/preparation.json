@@ -1,0 +1,8 @@
+{
+  "status": "unsupported",
+  "readiness_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\negative-acceptance\\unsupported-real\\readiness.json",
+  "obligation_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\negative-acceptance\\unsupported-real\\obligation.json",
+  "package_path": null,
+  "formal_verification": false,
+  "error": "exact_real_requires_confirmed_mathlib"
+}

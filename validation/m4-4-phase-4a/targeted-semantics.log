@@ -1,0 +1,21 @@
+test_exists_all_finite_points_false_requires_complete_coverage (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_all_finite_points_false_requires_complete_coverage) ... ok
+test_exists_forall_refutation_uses_a_failure_for_every_outer_point (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_forall_refutation_uses_a_failure_for_every_outer_point) ... ok
+test_exists_one_failed_point_is_not_a_refutation (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_one_failed_point_is_not_a_refutation) ... ok
+test_exists_partial_domain_never_claims_nonexistence (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_partial_domain_never_claims_nonexistence) ... ok
+test_explicit_extension_is_a_separately_recorded_finite_domain (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_explicit_extension_is_a_separately_recorded_finite_domain) ... ok
+test_float_boundary_does_not_add_a_second_epsilon (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_float_boundary_does_not_add_a_second_epsilon) ... ok
+test_forall_one_false_case_is_a_refutation (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_forall_one_false_case_is_a_refutation) ... ok
+test_guarded_stencil_indices_cannot_create_vacuous_extension_samples (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_guarded_stencil_indices_cannot_create_vacuous_extension_samples) ... ok
+test_illegal_ast_and_unknown_function_never_execute (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_illegal_ast_and_unknown_function_never_execute) ... ok
+test_implication_false_antecedent_is_not_a_witness (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_implication_false_antecedent_is_not_a_witness) ... ok
+test_logical_or_and_arithmetic_have_actual_values (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_logical_or_and_arithmetic_have_actual_values) ... ok
+test_nested_quantifier_scope_has_complete_semantics (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_nested_quantifier_scope_has_complete_semantics) ... ok
+test_node_budget_returns_inconclusive_not_success (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_node_budget_returns_inconclusive_not_success) ... ok
+test_timeout_is_inconclusive_and_preserves_partial_trace (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_timeout_is_inconclusive_and_preserves_partial_trace) ... ok
+test_unregistered_function_application_is_unsupported (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_unregistered_function_application_is_unsupported) ... ok
+test_variable_domain_extension_rejected_in_conjecture_mode (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_variable_domain_extension_rejected_in_conjecture_mode) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.007s
+
+OK

@@ -1,0 +1,15 @@
+test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms (tests.test_graph_retrieval.GraphRetrievalTests.test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms) ... FAIL
+
+======================================================================
+FAIL: test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms (tests.test_graph_retrieval.GraphRetrievalTests.test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_graph_retrieval.py", line 84, in test_large_theorem_pool_does_not_hide_matching_papers_and_algorithms
+    self.assertTrue({paper.id, algorithm.id}.issubset({node.id for node in result["nodes"]}))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 1 test in 1.369s
+
+FAILED (failures=1)
+

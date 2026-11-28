@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "record_type": "research_session",
+  "id": "5ddbe298-108d-4420-b086-30418f0747a3",
+  "created_at": "2026-11-26T15:15:07.144738+00:00",
+  "project": {
+    "schema_version": 1,
+    "id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "name": "M4 双产品库存数值研究",
+    "description": "Finite-support DP validation with explicitly configured demand; not inferred from compatibility CSV data.",
+    "created_at": "2026-11-26T15:15:02.950151+00:00",
+    "datasets": []
+  },
+  "papers": [],
+  "research_records": [],
+  "libraries": [],
+  "registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\library-registry"
+}

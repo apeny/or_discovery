@@ -1,0 +1,21 @@
+usage: python -m or_discovery.proof_preparation prepare [-h] --project-id
+                                                        PROJECT_ID
+                                                        --conjecture-id
+                                                        CONJECTURE_ID
+                                                        --version VERSION
+                                                        (--registry REGISTRY | --test-snapshot TEST_SNAPSHOT)
+                                                        [--allow-test-fixture]
+                                                        [--search-run SEARCH_RUN]
+                                                        --output-root
+                                                        OUTPUT_ROOT
+
+options:
+  -h, --help            show this help message and exit
+  --project-id PROJECT_ID
+  --conjecture-id CONJECTURE_ID
+  --version VERSION
+  --registry REGISTRY
+  --test-snapshot TEST_SNAPSHOT
+  --allow-test-fixture
+  --search-run SEARCH_RUN
+  --output-root OUTPUT_ROOT

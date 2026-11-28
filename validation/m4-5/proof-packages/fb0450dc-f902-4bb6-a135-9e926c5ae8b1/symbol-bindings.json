@@ -1,0 +1,69 @@
+{
+  "proof_obligation_hash": "36afca1e49bb7ce6771ebb925e1713832db24dcbc7a59cc85d47234d616fddec",
+  "functions": [],
+  "definitions": [
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Bool"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Nat"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Vector"
+    }
+  ],
+  "type_map": {
+    "/expression": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/left/base": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/left/base/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/left/base/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/left/index": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    }
+  }
+}

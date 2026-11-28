@@ -1,0 +1,36 @@
+--- src/or_discovery/conjectures/cli.py.before
++++ src/or_discovery/conjectures/cli.py
+@@ -11,7 +11,7 @@
+ 
+ def parser():
+     root = argparse.ArgumentParser(prog="python -m or_discovery.conjectures",
+-        description="M4.4 Phase 1A: read-only evidence source closure and immutable JSON snapshots")
++        description="M4.4 Phase 1: read-only evidence closure and deterministic finite-evidence patterns")
+     commands = root.add_subparsers(dest="command", required=True)
+     evidence = commands.add_parser("evidence", help="inspect, close and verify explicitly selected numerical sources")
+     actions = evidence.add_subparsers(dest="action", required=True)
+@@ -35,6 +35,12 @@
+     verify.add_argument("--bundle", required=True, type=Path)
+     verify.add_argument("--approved-source-root", type=Path, action="append")
+     verify.add_argument("--experiments-root", type=Path, action="append")
++    patterns = commands.add_parser("patterns", help="deterministic finite-evidence pattern mining")
++    mining = patterns.add_subparsers(dest="action", required=True)
++    mine = mining.add_parser("mine", help="verify a Phase 1A Bundle and create NEW immutable pattern JSON files")
++    mine.add_argument("--bundle", required=True, type=Path)
++    mine.add_argument("--output-root", required=True, type=Path)
++    mine.add_argument("--varying-axis", action="append", default=[], help="explicit axes for saved parameter-sensitivity reports")
+     return root
+ 
+ 
+@@ -70,6 +76,11 @@
+             stream.reconfigure(encoding="utf-8")
+     args = parser().parse_args(argv)
+     try:
++        if args.command == "patterns":
++            from .patterns import MathematicalPatternMiner
++            result = MathematicalPatternMiner().save(args.bundle, args.output_root, {"varying_axes": args.varying_axis})
++            print(json.dumps(result, ensure_ascii=False, allow_nan=False, indent=2))
++            return 0 if result["status"] == "passed" else 2
+         service = EvidenceClosureService()
+         if args.action == "close":
+             result = service.collect(_request(args))

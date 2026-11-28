@@ -1,0 +1,20 @@
+test_exact_rational_witness_assignment_can_be_rechecked_without_rounding (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_exact_rational_witness_assignment_can_be_rechecked_without_rounding) ... ERROR
+
+======================================================================
+ERROR: test_exact_rational_witness_assignment_can_be_rechecked_without_rounding (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_exact_rational_witness_assignment_can_be_rechecked_without_rounding)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_search_evaluator.py", line 138, in test_exact_rational_witness_assignment_can_be_rechecked_without_rounding
+    second=SafeASTEvaluator(ast).evaluate(variable_domains={'x':{'sort':sort,'values':[binding]}})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\conjectures\counterexample_search\evaluator.py", line 200, in evaluate
+    self.restrictions[name]=[typed_domain_value(x,domain['sort']) for x in domain['values']]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\conjectures\counterexample_search\evaluator.py", line 31, in typed_domain_value
+    raise InfeasiblePoint('explicit_domain_requires_exact_integer_encoding')
+or_discovery.conjectures.counterexample_search.evaluator.InfeasiblePoint: explicit_domain_requires_exact_integer_encoding
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (errors=1)

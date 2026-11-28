@@ -1,0 +1,53 @@
+{
+  "content_sha256": "4294719e57c2a5de5634d3d9db06160d3fb2afc69669459894ce1c2f2d6ae3f7",
+  "created_at": "2026-11-27T08:23:51.260176+00:00",
+  "payload": {
+    "bundle_content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+    "bundle_id": "9d271f42-799e-454c-a950-0086f429647e",
+    "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json",
+    "completeness": "complete_for_explicit_request",
+    "counts": {
+      "counterexample_refs": 1,
+      "difference_rows": 3,
+      "violated_rows": 1
+    },
+    "errors": [],
+    "formal_verification": false,
+    "freshness": "current",
+    "hash_authentication": "File hashes establish byte identity, not an external signature or proof.",
+    "numerical_evidence_only": true,
+    "omissions": [],
+    "request": {
+      "approved_source_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo"
+      ],
+      "experiments_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs"
+      ],
+      "limits": {
+        "max_counterexamples": 10000,
+        "max_experiments": 100,
+        "max_refs": 12000,
+        "max_report_rows": 100000,
+        "max_reports": 1000,
+        "max_total_bytes": 134217728
+      },
+      "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "project_manifest_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\project.json",
+      "properties_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+      "property_ids": [
+        "9e4f4757-0f22-4186-8107-8bfbba92c425"
+      ],
+      "research_question": "Trace the complete original inventory property evidence and every stored violation"
+    },
+    "row_index_file_sha256": "cd358cdc32438d2bab22d0e30e346711c0fa2c5e60f015610f4ac4d6e1fc34a5",
+    "row_index_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\difference-row-index.json"
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "1da3d164-6dc3-4827-8e4a-f00ef0e20388",
+  "record_type": "evidence_closure_audit",
+  "schema_version": 1
+}

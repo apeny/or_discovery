@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "-m",
+    "or_discovery.conjectures.search",
+    "run",
+    "--candidate",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\inputs\\monotonicity\\candidate.json",
+    "--bundle",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json",
+    "--search-spec",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\inputs\\monotonicity\\search-spec.json",
+    "--output-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\determinism-repeat\\monotonicity"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"record_id\": \"54aad903-a568-4807-95e1-f355ff74e8c7\",\n  \"search_status\": \"witness_validated\",\n  \"run_path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-4a\\\\determinism-repeat\\\\monotonicity\\\\search-runs\\\\54aad903-a568-4807-95e1-f355ff74e8c7.json\",\n  \"witnesses_found\": 1,\n  \"witnesses_validated\": 1,\n  \"historical_rechecks\": 1,\n  \"complete\": false,\n  \"witnesses\": [\n    {\n      \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-4a\\\\determinism-repeat\\\\monotonicity\\\\witnesses\\\\407ea70b-aac1-4c41-9469-be8ef3b9c20a.json\",\n      \"file_sha256\": \"b00373145ed870550134a1337a34c34d8121c3b224fbd01ec8ca1fd6fbb4ea32\",\n      \"kind\": \"counterexample_witness\"\n    }\n  ],\n  \"errors\": [],\n  \"formal_verification\": false\n}\n",
+  "stderr": ""
+}

@@ -1,0 +1,16 @@
+test_all_exact_ties_are_saved_without_changing_lexicographic_policy (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_all_exact_ties_are_saved_without_changing_lexicographic_policy) ... ok
+test_analysis_resource_limit_is_not_reported_as_success (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_analysis_resource_limit_is_not_reported_as_success) ... ok
+test_default_comparison_requires_equal_model_conditions (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_default_comparison_requires_equal_model_conditions) ... ok
+test_demand_moments_come_from_effective_pmf (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_demand_moments_come_from_effective_pmf) ... ok
+test_extraction_does_not_alias_or_overwrite_saved_record (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_extraction_does_not_alias_or_overwrite_saved_record) ... ok
+test_extractor_reads_full_tables_and_all_model_metadata (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_extractor_reads_full_tables_and_all_model_metadata) ... ok
+test_numerical_ties_are_distinguished_from_exact_minima (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_numerical_ties_are_distinguished_from_exact_minima) ... ok
+test_recomputation_uses_all_actions_and_matches_hand_q_values (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_recomputation_uses_all_actions_and_matches_hand_q_values) ... ok
+test_source_code_mismatch_blocks_recomputation (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_source_code_mismatch_blocks_recomputation) ... ok
+test_unapproved_cost_change_is_not_hidden_by_capacity_comparison (tests.test_discovery_data_actions.DiscoveryDataActionTests.test_unapproved_cost_change_is_not_hidden_by_capacity_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.760s
+
+OK
+

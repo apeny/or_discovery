@@ -1,0 +1,34 @@
+test_actual_epsilon_action_quantifiers_do_not_become_strict (tests.test_conjecture_patterns.PatternTests.test_actual_epsilon_action_quantifiers_do_not_become_strict) ... ok
+test_cli_exclusive_output_and_old_commands_remain (tests.test_conjecture_patterns.PatternTests.test_cli_exclusive_output_and_old_commands_remain) ... ok
+test_convexity_and_supermodularity_known_finite_differences (tests.test_conjecture_patterns.PatternTests.test_convexity_and_supermodularity_known_finite_differences) ... ok
+test_decision_and_terminal_are_explicit (tests.test_conjecture_patterns.PatternTests.test_decision_and_terminal_are_explicit) ... ok
+test_different_tolerances_partition (tests.test_conjecture_patterns.PatternTests.test_different_tolerances_partition) ... ok
+test_duplicate_reports_preserve_lineage_without_extra_coverage (tests.test_conjecture_patterns.PatternTests.test_duplicate_reports_preserve_lineage_without_extra_coverage) ... ok
+test_fingerprint_contract_and_repeatability (tests.test_conjecture_patterns.PatternTests.test_fingerprint_contract_and_repeatability) ... ok
+test_inconclusive_is_not_support (tests.test_conjecture_patterns.PatternTests.test_inconclusive_is_not_support) ... ok
+test_metadata_mismatch_cannot_be_guessed_from_formula (tests.test_conjecture_patterns.PatternTests.test_metadata_mismatch_cannot_be_guessed_from_formula) ... ok
+test_miner_unknown_missing_count_emits_issue_and_no_candidate (tests.test_conjecture_patterns.PatternTests.test_miner_unknown_missing_count_emits_issue_and_no_candidate) ... ok
+test_missing_coverage_is_audit_not_fabricated_zero (tests.test_conjecture_patterns.PatternTests.test_missing_coverage_is_audit_not_fabricated_zero) ... ok
+test_mixed_evidence_same_observed_domain (tests.test_conjecture_patterns.PatternTests.test_mixed_evidence_same_observed_domain) ... ok
+test_monotonic_conflict_and_every_counterexample_beyond_twenty (tests.test_conjecture_patterns.PatternTests.test_monotonic_conflict_and_every_counterexample_beyond_twenty) ... ok
+test_monotonic_support (tests.test_conjecture_patterns.PatternTests.test_monotonic_support) ... ok
+test_parameter_finite_points_reuse_only_saved_configs (tests.test_conjecture_patterns.PatternTests.test_parameter_finite_points_reuse_only_saved_configs) ... ok
+test_parameter_sensitivity_requires_explicit_axes_and_no_extrapolation (tests.test_conjecture_patterns.PatternTests.test_parameter_sensitivity_requires_explicit_axes_and_no_extrapolation) ... ok
+test_reproduction_is_one_observation_but_retains_both_actual_points (tests.test_conjecture_patterns.PatternTests.test_reproduction_is_one_observation_but_retains_both_actual_points) ... ok
+test_schema_rejects_malformed_ast_even_after_rehash (tests.test_conjecture_patterns.PatternTests.test_schema_rejects_malformed_ast_even_after_rehash) ... ok
+test_submodularity_support_and_violation (tests.test_conjecture_patterns.PatternTests.test_submodularity_support_and_violation) ... ok
+test_threshold_all_epsilon_never_promotes_line_local_exists_or_strict (tests.test_conjecture_patterns.PatternTests.test_threshold_all_epsilon_never_promotes_line_local_exists_or_strict) ... ok
+test_two_real_bundles_read_only_and_counterexample_closure (tests.test_conjecture_patterns.PatternTests.test_two_real_bundles_read_only_and_counterexample_closure) ... ok
+test_unsafe_ast_mapping_remains_null_and_not_generator_eligible (tests.test_conjecture_patterns.PatternTests.test_unsafe_ast_mapping_remains_null_and_not_generator_eligible) ... ok
+test_unvalidated_dictionary_cannot_enter_miner (tests.test_conjecture_patterns.PatternTests.test_unvalidated_dictionary_cannot_enter_miner) ... ok
+test_bool_is_not_numeric_and_extra_fields_rejected (tests.test_conjecture_ast.ASTTests.test_bool_is_not_numeric_and_extra_fields_rejected) ... ok
+test_free_variable_and_self_referential_domain_rejected (tests.test_conjecture_ast.ASTTests.test_free_variable_and_self_referential_domain_rejected) ... ok
+test_nat_subtraction_promotes_to_int (tests.test_conjecture_ast.ASTTests.test_nat_subtraction_promotes_to_int) ... ok
+test_observed_decimal_requires_actual_source_and_is_not_exact (tests.test_conjecture_ast.ASTTests.test_observed_decimal_requires_actual_source_and_is_not_exact) ... ok
+test_round_trip_forall_and_exists_remain_distinct (tests.test_conjecture_ast.ASTTests.test_round_trip_forall_and_exists_remain_distinct) ... ok
+test_unknown_function_unbounded_index_and_sibling_scope_rejected (tests.test_conjecture_ast.ASTTests.test_unknown_function_unbounded_index_and_sibling_scope_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 21.293s
+
+OK

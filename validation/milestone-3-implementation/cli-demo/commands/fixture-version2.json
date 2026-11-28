@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "import-library",
+    "Fixture",
+    "--project",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\fixture-project.json",
+    "--registry",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\registry-v2"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+    "library_id": "library:f16d05ec6b29248d2c61adb1e9263f78e4f7bace1b955014a2d17872cfe4064d",
+    "library_node_id": "68b958be-c1f7-51b8-a05a-5b1d5ee1ce39",
+    "declarations": 1,
+    "snapshot_id": "e308d8b0-503d-502a-8bcf-0c79981b73e9",
+    "already_present": false,
+    "evidence_level": "static_indexed",
+    "formal_verification": false
+  }
+}

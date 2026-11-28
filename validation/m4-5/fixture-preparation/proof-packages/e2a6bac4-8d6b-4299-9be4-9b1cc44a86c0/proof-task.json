@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "record_type": "lean_proof_task",
+  "proof_obligation_hash": "89e79cc2001f3e496d1d20bdf7b28bc4c09c763a2cc3b9841bc7c989dfdbe41c",
+  "candidate_ref": {
+    "candidate_content_hash": "3debf35417370c2f1a32808496edf538447bf5fd91740126aa32ae741f8552ec",
+    "conjecture_id": "4513507d-3e4d-4663-a4d9-dcf4976ff9e9",
+    "version": 1
+  },
+  "goal": "ORDiscovery_e2a6bac4_8d6b_4299_9be4_9b1cc44a86c0.conjecture_statement",
+  "theorem_name": "ORDiscovery_e2a6bac4_8d6b_4299_9be4_9b1cc44a86c0.candidate_proof",
+  "fixture_only": true,
+  "status": "unproved",
+  "formal_verification": false,
+  "returned_file_contract": "One theorem with exactly the supplied goal type; restricted tactic body only. No imports, commands, declarations, sorry, native_decide or external execution.",
+  "advice": "For a finite equality fixture: intro x hx; rfl. For a closed decidable formula: unfold the supplied conjecture_statement; decide."
+}

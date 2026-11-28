@@ -1,0 +1,191 @@
+{
+  "status": "passed",
+  "baseline_tests": {
+    "total": 467,
+    "passed": 465,
+    "skipped": 2,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 63.1,
+    "log": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\baseline-tests.log",
+    "log_sha256": "ac527eef3519d2dfd363e4d2c9b8cd5524c5a83bb02aae67142c22de50094dcc"
+  },
+  "final_tests": {
+    "total": 499,
+    "passed": 497,
+    "skipped": 2,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 83.895,
+    "log": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\final-tests.log",
+    "log_sha256": "a78834640185f9966f16996f5936cc477b124bc18b61c513f9e8f3a2a1a5bc59"
+  },
+  "new_tests": {
+    "total": 32,
+    "passed": 32,
+    "skipped": 0
+  },
+  "related_tests": {
+    "total": 32,
+    "passed": 32,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 28.737,
+    "log": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\targeted-final.log",
+    "log_sha256": "eabde6d96e785f71c688767c232da7c33f24763eec00e76443c52af8f551f424"
+  },
+  "real_cases": [
+    {
+      "case": "monotonicity",
+      "bundle_id": "9d271f42-799e-454c-a950-0086f429647e",
+      "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json",
+      "bundle_file_sha256": "9562527a920cb9afc3581bf11af9f413039e740f26d64fab8ff52c7caabc302c",
+      "bundle_content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+      "pattern_id": "45aa81b6-01f9-43a3-8b91-4071fa369fa7",
+      "pattern_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\monotonicity\\patterns\\45aa81b6-01f9-43a3-8b91-4071fa369fa7.json",
+      "pattern_fingerprint": "62d518a7f955a3e3a10a2091e340c406681758a8c888026399474af8b995a692",
+      "evidence_status": "observed_conflict",
+      "coverage": {
+        "checked_stencil_count": 3,
+        "coverage_ref_ids": [
+          "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+        ],
+        "decision_stencil_count": 3,
+        "deduplication_key": "experiment_model_period_state_stencil_tolerance",
+        "missing_stencil_count": 0,
+        "participating_state_count": 5,
+        "terminal_stencil_count": 0,
+        "tested_periods": [
+          1,
+          2
+        ]
+      },
+      "counterexample_ref_ids": [
+        "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+      ],
+      "unsupported_ast_reasons": [],
+      "original_source_checks": "not_requested",
+      "current_original_freshness": "unavailable",
+      "source_snapshot_validation": "passed",
+      "bundle_bytes_unchanged": true
+    },
+    {
+      "case": "submodularity",
+      "bundle_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+      "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+      "bundle_file_sha256": "ac78783e581ec39fbd4c18edd9cf71bf2807d57a6d00c0bedf30f50aa279326a",
+      "bundle_content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb",
+      "pattern_id": "2a97294f-f894-4d05-86a2-19eac442216e",
+      "pattern_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\submodularity\\patterns\\2a97294f-f894-4d05-86a2-19eac442216e.json",
+      "pattern_fingerprint": "cb314f917fd3758b28c3c429c83ac381f5a4169466718155121a05899d889ed2",
+      "evidence_status": "observed_conflict",
+      "coverage": {
+        "checked_stencil_count": 1,
+        "coverage_ref_ids": [
+          "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff"
+        ],
+        "decision_stencil_count": 1,
+        "deduplication_key": "experiment_model_period_state_stencil_tolerance",
+        "missing_stencil_count": 4,
+        "participating_state_count": 4,
+        "terminal_stencil_count": 0,
+        "tested_periods": [
+          2
+        ]
+      },
+      "counterexample_ref_ids": [
+        "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+      ],
+      "unsupported_ast_reasons": [],
+      "original_source_checks": "not_requested",
+      "current_original_freshness": "unavailable",
+      "source_snapshot_validation": "passed",
+      "bundle_bytes_unchanged": true
+    }
+  ],
+  "primary_pattern_count": 2,
+  "repeat_pattern_count": 1,
+  "evidence_status_counts": {
+    "observed_support": 0,
+    "observed_conflict": 2,
+    "mixed": 0,
+    "inconclusive": 0
+  },
+  "determinism": {
+    "status": "passed",
+    "same_bundle": "9d271f42-799e-454c-a950-0086f429647e",
+    "same_fingerprint": "62d518a7f955a3e3a10a2091e340c406681758a8c888026399474af8b995a692",
+    "distinct_record_ids": true,
+    "repeat_record_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\determinism-repeat\\patterns\\a9a1a600-2d50-4aa0-a7f5-dd44defe3d14.json"
+  },
+  "cli_command_count": 7,
+  "freeze": {
+    "status": "passed",
+    "checked_existing_files": 2274,
+    "unchanged_files": 2273,
+    "allowed_incremental_changes": [
+      {
+        "path": "src/or_discovery/conjectures/cli.py",
+        "before_sha256": "dc6fb2f06e205626ee6e8d131f6d2907f99812f5d3ac471585bd160f33ab28c0",
+        "after_sha256": "e0aebdffe2394ad49f545aa319803f7e8f09e240499a7632e9dd0a11253471fa"
+      }
+    ],
+    "unexpected_changes": [],
+    "missing_files": [],
+    "cli_backup": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\cli.py.before",
+    "cli_patch": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\cli.patch",
+    "scope": "Explicit Phase 1A baseline and new-file manifests, including five Phase 0 documents, existing business code, tests, stored records and reference assets. No whole-repository discovery; private config/venv/cache/independent archives were excluded by the original manifests."
+  },
+  "miner_version": "1.0.0",
+  "miner_source_hash": "4e09f7a626ab0c75fec345f650e74e4527b397f3acafba08a78cc860ab116ecc",
+  "added_files": [
+    "validation/m4-4-phase-1b/acceptance.json",
+    "validation/m4-4-phase-1b/acceptance.py",
+    "validation/m4-4-phase-1b/baseline-tests.log",
+    "validation/m4-4-phase-1b/cli/determinism-repeat.json",
+    "validation/m4-4-phase-1b/cli/existing-output-conflict.json",
+    "validation/m4-4-phase-1b/cli/monotonicity.json",
+    "validation/m4-4-phase-1b/cli/old-evidence-help.json",
+    "validation/m4-4-phase-1b/cli/root-console-help.json",
+    "validation/m4-4-phase-1b/cli/root-module-help.json",
+    "validation/m4-4-phase-1b/cli/submodularity.json",
+    "validation/m4-4-phase-1b/cli.patch",
+    "validation/m4-4-phase-1b/cli.py.before",
+    "validation/m4-4-phase-1b/determinism-repeat/audits/pattern-mining-audit.json",
+    "validation/m4-4-phase-1b/determinism-repeat/patterns/a9a1a600-2d50-4aa0-a7f5-dd44defe3d14.json",
+    "validation/m4-4-phase-1b/determinism-repeat/verification.json",
+    "validation/m4-4-phase-1b/final-tests.log",
+    "validation/m4-4-phase-1b/freeze-verification.json",
+    "validation/m4-4-phase-1b/real-cases/monotonicity/audits/pattern-mining-audit.json",
+    "validation/m4-4-phase-1b/real-cases/monotonicity/patterns/45aa81b6-01f9-43a3-8b91-4071fa369fa7.json",
+    "validation/m4-4-phase-1b/real-cases/monotonicity/verification.json",
+    "validation/m4-4-phase-1b/real-cases/submodularity/audits/pattern-mining-audit.json",
+    "validation/m4-4-phase-1b/real-cases/submodularity/patterns/2a97294f-f894-4d05-86a2-19eac442216e.json",
+    "validation/m4-4-phase-1b/real-cases/submodularity/verification.json",
+    "validation/m4-4-phase-1b/targeted-01.log",
+    "validation/m4-4-phase-1b/targeted-02.log",
+    "validation/m4-4-phase-1b/targeted-03.log",
+    "validation/m4-4-phase-1b/targeted-final.log",
+    "validation/m4-4-phase-1b/tdd-guards-red.log",
+    "validation/m4-4-phase-1b/tdd-red.log",
+    "validation/m4-4-phase-1b/tdd-stable-bundle-red.log",
+    "validation/m4-4-phase-1b/verify_delivery.py",
+    "src/or_discovery/conjectures/property_mapping.py",
+    "src/or_discovery/conjectures/ast.py",
+    "src/or_discovery/conjectures/patterns.py",
+    "tests/test_conjecture_patterns.py",
+    "tests/test_conjecture_ast.py",
+    "M4_4_PHASE_1B_IMPLEMENTATION.md"
+  ],
+  "modified_files": [
+    "src/or_discovery/conjectures/cli.py"
+  ],
+  "implementation_report": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\M4_4_PHASE_1B_IMPLEMENTATION.md",
+  "formal_verification": false,
+  "evidence_level": "experimentally_observed",
+  "phase_2_started": false,
+  "registry_created": false,
+  "new_experiments": false,
+  "llm_called": false
+}

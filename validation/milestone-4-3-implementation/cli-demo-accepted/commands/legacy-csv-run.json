@@ -1,0 +1,207 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.research",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\no-env-file",
+    "run",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\sample.csv",
+    "--project",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\project.json",
+    "--question",
+    "Summarize these observed CSV rows.",
+    "--output",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\legacy-csv.json"
+  ],
+  "returncode": 0,
+  "expected_returncode": 0,
+  "stdout": {
+    "schema_version": 1,
+    "record_type": "research_run",
+    "workflow_version": "csv-research-v1",
+    "application_version": "0.1.0",
+    "id": "19780b96-f8ee-40e7-a02a-8a8459a3c951",
+    "status": "completed",
+    "question": "Summarize these observed CSV rows.",
+    "started_at": "2026-11-27T02:15:10.731966+00:00",
+    "completed_at": "2026-11-27T02:15:10.733963+00:00",
+    "project": {
+      "schema_version": 1,
+      "id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "name": "M4 双产品库存数值研究",
+      "description": "Finite-support DP validation with explicitly configured demand; not inferred from compatibility CSV data.",
+      "created_at": "2026-11-26T15:15:02.950151+00:00",
+      "datasets": [
+        {
+          "schema_version": 1,
+          "id": "fff8174a-1d1b-42f3-a44f-69635c7134f1",
+          "name": "sample",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\sample.csv",
+          "format": "csv",
+          "size_bytes": 109,
+          "sha256": "33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3",
+          "row_count": 3,
+          "columns": [
+            "instance",
+            "facility",
+            "demand",
+            "unit_cost"
+          ],
+          "metadata": {
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "sample_rows": [
+              {
+                "instance": "case-01",
+                "facility": "Shanghai",
+                "demand": "120",
+                "unit_cost": "4.5"
+              },
+              {
+                "instance": "case-02",
+                "facility": "Beijing",
+                "demand": "90",
+                "unit_cost": "5.2"
+              },
+              {
+                "instance": "case-03",
+                "facility": "Shenzhen",
+                "demand": "150",
+                "unit_cost": "4.8"
+              }
+            ]
+          },
+          "created_at": "2026-11-27T02:15:10.732961+00:00"
+        }
+      ]
+    },
+    "dataset_id": "fff8174a-1d1b-42f3-a44f-69635c7134f1",
+    "analysis": {
+      "dataset_id": "fff8174a-1d1b-42f3-a44f-69635c7134f1",
+      "source_sha256": "33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3",
+      "row_count": 3,
+      "column_count": 4,
+      "missing_cells": 0,
+      "invalid_numeric_cells": 0,
+      "columns": {
+        "instance": {
+          "inferred_type": "text",
+          "non_missing_count": 3,
+          "missing_count": 0,
+          "missing_fraction": 0.0,
+          "numeric_count": 0,
+          "text_count": 3,
+          "invalid_numeric_count": 0,
+          "numeric": null,
+          "examples": [
+            "case-01",
+            "case-02",
+            "case-03"
+          ],
+          "warnings": []
+        },
+        "facility": {
+          "inferred_type": "text",
+          "non_missing_count": 3,
+          "missing_count": 0,
+          "missing_fraction": 0.0,
+          "numeric_count": 0,
+          "text_count": 3,
+          "invalid_numeric_count": 0,
+          "numeric": null,
+          "examples": [
+            "Shanghai",
+            "Beijing",
+            "Shenzhen"
+          ],
+          "warnings": []
+        },
+        "demand": {
+          "inferred_type": "numeric",
+          "non_missing_count": 3,
+          "missing_count": 0,
+          "missing_fraction": 0.0,
+          "numeric_count": 3,
+          "text_count": 0,
+          "invalid_numeric_count": 0,
+          "numeric": {
+            "count": 3,
+            "sum": 360.0,
+            "min": 90.0,
+            "max": 150.0,
+            "mean": 120.0,
+            "population_stddev": 24.49489742783178
+          },
+          "examples": [
+            "120",
+            "90",
+            "150"
+          ],
+          "warnings": []
+        },
+        "unit_cost": {
+          "inferred_type": "numeric",
+          "non_missing_count": 3,
+          "missing_count": 0,
+          "missing_fraction": 0.0,
+          "numeric_count": 3,
+          "text_count": 0,
+          "invalid_numeric_count": 0,
+          "numeric": {
+            "count": 3,
+            "sum": 14.5,
+            "min": 4.5,
+            "max": 5.2,
+            "mean": 4.833333333333333,
+            "population_stddev": 0.28674417556808757
+          },
+          "examples": [
+            "4.5",
+            "5.2",
+            "4.8"
+          ],
+          "warnings": []
+        }
+      },
+      "warnings": []
+    },
+    "interaction": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Use the supplied CSV statistics as descriptive evidence. State data quality limits. This is an offline Mock interaction, not a validated research conclusion."
+        },
+        {
+          "role": "user",
+          "content": "研究问题：Summarize these observed CSV rows.\n已计算的 CSV 全量统计：\n{\"source_sha256\": \"33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3\", \"row_count\": 3, \"column_count\": 4, \"missing_cells\": 0, \"invalid_numeric_cells\": 0, \"columns\": {\"instance\": {\"inferred_type\": \"text\", \"non_missing_count\": 3, \"missing_count\": 0, \"missing_fraction\": 0.0, \"numeric_count\": 0, \"text_count\": 3, \"invalid_numeric_count\": 0, \"numeric\": null, \"examples\": [\"case-01\", \"case-02\", \"case-03\"], \"warnings\": []}, \"facility\": {\"inferred_type\": \"text\", \"non_missing_count\": 3, \"missing_count\": 0, \"missing_fraction\": 0.0, \"numeric_count\": 0, \"text_count\": 3, \"invalid_numeric_count\": 0, \"numeric\": null, \"examples\": [\"Shanghai\", \"Beijing\", \"Shenzhen\"], \"warnings\": []}, \"demand\": {\"inferred_type\": \"numeric\", \"non_missing_count\": 3, \"missing_count\": 0, \"missing_fraction\": 0.0, \"numeric_count\": 3, \"text_count\": 0, \"invalid_numeric_count\": 0, \"numeric\": {\"count\": 3, \"sum\": 360.0, \"min\": 90.0, \"max\": 150.0, \"mean\": 120.0, \"population_stddev\": 24.49489742783178}, \"examples\": [\"120\", \"90\", \"150\"], \"warnings\": []}, \"unit_cost\": {\"inferred_type\": \"numeric\", \"non_missing_count\": 3, \"missing_count\": 0, \"missing_fraction\": 0.0, \"numeric_count\": 3, \"text_count\": 0, \"invalid_numeric_count\": 0, \"numeric\": {\"count\": 3, \"sum\": 14.5, \"min\": 4.5, \"max\": 5.2, \"mean\": 4.833333333333333, \"population_stddev\": 0.28674417556808757}, \"examples\": [\"4.5\", \"5.2\", \"4.8\"], \"warnings\": []}}, \"warnings\": []}"
+        }
+      ],
+      "response": {
+        "content": "[mock] 研究问题：Summarize these observed CSV rows.\n已计算的 CSV 全量统计：\n{\"source_sha256\": \"33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3\", \"row_count\": 3, \"column_count\": 4, \"missing_cells\": 0, \"invalid_numeric_cells\": 0, \"columns\": {\"instance\": {\"inferred_type\": \"text\", \"non_missing_count\": 3, \"missing_count\": 0, \"missing_fraction\": 0.0, \"numeric_count\": 0, \"text_count\": 3, \"invalid_numeric_count\": 0, \"numeric\": null, \"examples\": [\"case-01\", \"case-02\", \"case-03\"], \"warnings\": []}, \"facility\": {\"inferred_type\": \"text\", \"non_missing_count\": 3, \"missing_count\": 0, \"missing_fraction\": 0.0, \"numeric_count\": 0, \"text_count\": 3, \"invalid_numeric_count\": 0, \"numeric\": null, \"examples\": [\"Shanghai\", \"Beijing\", \"Shenzhen\"], \"warnings\": []}, \"demand\": {\"inferred_type\": \"numeric\", \"non_missing_count\": 3, \"missing_count\": 0, \"missing_fraction\": 0.0, \"numeric_count\": 3, \"text_count\": 0, \"invalid_numeric_count\": 0, \"numeric\": {\"count\": 3, \"sum\": 360.0, \"min\": 90.0, \"max\": 150.0, \"mean\": 120.0, \"population_stddev\": 24.49489742783178}, \"examples\": [\"120\", \"90\", \"150\"], \"warnings\": []}, \"unit_cost\": {\"inferred_type\": \"numeric\", \"non_missing_count\": 3, \"missing_count\": 0, \"missing_fraction\": 0.0, \"numeric_count\": 3, \"text_count\": 0, \"invalid_numeric_count\": 0, \"numeric\": {\"count\": 3, \"sum\": 14.5, \"min\": 4.5, \"max\": 5.2, \"mean\": 4.833333333333333, \"population_stddev\": 0.28674417556808757}, \"examples\": [\"4.5\", \"5.2\", \"4.8\"], \"warnings\": []}}, \"warnings\": []}",
+        "model": "mock-v1",
+        "provider": "mock",
+        "usage": {}
+      }
+    },
+    "steps": [
+      {
+        "stage": "import",
+        "completed_at": "2026-11-27T02:15:10.732961+00:00"
+      },
+      {
+        "stage": "analysis",
+        "completed_at": "2026-11-27T02:15:10.733963+00:00"
+      },
+      {
+        "stage": "llm",
+        "completed_at": "2026-11-27T02:15:10.733963+00:00"
+      }
+    ],
+    "limitations": [
+      "Mock replies are deterministic echoes, not independently generated research conclusions.",
+      "Descriptive statistics do not establish causality or solve an optimization problem."
+    ]
+  },
+  "stderr": ""
+}

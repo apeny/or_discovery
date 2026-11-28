@@ -1,0 +1,43 @@
+{
+  "repository_url": "https://github.com/frenzymath/Archon.git",
+  "default_branch": "main",
+  "commit_hash": "3fe2618870808d8c20912ab8b5aff80af275a1de",
+  "local_clone_present": false,
+  "installed": false,
+  "sources": [
+    {
+      "repository_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/frenzymath/Archon/3fe2618870808d8c20912ab8b5aff80af275a1de/LICENSE",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Archon\\LICENSE",
+      "sha256": "d51dbb6676bff13e23abd800608ec96bd6e637fd5b5194ef9ea8d848416d8ef3"
+    },
+    {
+      "repository_path": "README.md",
+      "url": "https://raw.githubusercontent.com/frenzymath/Archon/3fe2618870808d8c20912ab8b5aff80af275a1de/README.md",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Archon\\README.md",
+      "sha256": "eaf9c8a3431864d49d61413c3ba56a25da6f29e44e16d429ed2fff79e13db6a5"
+    },
+    {
+      "repository_path": "pyproject.toml",
+      "url": "https://raw.githubusercontent.com/frenzymath/Archon/3fe2618870808d8c20912ab8b5aff80af275a1de/pyproject.toml",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Archon\\pyproject.toml",
+      "sha256": "41b87e974434831933397c387eace326a36ad6f5188f766f72f3abc7b5954d76"
+    },
+    {
+      "repository_path": "src/archon/cli.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Archon/3fe2618870808d8c20912ab8b5aff80af275a1de/src/archon/cli.py",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Archon\\src\\archon\\cli.py",
+      "sha256": "e67a29fe030f461b56f166e86682b565c7649ea8c872ba77b5e2c62fd29cd4b1"
+    },
+    {
+      "repository_path": "src/archon/commands/prove.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Archon/3fe2618870808d8c20912ab8b5aff80af275a1de/src/archon/commands/prove.py",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Archon\\src\\archon\\commands\\prove.py",
+      "sha256": "0b759260d745b0213db89ece9f73ea682bb2338eb8ffd66c19358ae260162116"
+    }
+  ],
+  "relevant_tree_paths": [
+    "src/archon/cli.py",
+    "src/archon/commands/prove.py"
+  ]
+}

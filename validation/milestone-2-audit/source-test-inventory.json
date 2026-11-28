@@ -1,0 +1,1279 @@
+{
+  "source_modules": [
+    {
+      "path": "src/or_discovery/__init__.py",
+      "definitions": []
+    },
+    {
+      "path": "src/or_discovery/__main__.py",
+      "definitions": []
+    },
+    {
+      "path": "src/or_discovery/analysis.py",
+      "definitions": [
+        {
+          "name": "_fingerprint",
+          "line": 17,
+          "end_line": 22
+        },
+        {
+          "name": "_finite_number",
+          "line": 25,
+          "end_line": 27
+        },
+        {
+          "name": "_ColumnStats",
+          "line": 31,
+          "end_line": 95
+        },
+        {
+          "name": "analyze_csv",
+          "line": 98,
+          "end_line": 149
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/cli.py",
+      "definitions": [
+        {
+          "name": "_parser",
+          "line": 23,
+          "end_line": 48
+        },
+        {
+          "name": "_emit",
+          "line": 51,
+          "end_line": 54
+        },
+        {
+          "name": "main",
+          "line": 57,
+          "end_line": 101
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/config.py",
+      "definitions": [
+        {
+          "name": "read_env_file",
+          "line": 16,
+          "end_line": 39
+        },
+        {
+          "name": "Settings",
+          "line": 43,
+          "end_line": 107
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/errors.py",
+      "definitions": [
+        {
+          "name": "ORDiscoveryError",
+          "line": 4,
+          "end_line": 5
+        },
+        {
+          "name": "ConfigurationError",
+          "line": 8,
+          "end_line": 9
+        },
+        {
+          "name": "DataImportError",
+          "line": 12,
+          "end_line": 13
+        },
+        {
+          "name": "OptionalDependencyError",
+          "line": 16,
+          "end_line": 17
+        },
+        {
+          "name": "LLMError",
+          "line": 20,
+          "end_line": 21
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/ingest.py",
+      "definitions": [
+        {
+          "name": "_optional",
+          "line": 22,
+          "end_line": 29
+        },
+        {
+          "name": "_csv_metadata",
+          "line": 32,
+          "end_line": 52
+        },
+        {
+          "name": "_pdf_metadata",
+          "line": 55,
+          "end_line": 69
+        },
+        {
+          "name": "_json_preview",
+          "line": 72,
+          "end_line": 82
+        },
+        {
+          "name": "_parquet_metadata",
+          "line": 85,
+          "end_line": 94
+        },
+        {
+          "name": "import_dataset",
+          "line": 97,
+          "end_line": 133
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/__init__.py",
+      "definitions": []
+    },
+    {
+      "path": "src/or_discovery/libraries/adapters/__init__.py",
+      "definitions": [
+        {
+          "name": "get_adapter",
+          "line": 10,
+          "end_line": 22
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/adapters/base.py",
+      "definitions": [
+        {
+          "name": "UnsupportedCapability",
+          "line": 17,
+          "end_line": 18
+        },
+        {
+          "name": "AdapterCapabilities",
+          "line": 22,
+          "end_line": 26
+        },
+        {
+          "name": "KnowledgeItem",
+          "line": 30,
+          "end_line": 49
+        },
+        {
+          "name": "ResourceAdapter",
+          "line": 52,
+          "end_line": 152
+        },
+        {
+          "name": "SourceAdapter",
+          "line": 155,
+          "end_line": 160
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/adapters/lean_adapter.py",
+      "definitions": [
+        {
+          "name": "mask_lean",
+          "line": 18,
+          "end_line": 61
+        },
+        {
+          "name": "signature_end",
+          "line": 64,
+          "end_line": 82
+        },
+        {
+          "name": "LeanAdapter",
+          "line": 95,
+          "end_line": 194
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/adapters/paper_adapter.py",
+      "definitions": [
+        {
+          "name": "PaperAdapter",
+          "line": 11,
+          "end_line": 55
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/adapters/python_adapter.py",
+      "definitions": [
+        {
+          "name": "PythonAdapter",
+          "line": 12,
+          "end_line": 51
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/catalog.py",
+      "definitions": [
+        {
+          "name": "econcslib_resource",
+          "line": 11,
+          "end_line": 45
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/cli.py",
+      "definitions": [
+        {
+          "name": "configure_parser",
+          "line": 20,
+          "end_line": 50
+        },
+        {
+          "name": "execute_library",
+          "line": 53,
+          "end_line": 79
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/discovery.py",
+      "definitions": [
+        {
+          "name": "discover_local",
+          "line": 12,
+          "end_line": 47
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/models.py",
+      "definitions": [
+        {
+          "name": "LibraryResource",
+          "line": 15,
+          "end_line": 91
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/registry.py",
+      "definitions": [
+        {
+          "name": "ResourceNotFound",
+          "line": 15,
+          "end_line": 16
+        },
+        {
+          "name": "_key",
+          "line": 19,
+          "end_line": 23
+        },
+        {
+          "name": "LibraryRegistry",
+          "line": 26,
+          "end_line": 60
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/llm.py",
+      "definitions": [
+        {
+          "name": "ChatMessage",
+          "line": 16,
+          "end_line": 24
+        },
+        {
+          "name": "LLMResponse",
+          "line": 28,
+          "end_line": 35
+        },
+        {
+          "name": "LLMAdapter",
+          "line": 38,
+          "end_line": 41
+        },
+        {
+          "name": "_messages",
+          "line": 44,
+          "end_line": 47
+        },
+        {
+          "name": "MockLLMAdapter",
+          "line": 50,
+          "end_line": 59
+        },
+        {
+          "name": "_NoRedirect",
+          "line": 62,
+          "end_line": 65
+        },
+        {
+          "name": "OpenAICompatibleAdapter",
+          "line": 68,
+          "end_line": 103
+        },
+        {
+          "name": "create_adapter",
+          "line": 106,
+          "end_line": 109
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/models.py",
+      "definitions": [
+        {
+          "name": "_now",
+          "line": 13,
+          "end_line": 14
+        },
+        {
+          "name": "_text",
+          "line": 17,
+          "end_line": 19
+        },
+        {
+          "name": "_timestamp",
+          "line": 22,
+          "end_line": 24
+        },
+        {
+          "name": "_manifest",
+          "line": 27,
+          "end_line": 30
+        },
+        {
+          "name": "DatasetAsset",
+          "line": 34,
+          "end_line": 95
+        },
+        {
+          "name": "ResearchProject",
+          "line": 99,
+          "end_line": 143
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/records.py",
+      "definitions": [
+        {
+          "name": "_aware",
+          "line": 24,
+          "end_line": 25
+        },
+        {
+          "name": "ResearchRecord",
+          "line": 29,
+          "end_line": 128
+        },
+        {
+          "name": "save_record",
+          "line": 131,
+          "end_line": 134
+        },
+        {
+          "name": "read_record",
+          "line": 137,
+          "end_line": 138
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/research.py",
+      "definitions": [
+        {
+          "name": "_parser",
+          "line": 19,
+          "end_line": 36
+        },
+        {
+          "name": "main",
+          "line": 39,
+          "end_line": 65
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/storage.py",
+      "definitions": [
+        {
+          "name": "write_json_new",
+          "line": 12,
+          "end_line": 19
+        },
+        {
+          "name": "read_project",
+          "line": 22,
+          "end_line": 23
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/workflow.py",
+      "definitions": [
+        {
+          "name": "_now",
+          "line": 19,
+          "end_line": 20
+        },
+        {
+          "name": "run_research",
+          "line": 23,
+          "end_line": 82
+        }
+      ]
+    }
+  ],
+  "classes": [
+    "_ColumnStats",
+    "Settings",
+    "ORDiscoveryError",
+    "ConfigurationError",
+    "DataImportError",
+    "OptionalDependencyError",
+    "LLMError",
+    "UnsupportedCapability",
+    "AdapterCapabilities",
+    "KnowledgeItem",
+    "ResourceAdapter",
+    "SourceAdapter",
+    "LeanAdapter",
+    "PaperAdapter",
+    "PythonAdapter",
+    "LibraryResource",
+    "ResourceNotFound",
+    "LibraryRegistry",
+    "ChatMessage",
+    "LLMResponse",
+    "LLMAdapter",
+    "MockLLMAdapter",
+    "_NoRedirect",
+    "OpenAICompatibleAdapter",
+    "DatasetAsset",
+    "ResearchProject",
+    "ResearchRecord"
+  ],
+  "test_modules": [
+    {
+      "path": "tests/test_analysis.py",
+      "count": 13,
+      "tests": [
+        {
+          "name": "test_statistics_use_all_rows_beyond_import_preview",
+          "line": 17,
+          "end_line": 29
+        },
+        {
+          "name": "test_missing_cells_and_mixed_types_are_explicit",
+          "line": 31,
+          "end_line": 39
+        },
+        {
+          "name": "test_all_missing_columns",
+          "line": 41,
+          "end_line": 46
+        },
+        {
+          "name": "test_header_only_csv_is_valid_with_warning",
+          "line": 48,
+          "end_line": 52
+        },
+        {
+          "name": "test_negative_decimal_and_scientific_values",
+          "line": 54,
+          "end_line": 59
+        },
+        {
+          "name": "test_non_finite_and_out_of_range_values_are_counted_and_excluded",
+          "line": 61,
+          "end_line": 69
+        },
+        {
+          "name": "test_large_sum_overflow_does_not_corrupt_json",
+          "line": 71,
+          "end_line": 78
+        },
+        {
+          "name": "test_variance_is_stable_for_large_integers_with_small_differences",
+          "line": 80,
+          "end_line": 82
+        },
+        {
+          "name": "test_changed_source_after_import_is_rejected",
+          "line": 84,
+          "end_line": 89
+        },
+        {
+          "name": "test_source_change_during_analysis_is_rejected",
+          "line": 91,
+          "end_line": 95
+        },
+        {
+          "name": "test_inconsistent_import_preview_is_rejected",
+          "line": 97,
+          "end_line": 101
+        },
+        {
+          "name": "test_import_encoding_and_delimiter_are_reused",
+          "line": 103,
+          "end_line": 105
+        },
+        {
+          "name": "test_pdf_analysis_is_rejected_without_optional_dependencies",
+          "line": 107,
+          "end_line": 109
+        }
+      ]
+    },
+    {
+      "path": "tests/test_cli.py",
+      "count": 10,
+      "tests": [
+        {
+          "name": "test_no_command_help_and_version_start",
+          "line": 35,
+          "end_line": 39
+        },
+        {
+          "name": "test_doctor_hides_secret_value",
+          "line": 41,
+          "end_line": 47
+        },
+        {
+          "name": "test_mock_llm_from_cli",
+          "line": 49,
+          "end_line": 52
+        },
+        {
+          "name": "test_create_import_and_read_project_preserves_input",
+          "line": 54,
+          "end_line": 67
+        },
+        {
+          "name": "test_output_collision_returns_error_without_overwriting",
+          "line": 69,
+          "end_line": 75
+        },
+        {
+          "name": "test_import_cannot_overwrite_source_or_project",
+          "line": 77,
+          "end_line": 83
+        },
+        {
+          "name": "test_import_and_manifest_errors_return_exit_two",
+          "line": 85,
+          "end_line": 91
+        },
+        {
+          "name": "test_bad_llm_configuration_does_not_block_dataset_import",
+          "line": 93,
+          "end_line": 100
+        },
+        {
+          "name": "test_bad_arguments_return_exit_two",
+          "line": 102,
+          "end_line": 105
+        },
+        {
+          "name": "test_module_entry_point_from_another_directory",
+          "line": 107,
+          "end_line": 113
+        }
+      ]
+    },
+    {
+      "path": "tests/test_config.py",
+      "count": 10,
+      "tests": [
+        {
+          "name": "test_defaults_are_mock_without_credentials",
+          "line": 11,
+          "end_line": 13
+        },
+        {
+          "name": "test_dotenv_supports_bom_quotes_and_environment_precedence",
+          "line": 15,
+          "end_line": 19
+        },
+        {
+          "name": "test_missing_dotenv_is_allowed",
+          "line": 21,
+          "end_line": 22
+        },
+        {
+          "name": "test_dotenv_does_not_execute_or_expand_values",
+          "line": 24,
+          "end_line": 26
+        },
+        {
+          "name": "test_dotenv_errors_hide_assignment_values",
+          "line": 28,
+          "end_line": 34
+        },
+        {
+          "name": "test_invalid_timeout_is_rejected",
+          "line": 36,
+          "end_line": 39
+        },
+        {
+          "name": "test_invalid_provider_is_rejected",
+          "line": 41,
+          "end_line": 43
+        },
+        {
+          "name": "test_real_provider_requires_explicit_model_and_key",
+          "line": 45,
+          "end_line": 48
+        },
+        {
+          "name": "test_invalid_urls_are_rejected",
+          "line": 50,
+          "end_line": 53
+        },
+        {
+          "name": "test_key_is_hidden_from_repr_and_safe_configuration",
+          "line": 55,
+          "end_line": 60
+        }
+      ]
+    },
+    {
+      "path": "tests/test_ingest.py",
+      "count": 17,
+      "tests": [
+        {
+          "name": "test_bom_unicode_quotes_newlines_and_fingerprint",
+          "line": 15,
+          "end_line": 25
+        },
+        {
+          "name": "test_preview_is_bounded_but_all_rows_are_counted",
+          "line": 27,
+          "end_line": 32
+        },
+        {
+          "name": "test_crlf_inside_quoted_fields_is_preserved",
+          "line": 34,
+          "end_line": 37
+        },
+        {
+          "name": "test_empty_and_duplicate_headers_are_rejected",
+          "line": 39,
+          "end_line": 42
+        },
+        {
+          "name": "test_ragged_records_and_broken_quotes_are_rejected",
+          "line": 44,
+          "end_line": 47
+        },
+        {
+          "name": "test_header_only_and_empty_records",
+          "line": 49,
+          "end_line": 55
+        },
+        {
+          "name": "test_gb18030_and_custom_delimiter",
+          "line": 57,
+          "end_line": 62
+        },
+        {
+          "name": "test_invalid_delimiter_or_encoding",
+          "line": 64,
+          "end_line": 70
+        },
+        {
+          "name": "test_missing_directory_or_unsupported_file",
+          "line": 72,
+          "end_line": 75
+        },
+        {
+          "name": "test_csv_does_not_import_optional_dependencies",
+          "line": 77,
+          "end_line": 81
+        },
+        {
+          "name": "test_missing_dependencies_have_install_hints",
+          "line": 85,
+          "end_line": 90
+        },
+        {
+          "name": "test_pdf_metadata_and_text_preview_with_parser_double",
+          "line": 92,
+          "end_line": 102
+        },
+        {
+          "name": "test_encrypted_pdf_and_optional_parser_failures_are_handled",
+          "line": 104,
+          "end_line": 112
+        },
+        {
+          "name": "test_parquet_metadata_and_non_json_preview_with_parser_double",
+          "line": 114,
+          "end_line": 125
+        },
+        {
+          "name": "test_parquet_non_finite_preview_is_normalized_to_null",
+          "line": 127,
+          "end_line": 135
+        },
+        {
+          "name": "test_real_pdf_when_dependency_is_installed",
+          "line": 138,
+          "end_line": 146
+        },
+        {
+          "name": "test_real_parquet_when_dependency_is_installed",
+          "line": 149,
+          "end_line": 158
+        }
+      ]
+    },
+    {
+      "path": "tests/test_library_adapters.py",
+      "count": 17,
+      "tests": [
+        {
+          "name": "test_all_adapters_share_the_interface_and_default_to_no_execution",
+          "line": 24,
+          "end_line": 31
+        },
+        {
+          "name": "test_lean_declarations_retain_namespace_context_and_provenance",
+          "line": 33,
+          "end_line": 44
+        },
+        {
+          "name": "test_nested_comments_and_strings_cannot_invent_declarations",
+          "line": 46,
+          "end_line": 54
+        },
+        {
+          "name": "test_scope_end_does_not_leak_namespace_or_variables",
+          "line": 56,
+          "end_line": 61
+        },
+        {
+          "name": "test_placeholder_and_axiom_are_not_marked_as_verified",
+          "line": 63,
+          "end_line": 67
+        },
+        {
+          "name": "test_named_argument_assignment_does_not_truncate_theorem_signature",
+          "line": 69,
+          "end_line": 75
+        },
+        {
+          "name": "test_single_command_context_does_not_leak_to_later_theorems",
+          "line": 77,
+          "end_line": 83
+        },
+        {
+          "name": "test_stable_root_imports_exclude_experimental_and_example_modules",
+          "line": 85,
+          "end_line": 92
+        },
+        {
+          "name": "test_python_is_ast_only_until_host_supplies_approved_callables",
+          "line": 94,
+          "end_line": 104
+        },
+        {
+          "name": "test_execution_review_alone_does_not_enable_loading_python",
+          "line": 106,
+          "end_line": 110
+        },
+        {
+          "name": "test_wrong_adapter_type_is_rejected",
+          "line": 112,
+          "end_line": 115
+        },
+        {
+          "name": "test_paper_retrieval_reads_text_without_importing_code",
+          "line": 117,
+          "end_line": 120
+        },
+        {
+          "name": "test_types_share_no_source_execution_or_file_extensions",
+          "line": 122,
+          "end_line": 129
+        },
+        {
+          "name": "test_source_path_traversal_and_unknown_location_are_rejected",
+          "line": 131,
+          "end_line": 137
+        },
+        {
+          "name": "test_non_python_algorithm_source_is_read_only",
+          "line": 139,
+          "end_line": 143
+        },
+        {
+          "name": "test_empty_queries_and_invalid_limits_are_rejected",
+          "line": 145,
+          "end_line": 149
+        },
+        {
+          "name": "test_invalid_python_and_pdf_sources_have_clean_parser_errors",
+          "line": 151,
+          "end_line": 162
+        }
+      ]
+    },
+    {
+      "path": "tests/test_library_cli.py",
+      "count": 8,
+      "tests": [
+        {
+          "name": "test_register_list_show_and_filter",
+          "line": 30,
+          "end_line": 43
+        },
+        {
+          "name": "test_duplicate_registration_returns_error_and_preserves_data",
+          "line": 45,
+          "end_line": 52
+        },
+        {
+          "name": "test_register_requires_metadata_and_unknown_name_is_clean_error",
+          "line": 54,
+          "end_line": 58
+        },
+        {
+          "name": "test_unknown_license_is_not_reported_as_reusable",
+          "line": 60,
+          "end_line": 65
+        },
+        {
+          "name": "test_invalid_metadata_and_filter_are_rejected",
+          "line": 67,
+          "end_line": 72
+        },
+        {
+          "name": "test_local_theorem_retrieval_and_exclusive_index_export",
+          "line": 74,
+          "end_line": 84
+        },
+        {
+          "name": "test_actual_econcslib_registration_metadata",
+          "line": 86,
+          "end_line": 90
+        },
+        {
+          "name": "test_console_entry_point_supports_library_commands",
+          "line": 92,
+          "end_line": 97
+        }
+      ]
+    },
+    {
+      "path": "tests/test_library_discovery.py",
+      "count": 5,
+      "tests": [
+        {
+          "name": "test_lean_toolchain_and_direct_dependencies_are_read_statically",
+          "line": 8,
+          "end_line": 15
+        },
+        {
+          "name": "test_python_configuration_is_never_imported",
+          "line": 17,
+          "end_line": 24
+        },
+        {
+          "name": "test_license_presence_does_not_imply_verified_permission",
+          "line": 26,
+          "end_line": 32
+        },
+        {
+          "name": "test_paper_and_unknown_sources_are_distinguished",
+          "line": 34,
+          "end_line": 39
+        },
+        {
+          "name": "test_missing_path_is_rejected",
+          "line": 41,
+          "end_line": 43
+        }
+      ]
+    },
+    {
+      "path": "tests/test_library_econcslib.py",
+      "count": 4,
+      "tests": [
+        {
+          "name": "test_repository_identity_and_pinned_revision_are_verified",
+          "line": 9,
+          "end_line": 13
+        },
+        {
+          "name": "test_lean_library_is_not_a_python_solver",
+          "line": 15,
+          "end_line": 21
+        },
+        {
+          "name": "test_license_is_verified_with_pinned_evidence",
+          "line": 23,
+          "end_line": 29
+        },
+        {
+          "name": "test_toolchain_dependencies_and_scope_are_explicit",
+          "line": 31,
+          "end_line": 38
+        }
+      ]
+    },
+    {
+      "path": "tests/test_library_models.py",
+      "count": 8,
+      "tests": [
+        {
+          "name": "test_minimal_unknown_metadata_is_explicit",
+          "line": 9,
+          "end_line": 14
+        },
+        {
+          "name": "test_all_required_fields_and_json_round_trip",
+          "line": 16,
+          "end_line": 20
+        },
+        {
+          "name": "test_unknown_license_cannot_claim_reuse",
+          "line": 22,
+          "end_line": 25
+        },
+        {
+          "name": "test_named_license_needs_verification_and_evidence",
+          "line": 27,
+          "end_line": 32
+        },
+        {
+          "name": "test_invalid_names_types_and_commits_are_rejected",
+          "line": 34,
+          "end_line": 37
+        },
+        {
+          "name": "test_invalid_schema_and_unknown_fields_are_rejected",
+          "line": 39,
+          "end_line": 42
+        },
+        {
+          "name": "test_known_python_and_lean_languages_cannot_be_interchanged",
+          "line": 44,
+          "end_line": 47
+        },
+        {
+          "name": "test_metadata_snapshots_are_independent",
+          "line": 49,
+          "end_line": 53
+        }
+      ]
+    },
+    {
+      "path": "tests/test_library_registry.py",
+      "count": 7,
+      "tests": [
+        {
+          "name": "test_registration_persists_across_instances",
+          "line": 14,
+          "end_line": 19
+        },
+        {
+          "name": "test_empty_registry_is_read_only",
+          "line": 21,
+          "end_line": 23
+        },
+        {
+          "name": "test_duplicate_case_insensitive_name_cannot_overwrite",
+          "line": 25,
+          "end_line": 30
+        },
+        {
+          "name": "test_query_and_combined_domain_type_filtering",
+          "line": 32,
+          "end_line": 40
+        },
+        {
+          "name": "test_unknown_resource_raises_clear_error",
+          "line": 42,
+          "end_line": 44
+        },
+        {
+          "name": "test_corrupt_registry_file_is_not_silently_ignored",
+          "line": 46,
+          "end_line": 50
+        },
+        {
+          "name": "test_unknown_license_survives_persistence_without_permission",
+          "line": 52,
+          "end_line": 56
+        }
+      ]
+    },
+    {
+      "path": "tests/test_llm.py",
+      "count": 8,
+      "tests": [
+        {
+          "name": "test_mock_is_deterministic_and_uses_last_user_message",
+          "line": 18,
+          "end_line": 28
+        },
+        {
+          "name": "test_invalid_messages_are_rejected",
+          "line": 30,
+          "end_line": 36
+        },
+        {
+          "name": "test_factory_selects_real_adapter",
+          "line": 38,
+          "end_line": 39
+        },
+        {
+          "name": "test_http_request_and_unified_response",
+          "line": 41,
+          "end_line": 53
+        },
+        {
+          "name": "test_http_and_connection_errors_do_not_leak_secrets",
+          "line": 55,
+          "end_line": 61
+        },
+        {
+          "name": "test_bad_responses_are_rejected",
+          "line": 63,
+          "end_line": 68
+        },
+        {
+          "name": "test_response_size_limit_is_enforced",
+          "line": 70,
+          "end_line": 74
+        },
+        {
+          "name": "test_redirect_handler_refuses_forwarding_credentials",
+          "line": 76,
+          "end_line": 81
+        }
+      ]
+    },
+    {
+      "path": "tests/test_models.py",
+      "count": 6,
+      "tests": [
+        {
+          "name": "test_project_and_asset_round_trip_through_json",
+          "line": 11,
+          "end_line": 18
+        },
+        {
+          "name": "test_default_ids_and_lists_are_independent",
+          "line": 20,
+          "end_line": 24
+        },
+        {
+          "name": "test_duplicate_asset_path_or_id_is_rejected",
+          "line": 26,
+          "end_line": 31
+        },
+        {
+          "name": "test_invalid_project_values_are_rejected",
+          "line": 33,
+          "end_line": 36
+        },
+        {
+          "name": "test_invalid_dataset_values_are_rejected",
+          "line": 38,
+          "end_line": 41
+        },
+        {
+          "name": "test_invalid_manifests_are_rejected",
+          "line": 43,
+          "end_line": 47
+        }
+      ]
+    },
+    {
+      "path": "tests/test_research_cli.py",
+      "count": 8,
+      "tests": [
+        {
+          "name": "test_no_command_help_and_version_start",
+          "line": 38,
+          "end_line": 42
+        },
+        {
+          "name": "test_run_and_show_research_record",
+          "line": 44,
+          "end_line": 53
+        },
+        {
+          "name": "test_existing_project_manifest_is_read_without_modification",
+          "line": 55,
+          "end_line": 62
+        },
+        {
+          "name": "test_existing_output_is_refused",
+          "line": 64,
+          "end_line": 70
+        },
+        {
+          "name": "test_invalid_inputs_and_bad_record_return_clean_errors",
+          "line": 72,
+          "end_line": 80
+        },
+        {
+          "name": "test_question_output_and_project_options_are_validated",
+          "line": 82,
+          "end_line": 86
+        },
+        {
+          "name": "test_real_provider_configuration_does_not_trigger_network",
+          "line": 88,
+          "end_line": 96
+        },
+        {
+          "name": "test_installed_module_runs_from_another_directory_and_record_reopens",
+          "line": 98,
+          "end_line": 109
+        }
+      ]
+    },
+    {
+      "path": "tests/test_research_records.py",
+      "count": 8,
+      "tests": [
+        {
+          "name": "test_full_record_round_trip",
+          "line": 17,
+          "end_line": 23
+        },
+        {
+          "name": "test_saved_record_can_be_read_without_the_original_csv",
+          "line": 25,
+          "end_line": 29
+        },
+        {
+          "name": "test_to_dict_returns_an_independent_snapshot",
+          "line": 31,
+          "end_line": 36
+        },
+        {
+          "name": "test_record_json_object_key_order_is_not_significant",
+          "line": 38,
+          "end_line": 41
+        },
+        {
+          "name": "test_bad_schemas_and_provenance_are_rejected",
+          "line": 43,
+          "end_line": 62
+        },
+        {
+          "name": "test_reordered_steps_and_out_of_order_timestamps_are_rejected",
+          "line": 64,
+          "end_line": 72
+        },
+        {
+          "name": "test_non_json_mutation_cannot_create_a_saved_record",
+          "line": 74,
+          "end_line": 79
+        },
+        {
+          "name": "test_saving_existing_output_preserves_the_original_record",
+          "line": 81,
+          "end_line": 85
+        }
+      ]
+    },
+    {
+      "path": "tests/test_research_workflow.py",
+      "count": 10,
+      "tests": [
+        {
+          "name": "test_end_to_end_saved_record_contains_data_analysis_and_interaction",
+          "line": 26,
+          "end_line": 37
+        },
+        {
+          "name": "test_existing_project_is_cloned_and_unchanged_asset_id_is_reused",
+          "line": 39,
+          "end_line": 48
+        },
+        {
+          "name": "test_changed_dataset_version_in_existing_project_is_rejected",
+          "line": 50,
+          "end_line": 55
+        },
+        {
+          "name": "test_output_collision_is_detected_before_import_or_llm",
+          "line": 57,
+          "end_line": 64
+        },
+        {
+          "name": "test_bad_input_leaves_no_completed_record",
+          "line": 66,
+          "end_line": 70
+        },
+        {
+          "name": "test_llm_failure_leaves_no_completed_record",
+          "line": 72,
+          "end_line": 77
+        },
+        {
+          "name": "test_real_provider_is_rejected_before_model_or_import",
+          "line": 79,
+          "end_line": 86
+        },
+        {
+          "name": "test_config_secret_is_not_saved",
+          "line": 88,
+          "end_line": 91
+        },
+        {
+          "name": "test_repeated_input_has_same_statistics_and_mock_reply",
+          "line": 93,
+          "end_line": 98
+        },
+        {
+          "name": "test_empty_question_or_conflicting_project_options_are_rejected",
+          "line": 100,
+          "end_line": 104
+        }
+      ]
+    },
+    {
+      "path": "tests/test_storage.py",
+      "count": 4,
+      "tests": [
+        {
+          "name": "test_new_json_can_be_loaded_as_project",
+          "line": 8,
+          "end_line": 12
+        },
+        {
+          "name": "test_existing_file_is_never_overwritten",
+          "line": 14,
+          "end_line": 18
+        },
+        {
+          "name": "test_bad_serialization_does_not_create_an_output",
+          "line": 20,
+          "end_line": 24
+        },
+        {
+          "name": "test_bad_project_json_is_rejected",
+          "line": 26,
+          "end_line": 30
+        }
+      ]
+    }
+  ],
+  "test_count": 143
+}

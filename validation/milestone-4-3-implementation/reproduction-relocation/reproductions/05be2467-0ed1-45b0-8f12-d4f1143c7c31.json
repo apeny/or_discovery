@@ -1,0 +1,12 @@
+{
+  "original_experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+  "experiment_id": "05be2467-0ed1-45b0-8f12-d4f1143c7c31",
+  "matches": true,
+  "same_reachable_states": true,
+  "same_policy": true,
+  "max_absolute_value_difference": 0.0,
+  "numerical_tolerance": 1e-09,
+  "same_code_fingerprint": true,
+  "code_change_override": false,
+  "formal_verification": false
+}

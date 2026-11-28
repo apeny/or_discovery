@@ -1,0 +1,14 @@
+{
+  "label": "phase-1-help",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "patterns",
+    "--help"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "usage: python -m or_discovery.conjectures patterns [-h] {mine} ...\n\npositional arguments:\n  {mine}\n    mine      verify a Phase 1A Bundle and create NEW immutable pattern JSON\n              files\n\noptions:\n  -h, --help  show this help message and exit\n",
+  "stderr": ""
+}

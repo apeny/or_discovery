@@ -1,0 +1,2 @@
+# Preserve exact bytes of the frozen acceptance baseline across platforms.
+* -text

@@ -1,0 +1,72 @@
+{
+  "truth": true,
+  "complete": true,
+  "budget_exhausted": false,
+  "evaluations": 5,
+  "certificate": {
+    "certificate_id": 1,
+    "node_path": "/expression",
+    "bindings": {},
+    "truth": true,
+    "quantifier": "ForAll",
+    "symbol_id": "x",
+    "domain_ref": "1c28f2eb0958c3d15db1f0f0e7f2b8998ca2b8f67ab426a1fbb3d561fe76fad9",
+    "original_domain_ref": "1c28f2eb0958c3d15db1f0f0e7f2b8998ca2b8f67ab426a1fbb3d561fe76fad9",
+    "cases": [
+      {
+        "value": true,
+        "child": null,
+        "truth": true
+      }
+    ],
+    "complete": true,
+    "all_cases_known": true
+  },
+  "certificates": [
+    {
+      "certificate_id": 0,
+      "node_path": "/expression/domain/elements/0",
+      "bindings": {},
+      "truth": true
+    },
+    {
+      "certificate_id": 1,
+      "node_path": "/expression",
+      "bindings": {},
+      "truth": true,
+      "quantifier": "ForAll",
+      "symbol_id": "x",
+      "domain_ref": "1c28f2eb0958c3d15db1f0f0e7f2b8998ca2b8f67ab426a1fbb3d561fe76fad9",
+      "original_domain_ref": "1c28f2eb0958c3d15db1f0f0e7f2b8998ca2b8f67ab426a1fbb3d561fe76fad9",
+      "cases": [
+        {
+          "value": true,
+          "child": null,
+          "truth": true
+        }
+      ],
+      "complete": true,
+      "all_cases_known": true
+    }
+  ],
+  "counterexample_bindings": [],
+  "trace": [
+    {
+      "trace_id": 0,
+      "kind": "assignment",
+      "node_path": "/expression",
+      "bindings": {
+        "x": true
+      },
+      "quantifier": "ForAll",
+      "value_ref": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+    }
+  ],
+  "values": {
+    "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b": true,
+    "1c28f2eb0958c3d15db1f0f0e7f2b8998ca2b8f67ab426a1fbb3d561fe76fad9": [
+      true
+    ]
+  },
+  "formal_verification": false
+}

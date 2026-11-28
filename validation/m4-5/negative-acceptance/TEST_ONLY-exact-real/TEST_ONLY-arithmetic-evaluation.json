@@ -1,0 +1,88 @@
+{
+  "truth": true,
+  "complete": true,
+  "budget_exhausted": false,
+  "evaluations": 7,
+  "certificate": {
+    "certificate_id": 1,
+    "node_path": "/expression",
+    "bindings": {},
+    "truth": true,
+    "quantifier": "ForAll",
+    "symbol_id": "x",
+    "domain_ref": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+    "original_domain_ref": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+    "cases": [
+      {
+        "value": 0,
+        "child": 0,
+        "truth": true
+      }
+    ],
+    "complete": true,
+    "all_cases_known": true
+  },
+  "certificates": [
+    {
+      "certificate_id": 0,
+      "node_path": "/expression/body",
+      "bindings": {
+        "x": 0
+      },
+      "truth": true,
+      "comparison_trace_id": 1
+    },
+    {
+      "certificate_id": 1,
+      "node_path": "/expression",
+      "bindings": {},
+      "truth": true,
+      "quantifier": "ForAll",
+      "symbol_id": "x",
+      "domain_ref": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+      "original_domain_ref": "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97",
+      "cases": [
+        {
+          "value": 0,
+          "child": 0,
+          "truth": true
+        }
+      ],
+      "complete": true,
+      "all_cases_known": true
+    }
+  ],
+  "counterexample_bindings": [],
+  "trace": [
+    {
+      "trace_id": 0,
+      "kind": "assignment",
+      "node_path": "/expression",
+      "bindings": {
+        "x": 0
+      },
+      "quantifier": "ForAll",
+      "value_ref": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    {
+      "trace_id": 1,
+      "kind": "comparison",
+      "node_path": "/expression/body",
+      "bindings": {
+        "x": 0
+      },
+      "operator": "eq",
+      "left_ref": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "right_ref": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "truth": true,
+      "comparison_semantics": "literal_AST_bounds_no_extra_epsilon"
+    }
+  ],
+  "values": {
+    "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9": 0,
+    "d0bca111f8628137adc4c16f123496dcdd1d590d06cb5d9acd68b39fe656fb97": [
+      0
+    ]
+  },
+  "formal_verification": false
+}

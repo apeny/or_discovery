@@ -1,0 +1,16 @@
+test_exists_forall_refutation_uses_a_failure_for_every_outer_point (tests.test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_forall_refutation_uses_a_failure_for_every_outer_point) ... ok
+test_forall_witness_found_recomputed_and_saved_with_full_trace (tests.test_conjecture_search_service.CounterexampleServiceTests.test_forall_witness_found_recomputed_and_saved_with_full_trace) ... ERROR
+
+======================================================================
+ERROR: test_forall_witness_found_recomputed_and_saved_with_full_trace (tests.test_conjecture_search_service.CounterexampleServiceTests.test_forall_witness_found_recomputed_and_saved_with_full_trace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_search_service.py", line 75, in test_forall_witness_found_recomputed_and_saved_with_full_trace
+    self.assertGreater(witness['payload']['verification']['initial_violations'][0]['violation_margin'],0)
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'verification'
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.245s
+
+FAILED (errors=1)

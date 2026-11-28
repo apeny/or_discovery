@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "check-snapshot",
+    "3a0a2044-5047-59a7-ac45-39c43742abdd",
+    "--project-id",
+    "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+    "--registry",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\registry-v2"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+    "snapshot_id": "3a0a2044-5047-59a7-ac45-39c43742abdd",
+    "status": "stale",
+    "changes": [
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\registry-v2",
+        "reason": "registry-metadata-changed"
+      }
+    ],
+    "evidence_level": "static_indexed",
+    "formal_verification": false
+  }
+}

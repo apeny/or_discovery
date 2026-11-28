@@ -1,0 +1,34 @@
+test_optimization_model (unittest.loader._FailedTest.test_optimization_model) ... ERROR
+test_optimization_dp (unittest.loader._FailedTest.test_optimization_dp) ... ERROR
+
+======================================================================
+ERROR: test_optimization_model (unittest.loader._FailedTest.test_optimization_model)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_optimization_model
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_optimization_model.py", line 3, in <module>
+    from or_discovery.optimization.base import model_hash
+ModuleNotFoundError: No module named 'or_discovery.optimization'
+
+
+======================================================================
+ERROR: test_optimization_dp (unittest.loader._FailedTest.test_optimization_dp)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_optimization_dp
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_optimization_dp.py", line 4, in <module>
+    from or_discovery.optimization.base import Outcome, Variable
+ModuleNotFoundError: No module named 'or_discovery.optimization'
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.015s
+
+FAILED (errors=2)
+

@@ -1,0 +1,22 @@
+test_conjecture_evidence_integrity (unittest.loader._FailedTest.test_conjecture_evidence_integrity) ... ERROR
+
+======================================================================
+ERROR: test_conjecture_evidence_integrity (unittest.loader._FailedTest.test_conjecture_evidence_integrity)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_conjecture_evidence_integrity
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_evidence_integrity.py", line 10, in <module>
+    from or_discovery.conjectures.paths import SafetyError, SourceChangedError, SourcePolicy
+ModuleNotFoundError: No module named 'or_discovery.conjectures.paths'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+

@@ -1,0 +1,6 @@
+test_unknown_definition_and_numeric_model_are_unresolved (tests.test_proof_symbols_and_types.ProofSymbolTests.test_unknown_definition_and_numeric_model_are_unresolved) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+OK

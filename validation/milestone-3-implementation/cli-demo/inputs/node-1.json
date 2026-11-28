@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "record_type": "graph_node",
+  "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+  "node_type": "MathematicalModel",
+  "title": "Validation model: finite sample demand table",
+  "sources": [
+    {
+      "source_id": "csv-record:9866eaf0-193d-4be7-97ef-e60aa1bbf587",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\legacy-csv.json",
+      "sha256": "d352e0220212a5dbe517bf62558c0a2404b52cf88158904a843c5f86225d6218",
+      "repository_url": "unknown",
+      "commit_hash": "unknown",
+      "locator": "ResearchRecord v1 analysis and question",
+      "license": "unknown",
+      "source_url": "unknown"
+    }
+  ],
+  "evidence_level": "source_declared",
+  "content": "",
+  "domain": [
+    "inventory-management"
+  ],
+  "proof_status": "not-applicable",
+  "snapshot_id": null,
+  "metadata": {
+    "validation_fixture": true,
+    "not_an_established_theorem": true
+  },
+  "id": "24af6f41-882d-449e-a00a-7dc1fefdd16f",
+  "created_at": "2026-11-26T12:34:08.013952+00:00"
+}

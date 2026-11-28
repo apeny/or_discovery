@@ -1,0 +1,9 @@
+{
+  "record_id": "4201f283-18f5-470a-aa37-ca80083ebdb0",
+  "search_status": "no_counterexample_in_tested_domain",
+  "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\search-runs\\4201f283-18f5-470a-aa37-ca80083ebdb0.json",
+  "run_file_sha256": "96743994854e0e7fec8588731d00a27a75d8f300b3ff1622ffb894016878691d",
+  "witnesses_found": 0,
+  "witnesses_validated": 0,
+  "formal_verification": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "status": "completed",
+      "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\refinement-report.json",
+      "candidate": {
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "version": 2,
+        "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+      }
+    }
+  ],
+  "status": "completed",
+  "formal_verification": false,
+  "human_approvals_created": 0,
+  "real_api_calls": 0
+}

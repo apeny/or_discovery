@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "record_type": "research_experiment",
+  "session_id": "7bc4cecd-83d4-4544-952c-e4b89905dcef",
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "hypothesis": "V_t(x+2 e_1) - 2 V_t(x+e_1) + V_t(x) >= -tolerance",
+  "method": "Deterministic actual-point numerical property checks; no LLM detection or proof.",
+  "parameters": {
+    "property_id": "7a2361df-eb51-4c0e-bd01-66e8a6f7a75d",
+    "property_type": "discrete_convexity",
+    "mathematical_expression": "V_t(x+2 e_1) - 2 V_t(x+e_1) + V_t(x) >= -tolerance",
+    "property_report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-final\\properties\\reports\\7a2361df-eb51-4c0e-bd01-66e8a6f7a75d.json",
+    "property_report_sha256": "6554b6dea0cbe5e4a5b40bbe847f8afd781588f69a24c6dddf8e84fdf2c36dc6",
+    "numerical_status": "inconclusive",
+    "evidence_level": "experimentally_observed",
+    "formal_verification": false,
+    "tolerance": 1e-09,
+    "counterexample_previews": [],
+    "tested_domain": {
+      "kind": "finite_samples_only",
+      "tested_periods": [],
+      "continuous_extrapolation": false,
+      "experiment_points": [
+        {
+          "experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+          "parameters": {
+            "capacity": 1,
+            "horizon": 2,
+            "initial_inventory": [
+              0,
+              0
+            ],
+            "order_cost": [
+              0.1,
+              0.1
+            ],
+            "holding_cost": [
+              1.0,
+              1.0
+            ],
+            "lost_sales_cost": [
+              4.0,
+              2.0
+            ],
+            "terminal_inventory_cost": [
+              0.0,
+              0.0
+            ]
+          },
+          "demand_specification": [
+            {
+              "family": "binomial",
+              "n": 1,
+              "p": 0.5
+            },
+            {
+              "family": "binomial",
+              "n": 1,
+              "p": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    "source_experiments": [
+      {
+        "experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+        "model_hash": "7d5440c5e0be7e31927fe56bacc4b2c49c4c02a414d8605c333f1347b704385f",
+        "artifact_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\c7d9c889-b12b-4f76-ad7d-9970e7b82947.json",
+        "artifact_sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7"
+      }
+    ],
+    "model_hash": "7d5440c5e0be7e31927fe56bacc4b2c49c4c02a414d8605c333f1347b704385f"
+  },
+  "metrics": {
+    "tested_state_count": 0,
+    "checked_stencils": 0,
+    "counterexample_count_saved": 0
+  },
+  "result": "Numerical status: inconclusive. See the source-bound full property report.",
+  "limitations": [
+    "Numerical observations on explicitly checked reachable stencils only; no universal or formal proof.",
+    "Missing grid points are not interpolated. Passing checks does not establish the property outside these observations.",
+    "Absolute float tolerance is a comparison convention, not a certified error bound.",
+    "Only coordinate convexity on present unit-spaced triplets is tested; joint, L-convex or M-convex structure is not established."
+  ],
+  "seed": null,
+  "research_record": null,
+  "id": "7a2361df-eb51-4c0e-bd01-66e8a6f7a75d",
+  "created_at": "2026-11-27T02:12:20.785329+00:00"
+}

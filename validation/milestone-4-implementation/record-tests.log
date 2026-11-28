@@ -1,0 +1,20 @@
+test_categorical_input_and_effective_probabilities_survive_reproduction (tests.test_experiment_records.ExperimentRecordTests.test_categorical_input_and_effective_probabilities_survive_reproduction) ... ok
+test_code_changes_require_explicit_reproduction_override (tests.test_experiment_records.ExperimentRecordTests.test_code_changes_require_explicit_reproduction_override) ... ok
+test_csv_and_json_export_full_tables (tests.test_experiment_records.ExperimentRecordTests.test_csv_and_json_export_full_tables) ... ok
+test_existing_experiment_is_not_overwritten_or_solved_again (tests.test_experiment_records.ExperimentRecordTests.test_existing_experiment_is_not_overwritten_or_solved_again) ... ok
+test_export_collision_preserves_existing_files (tests.test_experiment_records.ExperimentRecordTests.test_export_collision_preserves_existing_files) ... ok
+test_infeasible_policy_is_rejected_even_after_rehashing (tests.test_experiment_records.ExperimentRecordTests.test_infeasible_policy_is_rejected_even_after_rehashing) ... ok
+test_input_configuration_is_detached_and_reproduction_needs_no_input_file (tests.test_experiment_records.ExperimentRecordTests.test_input_configuration_is_detached_and_reproduction_needs_no_input_file) ... ok
+test_missing_git_revision_and_unused_random_seed_are_not_fabricated (tests.test_experiment_records.ExperimentRecordTests.test_missing_git_revision_and_unused_random_seed_are_not_fabricated) ... ok
+test_model_hash_matches_across_experiment_ids_and_restart (tests.test_experiment_records.ExperimentRecordTests.test_model_hash_matches_across_experiment_ids_and_restart) ... ok
+test_persisted_record_reopens_with_all_values_and_policies (tests.test_experiment_records.ExperimentRecordTests.test_persisted_record_reopens_with_all_values_and_policies) ... ok
+test_project_filter_and_expected_project_guard (tests.test_experiment_records.ExperimentRecordTests.test_project_filter_and_expected_project_guard) ... ok
+test_record_rejects_corrupt_model_hash_and_nonfinite_results (tests.test_experiment_records.ExperimentRecordTests.test_record_rejects_corrupt_model_hash_and_nonfinite_results) ... ok
+test_reproduction_recomputes_and_saves_an_independent_record (tests.test_experiment_records.ExperimentRecordTests.test_reproduction_recomputes_and_saves_an_independent_record) ... ok
+test_required_fields_and_full_configuration_are_saved (tests.test_experiment_records.ExperimentRecordTests.test_required_fields_and_full_configuration_are_saved) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.607s
+
+OK
+

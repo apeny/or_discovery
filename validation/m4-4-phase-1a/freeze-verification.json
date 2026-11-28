@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "baseline_file_count": 2200,
+  "unchanged_file_count": 2200,
+  "modified_files": [],
+  "missing_files": [],
+  "protected_examples": {
+    "src/or_discovery/cli.py": {
+      "before": "cca028435e1c0dda8e8a4074c17167640ebbcbc9d509c9f56ca2dc3633e775d5",
+      "after": "cca028435e1c0dda8e8a4074c17167640ebbcbc9d509c9f56ca2dc3633e775d5"
+    },
+    "src/or_discovery/research_agent.py": {
+      "before": "47dbff1480f962a829720cabe6085dc624d90c320e28dd4bfa747f9a57dbb785",
+      "after": "47dbff1480f962a829720cabe6085dc624d90c320e28dd4bfa747f9a57dbb785"
+    },
+    "src/or_discovery/research_context.py": {
+      "before": "cccd7b97df5e6837e5aaa564c794742ca72715bcd6e76f3636eaa476cc9ad0bb",
+      "after": "cccd7b97df5e6837e5aaa564c794742ca72715bcd6e76f3636eaa476cc9ad0bb"
+    },
+    "src/or_discovery/research_memory.py": {
+      "before": "563f6d91cd6e8c1a0a7c2021a156f5d2e081e9d0152bab2e78767ff403f9a8b2",
+      "after": "563f6d91cd6e8c1a0a7c2021a156f5d2e081e9d0152bab2e78767ff403f9a8b2"
+    },
+    "src/or_discovery/llm.py": {
+      "before": "6c3884ab3e6a5852fe523502d9c6331b8f7db2cbd6c974eeffb2260d0499dcbb",
+      "after": "6c3884ab3e6a5852fe523502d9c6331b8f7db2cbd6c974eeffb2260d0499dcbb"
+    },
+    ".or-discovery/knowledge.sqlite3": {
+      "before": "d3aa83d6c0a66f03e5a1dd9d8a2bbd340c21f17862ee896682ba837faa328b5d",
+      "after": "d3aa83d6c0a66f03e5a1dd9d8a2bbd340c21f17862ee896682ba837faa328b5d"
+    },
+    "M4_4_ARCHITECTURE.md": {
+      "before": "47ab726b6759e0686a23533f7386eccbf5f81e22532961943b71bb4566b63973",
+      "after": "47ab726b6759e0686a23533f7386eccbf5f81e22532961943b71bb4566b63973"
+    },
+    "CONJECTURE_DATA_CONTRACT.md": {
+      "before": "06471736c4e41f3d038ed7d65a0ddbec50d12172a57f3a8b30ac5889355ae6fd",
+      "after": "06471736c4e41f3d038ed7d65a0ddbec50d12172a57f3a8b30ac5889355ae6fd"
+    },
+    "MATHEMATICAL_EXPRESSION_AST.md": {
+      "before": "f6eb06cf2f25e64920874de58c44b84e7c70c1bc32da3f23c8e90cf511b53690",
+      "after": "f6eb06cf2f25e64920874de58c44b84e7c70c1bc32da3f23c8e90cf511b53690"
+    },
+    "CONJECTURE_LIFECYCLE.md": {
+      "before": "0592edf417afa7694dd9f236121628e4104b779abb5d18f31db0d6fc2b8edebd",
+      "after": "0592edf417afa7694dd9f236121628e4104b779abb5d18f31db0d6fc2b8edebd"
+    },
+    "M4_4_IMPLEMENTATION_ROADMAP.md": {
+      "before": "1dafa515919d96762d6f1b7ba4cb78b177d82a278c61e7d64dd4892145c56e3d",
+      "after": "1dafa515919d96762d6f1b7ba4cb78b177d82a278c61e7d64dd4892145c56e3d"
+    }
+  },
+  "baseline_manifest_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\baseline-files.json",
+  "scope": "Public project, tests, examples, validation, default graph/registry and third-party references; private config, venv, caches, industrial-agent and independent archives excluded."
+}

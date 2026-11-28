@@ -1,0 +1,251 @@
+{
+  "status": "passed",
+  "real_cases": [
+    {
+      "case": "monotonicity",
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+      "report_id": "8fa2014e-2cf3-4c17-b9ff-4e56fb177500",
+      "report_sha256": "2cc33a9a2559138b801d3265c1d65be18a82ed25545f10d07de246f7c4dca261",
+      "verdict": "reject",
+      "score": 39,
+      "classification": "numerical_conflict",
+      "checks": {
+        "assumption_completeness": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "counterexample_conflict": {
+          "finding_ids": [
+            "f:1509693f4a5fc11cf9ba891b"
+          ],
+          "reason": "A saved same-scope witness numerically violates a universally quantified candidate comparison; this is not a formal disproof.",
+          "status": "fail"
+        },
+        "coverage_and_precision": {
+          "finding_ids": [
+            "f:ac7f1955344b223d5bc1b1e6"
+          ],
+          "reason": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+          "status": "pass"
+        },
+        "evidence_consistency": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "mathematical_expression": {
+          "finding_ids": [
+            "f:affb26ec0390ee5253a02f8a"
+          ],
+          "reason": "Uncontrolled prose cannot be certified equivalent to the AST by deterministic rules.",
+          "status": "inconclusive"
+        },
+        "model_compatibility": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "provenance_and_freshness": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "quantifiers": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "structure": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        }
+      },
+      "status": "critic_reviewed",
+      "counterexample_refs": [
+        "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+      ],
+      "all_counterexamples_retained": true,
+      "human_reviews_created": 0
+    },
+    {
+      "case": "submodularity",
+      "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+      "report_id": "ab9935f6-a900-4996-8e5a-c7595ea6f2b1",
+      "report_sha256": "b09be1cd2ee261c9e72daba283012fe2f0113cdb0b37e7a3a58d22c395b1012f",
+      "verdict": "reject",
+      "score": 39,
+      "classification": "numerical_conflict",
+      "checks": {
+        "assumption_completeness": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "counterexample_conflict": {
+          "finding_ids": [
+            "f:dd843ce094d0899c423c0bd8"
+          ],
+          "reason": "A saved same-scope witness numerically violates a universally quantified candidate comparison; this is not a formal disproof.",
+          "status": "fail"
+        },
+        "coverage_and_precision": {
+          "finding_ids": [
+            "f:ac7f1955344b223d5bc1b1e6"
+          ],
+          "reason": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+          "status": "pass"
+        },
+        "evidence_consistency": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "mathematical_expression": {
+          "finding_ids": [
+            "f:affb26ec0390ee5253a02f8a"
+          ],
+          "reason": "Uncontrolled prose cannot be certified equivalent to the AST by deterministic rules.",
+          "status": "inconclusive"
+        },
+        "model_compatibility": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "provenance_and_freshness": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "quantifiers": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "structure": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        }
+      },
+      "status": "critic_reviewed",
+      "counterexample_refs": [
+        "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+      ],
+      "all_counterexamples_retained": true,
+      "human_reviews_created": 0
+    }
+  ],
+  "review_registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3",
+  "review_registry_sha256": "393727d9fb6be7db31c4d59004b2e259d8c6948cd8ea4ebd50ccafe59dff5063",
+  "source_registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\registry.sqlite3",
+  "source_registry_sha256": "4f1ffb50a52df5ee4cb3ddf55124d683c3429c9858ed99f0a32d22fc343f1457",
+  "source_unchanged": true,
+  "actual_user_approvals_created": 0,
+  "test_fixture": {
+    "label": "TEST ONLY simulated review, not user approval",
+    "registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\test-fixtures\\registry-v2.sqlite3",
+    "conjecture_id": "ca506327-70a2-402f-bc76-b2fad530a102",
+    "decisions": [
+      "request_changes",
+      "accept",
+      "reject"
+    ],
+    "highest_status": "human_reviewed",
+    "final_status": "rejected",
+    "unchanged_content_hash": "3b9a1b5ffe6967a5aa0f5e0a0b6da413a8a93256036955c2d3ed32bc0db12565",
+    "all_counterexamples_retained": true
+  },
+  "cli_commands": [
+    {
+      "label": "migrate-real",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "monotonicity-critic",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "monotonicity-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "blocked-real-accept",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "submodularity-critic",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "submodularity-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "migrate-test-fixture",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "test-fixture-critic",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "test-fixture-request-changes",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "test-fixture-accept",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "test-fixture-reject",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "new-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "old-generation-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "old-phase1-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "root-module-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "root-console-help",
+      "returncode": 0,
+      "expected": 0
+    }
+  ],
+  "formal_verification": false,
+  "real_api_calls": 0,
+  "counterexample_search_executed": false,
+  "new_optimization_experiments": false
+}

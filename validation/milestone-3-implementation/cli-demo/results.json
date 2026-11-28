@@ -1,0 +1,1032 @@
+{
+  "status": "passed",
+  "commands": [
+    {
+      "label": "console-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "module-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "graph-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "initialize",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "import-econcslib",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "stats",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "repeat-import",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "bounded-list",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "theorem-search",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "theorem-with-definitions",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "neighbors",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "path",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "snapshots",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "snapshot-current",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "agent-create",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "old-agent-first",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "graph-agent-second",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "graph-agent-bounded",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "old-agent-after-graph",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "graph-disabled",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "agent-history",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "stats-after-agent",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "csv-run",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "csv-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-node-ResearchQuestion",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-node-MathematicalModel",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-node-Algorithm",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-node-Paper",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-node-Experiment",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-node-Conjecture",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-edge-cites",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-edge-related_to",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-edge-tested_by",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "add-edge-supports",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "algorithm-paper",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "question-conjecture",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "project-isolation-search",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "foreign-node-refused",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "fixture-version1",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "fixture-stale",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "fixture-version2",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-list",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-filter",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-retrieve",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "csv-collision",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "database-collision",
+      "returncode": 2,
+      "expected": 2
+    }
+  ],
+  "checks": {
+    "console-help exit": true,
+    "module-help exit": true,
+    "graph-help exit": true,
+    "initialize exit": true,
+    "import-econcslib exit": true,
+    "all 2175 real declarations imported": true,
+    "stats exit": true,
+    "1263 source theorem declarations": true,
+    "no formal knowledge promoted": true,
+    "repeat-import exit": true,
+    "repeat library import is immutable and idempotent": true,
+    "bounded-list exit": true,
+    "theorem-search exit": true,
+    "theorem-with-definitions exit": true,
+    "actual theorem has lexical definition references": true,
+    "real theorem remains unverified": true,
+    "neighbors exit": true,
+    "neighbor relations retain sources": true,
+    "path exit": true,
+    "bounded theorem-definition candidate path": true,
+    "snapshots exit": true,
+    "snapshot-current exit": true,
+    "EconCSLib snapshot hashes current": true,
+    "agent-create exit": true,
+    "old-agent-first exit": true,
+    "graph-agent-second exit": true,
+    "frozen multi-turn history restored into graph mode": true,
+    "graph node IDs and static evidence reach context": true,
+    "graph-agent-bounded exit": true,
+    "complete graph messages fit 3000 characters": true,
+    "omitted graph sources have reasons": true,
+    "old-agent-after-graph exit": true,
+    "original Agent resumes graph-enriched turn schema": true,
+    "graph-disabled exit": true,
+    "graph can be disabled": true,
+    "agent-history exit": true,
+    "all five turns persisted with critic": true,
+    "stats-after-agent exit": true,
+    "research answers do not mutate or promote graph knowledge": true,
+    "csv-run exit": true,
+    "csv-show exit": true,
+    "old CSV contract unchanged": true,
+    "add-node-ResearchQuestion exit": true,
+    "add-node-MathematicalModel exit": true,
+    "add-node-Algorithm exit": true,
+    "add-node-Paper exit": true,
+    "add-node-Experiment exit": true,
+    "add-node-Conjecture exit": true,
+    "add-edge-cites exit": true,
+    "add-edge-related_to exit": true,
+    "add-edge-tested_by exit": true,
+    "add-edge-supports exit": true,
+    "algorithm-paper exit": true,
+    "question-conjecture exit": true,
+    "algorithm and research-question typed queries": true,
+    "project-isolation-search exit": true,
+    "projects stay isolated": true,
+    "foreign-node-refused exit": true,
+    "fixture-version1 exit": true,
+    "fixture-stale exit": true,
+    "explicit version change is stale": true,
+    "fixture-version2 exit": true,
+    "versions append independent snapshots": true,
+    "unknown license not promoted": true,
+    "library-list exit": true,
+    "library-show exit": true,
+    "library-filter exit": true,
+    "library-retrieve exit": true,
+    "Lean execution and verification remain disabled": true,
+    "csv-collision exit": true,
+    "legacy output preserved": true,
+    "database-collision exit": true,
+    "database initialization collision preserves data": true,
+    "existing project manifest unchanged": true
+  },
+  "database": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+  "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+  "fixture_project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+  "econcslib": {
+    "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+    "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+    "library_node_id": "abe2269e-b22e-592c-bc5b-8c4c0e17da71",
+    "declarations": 2175,
+    "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+    "already_present": false,
+    "evidence_level": "static_indexed",
+    "formal_verification": false
+  },
+  "stats": {
+    "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+    "nodes": 2296,
+    "edges": 5781,
+    "node_types": {
+      "Definition": 912,
+      "Library": 121,
+      "Theorem": 1263
+    },
+    "relations": {
+      "contains": 2295,
+      "imports": 257,
+      "references": 3229
+    },
+    "evidence_levels": {
+      "static_indexed": 2296
+    },
+    "snapshots": 1,
+    "formally_verified": 0,
+    "relationships_are_proofs": false
+  },
+  "session_id": "14109777-6fef-4c60-83a7-3fb5f6251a2c",
+  "memory": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\memory",
+  "turns": 5,
+  "bounded_context_chars": 2676,
+  "theorem_example": {
+    "node": {
+      "schema_version": 1,
+      "record_type": "graph_node",
+      "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+      "node_type": "Theorem",
+      "title": "ExtensiveGame.IsBehaviorNashEq.restrictSubgame_init",
+      "sources": [
+        {
+          "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\ExtensiveGame\\BehaviorStrategy.lean",
+          "sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+          "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+          "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+          "locator": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean:L709-L721",
+          "license": "Apache-2.0",
+          "source_url": "unknown"
+        }
+      ],
+      "evidence_level": "static_indexed",
+      "content": "theorem IsBehaviorNashEq.restrictSubgame_init\n    {G : ExtensiveGame iota Real}\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota]\n    {beta : G.BehaviorProfile} {fuel : Nat}\n    (hNash : IsBehaviorNashEq G beta fuel) :\n    IsBehaviorNashEq (G.subgameAt G.init) (beta.restrictSubgame G.init) fuel := by\n  intro who beta'\n  have hglobal := hNash who beta'.liftSubgame\n  simpa [expectedPayoff, BehaviorProfile.restrictSubgame_deviate_liftSubgame] using hglobal\n\nend ExtensiveGame",
+      "domain": [
+        "game-theory",
+        "computational-economics",
+        "mechanism-design",
+        "matching",
+        "social-choice",
+        "fair-division",
+        "mathematical-optimization"
+      ],
+      "proof_status": "not-checked",
+      "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+      "metadata": {
+        "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+        "declaration_name": "ExtensiveGame.IsBehaviorNashEq.restrictSubgame_init",
+        "evidence_level": "static_indexed",
+        "kind": "theorem",
+        "knowledge_status": "unverified-source-declaration",
+        "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+        "license": "Apache-2.0",
+        "line_range": [
+          709,
+          721
+        ],
+        "module_name": "EconCSLib.GameTheory.ExtensiveGame.BehaviorStrategy",
+        "proof_status": "not-checked",
+        "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+        "scope_context": {
+          "imports": [
+            "EconCSLib.GameTheory.ExtensiveGame.Subgame",
+            "Mathlib.Analysis.Convex.StdSimplex",
+            "Mathlib.Logic.Function.Basic",
+            "Mathlib.Tactic.Linarith"
+          ],
+          "namespace": "ExtensiveGame",
+          "parser": "lexical source scanner; not Lean elaboration",
+          "scope_declarations": [
+            "variable {iota U : Type*}"
+          ],
+          "visibility": "source-declaration"
+        },
+        "signature": "theorem IsBehaviorNashEq.restrictSubgame_init\n    {G : ExtensiveGame iota Real}\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota]\n    {beta : G.BehaviorProfile} {fuel : Nat}\n    (hNash : IsBehaviorNashEq G beta fuel) :\n    IsBehaviorNashEq (G.subgameAt G.init) (beta.restrictSubgame G.init) fuel",
+        "source_file": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean",
+        "source_hash": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+        "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean#L709",
+        "surface": "stable",
+        "truncated": false
+      },
+      "id": "0741c2ec-ff05-501e-9cf1-7bf9e4a1dae7",
+      "created_at": "2026-11-26T12:33:52.937760+00:00"
+    },
+    "related": [
+      {
+        "schema_version": 1,
+        "record_type": "graph_node",
+        "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+        "node_type": "Definition",
+        "title": "ExtensiveGame",
+        "sources": [
+          {
+            "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\ExtensiveGame\\Basic.lean",
+            "sha256": "a09fcc9a1bc3f9e2fb29a0a8dc6cdb5dff5cba104fb3c9f966bbbbdcacd73846",
+            "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+            "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+            "locator": "EconCSLib/GameTheory/ExtensiveGame/Basic.lean:L43-L55",
+            "license": "Apache-2.0",
+            "source_url": "unknown"
+          }
+        ],
+        "evidence_level": "static_indexed",
+        "content": "structure ExtensiveGame (N : Type*) (U : Type*) extends ControlledGame N where\n  /-- Payoff at each state for each player.\n      Meaningful at terminal states; may be arbitrary elsewhere. -/\n  payoff : State → N → U\n\nnamespace ExtensiveGame\n\nvariable {N : Type*} {U : Type*}\n\n/-- Add a state-based payoff interpretation to a payoff-free controlled game.\n\nForgetting the result with `ExtensiveGame.toControlledGame` recovers `base`\ndefinitionally. -/",
+        "domain": [
+          "game-theory",
+          "computational-economics",
+          "mechanism-design",
+          "matching",
+          "social-choice",
+          "fair-division",
+          "mathematical-optimization"
+        ],
+        "proof_status": "not-checked",
+        "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+        "metadata": {
+          "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+          "declaration_name": "ExtensiveGame",
+          "evidence_level": "static_indexed",
+          "kind": "structure",
+          "knowledge_status": "unverified-source-declaration",
+          "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "license": "Apache-2.0",
+          "line_range": [
+            43,
+            55
+          ],
+          "module_name": "EconCSLib.GameTheory.ExtensiveGame.Basic",
+          "proof_status": "not-checked",
+          "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+          "scope_context": {
+            "imports": [
+              "EconCSLib.GameTheory.ExtensiveGame.Structural.Basic"
+            ],
+            "namespace": "",
+            "parser": "lexical source scanner; not Lean elaboration",
+            "scope_declarations": [],
+            "visibility": "source-declaration"
+          },
+          "signature": "structure ExtensiveGame (N : Type*) (U : Type*) extends ControlledGame N",
+          "source_file": "EconCSLib/GameTheory/ExtensiveGame/Basic.lean",
+          "source_hash": "a09fcc9a1bc3f9e2fb29a0a8dc6cdb5dff5cba104fb3c9f966bbbbdcacd73846",
+          "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/Basic.lean#L43",
+          "surface": "stable",
+          "truncated": false
+        },
+        "id": "c9690c17-6e25-5723-a745-8c89c05c5059",
+        "created_at": "2026-11-26T12:33:52.937760+00:00"
+      },
+      {
+        "schema_version": 1,
+        "record_type": "graph_node",
+        "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+        "node_type": "Definition",
+        "title": "ExtensiveGame.IsBehaviorNashEq",
+        "sources": [
+          {
+            "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\ExtensiveGame\\BehaviorStrategy.lean",
+            "sha256": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+            "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+            "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+            "locator": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean:L612-L622",
+            "license": "Apache-2.0",
+            "source_url": "unknown"
+          }
+        ],
+        "evidence_level": "static_indexed",
+        "content": "def IsBehaviorNashEq (G : ExtensiveGame iota Real)\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota] (beta : G.BehaviorProfile) (fuel : Nat) : Prop :=\n  forall (who : iota) (beta' : G.BehaviorStrategy who),\n    expectedPayoff G (beta.deviate who beta') fuel who <=\n      expectedPayoff G beta fuel who\n\n/-- A finite-fuel behavioral subgame-perfect equilibrium: at every subgame root,\nthe restricted behavior profile is a finite-fuel behavioral Nash equilibrium of\nthat subgame. -/",
+        "domain": [
+          "game-theory",
+          "computational-economics",
+          "mechanism-design",
+          "matching",
+          "social-choice",
+          "fair-division",
+          "mathematical-optimization"
+        ],
+        "proof_status": "not-checked",
+        "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+        "metadata": {
+          "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+          "declaration_name": "ExtensiveGame.IsBehaviorNashEq",
+          "evidence_level": "static_indexed",
+          "kind": "def",
+          "knowledge_status": "unverified-source-declaration",
+          "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "license": "Apache-2.0",
+          "line_range": [
+            612,
+            622
+          ],
+          "module_name": "EconCSLib.GameTheory.ExtensiveGame.BehaviorStrategy",
+          "proof_status": "not-checked",
+          "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+          "scope_context": {
+            "imports": [
+              "EconCSLib.GameTheory.ExtensiveGame.Subgame",
+              "Mathlib.Analysis.Convex.StdSimplex",
+              "Mathlib.Logic.Function.Basic",
+              "Mathlib.Tactic.Linarith"
+            ],
+            "namespace": "ExtensiveGame",
+            "parser": "lexical source scanner; not Lean elaboration",
+            "scope_declarations": [
+              "variable {iota U : Type*}"
+            ],
+            "visibility": "source-declaration"
+          },
+          "signature": "def IsBehaviorNashEq (G : ExtensiveGame iota Real)\n    [(s : G.State) -> Fintype (G.Action s)]\n    [(s : G.State) -> Decidable (IsEmpty (G.Action s))]\n    [DecidableEq iota] (beta : G.BehaviorProfile) (fuel : Nat) : Prop",
+          "source_file": "EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean",
+          "source_hash": "0783d2d6253c6a1249ad8010244222263a835292f6a5d7ecde42b1cb12973b24",
+          "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/GameTheory/ExtensiveGame/BehaviorStrategy.lean#L612",
+          "surface": "stable",
+          "truncated": false
+        },
+        "id": "84e98d33-73f7-5659-99fb-a9ee23084883",
+        "created_at": "2026-11-26T12:33:52.937760+00:00"
+      }
+    ],
+    "formal_verification": false
+  },
+  "graph_context_sources": [
+    {
+      "id": "src:graph:794a663c-c0dc-527b-b6d0-e4dc5355c001",
+      "kind": "knowledge-graph",
+      "title": "BayesianMechanismWithTransfers.exAnte_revelation_principle",
+      "content": "{\"evidence_level\": \"static_indexed\", \"metadata\": {\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"declaration_name\": \"BayesianMechanismWithTransfers.exAnte_revelation_principle\", \"evidence_level\": \"static_indexed\", \"kind\": \"theorem\", \"knowledge_status\": \"unverified-source-declaration\", \"library_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"license\": \"Apache-2.0\", \"line_range\": [309, 354], \"module_name\": \"EconCSLib.MechanismDesign.Auction.MechBayesian\", \"proof_status\": \"not-checked\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"scope_context\": {\"imports\": [\"EconCSLib.MechanismDesign.Auction.Transfer\", \"Mathlib.Analysis.Calculus.Deriv.Basic\", \"Mathlib.MeasureTheory.Integral.Bochner.Basic\"], \"namespace\": \"BayesianMechanismWithTransfers\", \"parser\": \"lexical source scanner; not Lean elaboration\", \"scope_declarations\": [\"variable {I : Type*} {T : I → Type*} [∀ i, MeasurableSpace (T i)]\", \"variable {M : I → Type*} {A P : Type*}\", \"omit [∀ i, MeasurableSpace (T i)] in\"], \"visibility\": \"source-declaration\"}, \"signature\": \"theorem exAnte_revelation_principle\\n    [DecidableEq I]\\n    [∀ i, MeasurableSpace (T i)]\\n    [∀ i, MeasurableSpace (M i)]\\n    (B : BayesianMechanismWithTransfers I T M A P)\\n    (u : A → (I → P) → (∀ i, T i) → I → ℝ)\\n    (σ : StrategyProfile T M)\\n    (hσ : B.IsExAnteBayesianNashEquilibrium u σ) :\\n    B.ExAnteRevelationPrincipleConclusion u σ\", \"source_file\": \"EconCSLib/MechanismDesign/Auction/MechBayesian.lean\", \"source_hash\": \"cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b\", \"source_url\": \"https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/MechanismDesign/Auction/MechBayesian.lean#L309\", \"surface\": \"stable\", \"truncated\": false}, \"node_id\": \"794a663c-c0dc-527b-b6d0-e4dc5355c001\", \"node_type\": \"Theorem\", \"proof_status\": \"not-checked\", \"relations\": [{\"created_at\": \"2026-11-26T12:33:52.937760+00:00\", \"evidence_level\": \"static_indexed\", \"id\": \"67484e99-ee63-51d4-860b-3f3e6f39c3b2\", \"metadata\": {\"basis\": \"source declaration location\", \"relationship_is_proof\": false, \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\"}, \"project_id\": \"ef028c81-ad7b-4b54-b272-dbede1be089a\", \"record_type\": \"graph_edge\", \"relation\": \"contains\", \"schema_version\": 1, \"source_id\": \"92478240-a502-5ac4-bd10-b5f42e41a52d\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"license\": \"Apache-2.0\", \"locator\": \"EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L309-L354\", \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\third_party\\\\reference\\\\EconCSLib\\\\7cf3a05abbad108bdda61e018444aa58995e47cc\\\\EconCSLib\\\\MechanismDesign\\\\Auction\\\\MechBayesian.lean\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"sha256\": \"cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b\", \"source_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"source_url\": \"unknown\"}], \"target_id\": \"794a663c-c0dc-527b-b6d0-e4dc5355c001\"}, {\"created_at\": \"2026-11-26T12:33:52.937760+00:00\", \"evidence_level\": \"static_indexed\", \"id\": \"8e8eb097-8ccd-5423-b3ff-6a81467bb742\", \"metadata\": {\"relationship_is_proof\": false, \"resolution\": \"lexical-candidate; not Lean elaboration\", \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\"}, \"project_id\": \"ef028c81-ad7b-4b54-b272-dbede1be089a\", \"record_type\": \"graph_edge\", \"relation\": \"references\", \"schema_version\": 1, \"source_id\": \"794a663c-c0dc-527b-b6d0-e4dc5355c001\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"license\": \"Apache-2.0\", \"locator\": \"EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L309-L354\", \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\third_party\\\\reference\\\\EconCSLib\\\\7cf3a05abbad108bdda61e018444aa58995e47cc\\\\EconCSLib\\\\MechanismDesign\\\\Auction\\\\MechBayesian.lean\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"sha256\": \"cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b\", \"source_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"source_url\": \"unknown\"}], \"target_id\": \"023f92d4-2499-5210-b684-ec0a98933c38\"}], \"relations_omitted\": 0, \"relationships_are_proofs\": false, \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"license\": \"Apache-2.0\", \"locator\": \"EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L309-L354\", \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\third_party\\\\reference\\\\EconCSLib\\\\7cf3a05abbad108bdda61e018444aa58995e47cc\\\\EconCSLib\\\\MechanismDesign\\\\Auction\\\\MechBayesian.lean\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"sha256\": \"cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b\", \"source_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"source_url\": \"unknown\"}], \"statement\": \"theorem exAnte_revelation_principle\\n    [DecidableEq I]\\n    [∀ i, MeasurableSpace (T i)]\\n    [∀ i, MeasurableSpace (M i)]\\n    (B : BayesianMechanismWithTransfers I T M A P)\\n    (u : A → (I → P) → (∀ i, T i) → I → ℝ)\\n    (σ : StrategyProfile T M)\\n    (hσ : B.IsExAnteBayesianNashEquilibrium u σ) :\\n    B.ExAnteRevelationPrincipleConclusion u σ := by\\n  rcases hσ with ⟨hσ_meas, hσ_eq⟩\\n  constructor\\n  · intro i\\n    rw [DirectBayesianMechanismWithTransfers.truthfulStrategy]\\n    apply measurable_id\\n  · intro i report hreport\\n    specialize hσ_eq i (fun t => σ i (report t)) ((hσ_meas i).comp hreport)\\n    rw [(by\\n        unfold BayesianMechanismWithTransfers.exAnteExpectedUtility\\n        apply MeasureTheory.integral_congr_ae\\n        filter_upwards with t\\n        simp only [BayesianMechanismWithTransfers.inducedAllocation,\\n          BayesianMechanismWithTransfers.inducedPayments]\\n        apply congrArg₂ (fun a p => u (B.allocationRule a) (B.paymentRule p) t i)\\n        all_goals\\n          ",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\MechanismDesign\\Auction\\MechBayesian.lean",
+      "sha256": "cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b",
+      "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "locator": "EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L309-L354; graph-node:794a663c-c0dc-527b-b6d0-e4dc5355c001",
+      "proof_status": "not-checked",
+      "license": "Apache-2.0",
+      "status": "truncated",
+      "reason": "Source/context budget or upstream excerpt shortened this evidence; inspect the full source.",
+      "original_chars": 7051,
+      "facts": {
+        "node_id": "794a663c-c0dc-527b-b6d0-e4dc5355c001",
+        "node_type": "Theorem",
+        "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+        "evidence_level": "static_indexed",
+        "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+        "graph_edges": [
+          {
+            "schema_version": 1,
+            "record_type": "graph_edge",
+            "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+            "source_id": "92478240-a502-5ac4-bd10-b5f42e41a52d",
+            "target_id": "794a663c-c0dc-527b-b6d0-e4dc5355c001",
+            "relation": "contains",
+            "sources": [
+              {
+                "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+                "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\MechanismDesign\\Auction\\MechBayesian.lean",
+                "sha256": "cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b",
+                "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+                "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+                "locator": "EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L309-L354",
+                "license": "Apache-2.0",
+                "source_url": "unknown"
+              }
+            ],
+            "evidence_level": "static_indexed",
+            "metadata": {
+              "basis": "source declaration location",
+              "relationship_is_proof": false,
+              "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044"
+            },
+            "id": "67484e99-ee63-51d4-860b-3f3e6f39c3b2",
+            "created_at": "2026-11-26T12:33:52.937760+00:00"
+          },
+          {
+            "schema_version": 1,
+            "record_type": "graph_edge",
+            "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+            "source_id": "794a663c-c0dc-527b-b6d0-e4dc5355c001",
+            "target_id": "023f92d4-2499-5210-b684-ec0a98933c38",
+            "relation": "references",
+            "sources": [
+              {
+                "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+                "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\MechanismDesign\\Auction\\MechBayesian.lean",
+                "sha256": "cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b",
+                "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+                "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+                "locator": "EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L309-L354",
+                "license": "Apache-2.0",
+                "source_url": "unknown"
+              }
+            ],
+            "evidence_level": "static_indexed",
+            "metadata": {
+              "relationship_is_proof": false,
+              "resolution": "lexical-candidate; not Lean elaboration",
+              "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044"
+            },
+            "id": "8e8eb097-8ccd-5423-b3ff-6a81467bb742",
+            "created_at": "2026-11-26T12:33:52.937760+00:00"
+          }
+        ],
+        "retrieval": {
+          "status": "matched",
+          "topics": {
+            "keywords": [
+              "nash",
+              "equilibrium",
+              "state",
+              "relevant",
+              "assumptions",
+              "uncertainty."
+            ],
+            "domains": [
+              "game-theory"
+            ],
+            "method": "deterministic tokens and small bilingual vocabulary; no semantic or LLM classification"
+          },
+          "limits": {
+            "enabled": true,
+            "max_nodes": 8,
+            "max_edges": 16,
+            "max_depth": 1,
+            "domain": null,
+            "snapshot_ids": []
+          },
+          "truncated": true,
+          "relationships_are_proofs": false,
+          "skipped_count": 0
+        },
+        "upstream_truncated": false,
+        "source_metadata": {
+          "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+          "declaration_name": "BayesianMechanismWithTransfers.exAnte_revelation_principle",
+          "evidence_level": "static_indexed",
+          "kind": "theorem",
+          "knowledge_status": "unverified-source-declaration",
+          "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "license": "Apache-2.0",
+          "line_range": [
+            309,
+            354
+          ],
+          "module_name": "EconCSLib.MechanismDesign.Auction.MechBayesian",
+          "proof_status": "not-checked",
+          "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+          "scope_context": {
+            "imports": [
+              "EconCSLib.MechanismDesign.Auction.Transfer",
+              "Mathlib.Analysis.Calculus.Deriv.Basic",
+              "Mathlib.MeasureTheory.Integral.Bochner.Basic"
+            ],
+            "namespace": "BayesianMechanismWithTransfers",
+            "parser": "lexical source scanner; not Lean elaboration",
+            "scope_declarations": [
+              "variable {I : Type*} {T : I → Type*} [∀ i, MeasurableSpace (T i)]",
+              "variable {M : I → Type*} {A P : Type*}",
+              "omit [∀ i, MeasurableSpace (T i)] in"
+            ],
+            "visibility": "source-declaration"
+          },
+          "signature": "theorem exAnte_revelation_principle\n    [DecidableEq I]\n    [∀ i, MeasurableSpace (T i)]\n    [∀ i, MeasurableSpace (M i)]\n    (B : BayesianMechanismWithTransfers I T M A P)\n    (u : A → (I → P) → (∀ i, T i) → I → ℝ)\n    (σ : StrategyProfile T M)\n    (hσ : B.IsExAnteBayesianNashEquilibrium u σ) :\n    B.ExAnteRevelationPrincipleConclusion u σ",
+          "source_file": "EconCSLib/MechanismDesign/Auction/MechBayesian.lean",
+          "source_hash": "cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b",
+          "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/MechanismDesign/Auction/MechBayesian.lean#L309",
+          "surface": "stable",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "id": "src:graph:19e901ca-21fa-5788-9bc4-aa06b97cb084",
+      "kind": "knowledge-graph",
+      "title": "BayesianMechanismWithTransfers.ExAnteRevelationPrincipleConclusion",
+      "content": "{\"evidence_level\": \"static_indexed\", \"metadata\": {\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"declaration_name\": \"BayesianMechanismWithTransfers.ExAnteRevelationPrincipleConclusion\", \"evidence_level\": \"static_indexed\", \"kind\": \"def\", \"knowledge_status\": \"unverified-source-declaration\", \"library_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"license\": \"Apache-2.0\", \"line_range\": [286, 308], \"module_name\": \"EconCSLib.MechanismDesign.Auction.MechBayesian\", \"proof_status\": \"not-checked\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"scope_context\": {\"imports\": [\"EconCSLib.MechanismDesign.Auction.Transfer\", \"Mathlib.Analysis.Calculus.Deriv.Basic\", \"Mathlib.MeasureTheory.Integral.Bochner.Basic\"], \"namespace\": \"BayesianMechanismWithTransfers\", \"parser\": \"lexical source scanner; not Lean elaboration\", \"scope_declarations\": [\"variable {I : Type*} {T : I → Type*} [∀ i, MeasurableSpace (T i)]\", \"variable {M : I → Type*} {A P : Type*}\"], \"visibility\": \"source-declaration\"}, \"signature\": \"def ExAnteRevelationPrincipleConclusion\\n    [DecidableEq I]\\n    [∀ i, MeasurableSpace (T i)]\\n    [∀ i, MeasurableSpace (M i)]\\n    (B : BayesianMechanismWithTransfers I T M A P)\\n    (u : A → (I → P) → (∀ i, T i) → I → ℝ)\\n    (σ : StrategyProfile T M) : Prop\", \"source_file\": \"EconCSLib/MechanismDesign/Auction/MechBayesian.lean\", \"source_hash\": \"cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b\", \"source_url\": \"https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/MechanismDesign/Auction/MechBayesian.lean#L286\", \"surface\": \"stable\", \"truncated\": false}, \"node_id\": \"19e901ca-21fa-5788-9bc4-aa06b97cb084\", \"node_type\": \"Definition\", \"proof_status\": \"not-checked\", \"relations\": [{\"created_at\": \"2026-11-26T12:33:52.937760+00:00\", \"evidence_level\": \"static_indexed\", \"id\": \"1645c771-4340-52d8-b6e6-a55586a586bb\", \"metadata\": {\"relationship_is_proof\": false, \"resolution\": \"lexical-candidate; not Lean elaboration\", \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\"}, \"project_id\": \"ef028c81-ad7b-4b54-b272-dbede1be089a\", \"record_type\": \"graph_edge\", \"relation\": \"references\", \"schema_version\": 1, \"source_id\": \"19e901ca-21fa-5788-9bc4-aa06b97cb084\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"license\": \"Apache-2.0\", \"locator\": \"EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L286-L308\", \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\third_party\\\\reference\\\\EconCSLib\\\\7cf3a05abbad108bdda61e018444aa58995e47cc\\\\EconCSLib\\\\MechanismDesign\\\\Auction\\\\MechBayesian.lean\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"sha256\": \"cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b\", \"source_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"source_url\": \"unknown\"}], \"target_id\": \"023f92d4-2499-5210-b684-ec0a98933c38\"}, {\"created_at\": \"2026-11-26T12:33:52.937760+00:00\", \"evidence_level\": \"static_indexed\", \"id\": \"beae6fdc-f375-52c8-a01d-9b77d61079b1\", \"metadata\": {\"basis\": \"source declaration location\", \"relationship_is_proof\": false, \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\"}, \"project_id\": \"ef028c81-ad7b-4b54-b272-dbede1be089a\", \"record_type\": \"graph_edge\", \"relation\": \"contains\", \"schema_version\": 1, \"source_id\": \"92478240-a502-5ac4-bd10-b5f42e41a52d\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"license\": \"Apache-2.0\", \"locator\": \"EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L286-L308\", \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\third_party\\\\reference\\\\EconCSLib\\\\7cf3a05abbad108bdda61e018444aa58995e47cc\\\\EconCSLib\\\\MechanismDesign\\\\Auction\\\\MechBayesian.lean\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"sha256\": \"cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b\", \"source_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"source_url\": \"unknown\"}], \"target_id\": \"19e901ca-21fa-5788-9bc4-aa06b97cb084\"}], \"relations_omitted\": 0, \"relationships_are_proofs\": false, \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"license\": \"Apache-2.0\", \"locator\": \"EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L286-L308\", \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\third_party\\\\reference\\\\EconCSLib\\\\7cf3a05abbad108bdda61e018444aa58995e47cc\\\\EconCSLib\\\\MechanismDesign\\\\Auction\\\\MechBayesian.lean\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"sha256\": \"cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b\", \"source_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"source_url\": \"unknown\"}], \"statement\": \"def ExAnteRevelationPrincipleConclusion\\n    [DecidableEq I]\\n    [∀ i, MeasurableSpace (T i)]\\n    [∀ i, MeasurableSpace (M i)]\\n    (B : BayesianMechanismWithTransfers I T M A P)\\n    (u : A → (I → P) → (∀ i, T i) → I → ℝ)\\n    (σ : StrategyProfile T M) : Prop :=\\n  (B.directRevelation σ).IsExAnteBayesianNashEquilibrium u\\n    DirectBayesianMechanismWithTransfers.truthfulStrategy\\n\\n-- Omit the variable-scope `MeasurableSpace (T i)` so that the type and message\\n-- measurability instances appear together in the explicit binder list below.\\nomit [∀ i, MeasurableSpace (T i)] in\\n/-- Revelation principle, ex-ante form:\\nif `σ` is a Bayesian Nash equilibrium of the indirect mechanism, then truthful\\nreporting is a Bayesian Nash equilibrium of the induced direct mechanism.\\n\\nThis is the ex-ante version because `IsExAnteBayesianNashEquilibrium` above is defined\\nvia ex-ante expected utility rather than interim conditional utility.\\n\\nReferences:\\n* [Myerson 1979, \\\"Incentive Compatibility and the Bargaining Problem\\\"]\\n* [Krishna 2010, Ch. 5] -/\", \"title\": \"BayesianMechanismWithTransfers.ExAnteRevelationPrincipleConclusion",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\MechanismDesign\\Auction\\MechBayesian.lean",
+      "sha256": "cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b",
+      "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "locator": "EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L286-L308; graph-node:19e901ca-21fa-5788-9bc4-aa06b97cb084",
+      "proof_status": "not-checked",
+      "license": "Apache-2.0",
+      "status": "truncated",
+      "reason": "Source/context budget or upstream excerpt shortened this evidence; inspect the full source.",
+      "original_chars": 6002,
+      "facts": {
+        "node_id": "19e901ca-21fa-5788-9bc4-aa06b97cb084",
+        "node_type": "Definition",
+        "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+        "evidence_level": "static_indexed",
+        "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+        "graph_edges": [
+          {
+            "schema_version": 1,
+            "record_type": "graph_edge",
+            "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+            "source_id": "19e901ca-21fa-5788-9bc4-aa06b97cb084",
+            "target_id": "023f92d4-2499-5210-b684-ec0a98933c38",
+            "relation": "references",
+            "sources": [
+              {
+                "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+                "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\MechanismDesign\\Auction\\MechBayesian.lean",
+                "sha256": "cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b",
+                "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+                "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+                "locator": "EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L286-L308",
+                "license": "Apache-2.0",
+                "source_url": "unknown"
+              }
+            ],
+            "evidence_level": "static_indexed",
+            "metadata": {
+              "relationship_is_proof": false,
+              "resolution": "lexical-candidate; not Lean elaboration",
+              "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044"
+            },
+            "id": "1645c771-4340-52d8-b6e6-a55586a586bb",
+            "created_at": "2026-11-26T12:33:52.937760+00:00"
+          },
+          {
+            "schema_version": 1,
+            "record_type": "graph_edge",
+            "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+            "source_id": "92478240-a502-5ac4-bd10-b5f42e41a52d",
+            "target_id": "19e901ca-21fa-5788-9bc4-aa06b97cb084",
+            "relation": "contains",
+            "sources": [
+              {
+                "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+                "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\MechanismDesign\\Auction\\MechBayesian.lean",
+                "sha256": "cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b",
+                "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+                "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+                "locator": "EconCSLib/MechanismDesign/Auction/MechBayesian.lean:L286-L308",
+                "license": "Apache-2.0",
+                "source_url": "unknown"
+              }
+            ],
+            "evidence_level": "static_indexed",
+            "metadata": {
+              "basis": "source declaration location",
+              "relationship_is_proof": false,
+              "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044"
+            },
+            "id": "beae6fdc-f375-52c8-a01d-9b77d61079b1",
+            "created_at": "2026-11-26T12:33:52.937760+00:00"
+          }
+        ],
+        "retrieval": {
+          "status": "matched",
+          "topics": {
+            "keywords": [
+              "nash",
+              "equilibrium",
+              "state",
+              "relevant",
+              "assumptions",
+              "uncertainty."
+            ],
+            "domains": [
+              "game-theory"
+            ],
+            "method": "deterministic tokens and small bilingual vocabulary; no semantic or LLM classification"
+          },
+          "limits": {
+            "enabled": true,
+            "max_nodes": 8,
+            "max_edges": 16,
+            "max_depth": 1,
+            "domain": null,
+            "snapshot_ids": []
+          },
+          "truncated": true,
+          "relationships_are_proofs": false,
+          "skipped_count": 0
+        },
+        "upstream_truncated": false,
+        "source_metadata": {
+          "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+          "declaration_name": "BayesianMechanismWithTransfers.ExAnteRevelationPrincipleConclusion",
+          "evidence_level": "static_indexed",
+          "kind": "def",
+          "knowledge_status": "unverified-source-declaration",
+          "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "license": "Apache-2.0",
+          "line_range": [
+            286,
+            308
+          ],
+          "module_name": "EconCSLib.MechanismDesign.Auction.MechBayesian",
+          "proof_status": "not-checked",
+          "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+          "scope_context": {
+            "imports": [
+              "EconCSLib.MechanismDesign.Auction.Transfer",
+              "Mathlib.Analysis.Calculus.Deriv.Basic",
+              "Mathlib.MeasureTheory.Integral.Bochner.Basic"
+            ],
+            "namespace": "BayesianMechanismWithTransfers",
+            "parser": "lexical source scanner; not Lean elaboration",
+            "scope_declarations": [
+              "variable {I : Type*} {T : I → Type*} [∀ i, MeasurableSpace (T i)]",
+              "variable {M : I → Type*} {A P : Type*}"
+            ],
+            "visibility": "source-declaration"
+          },
+          "signature": "def ExAnteRevelationPrincipleConclusion\n    [DecidableEq I]\n    [∀ i, MeasurableSpace (T i)]\n    [∀ i, MeasurableSpace (M i)]\n    (B : BayesianMechanismWithTransfers I T M A P)\n    (u : A → (I → P) → (∀ i, T i) → I → ℝ)\n    (σ : StrategyProfile T M) : Prop",
+          "source_file": "EconCSLib/MechanismDesign/Auction/MechBayesian.lean",
+          "source_hash": "cf85dba741100e6cfb4cb5970a0d4e4db3b5e6a9e2f019b7ec07b4ca3360a42b",
+          "source_url": "https://github.com/gametheoryinlean/EconCSLib/blob/7cf3a05abbad108bdda61e018444aa58995e47cc/EconCSLib/MechanismDesign/Auction/MechBayesian.lean#L286",
+          "surface": "stable",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "id": "src:graph:34c3125d-fb7e-5687-bd55-532aca48b7b8",
+      "kind": "knowledge-graph",
+      "title": "EconCSLib.GameTheory.StrategicGame.Nash",
+      "content": "{\"evidence_level\": \"static_indexed\", \"metadata\": {\"entity_kind\": \"module\", \"imports\": [\"EconCSLib.GameTheory.StrategicGame.Basic\", \"EconCSLib.GameTheory.StrategicGame.MixedStrategy\", \"EconCSLib.Math.Simplex\", \"EconCSLib.Math.FixedPoint.Brouwer_product\", \"Mathlib.Analysis.Convex.StdSimplex\", \"Mathlib.Topology.Algebra.Module.FiniteDimension\", \"Mathlib.Topology.ContinuousOn\"], \"library_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"module_name\": \"EconCSLib.GameTheory.StrategicGame.Nash\", \"source_file\": \"EconCSLib/GameTheory/StrategicGame/Nash.lean\", \"unresolved_imports\": [\"Mathlib.Analysis.Convex.StdSimplex\", \"Mathlib.Topology.Algebra.Module.FiniteDimension\", \"Mathlib.Topology.ContinuousOn\"]}, \"node_id\": \"34c3125d-fb7e-5687-bd55-532aca48b7b8\", \"node_type\": \"Library\", \"proof_status\": \"not-checked\", \"relations\": [{\"created_at\": \"2026-11-26T12:33:52.937760+00:00\", \"evidence_level\": \"static_indexed\", \"id\": \"0340cb8b-40f9-5bdc-bd2d-7641757feaa8\", \"metadata\": {\"imported_module\": \"EconCSLib.Math.Simplex\", \"relationship_is_proof\": false, \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\"}, \"project_id\": \"ef028c81-ad7b-4b54-b272-dbede1be089a\", \"record_type\": \"graph_edge\", \"relation\": \"imports\", \"schema_version\": 1, \"source_id\": \"34c3125d-fb7e-5687-bd55-532aca48b7b8\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"license\": \"Apache-2.0\", \"locator\": \"EconCSLib/GameTheory/StrategicGame/Nash.lean:L8\", \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\third_party\\\\reference\\\\EconCSLib\\\\7cf3a05abbad108bdda61e018444aa58995e47cc\\\\EconCSLib\\\\GameTheory\\\\StrategicGame\\\\Nash.lean\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"sha256\": \"041def53f1dc23232aa14017e630f3a4624a3806df47e9bd2136599cfaa1ff1c\", \"source_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"source_url\": \"unknown\"}], \"target_id\": \"9059c509-ae87-5a93-aace-620605428d18\"}, {\"created_at\": \"2026-11-26T12:33:52.937760+00:00\", \"evidence_level\": \"static_indexed\", \"id\": \"0d0c47af-9bc6-5d76-9c8f-92295f3cced1\", \"metadata\": {\"imported_module\": \"EconCSLib.Math.FixedPoint.Brouwer_product\", \"relationship_is_proof\": false, \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\"}, \"project_id\": \"ef028c81-ad7b-4b54-b272-dbede1be089a\", \"record_type\": \"graph_edge\", \"relation\": \"imports\", \"schema_version\": 1, \"source_id\": \"34c3125d-fb7e-5687-bd55-532aca48b7b8\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc\", \"license\": \"Apache-2.0\", \"locator\": \"EconCSLib/GameTheory/StrategicGame/Nash.lean:L9\", \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\third_party\\\\reference\\\\EconCSLib\\\\7cf3a05abbad108bdda61e018444aa58995e47cc\\\\EconCSLib\\\\GameTheory\\\\StrategicGame\\\\Nash.lean\", \"repository_url\": \"https://github.com/gametheoryinlean/EconCSLib\", \"sha256\": \"041def53f1dc23232aa14017e630f3a4624a3806df47e9bd2136599cfaa1ff1c\", \"source_id\": \"library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586\", \"source_url\": \"unknown\"}], \"target_id\": \"77183453-29a1-5688-949b-d0a77ba285e7\"}], \"relations_omitted\": 0, \"relationships_are_proofs\": false, \"snapshot_id\": \"151e4e00-7a9e-5003-837f-1044d7626044\", \"sources\": [{\"commit_hash\": \"7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\StrategicGame\\Nash.lean",
+      "sha256": "041def53f1dc23232aa14017e630f3a4624a3806df47e9bd2136599cfaa1ff1c",
+      "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "locator": "EconCSLib/GameTheory/StrategicGame/Nash.lean:module; graph-node:34c3125d-fb7e-5687-bd55-532aca48b7b8",
+      "proof_status": "not-checked",
+      "license": "Apache-2.0",
+      "status": "truncated",
+      "reason": "Source/context budget or upstream excerpt shortened this evidence; inspect the full source.",
+      "original_chars": 3961,
+      "facts": {
+        "node_id": "34c3125d-fb7e-5687-bd55-532aca48b7b8",
+        "node_type": "Library",
+        "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+        "evidence_level": "static_indexed",
+        "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+        "graph_edges": [
+          {
+            "schema_version": 1,
+            "record_type": "graph_edge",
+            "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+            "source_id": "34c3125d-fb7e-5687-bd55-532aca48b7b8",
+            "target_id": "9059c509-ae87-5a93-aace-620605428d18",
+            "relation": "imports",
+            "sources": [
+              {
+                "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+                "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\StrategicGame\\Nash.lean",
+                "sha256": "041def53f1dc23232aa14017e630f3a4624a3806df47e9bd2136599cfaa1ff1c",
+                "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+                "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+                "locator": "EconCSLib/GameTheory/StrategicGame/Nash.lean:L8",
+                "license": "Apache-2.0",
+                "source_url": "unknown"
+              }
+            ],
+            "evidence_level": "static_indexed",
+            "metadata": {
+              "imported_module": "EconCSLib.Math.Simplex",
+              "relationship_is_proof": false,
+              "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044"
+            },
+            "id": "0340cb8b-40f9-5bdc-bd2d-7641757feaa8",
+            "created_at": "2026-11-26T12:33:52.937760+00:00"
+          },
+          {
+            "schema_version": 1,
+            "record_type": "graph_edge",
+            "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+            "source_id": "34c3125d-fb7e-5687-bd55-532aca48b7b8",
+            "target_id": "77183453-29a1-5688-949b-d0a77ba285e7",
+            "relation": "imports",
+            "sources": [
+              {
+                "source_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+                "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc\\EconCSLib\\GameTheory\\StrategicGame\\Nash.lean",
+                "sha256": "041def53f1dc23232aa14017e630f3a4624a3806df47e9bd2136599cfaa1ff1c",
+                "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+                "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+                "locator": "EconCSLib/GameTheory/StrategicGame/Nash.lean:L9",
+                "license": "Apache-2.0",
+                "source_url": "unknown"
+              }
+            ],
+            "evidence_level": "static_indexed",
+            "metadata": {
+              "imported_module": "EconCSLib.Math.FixedPoint.Brouwer_product",
+              "relationship_is_proof": false,
+              "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044"
+            },
+            "id": "0d0c47af-9bc6-5d76-9c8f-92295f3cced1",
+            "created_at": "2026-11-26T12:33:52.937760+00:00"
+          }
+        ],
+        "retrieval": {
+          "status": "matched",
+          "topics": {
+            "keywords": [
+              "nash",
+              "equilibrium",
+              "state",
+              "relevant",
+              "assumptions",
+              "uncertainty."
+            ],
+            "domains": [
+              "game-theory"
+            ],
+            "method": "deterministic tokens and small bilingual vocabulary; no semantic or LLM classification"
+          },
+          "limits": {
+            "enabled": true,
+            "max_nodes": 8,
+            "max_edges": 16,
+            "max_depth": 1,
+            "domain": null,
+            "snapshot_ids": []
+          },
+          "truncated": true,
+          "relationships_are_proofs": false,
+          "skipped_count": 0
+        },
+        "upstream_truncated": false,
+        "source_metadata": {
+          "entity_kind": "module",
+          "imports": [
+            "EconCSLib.GameTheory.StrategicGame.Basic",
+            "EconCSLib.GameTheory.StrategicGame.MixedStrategy",
+            "EconCSLib.Math.Simplex",
+            "EconCSLib.Math.FixedPoint.Brouwer_product",
+            "Mathlib.Analysis.Convex.StdSimplex",
+            "Mathlib.Topology.Algebra.Module.FiniteDimension",
+            "Mathlib.Topology.ContinuousOn"
+          ],
+          "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+          "module_name": "EconCSLib.GameTheory.StrategicGame.Nash",
+          "source_file": "EconCSLib/GameTheory/StrategicGame/Nash.lean",
+          "unresolved_imports": [
+            "Mathlib.Analysis.Convex.StdSimplex",
+            "Mathlib.Topology.Algebra.Module.FiniteDimension",
+            "Mathlib.Topology.ContinuousOn"
+          ]
+        }
+      }
+    }
+  ],
+  "snapshot_state": {
+    "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+    "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+    "status": "current",
+    "changes": [],
+    "evidence_level": "static_indexed",
+    "formal_verification": false
+  },
+  "fixture_versions": [
+    {
+      "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+      "library_id": "library:f16d05ec6b29248d2c61adb1e9263f78e4f7bace1b955014a2d17872cfe4064d",
+      "library_node_id": "5746789e-11cb-5385-a3e5-31b322c28db3",
+      "declarations": 1,
+      "snapshot_id": "3a0a2044-5047-59a7-ac45-39c43742abdd",
+      "already_present": false,
+      "evidence_level": "static_indexed",
+      "formal_verification": false
+    },
+    {
+      "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+      "library_id": "library:f16d05ec6b29248d2c61adb1e9263f78e4f7bace1b955014a2d17872cfe4064d",
+      "library_node_id": "68b958be-c1f7-51b8-a05a-5b1d5ee1ce39",
+      "declarations": 1,
+      "snapshot_id": "e308d8b0-503d-502a-8bcf-0c79981b73e9",
+      "already_present": false,
+      "evidence_level": "static_indexed",
+      "formal_verification": false
+    }
+  ],
+  "fixture_stale_check": {
+    "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+    "snapshot_id": "3a0a2044-5047-59a7-ac45-39c43742abdd",
+    "status": "stale",
+    "changes": [
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\registry-v2",
+        "reason": "registry-metadata-changed"
+      }
+    ],
+    "evidence_level": "static_indexed",
+    "formal_verification": false
+  },
+  "formal_verification": false,
+  "external_network_calls": 0,
+  "installed_dependencies": []
+}

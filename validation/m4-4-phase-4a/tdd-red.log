@@ -1,0 +1,33 @@
+test_conjecture_search_evaluator (unittest.loader._FailedTest.test_conjecture_search_evaluator) ... ERROR
+test_conjecture_search_service (unittest.loader._FailedTest.test_conjecture_search_service) ... ERROR
+
+======================================================================
+ERROR: test_conjecture_search_evaluator (unittest.loader._FailedTest.test_conjecture_search_evaluator)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_conjecture_search_evaluator
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_search_evaluator.py", line 6, in <module>
+    from or_discovery.conjectures.counterexample_search.evaluator import SafeASTEvaluator, EvaluationBudget, UnsupportedExpression
+ModuleNotFoundError: No module named 'or_discovery.conjectures.counterexample_search'
+
+
+======================================================================
+ERROR: test_conjecture_search_service (unittest.loader._FailedTest.test_conjecture_search_service)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_conjecture_search_service
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_search_service.py", line 10, in <module>
+    from or_discovery.conjectures.counterexample_search.search import CounterexampleSearchService
+ModuleNotFoundError: No module named 'or_discovery.conjectures.counterexample_search'
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.015s
+
+FAILED (errors=2)

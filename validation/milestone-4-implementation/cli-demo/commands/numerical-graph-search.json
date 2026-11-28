@@ -1,0 +1,64 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-knowledge.sqlite3",
+    "search",
+    "--project-id",
+    "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "--type",
+    "Experiment",
+    "--keyword",
+    "inventory"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "count": 1,
+    "nodes": [
+      {
+        "schema_version": 1,
+        "record_type": "graph_node",
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "node_type": "Experiment",
+        "title": "Inventory numerical experiment c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+        "sources": [
+          {
+            "source_id": "optimization-experiment:c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\c7d9c889-b12b-4f76-ad7d-9970e7b82947.json",
+            "sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+            "repository_url": "unknown",
+            "commit_hash": "unknown",
+            "locator": "optimization_experiment v1; model/configuration, code manifest, finite value function and policy",
+            "license": "unknown",
+            "source_url": "unknown"
+          }
+        ],
+        "evidence_level": "experimentally_observed",
+        "content": "{\"capacity\":1,\"horizon\":2,\"initial_expected_cost\":2.95,\"limitation\":\"Numerical result for the recorded finite model; not a mathematical theorem.\"}",
+        "domain": [
+          "inventory-management",
+          "stochastic-optimization"
+        ],
+        "proof_status": "not-applicable",
+        "snapshot_id": null,
+        "metadata": {
+          "artifact_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\c7d9c889-b12b-4f76-ad7d-9970e7b82947.json",
+          "artifact_sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+          "code_source_hash": "7824ab7f1dedae6898589e6e547c2ecfa9537371fc037d2dd95ca8657e1d9b04",
+          "formal_verification": false,
+          "model_hash": "7d5440c5e0be7e31927fe56bacc4b2c49c4c02a414d8605c333f1347b704385f",
+          "optimization_experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947"
+        },
+        "id": "0be77bde-0025-58cd-919e-36f211caff3f",
+        "created_at": "2026-11-26T15:15:07.435400+00:00"
+      }
+    ],
+    "limit": 20,
+    "offset": 0
+  }
+}

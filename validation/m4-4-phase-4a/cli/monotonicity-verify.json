@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "-m",
+    "or_discovery.conjectures.search",
+    "verify",
+    "--run",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\real-cases\\monotonicity\\search-runs\\61cc865f-53ca-4414-a241-17b434ff94e1.json"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"valid\": true,\n  \"errors\": [],\n  \"formal_verification\": false,\n  \"search_status\": \"witness_validated\",\n  \"record_id\": \"61cc865f-53ca-4414-a241-17b434ff94e1\",\n  \"checked_artifacts\": 15,\n  \"witnesses\": [\n    {\n      \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-4a\\\\real-cases\\\\monotonicity\\\\witnesses\\\\6b3f0865-86bb-40e2-a6b7-4f53c262ec64.json\",\n      \"file_sha256\": \"90e5e41981d47c0ecafff7f9d672e38a5fa860840d482dc8e2b687089e624496\",\n      \"kind\": \"counterexample_witness\"\n    }\n  ],\n  \"interpretation\": \"Saved artifact integrity only; no new solve or mathematical proof.\"\n}\n",
+  "stderr": ""
+}

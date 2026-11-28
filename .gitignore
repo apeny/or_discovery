@@ -1,0 +1,56 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+!.env.example
+.coverage
+htmlcov/
+projects/
+assets/
+.test-tmp/
+
+
+# Independent legacy assets and downloaded archives stay local.
+/industrial-agent/
+/industrial-agent.rar
+/third_party/reference/EconCSLib/*.zip
+
+# Local application data; the reviewed public registry entry is a test fixture.
+/.or-discovery/*
+!/.or-discovery/library-registry/
+/.or-discovery/library-registry/*
+!/.or-discovery/library-registry/c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586.json
+
+# Preserve recorded acceptance fixtures under validation.
+!/validation/**/projects/
+!/validation/**/projects/**
+
+# Generated caches, coverage, Lean objects and transient database state.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage.*
+coverage.xml
+.lake/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+*.ir
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+/validation/**/*.lock
+
+# Private credential files.
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json

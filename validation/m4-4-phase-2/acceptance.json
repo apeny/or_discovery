@@ -1,0 +1,397 @@
+{
+  "status": "passed",
+  "primary_cases": [
+    {
+      "case": "monotonicity",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "bundle_id": "9d271f42-799e-454c-a950-0086f429647e",
+      "pattern_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\monotonicity\\patterns\\45aa81b6-01f9-43a3-8b91-4071fa369fa7.json",
+      "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json",
+      "source_hashes": {
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json": "9562527a920cb9afc3581bf11af9f413039e740f26d64fab8ff52c7caabc302c",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\monotonicity\\patterns\\45aa81b6-01f9-43a3-8b91-4071fa369fa7.json": "604e116c1ce8b91bc9443562b3ba43b882cee19059fbbbc0c401d67685610d3d"
+      },
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 1,
+      "status": "schema_validated",
+      "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+      "formal_ast_sha256": "58c64ceeb6ca45187f42bcc474bbbd2782c8026644c2200ad3777484fd1d98e6",
+      "generation_run_id": "93d66a2e-296f-45e1-9c26-2b4cf50be931",
+      "generation_run_ref": {
+        "record_type": "conjecture_generation_run",
+        "record_id": "7772b4ab-35a5-4637-a9e1-cec21bff7ca4",
+        "content_sha256": "cc6bab608b4da9df421b9a02aa768903c052d286f55965ed31228ef766f9d5d3"
+      },
+      "provider": "mock",
+      "model": {
+        "knowledge": "known",
+        "value": "conjecture-mock-v1"
+      },
+      "character_budget": {
+        "actual_total": 26257,
+        "max_per_source": 64000,
+        "max_total": 200000
+      },
+      "counterexample_refs": [
+        "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+      ],
+      "contradicting_evidence": [
+        "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+        "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+      ],
+      "assumptions_source": "Exact source model_description and fixed ModelScope definition references.",
+      "events": [
+        {
+          "content_sha256": "418500f9055b1e9c2c3f2d4b65601bfee399284a7f10bb1f402962352e3ce56d",
+          "created_at": "2026-11-27T13:51:48.316892+00:00",
+          "payload": {
+            "actor": {
+              "identifier": "phase-2-workflow-v1",
+              "kind": "system"
+            },
+            "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+            "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+            "event_id": "bfba4818-0f95-4cac-839a-ec00a78257e7",
+            "expected_previous_sequence": 0,
+            "from": null,
+            "guard_record_refs": [
+              {
+                "content_sha256": "cc6bab608b4da9df421b9a02aa768903c052d286f55965ed31228ef766f9d5d3",
+                "record_id": "7772b4ab-35a5-4637-a9e1-cec21bff7ca4",
+                "record_type": "conjecture_generation_run"
+              }
+            ],
+            "idempotency_key": "761b04a9-6219-4732-b378-ba15c34abd87:1:draft",
+            "previous_event_sha256": null,
+            "reason": "Complete unproved proposal; deterministic Phase 2 type/source/assumption gate only.",
+            "sequence": 1,
+            "to": "draft",
+            "version": 1
+          },
+          "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+          "record_id": "bfba4818-0f95-4cac-839a-ec00a78257e7",
+          "record_type": "conjecture_state_transition",
+          "schema_version": 1
+        },
+        {
+          "content_sha256": "ee63a306a9cedde0b877a007884f6d16abe6f278d2bfe2a3d7440c96a741dfcb",
+          "created_at": "2026-11-27T13:51:48.317861+00:00",
+          "payload": {
+            "actor": {
+              "identifier": "phase-2-workflow-v1",
+              "kind": "system"
+            },
+            "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+            "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+            "event_id": "47dbc2dc-499b-45cf-8973-a3746a4ed753",
+            "expected_previous_sequence": 1,
+            "from": "draft",
+            "guard_record_refs": [
+              {
+                "content_sha256": "cc6bab608b4da9df421b9a02aa768903c052d286f55965ed31228ef766f9d5d3",
+                "record_id": "7772b4ab-35a5-4637-a9e1-cec21bff7ca4",
+                "record_type": "conjecture_generation_run"
+              }
+            ],
+            "idempotency_key": "761b04a9-6219-4732-b378-ba15c34abd87:1:generated",
+            "previous_event_sha256": "418500f9055b1e9c2c3f2d4b65601bfee399284a7f10bb1f402962352e3ce56d",
+            "reason": "Complete unproved proposal; deterministic Phase 2 type/source/assumption gate only.",
+            "sequence": 2,
+            "to": "generated",
+            "version": 1
+          },
+          "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+          "record_id": "47dbc2dc-499b-45cf-8973-a3746a4ed753",
+          "record_type": "conjecture_state_transition",
+          "schema_version": 1
+        },
+        {
+          "content_sha256": "0509dd88e2707421c45363c69211605d894d5de58d48d43a7ba9b375dad82fd4",
+          "created_at": "2026-11-27T13:51:48.317861+00:00",
+          "payload": {
+            "actor": {
+              "identifier": "phase-2-workflow-v1",
+              "kind": "system"
+            },
+            "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+            "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+            "event_id": "c62fcd54-cb99-4af4-9fd8-c28ed12054d6",
+            "expected_previous_sequence": 2,
+            "from": "generated",
+            "guard_record_refs": [
+              {
+                "content_sha256": "cc6bab608b4da9df421b9a02aa768903c052d286f55965ed31228ef766f9d5d3",
+                "record_id": "7772b4ab-35a5-4637-a9e1-cec21bff7ca4",
+                "record_type": "conjecture_generation_run"
+              }
+            ],
+            "idempotency_key": "761b04a9-6219-4732-b378-ba15c34abd87:1:schema_validated",
+            "previous_event_sha256": "ee63a306a9cedde0b877a007884f6d16abe6f278d2bfe2a3d7440c96a741dfcb",
+            "reason": "Complete unproved proposal; deterministic Phase 2 type/source/assumption gate only.",
+            "sequence": 3,
+            "to": "schema_validated",
+            "version": 1
+          },
+          "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+          "record_id": "c62fcd54-cb99-4af4-9fd8-c28ed12054d6",
+          "record_type": "conjecture_state_transition",
+          "schema_version": 1
+        }
+      ],
+      "input_artifact": {
+        "file_sha256": "a327d1632ee011686147a31fa543f11d9cd21ab49904824ea54efca5ab9b8396",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\monotonicity\\attempts\\93d66a2e-296f-45e1-9c26-2b4cf50be931\\input.json",
+        "snapshot_file_sha256": "a327d1632ee011686147a31fa543f11d9cd21ab49904824ea54efca5ab9b8396",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\monotonicity\\attempts\\93d66a2e-296f-45e1-9c26-2b4cf50be931\\snapshots\\input.json"
+      },
+      "output_artifact": {
+        "file_sha256": "1d688be780f53c4366e17d101bc6104a196d29e382116600b299bddc197e42e3",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\monotonicity\\attempts\\93d66a2e-296f-45e1-9c26-2b4cf50be931\\output.json",
+        "snapshot_file_sha256": "1d688be780f53c4366e17d101bc6104a196d29e382116600b299bddc197e42e3",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\monotonicity\\attempts\\93d66a2e-296f-45e1-9c26-2b4cf50be931\\snapshots\\output.json"
+      },
+      "restarted_projection_matches": true,
+      "evidence_level": "experimentally_observed",
+      "formal_verification": false
+    },
+    {
+      "case": "submodularity",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "bundle_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+      "pattern_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\submodularity\\patterns\\2a97294f-f894-4d05-86a2-19eac442216e.json",
+      "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+      "source_hashes": {
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json": "ac78783e581ec39fbd4c18edd9cf71bf2807d57a6d00c0bedf30f50aa279326a",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\submodularity\\patterns\\2a97294f-f894-4d05-86a2-19eac442216e.json": "99777f6787644eb07c90d7786b5ab767a06017e84fc17c1feea895d112dfb744"
+      },
+      "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+      "version": 1,
+      "status": "schema_validated",
+      "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+      "formal_ast_sha256": "88fc49389a009ccd7af50fa1d1f917be72df98f3154462ba27514f17fc039123",
+      "generation_run_id": "b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e",
+      "generation_run_ref": {
+        "record_type": "conjecture_generation_run",
+        "record_id": "635f8e9a-0c60-488b-89b5-7176733fd6f0",
+        "content_sha256": "051c0193f23d0b0e3a5363e4179d9ebb64d8e095f3c99b2059f73b8eeff02592"
+      },
+      "provider": "mock",
+      "model": {
+        "knowledge": "known",
+        "value": "conjecture-mock-v1"
+      },
+      "character_budget": {
+        "actual_total": 24285,
+        "max_per_source": 64000,
+        "max_total": 200000
+      },
+      "counterexample_refs": [
+        "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+      ],
+      "contradicting_evidence": [
+        "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+        "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+      ],
+      "assumptions_source": "Exact source model_description and fixed ModelScope definition references.",
+      "events": [
+        {
+          "content_sha256": "c2d7a819acdb66adfb5eaad54eb861dc877bb923893a2d58234d041c174eccb0",
+          "created_at": "2026-11-27T13:51:49.955494+00:00",
+          "payload": {
+            "actor": {
+              "identifier": "phase-2-workflow-v1",
+              "kind": "system"
+            },
+            "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+            "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+            "event_id": "40fc9f4a-346b-4587-93dd-bb0768f2b03b",
+            "expected_previous_sequence": 0,
+            "from": null,
+            "guard_record_refs": [
+              {
+                "content_sha256": "051c0193f23d0b0e3a5363e4179d9ebb64d8e095f3c99b2059f73b8eeff02592",
+                "record_id": "635f8e9a-0c60-488b-89b5-7176733fd6f0",
+                "record_type": "conjecture_generation_run"
+              }
+            ],
+            "idempotency_key": "2cc93923-92d4-401b-9d6e-7c2195ab54cf:1:draft",
+            "previous_event_sha256": null,
+            "reason": "Complete unproved proposal; deterministic Phase 2 type/source/assumption gate only.",
+            "sequence": 1,
+            "to": "draft",
+            "version": 1
+          },
+          "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+          "record_id": "40fc9f4a-346b-4587-93dd-bb0768f2b03b",
+          "record_type": "conjecture_state_transition",
+          "schema_version": 1
+        },
+        {
+          "content_sha256": "c0f1be308da5030659f48d64d3b1320b167d120dfc222f1108158b821400abeb",
+          "created_at": "2026-11-27T13:51:49.956491+00:00",
+          "payload": {
+            "actor": {
+              "identifier": "phase-2-workflow-v1",
+              "kind": "system"
+            },
+            "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+            "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+            "event_id": "e33b456d-5b60-468a-bad8-a044e6ed1df5",
+            "expected_previous_sequence": 1,
+            "from": "draft",
+            "guard_record_refs": [
+              {
+                "content_sha256": "051c0193f23d0b0e3a5363e4179d9ebb64d8e095f3c99b2059f73b8eeff02592",
+                "record_id": "635f8e9a-0c60-488b-89b5-7176733fd6f0",
+                "record_type": "conjecture_generation_run"
+              }
+            ],
+            "idempotency_key": "2cc93923-92d4-401b-9d6e-7c2195ab54cf:1:generated",
+            "previous_event_sha256": "c2d7a819acdb66adfb5eaad54eb861dc877bb923893a2d58234d041c174eccb0",
+            "reason": "Complete unproved proposal; deterministic Phase 2 type/source/assumption gate only.",
+            "sequence": 2,
+            "to": "generated",
+            "version": 1
+          },
+          "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+          "record_id": "e33b456d-5b60-468a-bad8-a044e6ed1df5",
+          "record_type": "conjecture_state_transition",
+          "schema_version": 1
+        },
+        {
+          "content_sha256": "d53d97e77e33b51445c3aa81cd57963987955ab80157794dd978603b01dc7506",
+          "created_at": "2026-11-27T13:51:49.956491+00:00",
+          "payload": {
+            "actor": {
+              "identifier": "phase-2-workflow-v1",
+              "kind": "system"
+            },
+            "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+            "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+            "event_id": "03dc0365-a1bf-412e-8c58-28483e106587",
+            "expected_previous_sequence": 2,
+            "from": "generated",
+            "guard_record_refs": [
+              {
+                "content_sha256": "051c0193f23d0b0e3a5363e4179d9ebb64d8e095f3c99b2059f73b8eeff02592",
+                "record_id": "635f8e9a-0c60-488b-89b5-7176733fd6f0",
+                "record_type": "conjecture_generation_run"
+              }
+            ],
+            "idempotency_key": "2cc93923-92d4-401b-9d6e-7c2195ab54cf:1:schema_validated",
+            "previous_event_sha256": "c0f1be308da5030659f48d64d3b1320b167d120dfc222f1108158b821400abeb",
+            "reason": "Complete unproved proposal; deterministic Phase 2 type/source/assumption gate only.",
+            "sequence": 3,
+            "to": "schema_validated",
+            "version": 1
+          },
+          "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+          "record_id": "03dc0365-a1bf-412e-8c58-28483e106587",
+          "record_type": "conjecture_state_transition",
+          "schema_version": 1
+        }
+      ],
+      "input_artifact": {
+        "file_sha256": "64fabd0e05071ca735b4afac8937bcb9b9a0bd1b13925a6a8c84c1893ff4e8fe",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\submodularity\\attempts\\b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e\\input.json",
+        "snapshot_file_sha256": "64fabd0e05071ca735b4afac8937bcb9b9a0bd1b13925a6a8c84c1893ff4e8fe",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\submodularity\\attempts\\b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e\\snapshots\\input.json"
+      },
+      "output_artifact": {
+        "file_sha256": "0a1c79cbbc8bbff216d22c3349de0c2514577a3ce0df1b303d9ebfddd7bc1d38",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\submodularity\\attempts\\b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e\\output.json",
+        "snapshot_file_sha256": "0a1c79cbbc8bbff216d22c3349de0c2514577a3ce0df1b303d9ebfddd7bc1d38",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\submodularity\\attempts\\b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e\\snapshots\\output.json"
+      },
+      "restarted_projection_matches": true,
+      "evidence_level": "experimentally_observed",
+      "formal_verification": false
+    }
+  ],
+  "primary_candidate_count": 2,
+  "repeat_candidate_count": 1,
+  "repeat_distinct_run_and_candidate": true,
+  "repeat_ast_same": true,
+  "registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\registry.sqlite3",
+  "registry_sha256": "4f1ffb50a52df5ee4cb3ddf55124d683c3429c9858ed99f0a32d22fc343f1457",
+  "sqlite_table_counts": {
+    "schema_migrations": 1,
+    "records": 22,
+    "record_links": 32,
+    "run_requests": 3,
+    "run_outcomes": 3,
+    "candidates": 3,
+    "events": 9
+  },
+  "cli_commands": [
+    {
+      "label": "monotonicity",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "monotonicity-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "submodularity",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "submodularity-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "repeat",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "runs",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "existing-output",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "new-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "phase-1-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "root-module-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "root-console-help",
+      "returncode": 0,
+      "expected": 0
+    }
+  ],
+  "real_api_calls": 0,
+  "paid_tokens_consumed": 0,
+  "highest_status": "schema_validated",
+  "critic_executed": false,
+  "counterexample_search_executed": false,
+  "formal_verification": false
+}

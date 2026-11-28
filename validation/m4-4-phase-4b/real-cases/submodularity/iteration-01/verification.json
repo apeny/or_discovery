@@ -1,0 +1,29 @@
+{
+  "status": "no_supported_refinement",
+  "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\submodularity\\iteration-01\\refinement-report.json",
+  "report_sha256": "bb74b9b18b299116c8ad83d032f891a83b8712778447ab432724cebfbb53ce1e",
+  "candidate": null,
+  "artifact_manifest": [
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\submodularity\\iteration-01\\analysis.json",
+      "file_sha256": "2f65a46965d288c19595d278a2a4212b3872be299406e84e7d611c8136777d1b",
+      "kind": "counterexample_analysis"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\submodularity\\iteration-01\\source-snapshot.json",
+      "file_sha256": "20ef95fced906f3920ce2b8aae81bbbc665777ef0fab5c81b53b865441fe6f6f",
+      "kind": "source_snapshot"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\submodularity\\iteration-01\\restriction-catalog.json",
+      "file_sha256": "d58ec2fbdc5383f0dae91f46c38d06ced1b6e6cfa7a9053df461c51674bfbee4",
+      "kind": "restriction_catalog"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\submodularity\\iteration-01\\refinement-report.json",
+      "file_sha256": "bb74b9b18b299116c8ad83d032f891a83b8712778447ab432724cebfbb53ce1e",
+      "kind": "refinement_report"
+    }
+  ],
+  "formal_verification": false
+}

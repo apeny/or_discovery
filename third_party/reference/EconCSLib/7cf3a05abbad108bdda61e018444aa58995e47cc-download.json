@@ -1,0 +1,10 @@
+{
+  "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+  "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+  "commit_date": "2026-11-15T11:36:11Z",
+  "archive_url": "https://codeload.github.com/gametheoryinlean/EconCSLib/zip/7cf3a05abbad108bdda61e018444aa58995e47cc",
+  "archive_sha256": "40b1d4c8d4ce12087302bddb3666ff11dfb355585f1f275749e659dc305d06fd",
+  "source_files": 848,
+  "local_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\third_party\\reference\\EconCSLib\\7cf3a05abbad108bdda61e018444aa58995e47cc",
+  "review_mode": "static-only; no repository code, build or Lean toolchain executed"
+}

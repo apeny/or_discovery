@@ -1,0 +1,9 @@
+usage: or-discovery project [-h] {create,show} ...
+
+positional arguments:
+  {create,show}
+    create       create a new project JSON; existing outputs are refused
+    show         read a project manifest
+
+options:
+  -h, --help     show this help message and exit

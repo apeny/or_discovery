@@ -1,0 +1,42 @@
+test_missing_ast_returns_findings_instead_of_crashing (tests.test_conjecture_review.CriticTests.test_missing_ast_returns_findings_instead_of_crashing) ... ERROR
+test_wrong_kind_model_reference_is_rejected_without_a_crash (tests.test_conjecture_review.CriticTests.test_wrong_kind_model_reference_is_rejected_without_a_crash) ... ERROR
+
+======================================================================
+ERROR: test_missing_ast_returns_findings_instead_of_crashing (tests.test_conjecture_review.CriticTests.test_missing_ast_returns_findings_instead_of_crashing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_review.py", line 119, in test_missing_ast_returns_findings_instead_of_crashing
+    p=self.evaluate(obj)['report']['payload']
+      ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_review.py", line 52, in evaluate
+    result=ConjectureCritic().evaluate(obj or original(),ctx or context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\conjectures\critic.py", line 214, in evaluate
+    root=ast.get('expression',{}).get('node_type')
+         ^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+======================================================================
+ERROR: test_wrong_kind_model_reference_is_rejected_without_a_crash (tests.test_conjecture_review.CriticTests.test_wrong_kind_model_reference_is_rejected_without_a_crash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_review.py", line 125, in test_wrong_kind_model_reference_is_rejected_without_a_crash
+    p=self.evaluate(obj,ctx)['report']['payload']
+      ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_review.py", line 52, in evaluate
+    result=ConjectureCritic().evaluate(obj or original(),ctx or context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\conjectures\critic.py", line 262, in evaluate
+    self._counterexamples(candidate,context,finding)
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\conjectures\critic.py", line 280, in _counterexamples
+    identities={_experiment_identity(context.sources[rid]) for rid in scope_ids if rid in context.sources}
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\conjectures\patterns.py", line 132, in _experiment_identity
+    return v.canonical_hash({k:record[k] for k in ('model_hash','configuration','code_provenance','result_hash','numerical_tolerance')})
+                               ~~~~~~^^^
+KeyError: 'configuration'
+
+----------------------------------------------------------------------
+Ran 2 tests in 2.063s
+
+FAILED (errors=2)

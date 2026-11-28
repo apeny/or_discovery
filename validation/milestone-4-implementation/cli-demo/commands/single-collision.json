@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.experiments",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "run",
+    "--config",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\optimization\\two-product-minimal.json",
+    "--project",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\project.json",
+    "--experiment-id",
+    "c7d9c889-b12b-4f76-ad7d-9970e7b82947"
+  ],
+  "returncode": 2,
+  "stderr": "error: [Errno 17] Refusing to overwrite an experiment: 'C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\milestone-4-implementation\\\\cli-demo\\\\numerical-runs\\\\records\\\\c7d9c889-b12b-4f76-ad7d-9970e7b82947.json'\n",
+  "output": ""
+}

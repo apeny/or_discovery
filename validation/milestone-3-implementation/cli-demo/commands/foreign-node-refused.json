@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "show",
+    "5b061c5d-cf85-4aad-a52e-0924ecf6eb94",
+    "--project-id",
+    "ef028c81-ad7b-4b54-b272-dbede1be089a"
+  ],
+  "returncode": 2,
+  "stderr": "error: Node not found in this project.\n",
+  "output": ""
+}

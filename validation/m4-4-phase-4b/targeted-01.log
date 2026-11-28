@@ -1,0 +1,17 @@
+test_analysis_retains_config_inequality_and_all_historical_conflicts (tests.test_conjecture_refinement.RefinementTests.test_analysis_retains_config_inequality_and_all_historical_conflicts) ... ok
+test_catalog_is_derived_from_model_identity_not_report_success_labels (tests.test_conjecture_refinement.RefinementTests.test_catalog_is_derived_from_model_identity_not_report_success_labels) ... ok
+test_mock_proposal_flows_through_existing_critic_and_phase4a_search (tests.test_conjecture_refinement.RefinementTests.test_mock_proposal_flows_through_existing_critic_and_phase4a_search) ... ERROR
+
+======================================================================
+ERROR: test_mock_proposal_flows_through_existing_critic_and_phase4a_search (tests.test_conjecture_refinement.RefinementTests.test_mock_proposal_flows_through_existing_critic_and_phase4a_search)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_refinement.py", line 75, in test_mock_proposal_flows_through_existing_critic_and_phase4a_search
+    self.assertEqual(result['critic']['payload']['verdict'],'pass_with_limits',result)
+                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.673s
+
+FAILED (errors=1)

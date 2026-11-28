@@ -1,0 +1,49 @@
+--- before/src/or_discovery/conjectures/counterexample_search/search.py
++++ after/src/or_discovery/conjectures/counterexample_search/search.py
+@@ -45,6 +45,12 @@
+ 
+ class CounterexampleSearchService:
+     def __init__(self,optimizer=None): self.optimizer=optimizer or DPOptimizer()
++
++    def _candidate_contract(self,candidate): return validate_projection(candidate)
++
++    def _spec_contract(self,spec): return SearchSpec.from_dict(spec).to_dict()
++
++    def _record(self,*args,**kwargs): return make_search_record(*args,**kwargs)
+ 
+     @staticmethod
+     def _authorize(candidate,spec):
+@@ -69,8 +75,8 @@
+ 
+     def search(self,*,candidate,evidence_bundle,search_spec,output_root,bundle_path=None):
+         candidate,candidate_source=_read(candidate); bundle,bundle_source=_read(evidence_bundle)
+-        spec,spec_source=_read(search_spec); spec=SearchSpec.from_dict(spec).to_dict()
+-        validate_projection(candidate); EvidenceBundle.from_dict(bundle)
++        spec,spec_source=_read(search_spec); spec=self._spec_contract(spec)
++        self._candidate_contract(candidate); EvidenceBundle.from_dict(bundle)
+         p=candidate['payload']; project=candidate['project_id']; run_id=str(uuid4())
+         physical_bundle=_path(bundle_path or (bundle_source['location'] if bundle_source['kind']=='file_bytes' else ''))
+         if not bundle_path and bundle_source['kind']!='file_bytes': raise ValueError('A real saved bundle_path is required for source closure checks.')
+@@ -172,7 +178,7 @@
+                             'verification_experiment_path':str(repeated.path) if repeated else None,
+                             'limitations':['Repeated floating-point violation is numerical evidence, not an exact mathematical counterexample proof.']}
+                         wm={**metadata,'model_hash':case['model_hash']}
+-                        witness=make_search_record('counterexample_witness',wm,'witness_validated' if confirmed else 'counterexample_found',payload,witness_id)
++                        witness=self._record('counterexample_witness',wm,'witness_validated' if confirmed else 'counterexample_found',payload,witness_id)
+                         witness_artifact=storage.save(f'witnesses/{witness_id}.json',witness,'counterexample_witness')
+                         witnesses.append(witness); witness_refs.append(witness_artifact)
+                         if verification_error: raise SearchIssue(verification_error,verification_failure_status)
+@@ -203,11 +209,11 @@
+             'domain_hash':metadata['search_domain_hash'],'status':status,'evaluations':[{k:e[k] for k in ('configuration','model_hash','truth','complete','numeric_fingerprint')} for e in evaluations],
+             'witnesses':[{'assignment':w['payload']['ast_variable_assignment'],'model_hash':w['model_hash'],'status':w['payload']['status'],
+                           'origin':w['payload']['discovery_origin']} for w in witnesses]})
+-        audit=make_search_record('counterexample_search_audit',metadata,status,{'errors':errors,'search_spec':spec,
++        audit=self._record('counterexample_search_audit',metadata,status,{'errors':errors,'search_spec':spec,
+             'source_scope_verified':scope_verified,'solver_runs':solver_runs,'ast_evaluations':budget.used,
+             'registry_modified':False,'candidate_modified':False,'formal_verification':False})
+         storage.save(f'audits/{run_id}.json',audit,'search_audit')
+-        run=make_search_record('counterexample_search_run',metadata,status,{'search_spec':spec,'domain':domain,
++        run=self._record('counterexample_search_run',metadata,status,{'search_spec':spec,'domain':domain,
+             'evaluations':evaluations,'witness_refs':witness_refs,'witnesses_found':len(witnesses),'witnesses_validated':confirmed,
+             'original_conjecture_new_witnesses':sum(w['payload']['discovery_origin']=='new_numerical_search' for w in witnesses),
+             'historical_rechecks':sum(bool(w['payload']['historical_ref_ids']) for w in witnesses),

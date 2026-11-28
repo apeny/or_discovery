@@ -1,0 +1,142 @@
+{
+  "passed": 18,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "register_EconCSLib",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "list_resources",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "show_EconCSLib",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "filter_game_theory",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "filter_lean",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "python_type_isolation",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "combined_filter",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "retrieve_nash_definitions",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "export_stable_lean_index",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "refuse_index_overwrite",
+      "entry": "console",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true
+    },
+    {
+      "check": "refuse_duplicate_registration",
+      "entry": "console",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true
+    },
+    {
+      "check": "unknown_resource_error",
+      "entry": "console",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true
+    },
+    {
+      "check": "library_help",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "static_local_discovery",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "original_module_help",
+      "entry": "module",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "original_console_version",
+      "entry": "console",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "research_workflow_compatibility",
+      "entry": "research",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    {
+      "check": "reopen_research_record",
+      "entry": "research",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    }
+  ],
+  "registry_path": ".or-discovery\\library-registry\\c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586.json",
+  "stable_index_count": 2175,
+  "retrieved_names": [
+    "GameTree.IsNashEquilibrium",
+    "StrategicGame.IsNashEquilibrium.survives",
+    "StrategicGame.IsNashEquilibrium.isRationalizable"
+  ],
+  "research_workflow_preserved": true,
+  "external_code_executed": false,
+  "lean_toolchain_installed": false
+}

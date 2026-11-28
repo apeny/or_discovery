@@ -1,0 +1,50 @@
+test_all_nine_node_and_seven_relation_types_are_supported (tests.test_graph_store.GraphStoreTests.test_all_nine_node_and_seven_relation_types_are_supported) ... ok
+test_cross_project_edges_are_rejected (tests.test_graph_store.GraphStoreTests.test_cross_project_edges_are_rejected) ... ok
+test_database_creation_refuses_existing_file (tests.test_graph_store.GraphStoreTests.test_database_creation_refuses_existing_file) ... ok
+test_database_refuses_other_sqlite_schema (tests.test_graph_store.GraphStoreTests.test_database_refuses_other_sqlite_schema) ... ok
+test_duplicate_ids_cannot_replace_existing_records (tests.test_graph_store.GraphStoreTests.test_duplicate_ids_cannot_replace_existing_records) ... ok
+test_every_node_and_edge_requires_project_and_provenance (tests.test_graph_store.GraphStoreTests.test_every_node_and_edge_requires_project_and_provenance) ... ok
+test_evidence_categories_are_explicit_and_never_promoted (tests.test_graph_store.GraphStoreTests.test_evidence_categories_are_explicit_and_never_promoted) ... ok
+test_model_roundtrip_keeps_unknowns_and_json_finite (tests.test_graph_store.GraphStoreTests.test_model_roundtrip_keeps_unknowns_and_json_finite) ... ok
+test_neighbors_are_bounded_and_keep_relation_provenance (tests.test_graph_store.GraphStoreTests.test_neighbors_are_bounded_and_keep_relation_provenance) ... ok
+test_paths_respect_depth_direction_and_cycles (tests.test_graph_store.GraphStoreTests.test_paths_respect_depth_direction_and_cycles) ... ok
+test_projects_are_isolated_in_every_query (tests.test_graph_store.GraphStoreTests.test_projects_are_isolated_in_every_query) ... ok
+test_query_limits_are_enforced_before_access (tests.test_graph_store.GraphStoreTests.test_query_limits_are_enforced_before_access) ... ok
+test_read_operations_never_create_database (tests.test_graph_store.GraphStoreTests.test_read_operations_never_create_database) ... ok
+test_rows_are_append_only_even_through_sql (tests.test_graph_store.GraphStoreTests.test_rows_are_append_only_even_through_sql) ... ok
+test_sqlite_nodes_and_edges_survive_reopening (tests.test_graph_store.GraphStoreTests.test_sqlite_nodes_and_edges_survive_reopening) ... ok
+test_theorem_definitions_algorithm_papers_and_question_conjectures (tests.test_graph_store.GraphStoreTests.test_theorem_definitions_algorithm_papers_and_question_conjectures) ... ok
+test_type_domain_and_literal_keyword_filters (tests.test_graph_store.GraphStoreTests.test_type_domain_and_literal_keyword_filters) ... ok
+test_unverified_claims_cannot_enter_formal_theorem_knowledge (tests.test_graph_store.GraphStoreTests.test_unverified_claims_cannot_enter_formal_theorem_knowledge) ... ok
+test_contains_imports_and_lexical_definition_references (tests.test_graph_library.GraphLibraryTests.test_contains_imports_and_lexical_definition_references) ... ok
+test_import_is_transactional_if_an_edge_cannot_be_inserted (tests.test_graph_library.GraphLibraryTests.test_import_is_transactional_if_an_edge_cannot_be_inserted) ... ok
+test_lean_import_has_all_real_declaration_fields (tests.test_graph_library.GraphLibraryTests.test_lean_import_has_all_real_declaration_fields) ... ok
+test_new_version_is_appended_without_replacing_old_nodes (tests.test_graph_library.GraphLibraryTests.test_new_version_is_appended_without_replacing_old_nodes) ... ok
+test_placeholder_keeps_source_declaration_status (tests.test_graph_library.GraphLibraryTests.test_placeholder_keeps_source_declaration_status) ... ok
+test_project_library_associations_do_not_cross_projects (tests.test_graph_library.GraphLibraryTests.test_project_library_associations_do_not_cross_projects) ... ok
+test_real_econcslib_imports_all_2175_declarations_without_execution (tests.test_graph_library.GraphLibraryTests.test_real_econcslib_imports_all_2175_declarations_without_execution) ... ERROR
+test_repeat_import_is_idempotent_and_preserves_snapshot (tests.test_graph_library.GraphLibraryTests.test_repeat_import_is_idempotent_and_preserves_snapshot) ... ok
+test_saved_export_is_validated_against_real_index (tests.test_graph_library.GraphLibraryTests.test_saved_export_is_validated_against_real_index) ... ok
+test_snapshot_detects_changed_missing_and_registry_metadata (tests.test_graph_library.GraphLibraryTests.test_snapshot_detects_changed_missing_and_registry_metadata) ... ok
+test_tampered_export_cannot_invent_verification_or_statements (tests.test_graph_library.GraphLibraryTests.test_tampered_export_cannot_invent_verification_or_statements) ... ok
+test_unknown_license_stays_unknown_and_does_not_grant_reuse (tests.test_graph_library.GraphLibraryTests.test_unknown_license_stays_unknown_and_does_not_grant_reuse) ... ok
+
+======================================================================
+ERROR: test_real_econcslib_imports_all_2175_declarations_without_execution (tests.test_graph_library.GraphLibraryTests.test_real_econcslib_imports_all_2175_declarations_without_execution)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_graph_library.py", line 140, in test_real_econcslib_imports_all_2175_declarations_without_execution
+    result = LibraryGraphImporter(store, registry).import_library(self.project, "EconCSLib", index_file=Path(__file__).resolve().parents[1] / "validation/library-hub/econcslib-index.json")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\knowledge_graph\library_import.py", line 69, in import_library
+    raw = adapter.read_source(relative)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\libraries\adapters\base.py", line 117, in read_source
+    raise UnsupportedCapability("This adapter does not read that source type.")
+or_discovery.libraries.adapters.base.UnsupportedCapability: This adapter does not read that source type.
+
+----------------------------------------------------------------------
+Ran 30 tests in 13.974s
+
+FAILED (errors=1)
+

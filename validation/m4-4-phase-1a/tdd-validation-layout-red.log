@@ -1,0 +1,26 @@
+test_validate_checks_bundle_layout_before_any_unscoped_text_read (tests.test_conjecture_evidence_sources.EvidenceClosureSourceTests.test_validate_checks_bundle_layout_before_any_unscoped_text_read) ... FAIL
+
+======================================================================
+FAIL: test_validate_checks_bundle_layout_before_any_unscoped_text_read (tests.test_conjecture_evidence_sources.EvidenceClosureSourceTests.test_validate_checks_bundle_layout_before_any_unscoped_text_read)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_evidence_sources.py", line 232, in test_validate_checks_bundle_layout_before_any_unscoped_text_read
+    checked = self.service.validate(result["bundle"], bundle_path=invalid_path,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\conjectures\evidence.py", line 516, in validate
+    _same(EvidenceBundle.from_dict(parsed).to_dict(), strict_json_loads(Path(bundle_path).read_text(encoding="utf-8-sig")), "supplied bundle and saved artifact")
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: No raw read before path policy
+
+----------------------------------------------------------------------
+Ran 1 test in 0.643s
+
+FAILED (failures=1)

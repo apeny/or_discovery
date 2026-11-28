@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo\\no-env-file",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-knowledge.sqlite3",
+    "stats",
+    "--project-id",
+    "85720e4a-767f-4ea2-9688-a336ab0b6e75"
+  ],
+  "returncode": 0,
+  "expected_returncode": 0,
+  "stdout": {
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "nodes": 3,
+    "edges": 2,
+    "node_types": {
+      "Algorithm": 1,
+      "Experiment": 1,
+      "MathematicalModel": 1
+    },
+    "relations": {
+      "tested_by": 2
+    },
+    "evidence_levels": {
+      "experimentally_observed": 1,
+      "source_declared": 2
+    },
+    "snapshots": 0,
+    "formally_verified": 0,
+    "relationships_are_proofs": false
+  },
+  "stderr": ""
+}

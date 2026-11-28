@@ -1,0 +1,66 @@
+{
+  "audit_only": true,
+  "no_production_code_changed": true,
+  "context_assembly": {
+    "project_snapshot_dataset_count": 2,
+    "prompt_message_count": 2,
+    "contains_project_name": false,
+    "contains_project_description": false,
+    "contains_other_dataset_marker": false,
+    "contains_first_question": false,
+    "single_csv_analysis_present": true,
+    "session_id_saved": false
+  },
+  "multi_round_record_rejected": true,
+  "context_length": {
+    "input_csv_bytes": 2290,
+    "rows": 1,
+    "columns": 200,
+    "prompt_chars": 63852,
+    "prompt_message_count": 2,
+    "request_succeeded_with_mock": true,
+    "global_budget_or_truncation_metadata_present": false
+  },
+  "critic": {
+    "audit_injected_response_only": true,
+    "saved_status": "completed",
+    "response_saved_unchanged": true,
+    "critic_field_present": false,
+    "post_response_stages": [
+      "import",
+      "analysis",
+      "llm"
+    ]
+  },
+  "openai_compatible_config": {
+    "custom_base_url_used": true,
+    "custom_model_used": true,
+    "key_header_used": true,
+    "safe_config_hides_key": true,
+    "network_mocked": true
+  },
+  "compatible_workflow_rejected_before_adapter": true,
+  "cli_checks": [
+    {
+      "name": "library_list",
+      "exit_code": 0
+    },
+    {
+      "name": "library_show",
+      "exit_code": 0
+    },
+    {
+      "name": "library_type_filter",
+      "exit_code": 0
+    },
+    {
+      "name": "csv_record_reopen",
+      "exit_code": 0
+    },
+    {
+      "name": "research_help",
+      "exit_code": 0
+    }
+  ],
+  "real_api_calls": 0
+}

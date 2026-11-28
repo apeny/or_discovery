@@ -1,0 +1,257 @@
+{
+  "content_sha256": "eb7989bb4ceb79185c7461c62dd83a7e7d001eef389955345141e67ff1ac900f",
+  "created_at": "2026-11-28T05:11:51.853448+00:00",
+  "payload": {
+    "candidate": {
+      "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 1
+    },
+    "evidence_level": "experimentally_observed",
+    "formal_verification": false,
+    "limitations": [
+      "Observed numerical violations are not exact mathematical disproofs."
+    ],
+    "parameter_points": [
+      {
+        "configuration": {
+          "capacity": 1,
+          "demand": [
+            {
+              "family": "deterministic",
+              "value": 1
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ]
+        },
+        "experiment_ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+      }
+    ],
+    "retained_conflict_ref_ids": [
+      "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+      "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+    ],
+    "source_run": {
+      "file_sha256": "94cc752fb5df41885676287e753365a7478321996be4da5d4e47d96f566718cd",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+      "result_hash": "73f08b14694b35f3268a0075c0e308cd17d303b30492a3622b7216cabe60b8a7"
+    },
+    "witnesses": [
+      {
+        "assignment": {
+          "stencil": 1
+        },
+        "configuration": {
+          "capacity": 1,
+          "demand": [
+            {
+              "family": "deterministic",
+              "value": 1
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ]
+        },
+        "demand_distribution": {
+          "independent_periods": true,
+          "independent_products": true,
+          "products": [
+            {
+              "effective_pmf": [
+                [
+                  1,
+                  1.0
+                ]
+              ],
+              "specification": {
+                "family": "deterministic",
+                "value": 1
+              }
+            },
+            {
+              "effective_pmf": [
+                [
+                  0,
+                  0.25
+                ],
+                [
+                  1,
+                  0.5
+                ],
+                [
+                  2,
+                  0.25
+                ]
+              ],
+              "specification": {
+                "family": "binomial",
+                "n": 2,
+                "p": 0.5
+              }
+            }
+          ]
+        },
+        "formal_verification": false,
+        "function_evaluations": [
+          {
+            "arguments": [
+              2,
+              [
+                0,
+                1
+              ]
+            ],
+            "bindings": {
+              "stencil": 1
+            },
+            "function_id": "V_e19ce6e70277e2fa",
+            "kind": "function",
+            "metadata": {
+              "action_set_semantics": "inventory.value.numeric.v1",
+              "epsilon_optimal_count": null,
+              "experiment_id": "f02a369c-0fa5-43e7-bcaf-3f12a5a17dbe",
+              "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+              "optimizer_kind": "existing_ExperimentEngine_isolated_worker",
+              "period_role": "decision",
+              "state": [
+                0,
+                1
+              ],
+              "strict_optimal_count": null
+            },
+            "node_path": "/expression/body/operands/1/consequent/left/terms/0/factors/1",
+            "trace_id": 10,
+            "value": 0.8500000000000001,
+            "value_ref": "fed0b4ba5cc39523cb15de2d847798e5b27827080fd4bc2ea4b91236172da906"
+          },
+          {
+            "arguments": [
+              2,
+              [
+                0,
+                2
+              ]
+            ],
+            "bindings": {
+              "stencil": 1
+            },
+            "function_id": "V_e19ce6e70277e2fa",
+            "kind": "function",
+            "metadata": {
+              "action_set_semantics": "inventory.value.numeric.v1",
+              "epsilon_optimal_count": null,
+              "experiment_id": "f02a369c-0fa5-43e7-bcaf-3f12a5a17dbe",
+              "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+              "optimizer_kind": "existing_ExperimentEngine_isolated_worker",
+              "period_role": "decision",
+              "state": [
+                0,
+                2
+              ],
+              "strict_optimal_count": null
+            },
+            "node_path": "/expression/body/operands/1/consequent/left/terms/1",
+            "trace_id": 11,
+            "value": 1.1,
+            "value_ref": "b05e244762b1e472be89a93800cc3ee326743cecb55984bf12813addb8de66d0"
+          }
+        ],
+        "historical_ref_ids": [
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+        ],
+        "horizon": 3,
+        "inventory_states": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+        "numerical_tolerance": 1e-09,
+        "periods": [
+          2
+        ],
+        "source_artifact": {
+          "file_sha256": "4ea2f984705406c054c14c0103fb6a47ba4a15f8b672318d25cafcfa65414bd5",
+          "kind": "counterexample_witness",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json"
+        },
+        "violations": [
+          {
+            "bindings": {
+              "stencil": 1
+            },
+            "comparison_semantics": "literal_AST_bounds_no_extra_epsilon",
+            "formal_verification": false,
+            "left": 0.25,
+            "node_path": "/expression/body/operands/1/consequent",
+            "numerical_tolerance": 1e-09,
+            "operator": "le",
+            "right": 1e-09,
+            "strict_boundary_equality": false,
+            "violation_margin": 0.249999999
+          }
+        ],
+        "witness_id": "da08639b-e9b9-43d2-b462-f426954ba433"
+      }
+    ]
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "94d82993-8d67-43e2-98d7-1cd774e003f3",
+  "record_type": "counterexample_structure_analysis",
+  "schema_version": 1
+}

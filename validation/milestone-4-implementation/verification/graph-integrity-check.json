@@ -1,0 +1,12 @@
+{
+  "integrity_check": [
+    [
+      "ok"
+    ]
+  ],
+  "foreign_key_check": [],
+  "theorem_conjecture_or_formal_nodes": 0,
+  "graph_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-knowledge.sqlite3",
+  "graph_sha256": "f42670f1fb6874a68e738962810ea37a9d797cae862d780f1025e46bfbc1868d",
+  "original_default_graph_unchanged": true
+}

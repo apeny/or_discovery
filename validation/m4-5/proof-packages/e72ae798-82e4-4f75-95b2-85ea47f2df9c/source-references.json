@@ -1,0 +1,186 @@
+{
+  "proof_obligation_hash": "9bf044ea8844c5b4dd48cb2a67dd1c6b137821129ebccfe26912c20d74996a87",
+  "evidence_refs": [
+    {
+      "artifact": {
+        "file_sha256": "f19021fec05e87327664c6d2276af98450e5eb6066d82cacb313c00d2d0937d0",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\inputs\\experiments\\records\\49d81eb4-2bf5-4b63-86b6-d10369c11ac9.json",
+        "snapshot_file_sha256": "f19021fec05e87327664c6d2276af98450e5eb6066d82cacb313c00d2d0937d0",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\output\\snapshots\\experiments\\49d81eb4-2bf5-4b63-86b6-d10369c11ac9.json"
+      },
+      "binding": {
+        "experiment_id": "49d81eb4-2bf5-4b63-86b6-d10369c11ac9",
+        "kind": "experiment",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+        "model_id": "two-product-stochastic-inventory",
+        "model_version": "1.0.0",
+        "result_hash": "74e8d1198dfd912d821411e60e75e625a9ee1e983881c396909d07b8cea4104e",
+        "source_schema_version": 1
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "experiment",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Complete optimization_experiment v1 JSON",
+        "json_pointer": "",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [],
+      "project_id": "d909912d-49b1-4273-89cf-3c57bb05389b",
+      "proof_status": "not-applicable",
+      "ref_id": "e:20267dcea7cf0363d55856e4e84c3a95325ab91732d4dfb3d044125d0e104bc8",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "8ed68670e67a671fbee02d426dd8d507a1de102a4ba5fceeed8a83aa7d4ec721"
+    },
+    {
+      "artifact": {
+        "file_sha256": "10050650ef803499e3a4a9849b0b4ce6299e1bf7bf8844f0780ac71b297b75e5",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\inputs\\properties\\reports\\a4576a01-3b65-4d30-b2ee-4ecfc1c26d52.json",
+        "snapshot_file_sha256": "10050650ef803499e3a4a9849b0b4ce6299e1bf7bf8844f0780ac71b297b75e5",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\output\\snapshots\\properties\\a4576a01-3b65-4d30-b2ee-4ecfc1c26d52.json"
+      },
+      "binding": {
+        "kind": "property_report",
+        "model_hashes": [
+          "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+        ],
+        "property_id": "a4576a01-3b65-4d30-b2ee-4ecfc1c26d52",
+        "source_schema_version": 1
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "property_report",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Complete numerical_property_report v1 JSON",
+        "json_pointer": "",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [
+        "e:20267dcea7cf0363d55856e4e84c3a95325ab91732d4dfb3d044125d0e104bc8"
+      ],
+      "project_id": "d909912d-49b1-4273-89cf-3c57bb05389b",
+      "proof_status": "not-applicable",
+      "ref_id": "e:3863ac32aef2bf464b2350ab91f12c3a00f862f9ec77653d255eb30eede79849",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "b1b1b902a0379e4add0c7c80b34c84f9dc68889be1afe1914612dc9582fa715d"
+    },
+    {
+      "artifact": {
+        "file_sha256": "10050650ef803499e3a4a9849b0b4ce6299e1bf7bf8844f0780ac71b297b75e5",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\inputs\\properties\\reports\\a4576a01-3b65-4d30-b2ee-4ecfc1c26d52.json",
+        "snapshot_file_sha256": "10050650ef803499e3a4a9849b0b4ce6299e1bf7bf8844f0780ac71b297b75e5",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\output\\snapshots\\properties\\a4576a01-3b65-4d30-b2ee-4ecfc1c26d52.json"
+      },
+      "binding": {
+        "experiment_id": "49d81eb4-2bf5-4b63-86b6-d10369c11ac9",
+        "kind": "counterexample",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+        "property_id": "a4576a01-3b65-4d30-b2ee-4ecfc1c26d52",
+        "row_index": 2,
+        "row_sha256": "7c57f132ea448b133e86b8f5a2a8424c8cc1588d3d353220f1369b8702dd8e89"
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "counterexample",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Actual violated difference_values row",
+        "json_pointer": "/difference_values/2",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [
+        "e:3863ac32aef2bf464b2350ab91f12c3a00f862f9ec77653d255eb30eede79849",
+        "e:20267dcea7cf0363d55856e4e84c3a95325ab91732d4dfb3d044125d0e104bc8"
+      ],
+      "project_id": "d909912d-49b1-4273-89cf-3c57bb05389b",
+      "proof_status": "not-applicable",
+      "ref_id": "e:af1782d8c06123cab6488d640569006a4117edbf21c6301fd422e5f612539177",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "7c57f132ea448b133e86b8f5a2a8424c8cc1588d3d353220f1369b8702dd8e89"
+    }
+  ],
+  "authorization": {
+    "evidence_source_manifest": [
+      {
+        "file_sha256": "7efd0d6eb9fca6a1e668e3c53aa8134a6ef77efbbb8803d94b23da940e177a0a",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\output\\bundles\\ba96811c-e938-4442-9091-d96f21ec35e3.json"
+      },
+      {
+        "file_sha256": "9458b1c5be3e2f185ca836aca63eb291d414ff0d2707db14faa4766f9e0ee96e",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\TEST_ONLY-arithmetic-evaluation.json"
+      },
+      {
+        "file_sha256": "f19021fec05e87327664c6d2276af98450e5eb6066d82cacb313c00d2d0937d0",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\inputs\\experiments\\records\\49d81eb4-2bf5-4b63-86b6-d10369c11ac9.json"
+      },
+      {
+        "file_sha256": "f19021fec05e87327664c6d2276af98450e5eb6066d82cacb313c00d2d0937d0",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\output\\snapshots\\experiments\\49d81eb4-2bf5-4b63-86b6-d10369c11ac9.json"
+      },
+      {
+        "file_sha256": "10050650ef803499e3a4a9849b0b4ce6299e1bf7bf8844f0780ac71b297b75e5",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\inputs\\properties\\reports\\a4576a01-3b65-4d30-b2ee-4ecfc1c26d52.json"
+      },
+      {
+        "file_sha256": "10050650ef803499e3a4a9849b0b4ce6299e1bf7bf8844f0780ac71b297b75e5",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\output\\snapshots\\properties\\a4576a01-3b65-4d30-b2ee-4ecfc1c26d52.json"
+      }
+    ],
+    "readiness_ref": {
+      "content_sha256": "5b7aa81f194b1c3cef8197f69e0600a43f2691ecc648f716e5c1051991023bb4",
+      "record_id": "7e66374c-98ec-447a-90d4-545564c86e1a",
+      "record_type": "proof_readiness_report"
+    },
+    "source_context": {
+      "file_sha256": "26f4a324274e41d68f2e3ff414f52dd94ec643baca1c60c2c018d4fa83897994",
+      "kind": "test_snapshot",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\forall_exists\\TEST_ONLY-proof-context.json"
+    },
+    "source_context_hash": "bd9a3b3b2887f1f4d7f97e3cd198405fc7a9dffacfd1b08cb3bdb2c77fe900cb",
+    "status": "ready_for_preparation"
+  }
+}

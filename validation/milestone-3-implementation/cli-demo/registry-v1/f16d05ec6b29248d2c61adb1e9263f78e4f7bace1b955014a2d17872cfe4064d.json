@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "name": "Fixture",
+  "description": "unknown",
+  "repository_url": "unknown",
+  "domain": [
+    "unknown"
+  ],
+  "resource_type": "lean",
+  "programming_language": "Lean4",
+  "runtime": "unknown",
+  "version": "validation-v1",
+  "commit_hash": "unknown",
+  "license": "unknown",
+  "capabilities": [
+    "unknown"
+  ],
+  "dependencies": [
+    "unknown"
+  ],
+  "integration_method": "unknown",
+  "local_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\local-lean-v1",
+  "review_status": "unknown",
+  "security_notes": [
+    "Execution is disabled by default."
+  ],
+  "license_verified": false,
+  "license_evidence": "unknown",
+  "reuse_permission": "unknown"
+}

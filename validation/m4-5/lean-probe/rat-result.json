@@ -1,0 +1,5 @@
+{
+  "exit_code": 1,
+  "stdout": "{\"caption\":\"\",\"data\":\"failed to synthesize\\n  Decidable statement\\n\\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\",\"endPos\":{\"column\":38,\"line\":3},\"fileName\":\"<stdin>\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":32,\"line\":3},\"severity\":\"error\"}\n{\"caption\":\"\",\"data\":\"'proof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\",\"endPos\":{\"column\":6,\"line\":4},\"fileName\":\"<stdin>\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":4},\"severity\":\"information\"}\n{\"caption\":\"\",\"data\":\"proof : statement\",\"endPos\":{\"column\":6,\"line\":5},\"fileName\":\"<stdin>\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":5},\"severity\":\"information\"}\n",
+  "stderr": ""
+}

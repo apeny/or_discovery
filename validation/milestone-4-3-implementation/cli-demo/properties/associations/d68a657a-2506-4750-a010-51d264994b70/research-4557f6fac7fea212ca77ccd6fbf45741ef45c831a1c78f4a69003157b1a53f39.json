@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "record_type": "numerical_property_association",
+  "property_id": "d68a657a-2506-4750-a010-51d264994b70",
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "property_report_sha256": "8236109655e4ad3050fc58cb9e7239f8d75217df42c617ce25c1ad9909283942",
+  "created_at": "2026-11-27T02:10:21.571036+00:00",
+  "formal_verification": false,
+  "already_present": false,
+  "memory_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo\\research-memory",
+  "session_id": "f5524a73-a199-481b-a87f-84a4f62d47e5",
+  "research_experiment_id": "d68a657a-2506-4750-a010-51d264994b70"
+}

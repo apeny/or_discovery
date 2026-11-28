@@ -1,0 +1,649 @@
+{
+  "status": "completed_phase_4a",
+  "python_version": "3.12.9",
+  "baseline_tests": {
+    "total": 559,
+    "passed": 557,
+    "skipped": 2,
+    "failed": 0,
+    "seconds": 187.738,
+    "log": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\baseline-tests.log",
+    "log_sha256": "605ac0063495815170e0e93fa4dc90d3a56f01064b719ac19979266d9c511fda"
+  },
+  "final_tests": {
+    "total": 595,
+    "passed": 593,
+    "skipped": 2,
+    "failed": 0,
+    "seconds": 230.233,
+    "log": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-tests-validated.log",
+    "log_sha256": "2bd9726e480950978faae51ab41ef0834cb6a386e54b199353c5eac4b0515809"
+  },
+  "new_tests": {
+    "total": 36,
+    "passed": 36,
+    "test_names": [
+      [
+        "test_accepted_finite_exists_search_has_no_counterexample_and_is_not_proof",
+        "test_conjecture_search_authorization.SearchAuthorizationTests.test_accepted_finite_exists_search_has_no_counterexample_and_is_not_proof"
+      ],
+      [
+        "test_changed_original_source_is_stale_and_never_runs_optimizer",
+        "test_conjecture_search_authorization.SearchAuthorizationTests.test_changed_original_source_is_stale_and_never_runs_optimizer"
+      ],
+      [
+        "test_explicit_parameter_extension_cannot_refute_original_candidate",
+        "test_conjecture_search_authorization.SearchAuthorizationTests.test_explicit_parameter_extension_cannot_refute_original_candidate"
+      ],
+      [
+        "test_revoked_human_acceptance_is_not_reused",
+        "test_conjecture_search_authorization.SearchAuthorizationTests.test_revoked_human_acceptance_is_not_reused"
+      ],
+      [
+        "test_run_verify_show_and_immutable_collision",
+        "test_conjecture_search_cli.SearchCLITests.test_run_verify_show_and_immutable_collision"
+      ],
+      [
+        "test_exact_rational_witness_assignment_can_be_rechecked_without_rounding",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_exact_rational_witness_assignment_can_be_rechecked_without_rounding"
+      ],
+      [
+        "test_exists_all_finite_points_false_requires_complete_coverage",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_all_finite_points_false_requires_complete_coverage"
+      ],
+      [
+        "test_exists_forall_refutation_uses_a_failure_for_every_outer_point",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_forall_refutation_uses_a_failure_for_every_outer_point"
+      ],
+      [
+        "test_exists_one_failed_point_is_not_a_refutation",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_one_failed_point_is_not_a_refutation"
+      ],
+      [
+        "test_exists_partial_domain_never_claims_nonexistence",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_exists_partial_domain_never_claims_nonexistence"
+      ],
+      [
+        "test_explicit_extension_is_a_separately_recorded_finite_domain",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_explicit_extension_is_a_separately_recorded_finite_domain"
+      ],
+      [
+        "test_float_boundary_does_not_add_a_second_epsilon",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_float_boundary_does_not_add_a_second_epsilon"
+      ],
+      [
+        "test_forall_one_false_case_is_a_refutation",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_forall_one_false_case_is_a_refutation"
+      ],
+      [
+        "test_guarded_stencil_indices_cannot_create_vacuous_extension_samples",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_guarded_stencil_indices_cannot_create_vacuous_extension_samples"
+      ],
+      [
+        "test_illegal_ast_and_unknown_function_never_execute",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_illegal_ast_and_unknown_function_never_execute"
+      ],
+      [
+        "test_implication_false_antecedent_is_not_a_witness",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_implication_false_antecedent_is_not_a_witness"
+      ],
+      [
+        "test_logical_or_and_arithmetic_have_actual_values",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_logical_or_and_arithmetic_have_actual_values"
+      ],
+      [
+        "test_nested_quantifier_scope_has_complete_semantics",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_nested_quantifier_scope_has_complete_semantics"
+      ],
+      [
+        "test_node_budget_returns_inconclusive_not_success",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_node_budget_returns_inconclusive_not_success"
+      ],
+      [
+        "test_timeout_is_inconclusive_and_preserves_partial_trace",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_timeout_is_inconclusive_and_preserves_partial_trace"
+      ],
+      [
+        "test_typed_integer_and_rational_domains_reject_inexact_float_assignments",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_typed_integer_and_rational_domains_reject_inexact_float_assignments"
+      ],
+      [
+        "test_unregistered_function_application_is_unsupported",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_unregistered_function_application_is_unsupported"
+      ],
+      [
+        "test_variable_domain_extension_rejected_in_conjecture_mode",
+        "test_conjecture_search_evaluator.SearchEvaluatorTests.test_variable_domain_extension_rejected_in_conjecture_mode"
+      ],
+      [
+        "test_all_strict_and_epsilon_optima_are_not_a_selected_policy",
+        "test_conjecture_search_optimizer.SearchOptimizerTests.test_all_strict_and_epsilon_optima_are_not_a_selected_policy"
+      ],
+      [
+        "test_worker_timeout_stops_bounded_solve",
+        "test_conjecture_search_optimizer.SearchOptimizerTests.test_worker_timeout_stops_bounded_solve"
+      ],
+      [
+        "test_determinism_and_original_inputs_unchanged",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_determinism_and_original_inputs_unchanged"
+      ],
+      [
+        "test_diagnostic_mode_does_not_authorize_exploratory_extension",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_diagnostic_mode_does_not_authorize_exploratory_extension"
+      ],
+      [
+        "test_evaluation_and_solver_budget_exhaustion_are_inconclusive",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_evaluation_and_solver_budget_exhaustion_are_inconclusive"
+      ],
+      [
+        "test_forall_witness_found_recomputed_and_saved_with_full_trace",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_forall_witness_found_recomputed_and_saved_with_full_trace"
+      ],
+      [
+        "test_infeasible_parameter_domain_rejected",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_infeasible_parameter_domain_rejected"
+      ],
+      [
+        "test_model_hash_mismatch_is_stale",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_model_hash_mismatch_is_stale"
+      ],
+      [
+        "test_parameter_extension_without_mode_is_rejected",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_parameter_extension_without_mode_is_rejected"
+      ],
+      [
+        "test_project_mismatch_never_calls_optimizer",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_project_mismatch_never_calls_optimizer"
+      ],
+      [
+        "test_real_optimizer_independently_reproduces_both_historical_cases",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_real_optimizer_independently_reproduces_both_historical_cases"
+      ],
+      [
+        "test_reverification_failure_remains_unconfirmed",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_reverification_failure_remains_unconfirmed"
+      ],
+      [
+        "test_solver_budget_includes_independent_verification",
+        "test_conjecture_search_service.CounterexampleServiceTests.test_solver_budget_includes_independent_verification"
+      ]
+    ]
+  },
+  "search_runs": [
+    {
+      "case": "monotonicity",
+      "purpose": "primary_historical_diagnostic",
+      "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+      "run_id": "49768a16-e86b-4dbc-ae5f-1bccb9f45678",
+      "candidate_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+      "witness_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json",
+      "search_status": "witness_validated",
+      "solver_runs": 2,
+      "determinism_fingerprint": "7a7031fb66748e82970f0c59d8e92d1d3c13db56f62b893d43f33783966e133f",
+      "violations": [
+        {
+          "node_path": "/expression/body/operands/1/consequent",
+          "bindings": {
+            "stencil": 1
+          },
+          "operator": "le",
+          "left": 0.25,
+          "right": 1e-09,
+          "violation_margin": 0.249999999,
+          "numerical_tolerance": 1e-09,
+          "comparison_semantics": "literal_AST_bounds_no_extra_epsilon",
+          "strict_boundary_equality": false,
+          "formal_verification": false
+        }
+      ],
+      "source_hashes": {
+        "candidate": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\monotonicity\\candidate.json",
+          "kind": "file_bytes",
+          "sha256": "e82e9a0a58b361b6d6b3a844423c24b7c71801f32ffc90d557ddd2d979fb2db6"
+        },
+        "bundle": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json",
+          "kind": "file_bytes",
+          "sha256": "9562527a920cb9afc3581bf11af9f413039e740f26d64fab8ff52c7caabc302c"
+        },
+        "search_spec": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\monotonicity\\search-spec.json",
+          "kind": "file_bytes",
+          "sha256": "109458ef574dbf6a8acebc839a34057a26dedf68a5fd787bdabd92622b141e5b"
+        },
+        "registry": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3",
+          "kind": "file_bytes",
+          "sha256": "393727d9fb6be7db31c4d59004b2e259d8c6948cd8ea4ebd50ccafe59dff5063"
+        },
+        "pattern": {
+          "kind": "canonical_record",
+          "sha256": "488b59d943288ef231c89033d87bfa280af648b2826d27a7d5dd6cd1b03857da",
+          "location": "authorized_registry_record"
+        },
+        "closed_evidence": {
+          "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d": {
+            "file_sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+            "selected_payload_sha256": "f57fc0774844200a7089d929cb967acd25e61cba10be2f24bf3b2b716b67ac0f"
+          },
+          "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c": {
+            "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+            "selected_payload_sha256": "587f3b11b08f4dc18cf55b5841b88d6469b6a23809d3a74ff3c0ab8dca4bba15"
+          },
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95": {
+            "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+            "selected_payload_sha256": "4d9f5cbed501fbc73ae0aeb698549d52c167db0860717cb451406f9bea58e11c"
+          }
+        },
+        "search_implementation": {
+          "__init__.py": "95c19af9d817f49dad5b4aef09175e960c028e2394688fd4cb66a3e4eb7f4d7c",
+          "cli.py": "f6e6c5358d035aa1d47817773c2bbd8c7a6135e9a15dd4ed5823ea52a62f0fe1",
+          "domain.py": "0a28ced3178bd9349f3a3cf3ac711d75b287cb2fce251556baf4a74f75cc2eeb",
+          "evaluator.py": "01a4fd769cd859bd267cfbb15b022b2b69fb051fde6437ba9b7b5b65b4c46ddb",
+          "models.py": "2108cd4c8276beadd2c36c9703789b493c681217d2ebd93f78bb3a3faeae3663",
+          "optimizer.py": "d0d47bc7840ab4ecc028be33b25c58e9ab753ddbf6a64cc2efa88f1f75cfe54c",
+          "search.py": "5c37794f8f5e3bcf9c7dacc7c2a173414a38a9f04f0fa77d5ac900c4bcfb52b7",
+          "storage.py": "0f0b2997059530bbca73315f8be52acc0033c820358cfd6039d5544b48e77b2e",
+          "verifier.py": "0f3ab480c8e316760e3f11af10984c0cf409d26ae1f119bc98f0027be7cd4df9"
+        }
+      },
+      "artifact_integrity": {
+        "valid": true,
+        "errors": [],
+        "formal_verification": false,
+        "search_status": "witness_validated",
+        "record_id": "49768a16-e86b-4dbc-ae5f-1bccb9f45678",
+        "checked_artifacts": 15,
+        "witnesses": [
+          {
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json",
+            "file_sha256": "4ea2f984705406c054c14c0103fb6a47ba4a15f8b672318d25cafcfa65414bd5",
+            "kind": "counterexample_witness"
+          }
+        ],
+        "interpretation": "Saved artifact integrity only; no new solve or mathematical proof."
+      },
+      "search_domain_hash": "2217131ae6a719ef84ffbbdf06b06805fe2be13719a318087ffad161e4ee418b",
+      "search_spec_hash": "38dd560fc4da1c420a7655d38fdac3f84efadc0332e437e7a6789b51a04dd2ae",
+      "result_hash": "73f08b14694b35f3268a0075c0e308cd17d303b30492a3622b7216cabe60b8a7"
+    },
+    {
+      "case": "monotonicity",
+      "purpose": "determinism_repeat",
+      "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\determinism-repeat\\monotonicity\\search-runs\\a17971ca-7492-455f-ab6a-d57ab5f9aa6c.json",
+      "run_id": "a17971ca-7492-455f-ab6a-d57ab5f9aa6c",
+      "candidate_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+      "search_status": "witness_validated",
+      "solver_runs": 2,
+      "artifact_integrity": {
+        "valid": true,
+        "errors": [],
+        "formal_verification": false,
+        "search_status": "witness_validated",
+        "record_id": "a17971ca-7492-455f-ab6a-d57ab5f9aa6c",
+        "checked_artifacts": 15,
+        "witnesses": [
+          {
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\determinism-repeat\\monotonicity\\witnesses\\122a3ade-3358-42fc-99e5-6e98eac7336f.json",
+            "file_sha256": "48897eeacc86054c9a024e3e757f4fa0e78ab63db97c57673ce45f1386f17872",
+            "kind": "counterexample_witness"
+          }
+        ],
+        "interpretation": "Saved artifact integrity only; no new solve or mathematical proof."
+      },
+      "search_domain_hash": "2217131ae6a719ef84ffbbdf06b06805fe2be13719a318087ffad161e4ee418b",
+      "search_spec_hash": "38dd560fc4da1c420a7655d38fdac3f84efadc0332e437e7a6789b51a04dd2ae",
+      "result_hash": "f38a1dd7ed44870f7f2b3784df2f2c735545bc83776821eb04ef42ee7082bb88",
+      "determinism_fingerprint": "7a7031fb66748e82970f0c59d8e92d1d3c13db56f62b893d43f33783966e133f"
+    },
+    {
+      "case": "submodularity",
+      "purpose": "primary_historical_diagnostic",
+      "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\search-runs\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json",
+      "run_id": "98a233d2-72c7-4e5f-bd7f-abd05b06c653",
+      "candidate_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+      "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+      "witness_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\witnesses\\635bdcc5-f2b3-4589-826b-d9d31edf5884.json",
+      "search_status": "witness_validated",
+      "solver_runs": 2,
+      "determinism_fingerprint": "a6477d62486ec7768657b2121854f436e6db55ae3d00e175954fb620201fd4f6",
+      "violations": [
+        {
+          "node_path": "/expression/body/consequent",
+          "bindings": {
+            "stencil": 0
+          },
+          "operator": "le",
+          "left": 1.0,
+          "right": 1e-09,
+          "violation_margin": 0.999999999,
+          "numerical_tolerance": 1e-09,
+          "comparison_semantics": "literal_AST_bounds_no_extra_epsilon",
+          "strict_boundary_equality": false,
+          "formal_verification": false
+        }
+      ],
+      "source_hashes": {
+        "candidate": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\submodularity\\candidate.json",
+          "kind": "file_bytes",
+          "sha256": "4b265bd66b0a6da60776f9a69bef6070ab36f261f62063ff5af435ee3807a9a9"
+        },
+        "bundle": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+          "kind": "file_bytes",
+          "sha256": "ac78783e581ec39fbd4c18edd9cf71bf2807d57a6d00c0bedf30f50aa279326a"
+        },
+        "search_spec": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\submodularity\\search-spec.json",
+          "kind": "file_bytes",
+          "sha256": "d2c34ab821bd6f59fd12654109df204750e2d721da23e0c46fccaf4ccf47eddc"
+        },
+        "registry": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3",
+          "kind": "file_bytes",
+          "sha256": "393727d9fb6be7db31c4d59004b2e259d8c6948cd8ea4ebd50ccafe59dff5063"
+        },
+        "pattern": {
+          "kind": "canonical_record",
+          "sha256": "5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707",
+          "location": "authorized_registry_record"
+        },
+        "closed_evidence": {
+          "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da": {
+            "file_sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+            "selected_payload_sha256": "bbc8fdf1a570f3615f552505ff50a6035c68f61166f78f0deb386373c2d2d25c"
+          },
+          "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff": {
+            "file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "selected_payload_sha256": "00c247acf4873d5c9d28f0f4f40ae89d1a7db5a29c08f973acd09e011c575112"
+          },
+          "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b": {
+            "file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "selected_payload_sha256": "361a6c65d05a4263064d2609ca1ae4277105f50d483c0c1eea71841ea5cd3e1a"
+          }
+        },
+        "search_implementation": {
+          "__init__.py": "95c19af9d817f49dad5b4aef09175e960c028e2394688fd4cb66a3e4eb7f4d7c",
+          "cli.py": "f6e6c5358d035aa1d47817773c2bbd8c7a6135e9a15dd4ed5823ea52a62f0fe1",
+          "domain.py": "0a28ced3178bd9349f3a3cf3ac711d75b287cb2fce251556baf4a74f75cc2eeb",
+          "evaluator.py": "01a4fd769cd859bd267cfbb15b022b2b69fb051fde6437ba9b7b5b65b4c46ddb",
+          "models.py": "2108cd4c8276beadd2c36c9703789b493c681217d2ebd93f78bb3a3faeae3663",
+          "optimizer.py": "d0d47bc7840ab4ecc028be33b25c58e9ab753ddbf6a64cc2efa88f1f75cfe54c",
+          "search.py": "5c37794f8f5e3bcf9c7dacc7c2a173414a38a9f04f0fa77d5ac900c4bcfb52b7",
+          "storage.py": "0f0b2997059530bbca73315f8be52acc0033c820358cfd6039d5544b48e77b2e",
+          "verifier.py": "0f3ab480c8e316760e3f11af10984c0cf409d26ae1f119bc98f0027be7cd4df9"
+        }
+      },
+      "artifact_integrity": {
+        "valid": true,
+        "errors": [],
+        "formal_verification": false,
+        "search_status": "witness_validated",
+        "record_id": "98a233d2-72c7-4e5f-bd7f-abd05b06c653",
+        "checked_artifacts": 15,
+        "witnesses": [
+          {
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\witnesses\\635bdcc5-f2b3-4589-826b-d9d31edf5884.json",
+            "file_sha256": "3bbb9ae49d251e0c3763de287c6ef59ec876bf199e05904e8f117afac84231e9",
+            "kind": "counterexample_witness"
+          }
+        ],
+        "interpretation": "Saved artifact integrity only; no new solve or mathematical proof."
+      },
+      "search_domain_hash": "8900925697a038919fc51e1d02e8edd9b09e0cddf00f08785ab1e22b3b5975cb",
+      "search_spec_hash": "4253c6aebe19848be4b42f4be48696c13d907196f363b56051ce61b2a1aab4aa",
+      "result_hash": "54ea3f808c04b91a1ad3e17d11ecb5395125f20c2934d505c1cd2632fbf69c5e"
+    }
+  ],
+  "witnesses_found": 3,
+  "witnesses_validated": 3,
+  "unique_historical_witnesses": 2,
+  "original_conjecture_new_witnesses": 0,
+  "incomplete_searches": 0,
+  "unsupported_cases": 0,
+  "count_scope": "Three saved real-model runs including one determinism repeat; boundary/unsupported cases additionally exercised in temporary unittest outputs.",
+  "source_hashes": {
+    "src/or_discovery/conjectures/counterexample_search/__init__.py": "95c19af9d817f49dad5b4aef09175e960c028e2394688fd4cb66a3e4eb7f4d7c",
+    "src/or_discovery/conjectures/counterexample_search/cli.py": "f6e6c5358d035aa1d47817773c2bbd8c7a6135e9a15dd4ed5823ea52a62f0fe1",
+    "src/or_discovery/conjectures/counterexample_search/domain.py": "0a28ced3178bd9349f3a3cf3ac711d75b287cb2fce251556baf4a74f75cc2eeb",
+    "src/or_discovery/conjectures/counterexample_search/evaluator.py": "01a4fd769cd859bd267cfbb15b022b2b69fb051fde6437ba9b7b5b65b4c46ddb",
+    "src/or_discovery/conjectures/counterexample_search/models.py": "2108cd4c8276beadd2c36c9703789b493c681217d2ebd93f78bb3a3faeae3663",
+    "src/or_discovery/conjectures/counterexample_search/optimizer.py": "d0d47bc7840ab4ecc028be33b25c58e9ab753ddbf6a64cc2efa88f1f75cfe54c",
+    "src/or_discovery/conjectures/counterexample_search/search.py": "5c37794f8f5e3bcf9c7dacc7c2a173414a38a9f04f0fa77d5ac900c4bcfb52b7",
+    "src/or_discovery/conjectures/counterexample_search/storage.py": "0f0b2997059530bbca73315f8be52acc0033c820358cfd6039d5544b48e77b2e",
+    "src/or_discovery/conjectures/counterexample_search/verifier.py": "0f3ab480c8e316760e3f11af10984c0cf409d26ae1f119bc98f0027be7cd4df9",
+    "src/or_discovery/conjectures/search.py": "591758a0a0f7ce2b657b76c3f4234cf72f1e329465ffc0de3bfca169dba55294",
+    "tests/test_conjecture_search_authorization.py": "737ce47ba89e00390a5ae75b38448a1f0f87b4936b6cf1d80ce38f86a8c603c2",
+    "tests/test_conjecture_search_cli.py": "5634dac82b8fe3c8b635d04d27209358dd2482939ff79ffb2e24b72151b88964",
+    "tests/test_conjecture_search_evaluator.py": "580e62b4f5ab91f98b8df37f56e347ccbd5623167febff1587793990916f348c",
+    "tests/test_conjecture_search_optimizer.py": "14015005b8b1649a4232768dd5c67e33b9646f9fba4f021310bc5323aaf5594f",
+    "tests/test_conjecture_search_service.py": "fafaf545614bf8f65523a972b6d46d4169e3d53ddfdf76f1e558ca32229b1238"
+  },
+  "model_hashes": [
+    "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+    "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+  ],
+  "frozen_file_hashes": {
+    "count": 2436,
+    "all_unchanged": true,
+    "changed": [],
+    "missing": [],
+    "manifest_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\frozen-files-before.json",
+    "result_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\frozen-file-check.json",
+    "result_sha256": "b1ceaa5e47f03dbe54e032127f8221d449138445de57903e309319d905eac448"
+  },
+  "determinism": [
+    {
+      "case": "monotonicity",
+      "equal": true,
+      "original_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+      "repeated_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\determinism-repeat\\monotonicity\\search-runs\\a17971ca-7492-455f-ab6a-d57ab5f9aa6c.json",
+      "fingerprint": "7a7031fb66748e82970f0c59d8e92d1d3c13db56f62b893d43f33783966e133f"
+    }
+  ],
+  "cli_checks_passed": true,
+  "candidate_projections_unchanged": [
+    {
+      "case": "monotonicity",
+      "payload_unchanged": true,
+      "status": "critic_reviewed",
+      "event_seq": 4
+    },
+    {
+      "case": "submodularity",
+      "payload_unchanged": true,
+      "status": "critic_reviewed",
+      "event_seq": 4
+    }
+  ],
+  "added_files": [
+    "M4_4_PHASE_4A_IMPLEMENTATION.md",
+    "src/or_discovery/conjectures/counterexample_search/__init__.py",
+    "src/or_discovery/conjectures/counterexample_search/cli.py",
+    "src/or_discovery/conjectures/counterexample_search/domain.py",
+    "src/or_discovery/conjectures/counterexample_search/evaluator.py",
+    "src/or_discovery/conjectures/counterexample_search/models.py",
+    "src/or_discovery/conjectures/counterexample_search/optimizer.py",
+    "src/or_discovery/conjectures/counterexample_search/search.py",
+    "src/or_discovery/conjectures/counterexample_search/storage.py",
+    "src/or_discovery/conjectures/counterexample_search/verifier.py",
+    "src/or_discovery/conjectures/search.py",
+    "tests/test_conjecture_search_authorization.py",
+    "tests/test_conjecture_search_cli.py",
+    "tests/test_conjecture_search_evaluator.py",
+    "tests/test_conjecture_search_optimizer.py",
+    "tests/test_conjecture_search_service.py",
+    "validation/m4-4-phase-4a/acceptance-final.log",
+    "validation/m4-4-phase-4a/acceptance.json",
+    "validation/m4-4-phase-4a/acceptance.log",
+    "validation/m4-4-phase-4a/acceptance.py",
+    "validation/m4-4-phase-4a/baseline-tests.log",
+    "validation/m4-4-phase-4a/cli/monotonicity-repeat.json",
+    "validation/m4-4-phase-4a/cli/monotonicity-run.json",
+    "validation/m4-4-phase-4a/cli/monotonicity-show.json",
+    "validation/m4-4-phase-4a/cli/monotonicity-verify.json",
+    "validation/m4-4-phase-4a/cli/old-phase1-help.json",
+    "validation/m4-4-phase-4a/cli/old-review-help.json",
+    "validation/m4-4-phase-4a/cli/root-console-help.json",
+    "validation/m4-4-phase-4a/cli/root-module-help.json",
+    "validation/m4-4-phase-4a/cli/search-help.json",
+    "validation/m4-4-phase-4a/cli/submodularity-run.json",
+    "validation/m4-4-phase-4a/cli/submodularity-show.json",
+    "validation/m4-4-phase-4a/cli/submodularity-verify.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/audits/54aad903-a568-4807-95e1-f355ff74e8c7.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/evaluations/0000-search.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/evaluations/407ea70b-aac1-4c41-9469-be8ef3b9c20a-verification.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/experiments/0001-search/experiment/records/45fc503d-ae6a-4c98-9d1d-316fbb245c39.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/experiments/0001-search/job.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/experiments/0001-search/response.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/experiments/0002-verification/experiment/records/fc0adc9e-383c-45cb-b50d-28d46529e5ef.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/experiments/0002-verification/job.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/experiments/0002-verification/response.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/inputs/bundle.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/inputs/candidate.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/inputs/pattern.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/inputs/search-domain.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/inputs/search-spec.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/search-runs/54aad903-a568-4807-95e1-f355ff74e8c7.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/verification.json",
+    "validation/m4-4-phase-4a/determinism-repeat/monotonicity/witnesses/407ea70b-aac1-4c41-9469-be8ef3b9c20a.json",
+    "validation/m4-4-phase-4a/final-acceptance/acceptance.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/monotonicity-repeat.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/monotonicity-run.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/monotonicity-show.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/monotonicity-verify.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/old-phase1-help.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/old-review-help.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/root-console-help.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/root-module-help.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/search-help.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/submodularity-run.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/submodularity-show.json",
+    "validation/m4-4-phase-4a/final-acceptance/cli/submodularity-verify.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/audits/a17971ca-7492-455f-ab6a-d57ab5f9aa6c.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/evaluations/0000-search.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/evaluations/122a3ade-3358-42fc-99e5-6e98eac7336f-verification.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/experiments/0001-search/experiment/records/d585d2e3-b7fc-4432-b1fc-8fefeed188fe.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/experiments/0001-search/job.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/experiments/0001-search/response.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/experiments/0002-verification/experiment/records/fe3236e6-3d98-4983-84e0-afdd330041a4.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/experiments/0002-verification/job.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/experiments/0002-verification/response.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/inputs/bundle.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/inputs/candidate.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/inputs/pattern.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/inputs/search-domain.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/inputs/search-spec.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/search-runs/a17971ca-7492-455f-ab6a-d57ab5f9aa6c.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/verification.json",
+    "validation/m4-4-phase-4a/final-acceptance/determinism-repeat/monotonicity/witnesses/122a3ade-3358-42fc-99e5-6e98eac7336f.json",
+    "validation/m4-4-phase-4a/final-acceptance/inputs/monotonicity/candidate.json",
+    "validation/m4-4-phase-4a/final-acceptance/inputs/monotonicity/search-spec.json",
+    "validation/m4-4-phase-4a/final-acceptance/inputs/submodularity/candidate.json",
+    "validation/m4-4-phase-4a/final-acceptance/inputs/submodularity/search-spec.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/audits/49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/evaluations/0000-search.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/evaluations/da08639b-e9b9-43d2-b462-f426954ba433-verification.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/experiments/0001-search/experiment/records/f02a369c-0fa5-43e7-bcaf-3f12a5a17dbe.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/experiments/0001-search/job.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/experiments/0001-search/response.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/experiments/0002-verification/experiment/records/2585d59d-849c-4734-a060-6a43e8e5e292.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/experiments/0002-verification/job.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/experiments/0002-verification/response.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/inputs/bundle.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/inputs/candidate.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/inputs/pattern.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/inputs/search-domain.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/inputs/search-spec.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/search-runs/49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/verification.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/monotonicity/witnesses/da08639b-e9b9-43d2-b462-f426954ba433.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/audits/98a233d2-72c7-4e5f-bd7f-abd05b06c653.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/evaluations/0000-search.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/evaluations/635bdcc5-f2b3-4589-826b-d9d31edf5884-verification.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/experiments/0001-search/experiment/records/85d91a84-941c-4557-a471-588af84eecd7.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/experiments/0001-search/job.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/experiments/0001-search/response.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/experiments/0002-verification/experiment/records/1a24191c-9fb3-4cb2-8f00-8f05d072a3f2.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/experiments/0002-verification/job.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/experiments/0002-verification/response.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/inputs/bundle.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/inputs/candidate.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/inputs/pattern.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/inputs/search-domain.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/inputs/search-spec.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/search-runs/98a233d2-72c7-4e5f-bd7f-abd05b06c653.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/verification.json",
+    "validation/m4-4-phase-4a/final-acceptance/real-cases/submodularity/witnesses/635bdcc5-f2b3-4589-826b-d9d31edf5884.json",
+    "validation/m4-4-phase-4a/final-tests-validated.log",
+    "validation/m4-4-phase-4a/final-tests.log",
+    "validation/m4-4-phase-4a/finalization.log",
+    "validation/m4-4-phase-4a/finalize.py",
+    "validation/m4-4-phase-4a/frozen-file-check.json",
+    "validation/m4-4-phase-4a/frozen-files-before.json",
+    "validation/m4-4-phase-4a/inputs/monotonicity/candidate.json",
+    "validation/m4-4-phase-4a/inputs/monotonicity/search-spec.json",
+    "validation/m4-4-phase-4a/inputs/submodularity/candidate.json",
+    "validation/m4-4-phase-4a/inputs/submodularity/search-spec.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/audits/61cc865f-53ca-4414-a241-17b434ff94e1.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/evaluations/0000-search.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/evaluations/6b3f0865-86bb-40e2-a6b7-4f53c262ec64-verification.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/experiments/0001-search/experiment/records/cb47ef38-93a0-4d38-92f8-583df2a4cd52.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/experiments/0001-search/job.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/experiments/0001-search/response.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/experiments/0002-verification/experiment/records/5ed2448c-1b60-4e73-905e-b92505d75bf9.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/experiments/0002-verification/job.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/experiments/0002-verification/response.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/inputs/bundle.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/inputs/candidate.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/inputs/pattern.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/inputs/search-domain.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/inputs/search-spec.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/search-runs/61cc865f-53ca-4414-a241-17b434ff94e1.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/verification.json",
+    "validation/m4-4-phase-4a/real-cases/monotonicity/witnesses/6b3f0865-86bb-40e2-a6b7-4f53c262ec64.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/audits/426e56f3-02da-429a-ba50-5beaf648e8ea.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/evaluations/0000-search.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/evaluations/eb95aca7-368a-4c70-8f01-fa914e7e56e0-verification.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/experiments/0001-search/experiment/records/84b781f0-cd25-46d2-bd52-2c38b9e74802.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/experiments/0001-search/job.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/experiments/0001-search/response.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/experiments/0002-verification/experiment/records/fb50bb3d-f544-470a-8a45-a759886e6f6e.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/experiments/0002-verification/job.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/experiments/0002-verification/response.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/inputs/bundle.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/inputs/candidate.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/inputs/pattern.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/inputs/search-domain.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/inputs/search-spec.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/search-runs/426e56f3-02da-429a-ba50-5beaf648e8ea.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/verification.json",
+    "validation/m4-4-phase-4a/real-cases/submodularity/witnesses/eb95aca7-368a-4c70-8f01-fa914e7e56e0.json",
+    "validation/m4-4-phase-4a/targeted-01.log",
+    "validation/m4-4-phase-4a/targeted-02.log",
+    "validation/m4-4-phase-4a/targeted-cli.log",
+    "validation/m4-4-phase-4a/targeted-exact-types.log",
+    "validation/m4-4-phase-4a/targeted-final.log",
+    "validation/m4-4-phase-4a/targeted-semantics.log",
+    "validation/m4-4-phase-4a/targeted-typed-domains.log",
+    "validation/m4-4-phase-4a/tdd-cli-red.log",
+    "validation/m4-4-phase-4a/tdd-rational-roundtrip-red.log",
+    "validation/m4-4-phase-4a/tdd-red.log",
+    "validation/m4-4-phase-4a/tdd-typed-domains-red.log",
+    "validation/m4-4-phase-4a/tdd-verification-red.log",
+    "validation/m4-4-phase-4a/verification.json"
+  ],
+  "modified_files": [],
+  "deleted_files": [],
+  "new_dependencies": [],
+  "formal_verification": false,
+  "real_api_calls": 0,
+  "theorems_created": 0,
+  "phase_4b_started": false,
+  "implementation_report": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\M4_4_PHASE_4A_IMPLEMENTATION.md",
+  "report_sha256": "7e5ec94a845ced4c63ca6ab481834243f9f0575f653ab22db0ab866b480e8150"
+}

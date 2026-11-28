@@ -1,0 +1,714 @@
+{
+  "candidate": {
+    "content_sha256": "9caba5eb3456a6566af57437fbf133f33cd7897ae847b45b2a0a0edf47cc347b",
+    "created_at": "2026-11-28T01:09:22.001334+00:00",
+    "payload": {
+      "as_of_event_seq": 4,
+      "assumption_bindings": [],
+      "assumptions": [],
+      "bundle_ref": {
+        "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+        "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+        "record_type": "evidence_bundle"
+      },
+      "candidate_content_hash": "3b9a1b5ffe6967a5aa0f5e0a0b6da413a8a93256036955c2d3ed32bc0db12565",
+      "conclusion": {
+        "node_path": "/expression/body",
+        "subtree_sha256": "97140efe64ccb0eaff3b6378b4e05a17077cc8457a2b407ed8771ea4d49b88c6"
+      },
+      "conjecture_id": "ca506327-70a2-402f-bc76-b2fad530a102",
+      "contradicting_evidence": [
+        "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+        "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+      ],
+      "evidence_level": "experimentally_observed",
+      "formal_ast": {
+        "expression": {
+          "binder_id": "b_stencil",
+          "body": {
+            "node_type": "LogicalAnd",
+            "operands": [
+              {
+                "antecedent": {
+                  "left": {
+                    "node_type": "Variable",
+                    "symbol_id": "stencil"
+                  },
+                  "node_type": "Comparison",
+                  "operator": "eq",
+                  "right": {
+                    "kind": "integer",
+                    "node_type": "Constant",
+                    "value": "0"
+                  }
+                },
+                "consequent": {
+                  "left": {
+                    "node_type": "Addition",
+                    "terms": [
+                      {
+                        "factors": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "-1"
+                          },
+                          {
+                            "arguments": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "1"
+                              },
+                              {
+                                "items": [
+                                  {
+                                    "kind": "integer",
+                                    "node_type": "Constant",
+                                    "value": "0"
+                                  },
+                                  {
+                                    "kind": "integer",
+                                    "node_type": "Constant",
+                                    "value": "0"
+                                  }
+                                ],
+                                "node_type": "Tuple"
+                              }
+                            ],
+                            "function_id": "V_e19ce6e70277e2fa",
+                            "node_type": "FunctionApplication"
+                          }
+                        ],
+                        "node_type": "Multiplication"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "1"
+                          },
+                          {
+                            "items": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "0"
+                              },
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "1"
+                              }
+                            ],
+                            "node_type": "Tuple"
+                          }
+                        ],
+                        "function_id": "V_e19ce6e70277e2fa",
+                        "node_type": "FunctionApplication"
+                      }
+                    ]
+                  },
+                  "node_type": "Inequality",
+                  "operator": "le",
+                  "right": {
+                    "kind": "decimal_observation",
+                    "node_type": "Constant",
+                    "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                    "value": "0.000000001"
+                  }
+                },
+                "node_type": "Implication"
+              },
+              {
+                "antecedent": {
+                  "left": {
+                    "node_type": "Variable",
+                    "symbol_id": "stencil"
+                  },
+                  "node_type": "Comparison",
+                  "operator": "eq",
+                  "right": {
+                    "kind": "integer",
+                    "node_type": "Constant",
+                    "value": "1"
+                  }
+                },
+                "consequent": {
+                  "left": {
+                    "node_type": "Addition",
+                    "terms": [
+                      {
+                        "factors": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "-1"
+                          },
+                          {
+                            "arguments": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "2"
+                              },
+                              {
+                                "items": [
+                                  {
+                                    "kind": "integer",
+                                    "node_type": "Constant",
+                                    "value": "0"
+                                  },
+                                  {
+                                    "kind": "integer",
+                                    "node_type": "Constant",
+                                    "value": "1"
+                                  }
+                                ],
+                                "node_type": "Tuple"
+                              }
+                            ],
+                            "function_id": "V_e19ce6e70277e2fa",
+                            "node_type": "FunctionApplication"
+                          }
+                        ],
+                        "node_type": "Multiplication"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "2"
+                          },
+                          {
+                            "items": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "0"
+                              },
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "2"
+                              }
+                            ],
+                            "node_type": "Tuple"
+                          }
+                        ],
+                        "function_id": "V_e19ce6e70277e2fa",
+                        "node_type": "FunctionApplication"
+                      }
+                    ]
+                  },
+                  "node_type": "Inequality",
+                  "operator": "le",
+                  "right": {
+                    "kind": "decimal_observation",
+                    "node_type": "Constant",
+                    "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                    "value": "0.000000001"
+                  }
+                },
+                "node_type": "Implication"
+              },
+              {
+                "antecedent": {
+                  "left": {
+                    "node_type": "Variable",
+                    "symbol_id": "stencil"
+                  },
+                  "node_type": "Comparison",
+                  "operator": "eq",
+                  "right": {
+                    "kind": "integer",
+                    "node_type": "Constant",
+                    "value": "2"
+                  }
+                },
+                "consequent": {
+                  "left": {
+                    "node_type": "Addition",
+                    "terms": [
+                      {
+                        "factors": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "-1"
+                          },
+                          {
+                            "arguments": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "2"
+                              },
+                              {
+                                "items": [
+                                  {
+                                    "kind": "integer",
+                                    "node_type": "Constant",
+                                    "value": "0"
+                                  },
+                                  {
+                                    "kind": "integer",
+                                    "node_type": "Constant",
+                                    "value": "0"
+                                  }
+                                ],
+                                "node_type": "Tuple"
+                              }
+                            ],
+                            "function_id": "V_e19ce6e70277e2fa",
+                            "node_type": "FunctionApplication"
+                          }
+                        ],
+                        "node_type": "Multiplication"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "2"
+                          },
+                          {
+                            "items": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "0"
+                              },
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "1"
+                              }
+                            ],
+                            "node_type": "Tuple"
+                          }
+                        ],
+                        "function_id": "V_e19ce6e70277e2fa",
+                        "node_type": "FunctionApplication"
+                      }
+                    ]
+                  },
+                  "node_type": "Inequality",
+                  "operator": "le",
+                  "right": {
+                    "kind": "decimal_observation",
+                    "node_type": "Constant",
+                    "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                    "value": "0.000000001"
+                  }
+                },
+                "node_type": "Implication"
+              }
+            ]
+          },
+          "domain": {
+            "element_sort": {
+              "name": "Nat"
+            },
+            "elements": [
+              {
+                "kind": "integer",
+                "node_type": "Constant",
+                "value": "0"
+              },
+              {
+                "kind": "integer",
+                "node_type": "Constant",
+                "value": "1"
+              },
+              {
+                "kind": "integer",
+                "node_type": "Constant",
+                "value": "2"
+              }
+            ],
+            "node_type": "FiniteSet"
+          },
+          "node_type": "Exists",
+          "symbol_id": "stencil"
+        },
+        "record_type": "mathematical_expression",
+        "schema_version": 1,
+        "symbols": [
+          {
+            "binding": "declared_function",
+            "definition_ref": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+            "display_name": "V_e19ce6e70277e2fa",
+            "kind": "function",
+            "semantic_key": "inventory.value.numeric.v1",
+            "sort": {
+              "arguments": [
+                {
+                  "name": "Nat"
+                },
+                {
+                  "element": {
+                    "name": "Nat"
+                  },
+                  "length": 2,
+                  "name": "Vector"
+                }
+              ],
+              "name": "Function",
+              "result": {
+                "name": "Real"
+              }
+            },
+            "symbol_id": "V_e19ce6e70277e2fa"
+          },
+          {
+            "binding": "quantified",
+            "definition_ref": null,
+            "display_name": "stencil",
+            "kind": "variable",
+            "semantic_key": null,
+            "sort": {
+              "name": "Nat"
+            },
+            "symbol_id": "stencil"
+          }
+        ]
+      },
+      "formal_verification": false,
+      "generation_run_id": "a9df2c9c-a132-4296-ae32-fd735991a62c",
+      "mathematical_statement": "exists stencil in {0, 1, 2}: ((((stencil = 0) => (((-1 * V_e19ce6e70277e2fa(1, (0, 0))) + V_e19ce6e70277e2fa(1, (0, 1))) <= 0.000000001)) and ((stencil = 1) => (((-1 * V_e19ce6e70277e2fa(2, (0, 1))) + V_e19ce6e70277e2fa(2, (0, 2))) <= 0.000000001)) and ((stencil = 2) => (((-1 * V_e19ce6e70277e2fa(2, (0, 0))) + V_e19ce6e70277e2fa(2, (0, 1))) <= 0.000000001))))",
+      "model_scope": {
+        "assumption_ids": [],
+        "configuration_refs": [
+          "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+        ],
+        "definition_ref_ids": [
+          "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+        ],
+        "model_hashes": [
+          "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+        ],
+        "model_id": "two-product-stochastic-inventory",
+        "model_versions": [
+          "1.0.0"
+        ],
+        "precision": {
+          "certified_error_bound": false,
+          "comparison_tolerance": 1e-09,
+          "semantics": "binary64_observation",
+          "source_tolerances": [
+            {
+              "absolute_tolerance": 1e-09,
+              "experiment_ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+            }
+          ]
+        },
+        "scope_kind": "single_model",
+        "scope_status": "resolved",
+        "semantic_bindings": [
+          {
+            "bound_value": {
+              "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+              "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+            },
+            "definition_ref_ids": [
+              "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+            ],
+            "parameter_path": null,
+            "semantic_key": "inventory.value.numeric.v1",
+            "symbol_id": "V_e19ce6e70277e2fa"
+          }
+        ]
+      },
+      "natural_language": "Unproved conjecture on the listed finite domain: exists stencil in {0, 1, 2}: ((((stencil = 0) => (((-1 * V_e19ce6e70277e2fa(1, (0, 0))) + V_e19ce6e70277e2fa(1, (0, 1))) <= 0.000000001)) and ((stencil = 1) => (((-1 * V_e19ce6e70277e2fa(2, (0, 1))) + V_e19ce6e70277e2fa(2, (0, 2))) <= 0.000000001)) and ((stencil = 2) => (((-1 * V_e19ce6e70277e2fa(2, (0, 0))) + V_e19ce6e70277e2fa(2, (0, 1))) <= 0.000000001))))",
+      "open_questions": [
+        "Do the recorded numerical conflicts apply to this hypothesis? Further review has not been performed."
+      ],
+      "origin": "llm",
+      "parameter_domain": {
+        "compatibility": {
+          "groups": [
+            {
+              "experiment_ref_ids": [
+                "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+              ],
+              "fixed_condition_hash": "2ca58b3ba37cbc7e657f45d6b44651be5ee272c1e4f784977d71aa7affaa0506",
+              "group_id": "b5c476e0a15318e45338edb0818474ff0b33694ac3ac9bf0d8acb967c79cdb68",
+              "varying_axes": []
+            }
+          ],
+          "reason": "Exact fixed conditions, provenance, tolerance, quantifier, periods and finite participating-state domain agree; checked stencils retain separate lineage.",
+          "status": "compatible"
+        },
+        "domain_kind": "finite_tested_points",
+        "extrapolation": {
+          "proposed": false,
+          "reason": null,
+          "verified": false
+        },
+        "proposed_domain": null,
+        "tested_points": [
+          {
+            "configuration": {
+              "capacity": 1,
+              "demand": [
+                {
+                  "family": "deterministic",
+                  "value": 1
+                },
+                {
+                  "family": "binomial",
+                  "n": 2,
+                  "p": 0.5
+                }
+              ],
+              "holding_cost": [
+                1.0,
+                1.0
+              ],
+              "horizon": 3,
+              "initial_inventory": [
+                0,
+                0
+              ],
+              "lost_sales_cost": [
+                4.0,
+                2.0
+              ],
+              "order_cost": [
+                0.1,
+                0.1
+              ],
+              "terminal_inventory_cost": [
+                0.0,
+                0.0
+              ]
+            },
+            "experiment_ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+            "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+          }
+        ],
+        "varying_axes": []
+      },
+      "parent_version": null,
+      "pattern_refs": [
+        {
+          "content_sha256": "488b59d943288ef231c89033d87bfa280af648b2826d27a7d5dd6cd1b03857da",
+          "record_id": "45aa81b6-01f9-43a3-8b91-4071fa369fa7",
+          "record_type": "pattern_candidate"
+        }
+      ],
+      "quantifiers": [
+        {
+          "binder_id": "b_stencil",
+          "domain_ast_hash": "3af92af90576794cb24a174950fd2921321524f9fa36ea1d092ce15af0e99dff",
+          "node_path": "/expression",
+          "quantifier": "Exists",
+          "symbol_id": "stencil"
+        }
+      ],
+      "related_theorems": [],
+      "renderer_version": "finite-ast-text-v1",
+      "status": "critic_reviewed",
+      "supporting_evidence": [],
+      "title": "TEST ONLY finite existential review fixture",
+      "uncertainties": [
+        "Numerical observations are finite and do not prove the conjecture.",
+        "This Mock has no reasoning or novelty guarantee.",
+        "Input numerical conflicts are retained as unresolved evidence, not a Critic finding or formal disproof."
+      ],
+      "variables": [
+        {
+          "binding": "quantified",
+          "definition_ref": null,
+          "display_name": "stencil",
+          "kind": "variable",
+          "semantic_key": null,
+          "sort": {
+            "name": "Nat"
+          },
+          "symbol_id": "stencil"
+        }
+      ],
+      "version": 1
+    },
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "record_id": "c083f2eb-ce30-4650-9939-17640c5aebeb",
+    "record_type": "conjecture_candidate",
+    "schema_version": 1
+  },
+  "report": {
+    "content_sha256": "a18116d0da467e28c292886e973a25ad80b43ba4dd30032041d805d60253f0d1",
+    "created_at": "2026-11-28T01:09:21.877106+00:00",
+    "payload": {
+      "advisory_generation_run_ref": null,
+      "bundle_ref": {
+        "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+        "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+        "record_type": "evidence_bundle"
+      },
+      "candidate": {
+        "candidate_content_hash": "3b9a1b5ffe6967a5aa0f5e0a0b6da413a8a93256036955c2d3ed32bc0db12565",
+        "conjecture_id": "ca506327-70a2-402f-bc76-b2fad530a102",
+        "version": 1
+      },
+      "checks": {
+        "assumption_completeness": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "counterexample_conflict": {
+          "finding_ids": [
+            "f:8231f1958d856b2b05b2e134"
+          ],
+          "reason": "At least one listed case has supporting saved data; another case failing does not refute this existential statement.",
+          "status": "pass"
+        },
+        "coverage_and_precision": {
+          "finding_ids": [
+            "f:ac7f1955344b223d5bc1b1e6"
+          ],
+          "reason": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+          "status": "pass"
+        },
+        "evidence_consistency": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "mathematical_expression": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "model_compatibility": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "provenance_and_freshness": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "quantifiers": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        },
+        "structure": {
+          "finding_ids": [],
+          "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+          "status": "pass"
+        }
+      },
+      "counterexample_result_ref": null,
+      "critic_report_id": "fa6e9235-0a4b-4b1e-85c8-afb939b8f352",
+      "critic_source_hash": "32f4d1c48ac1ef77de8aaf39c27713d9546f2e5f53fbbc85b4b7c9dd5d6c4d32",
+      "critic_version": "1.0.0",
+      "evidence_level": "experimentally_observed",
+      "findings": [
+        {
+          "ast_path": null,
+          "code": "finite_numerical_evidence_only",
+          "evidence_ref_ids": [],
+          "finding_id": "f:ac7f1955344b223d5bc1b1e6",
+          "message": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+          "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+          "severity": "info"
+        },
+        {
+          "ast_path": null,
+          "code": "single_violation_does_not_refute_exists",
+          "evidence_ref_ids": [
+            "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+          ],
+          "finding_id": "f:8231f1958d856b2b05b2e134",
+          "message": "At least one listed case has supporting saved data; another case failing does not refute this existential statement.",
+          "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+          "severity": "info"
+        }
+      ],
+      "formal_verification": false,
+      "method": "deterministic_rules",
+      "recommendation": "Retain all evidence. Resolve failed/undecided checks in a new version; acceptance only permits bounded future testing.",
+      "verdict": "pass_with_limits"
+    },
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "record_id": "fa6e9235-0a4b-4b1e-85c8-afb939b8f352",
+    "record_type": "conjecture_critic_report",
+    "schema_version": 1
+  },
+  "quality": {
+    "schema_version": 1,
+    "critic_report_ref": {
+      "record_type": "conjecture_critic_report",
+      "record_id": "fa6e9235-0a4b-4b1e-85c8-afb939b8f352",
+      "content_sha256": "a18116d0da467e28c292886e973a25ad80b43ba4dd30032041d805d60253f0d1"
+    },
+    "candidate": {
+      "candidate_content_hash": "3b9a1b5ffe6967a5aa0f5e0a0b6da413a8a93256036955c2d3ed32bc0db12565",
+      "conjecture_id": "ca506327-70a2-402f-bc76-b2fad530a102",
+      "version": 1
+    },
+    "rubric_version": "nine-check-completeness-v1",
+    "components": {
+      "structure": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "mathematical_expression": {
+        "weight": 15,
+        "status": "pass",
+        "points": 15
+      },
+      "assumption_completeness": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "quantifiers": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "evidence_consistency": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "counterexample_conflict": {
+        "weight": 20,
+        "status": "pass",
+        "points": 20
+      },
+      "model_compatibility": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "coverage_and_precision": {
+        "weight": 10,
+        "status": "pass",
+        "points": 10
+      },
+      "provenance_and_freshness": {
+        "weight": 5,
+        "status": "pass",
+        "points": 5
+      }
+    },
+    "score": 100,
+    "classification": "ready_for_human_review",
+    "score_interpretation": "rule_completeness_not_probability_of_truth",
+    "formal_verification": false,
+    "limitations": [
+      "A quality score cannot authorize acceptance or prove a conjecture."
+    ]
+  }
+}

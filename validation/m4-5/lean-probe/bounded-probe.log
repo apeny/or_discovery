@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\m4-5\probe_runtime.py", line 30, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\m4-5\probe_runtime.py", line 16, in main
+    result=subprocess.run([str(TOOL/'bin/lean.exe'),'--json','--memory=1024','--threads=1',str(ROOT/'lean-probe/Probe.lean')],
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 552, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1211, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1632, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\Administrator\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe', '--json', '--memory=1024', '--threads=1', 'C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\lean-probe\\Probe.lean']' timed out after 60 seconds

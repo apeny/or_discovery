@@ -1,0 +1,12 @@
+{
+  "args": [
+    "-m",
+    "or_discovery.conjectures.refine",
+    "verify",
+    "--run",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\search-runs\\4201f283-18f5-470a-aa37-ca80083ebdb0.json"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"valid\": true,\n  \"errors\": [],\n  \"formal_verification\": false,\n  \"record_id\": \"4201f283-18f5-470a-aa37-ca80083ebdb0\",\n  \"search_status\": \"no_counterexample_in_tested_domain\",\n  \"interpretation\": \"Integrity of version-aware Phase 4A numerical artifacts, not a mathematical proof.\"\n}\n",
+  "stderr": ""
+}

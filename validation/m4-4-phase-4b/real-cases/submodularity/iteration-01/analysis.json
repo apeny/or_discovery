@@ -1,0 +1,338 @@
+{
+  "content_sha256": "55dfc0bbca5177c792c60e28355f8edf7e9df2ef0cb3405ac4f9f91ec3ca613c",
+  "created_at": "2026-11-28T05:12:08.988704+00:00",
+  "payload": {
+    "candidate": {
+      "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+      "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+      "version": 1
+    },
+    "evidence_level": "experimentally_observed",
+    "formal_verification": false,
+    "limitations": [
+      "Observed numerical violations are not exact mathematical disproofs."
+    ],
+    "parameter_points": [
+      {
+        "configuration": {
+          "capacity": 1,
+          "demand": [
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ]
+        },
+        "experiment_ref_id": "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da",
+        "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+      }
+    ],
+    "retained_conflict_ref_ids": [
+      "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+      "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+    ],
+    "source_run": {
+      "file_sha256": "fa5a05742df45b439f72cc390fe41182188de20bc202bdbbc7d0175ca5a0aafd",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\search-runs\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json",
+      "result_hash": "54ea3f808c04b91a1ad3e17d11ecb5395125f20c2934d505c1cd2632fbf69c5e"
+    },
+    "witnesses": [
+      {
+        "assignment": {
+          "stencil": 0
+        },
+        "configuration": {
+          "capacity": 1,
+          "demand": [
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ]
+        },
+        "demand_distribution": {
+          "independent_periods": true,
+          "independent_products": true,
+          "products": [
+            {
+              "effective_pmf": [
+                [
+                  0,
+                  0.25
+                ],
+                [
+                  1,
+                  0.5
+                ],
+                [
+                  2,
+                  0.25
+                ]
+              ],
+              "specification": {
+                "family": "binomial",
+                "n": 2,
+                "p": 0.5
+              }
+            },
+            {
+              "effective_pmf": [
+                [
+                  0,
+                  0.25
+                ],
+                [
+                  1,
+                  0.5
+                ],
+                [
+                  2,
+                  0.25
+                ]
+              ],
+              "specification": {
+                "family": "binomial",
+                "n": 2,
+                "p": 0.5
+              }
+            }
+          ]
+        },
+        "formal_verification": false,
+        "function_evaluations": [
+          {
+            "arguments": [
+              2,
+              [
+                0,
+                0
+              ]
+            ],
+            "bindings": {
+              "stencil": 0
+            },
+            "function_id": "V_c46ffac80c290fe1",
+            "kind": "function",
+            "metadata": {
+              "action_set_semantics": "inventory.value.numeric.v1",
+              "epsilon_optimal_count": null,
+              "experiment_id": "85d91a84-941c-4557-a471-588af84eecd7",
+              "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+              "optimizer_kind": "existing_ExperimentEngine_isolated_worker",
+              "period_role": "decision",
+              "state": [
+                0,
+                0
+              ],
+              "strict_optimal_count": null
+            },
+            "node_path": "/expression/body/consequent/left/terms/0",
+            "trace_id": 2,
+            "value": 3.35,
+            "value_ref": "79b762977357fea2569cce3eb1d9f8706a681e65fa8149162c293a96c2dcf11b"
+          },
+          {
+            "arguments": [
+              2,
+              [
+                1,
+                0
+              ]
+            ],
+            "bindings": {
+              "stencil": 0
+            },
+            "function_id": "V_c46ffac80c290fe1",
+            "kind": "function",
+            "metadata": {
+              "action_set_semantics": "inventory.value.numeric.v1",
+              "epsilon_optimal_count": null,
+              "experiment_id": "85d91a84-941c-4557-a471-588af84eecd7",
+              "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+              "optimizer_kind": "existing_ExperimentEngine_isolated_worker",
+              "period_role": "decision",
+              "state": [
+                1,
+                0
+              ],
+              "strict_optimal_count": null
+            },
+            "node_path": "/expression/body/consequent/left/terms/1/factors/1",
+            "trace_id": 3,
+            "value": 2.1,
+            "value_ref": "ad78cfa0ead35ff9d0d6de11ae996a470b257a7342d2a53073df0ce8cda04c4d"
+          },
+          {
+            "arguments": [
+              2,
+              [
+                0,
+                1
+              ]
+            ],
+            "bindings": {
+              "stencil": 0
+            },
+            "function_id": "V_c46ffac80c290fe1",
+            "kind": "function",
+            "metadata": {
+              "action_set_semantics": "inventory.value.numeric.v1",
+              "epsilon_optimal_count": null,
+              "experiment_id": "85d91a84-941c-4557-a471-588af84eecd7",
+              "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+              "optimizer_kind": "existing_ExperimentEngine_isolated_worker",
+              "period_role": "decision",
+              "state": [
+                0,
+                1
+              ],
+              "strict_optimal_count": null
+            },
+            "node_path": "/expression/body/consequent/left/terms/2/factors/1",
+            "trace_id": 4,
+            "value": 2.1,
+            "value_ref": "ad78cfa0ead35ff9d0d6de11ae996a470b257a7342d2a53073df0ce8cda04c4d"
+          },
+          {
+            "arguments": [
+              2,
+              [
+                1,
+                1
+              ]
+            ],
+            "bindings": {
+              "stencil": 0
+            },
+            "function_id": "V_c46ffac80c290fe1",
+            "kind": "function",
+            "metadata": {
+              "action_set_semantics": "inventory.value.numeric.v1",
+              "epsilon_optimal_count": null,
+              "experiment_id": "85d91a84-941c-4557-a471-588af84eecd7",
+              "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+              "optimizer_kind": "existing_ExperimentEngine_isolated_worker",
+              "period_role": "decision",
+              "state": [
+                1,
+                1
+              ],
+              "strict_optimal_count": null
+            },
+            "node_path": "/expression/body/consequent/left/terms/3",
+            "trace_id": 5,
+            "value": 1.85,
+            "value_ref": "8d9f7a82ae43dd2971b77010659a7d307f80b70e9ae1133d6e74a95e46b7090f"
+          }
+        ],
+        "historical_ref_ids": [
+          "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+        ],
+        "horizon": 3,
+        "inventory_states": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+        "numerical_tolerance": 1e-09,
+        "periods": [
+          2
+        ],
+        "source_artifact": {
+          "file_sha256": "3bbb9ae49d251e0c3763de287c6ef59ec876bf199e05904e8f117afac84231e9",
+          "kind": "counterexample_witness",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\witnesses\\635bdcc5-f2b3-4589-826b-d9d31edf5884.json"
+        },
+        "violations": [
+          {
+            "bindings": {
+              "stencil": 0
+            },
+            "comparison_semantics": "literal_AST_bounds_no_extra_epsilon",
+            "formal_verification": false,
+            "left": 1.0,
+            "node_path": "/expression/body/consequent",
+            "numerical_tolerance": 1e-09,
+            "operator": "le",
+            "right": 1e-09,
+            "strict_boundary_equality": false,
+            "violation_margin": 0.999999999
+          }
+        ],
+        "witness_id": "635bdcc5-f2b3-4589-826b-d9d31edf5884"
+      }
+    ]
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "a4ae8977-b5c6-476c-864d-e6a2f7c34c26",
+  "record_type": "counterexample_structure_analysis",
+  "schema_version": 1
+}

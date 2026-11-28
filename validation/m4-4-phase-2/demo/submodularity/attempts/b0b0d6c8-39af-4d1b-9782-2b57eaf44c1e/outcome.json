@@ -1,0 +1,93 @@
+{
+  "content_sha256": "051c0193f23d0b0e3a5363e4179d9ebb64d8e095f3c99b2059f73b8eeff02592",
+  "created_at": "2026-11-27T13:51:49.942528+00:00",
+  "payload": {
+    "adapter_source_hash": "ebcdc2f1162af030aadaf35db578f0bda17c00266b5e5f7d5eaa2c51406d0e8c",
+    "assumption_refs": [],
+    "attempt": 1,
+    "bundle_ref": {
+      "content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb",
+      "record_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+      "record_type": "evidence_bundle"
+    },
+    "candidate_versions": [
+      {
+        "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+        "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+        "version": 1
+      }
+    ],
+    "character_budget": {
+      "actual_total": 24285,
+      "max_per_source": 64000,
+      "max_total": 200000
+    },
+    "completed_at": "2026-11-27T13:51:49.942528+00:00",
+    "error": null,
+    "formal_verification": false,
+    "generation_run_id": "b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e",
+    "input_artifact": {
+      "file_sha256": "64fabd0e05071ca735b4afac8937bcb9b9a0bd1b13925a6a8c84c1893ff4e8fe",
+      "hash_kind": "file_bytes",
+      "media_type": "application/json",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\submodularity\\attempts\\b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e\\input.json",
+      "snapshot_file_sha256": "64fabd0e05071ca735b4afac8937bcb9b9a0bd1b13925a6a8c84c1893ff4e8fe",
+      "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\submodularity\\attempts\\b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e\\snapshots\\input.json"
+    },
+    "input_candidate": null,
+    "input_summary": "Finite numerical model, typed patterns, assumptions and all recorded same-model witnesses.",
+    "model_requested": "conjecture-mock-v1",
+    "model_returned": {
+      "knowledge": "known",
+      "value": "conjecture-mock-v1"
+    },
+    "omitted_ref_ids": [],
+    "output_artifact": {
+      "file_sha256": "0a1c79cbbc8bbff216d22c3349de0c2514577a3ce0df1b303d9ebfddd7bc1d38",
+      "hash_kind": "file_bytes",
+      "media_type": "application/json",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\submodularity\\attempts\\b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e\\output.json",
+      "snapshot_file_sha256": "0a1c79cbbc8bbff216d22c3349de0c2514577a3ce0df1b303d9ebfddd7bc1d38",
+      "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\submodularity\\attempts\\b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e\\snapshots\\output.json"
+    },
+    "output_summary": {
+      "knowledge": "known",
+      "value": "Structured untrusted output saved after credential screening."
+    },
+    "parent_run_ref": null,
+    "pattern_refs": [
+      {
+        "content_sha256": "5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707",
+        "record_id": "2a97294f-f894-4d05-86a2-19eac442216e",
+        "record_type": "pattern_candidate"
+      }
+    ],
+    "previous_run_event_ref": {
+      "content_sha256": "fdc4ab599e961597faac8c67d27329f4c6ed21faf8f010c41a73a6b7481b0b52",
+      "record_id": "ba2c81a7-7d64-4ef4-a59a-8890b73c128d",
+      "record_type": "conjecture_generation_run"
+    },
+    "prompt_template_sha256": "86967beb1563567d7d5d83d31d8defd17923c0a959269a295989501268258261",
+    "prompt_version": "conjecture-proposal-v1",
+    "provider": "mock",
+    "rendered_ref_ids": [
+      "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+      "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da",
+      "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+    ],
+    "request_payload_sha256": "f08c93ae5049a0c1e54b640ac98c8d9ab78affb63df30a1096e1ce20563fe787",
+    "research_question_hash": "198205431888f9c19ce9730f8813b820cfb7abc3d4ab9e769f4dc8007e601277",
+    "run_event_seq": 2,
+    "started_at": "2026-11-27T13:51:49.810056+00:00",
+    "status": "completed",
+    "usage": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "reported_by_provider": false
+    }
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "635f8e9a-0c60-488b-89b5-7176733fd6f0",
+  "record_type": "conjecture_generation_run",
+  "schema_version": 1
+}

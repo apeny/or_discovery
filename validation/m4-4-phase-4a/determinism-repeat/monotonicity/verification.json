@@ -1,0 +1,9 @@
+{
+  "record_id": "54aad903-a568-4807-95e1-f355ff74e8c7",
+  "search_status": "witness_validated",
+  "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\determinism-repeat\\monotonicity\\search-runs\\54aad903-a568-4807-95e1-f355ff74e8c7.json",
+  "run_file_sha256": "8a4856eee03cc3454d3f4bde13c73ee9a3197d5ac629e4f1e24e670a18278ccf",
+  "witnesses_found": 1,
+  "witnesses_validated": 1,
+  "formal_verification": false
+}

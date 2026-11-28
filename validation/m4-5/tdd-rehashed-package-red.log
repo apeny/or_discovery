@@ -1,0 +1,26 @@
+test_modified_goal_or_assumptions_invalidates_package (tests.test_proof_handoff.ProofHandoffTests.test_modified_goal_or_assumptions_invalidates_package) ... 
+  test_modified_goal_or_assumptions_invalidates_package (tests.test_proof_handoff.ProofHandoffTests.test_modified_goal_or_assumptions_invalidates_package) (file='proof-task.json') ... FAIL
+  test_modified_goal_or_assumptions_invalidates_package (tests.test_proof_handoff.ProofHandoffTests.test_modified_goal_or_assumptions_invalidates_package) (file='assumptions.json') ... FAIL
+
+======================================================================
+FAIL: test_modified_goal_or_assumptions_invalidates_package (tests.test_proof_handoff.ProofHandoffTests.test_modified_goal_or_assumptions_invalidates_package) (file='proof-task.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_proof_handoff.py", line 45, in test_modified_goal_or_assumptions_invalidates_package
+    with self.subTest(file=name),self.assertRaises(PreparationError): load_package(root)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: PreparationError not raised
+
+======================================================================
+FAIL: test_modified_goal_or_assumptions_invalidates_package (tests.test_proof_handoff.ProofHandoffTests.test_modified_goal_or_assumptions_invalidates_package) (file='assumptions.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_proof_handoff.py", line 45, in test_modified_goal_or_assumptions_invalidates_package
+    with self.subTest(file=name),self.assertRaises(PreparationError): load_package(root)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: PreparationError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 4.148s
+
+FAILED (failures=2)

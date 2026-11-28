@@ -1,0 +1,24 @@
+{
+  "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+  "node_id": "3bc8a0f7-5e16-534b-bcfc-ffb9de4f3ad3",
+  "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+  "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+  "declaration_name": "Online.OnlineAlgorithm",
+  "module_name": "EconCSLib.Algorithm.Online",
+  "source_file": "EconCSLib/Algorithm/Online.lean",
+  "line_range": [
+    88,
+    106
+  ],
+  "repository_url": "https://github.com/gametheoryinlean/EconCSLib",
+  "commit_hash": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+  "license": "Apache-2.0",
+  "source_hash": "3c41cde4abb6af11f8d9f03529142f5a80aaa5a2684785d81bcef29bb00a5ad7",
+  "proof_status": "not-checked",
+  "evidence_level": "static_indexed",
+  "actual_source": "structure OnlineAlgorithm (Input State Output : Type*) where\n  /-- Initial state, before any input is processed. -/\n  init : State\n  /-- One-step transition. Depends only on the current state and the\n  current input — by construction, the future is invisible. The input is\n  `some r` for a request and `none` for end of input. Emitting `some o`\n  halts the run; `none` defers. -/\n  step : State → Option Input → State × Option Output\n\nnamespace OnlineAlgorithm\n\nvariable {α σ β : Type*}\n\n/-- Drive the machine across the requests, halting at the **first** step\nthat emits an output. When the genuine requests are exhausted without a\ncommitment, the machine is given the **end-of-input** step `step _ none` —\nits last chance to decide, since it never knew which request was last — and\nits `(state, output)` pair *is* the result. So `(run s rs).1` is the\nterminal state and `(run s rs).2` is the decision. -/",
+  "resolution_status": "candidate_dependency_unverified",
+  "lean_dependency_check": "not_performed",
+  "lexical_references_are_dependencies": false,
+  "formal_verification": false
+}

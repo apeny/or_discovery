@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "record_type": "graph_edge",
+  "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+  "source_id": "2d815cfc-73e7-4ed3-9462-408f17eb302b",
+  "target_id": "5b061c5d-cf85-4aad-a52e-0924ecf6eb94",
+  "relation": "supports",
+  "sources": [
+    {
+      "source_id": "csv-record:9866eaf0-193d-4be7-97ef-e60aa1bbf587",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\legacy-csv.json",
+      "sha256": "d352e0220212a5dbe517bf62558c0a2404b52cf88158904a843c5f86225d6218",
+      "repository_url": "unknown",
+      "commit_hash": "unknown",
+      "locator": "ResearchRecord v1 analysis and question",
+      "license": "unknown",
+      "source_url": "unknown"
+    }
+  ],
+  "evidence_level": "experimentally_observed",
+  "metadata": {
+    "validation_fixture": true,
+    "relationship_is_proof": false
+  },
+  "id": "1cb9f247-0a05-465d-9890-9beb30ebcf94",
+  "created_at": "2026-11-26T12:34:10.573215+00:00"
+}

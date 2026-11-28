@@ -1,0 +1,17 @@
+{
+  "content_sha256": "7b1477c3812485a23f4a515b5a28191705ee440387c96891ceaafd1fbfb9f087",
+  "created_at": "2026-11-28T06:18:40.332113+00:00",
+  "payload": {
+    "approved_source_roots": [
+      "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\bool_prop"
+    ],
+    "description": "Generated collection scope only; this is not a historical ResearchProject manifest.",
+    "origin": "explicit_user_scope",
+    "project_id": "aeaf3da5-0117-4d56-869f-04dcefd9b19a",
+    "scope_kind": "application_generated_scope_manifest"
+  },
+  "project_id": "aeaf3da5-0117-4d56-869f-04dcefd9b19a",
+  "record_id": "5ab40076-19aa-49e8-8f64-9d357fbc2ade",
+  "record_type": "evidence_scope_manifest",
+  "schema_version": 1
+}

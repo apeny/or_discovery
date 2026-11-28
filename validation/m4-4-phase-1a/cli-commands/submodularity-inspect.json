@@ -1,0 +1,62 @@
+{
+  "label": "submodularity-inspect",
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "evidence",
+    "inspect-report",
+    "--project-id",
+    "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "--properties-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--property-id",
+    "9cd1d300-e092-4d3a-abdb-59839cbcb839",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "--approved-source-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": {
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "property_id": "9cd1d300-e092-4d3a-abdb-59839cbcb839",
+    "property_type": "submodularity",
+    "experiment_ids": [
+      "93f43387-37c6-4c05-bca6-2a3d1107160e"
+    ],
+    "model_hashes": [
+      "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+    ],
+    "source_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9cd1d300-e092-4d3a-abdb-59839cbcb839.json",
+    "source_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+    "freshness": "current",
+    "inspection_scope": "full_source_closure",
+    "source_closure_validated": true,
+    "rows": [
+      {
+        "row_index": 0,
+        "json_pointer": "/difference_values/0",
+        "row_sha256": "361a6c65d05a4263064d2609ca1ae4277105f50d483c0c1eea71841ea5cd3e1a",
+        "period": 2,
+        "period_role": "decision_period",
+        "state_locator": "/difference_values/0/states",
+        "status": "violated",
+        "experiment_id": "93f43387-37c6-4c05-bca6-2a3d1107160e",
+        "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+      }
+    ],
+    "difference_row_count": 1,
+    "violated_row_count": 1,
+    "decision_row_count": 1,
+    "terminal_row_count": 0,
+    "omissions": [],
+    "completeness": "complete_for_explicit_request"
+  },
+  "stderr": ""
+}

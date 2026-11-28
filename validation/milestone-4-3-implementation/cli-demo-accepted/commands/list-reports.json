@@ -1,0 +1,720 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.discovery",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "report"
+  ],
+  "returncode": 0,
+  "expected_returncode": 0,
+  "stdout": {
+    "count": 100,
+    "reports": [
+      {
+        "property_id": "00cbe8b2-4c8e-4bf9-9619-2269fd4746c7",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:58.784042+00:00"
+      },
+      {
+        "property_id": "01913dde-7296-4ea7-b369-05348e85cf3a",
+        "property_type": "submodularity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.278421+00:00"
+      },
+      {
+        "property_id": "02f50cc8-68ab-4cb4-a982-251beb4886b7",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.036204+00:00"
+      },
+      {
+        "property_id": "03bbf421-67bd-463e-bc54-8d88f2c88670",
+        "property_type": "parameter_sensitivity",
+        "status": "inconclusive",
+        "tested_state_count": 28,
+        "created_at": "2026-11-27T02:15:01.839939+00:00"
+      },
+      {
+        "property_id": "051b0b6d-5408-4e24-8187-b274e6ac0bb0",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.140821+00:00"
+      },
+      {
+        "property_id": "059ddf9c-97cd-44f7-b78b-3d6ec2443c9e",
+        "property_type": "monotonicity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.239554+00:00"
+      },
+      {
+        "property_id": "05ded05d-ff8b-4342-9bf7-0336be0e7f49",
+        "property_type": "monotonicity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.414214+00:00"
+      },
+      {
+        "property_id": "06df0e29-1eb3-4638-b5b1-9464054710e7",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 11,
+        "created_at": "2026-11-27T02:14:58.563652+00:00"
+      },
+      {
+        "property_id": "09152dd3-2a43-40a7-82d7-40aa0c39b111",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 9,
+        "created_at": "2026-11-27T02:14:58.516749+00:00"
+      },
+      {
+        "property_id": "09a03a1b-2aec-4419-90ff-4ec2154c4729",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:58.940153+00:00"
+      },
+      {
+        "property_id": "09a76e59-1030-49d8-b112-f5e19f7da2c3",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.358393+00:00"
+      },
+      {
+        "property_id": "0aa39f3a-c2c7-4d4e-b1dd-c37dd3a5fe74",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 2,
+        "created_at": "2026-11-27T02:14:56.975261+00:00"
+      },
+      {
+        "property_id": "0c563dbb-b9b6-4834-993e-6ac9e7fcdabe",
+        "property_type": "parameter_sensitivity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 21,
+        "created_at": "2026-11-27T02:15:03.005612+00:00"
+      },
+      {
+        "property_id": "0c63fea5-ace4-40f6-989e-dd7bab79eeee",
+        "property_type": "monotonicity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 2,
+        "created_at": "2026-11-27T02:15:04.627240+00:00"
+      },
+      {
+        "property_id": "0db10d1e-ee1d-43a5-9889-8e2e51dfc355",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 15,
+        "created_at": "2026-11-27T02:14:58.710499+00:00"
+      },
+      {
+        "property_id": "0fdb32af-d57a-4919-822e-dd413de6de25",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.521622+00:00"
+      },
+      {
+        "property_id": "10c34a52-90b8-4a77-8c26-4c3b864c465f",
+        "property_type": "parameter_sensitivity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 28,
+        "created_at": "2026-11-27T02:15:01.186687+00:00"
+      },
+      {
+        "property_id": "10c73400-8b22-4373-a396-173260dad872",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 11,
+        "created_at": "2026-11-27T02:14:58.426161+00:00"
+      },
+      {
+        "property_id": "1317840e-b2cb-4b77-a640-7163cf4b1afc",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.333430+00:00"
+      },
+      {
+        "property_id": "1359d256-fec0-487a-b51c-f531d8b19268",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 5,
+        "created_at": "2026-11-27T02:14:57.835741+00:00"
+      },
+      {
+        "property_id": "14f99499-44f9-4519-816b-06d8103cf5ca",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 2,
+        "created_at": "2026-11-27T02:14:56.907442+00:00"
+      },
+      {
+        "property_id": "15bbabcf-d2b2-47eb-803e-a3b1b58fcef6",
+        "property_type": "parameter_sensitivity",
+        "status": "violated",
+        "tested_state_count": 4,
+        "created_at": "2026-11-27T02:14:59.774561+00:00"
+      },
+      {
+        "property_id": "173ad942-2090-4fb5-ae36-18e4bd69f48f",
+        "property_type": "discrete_convexity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.441836+00:00"
+      },
+      {
+        "property_id": "1783a7a2-b1b3-4c03-a2b8-f42984edc650",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 15,
+        "created_at": "2026-11-27T02:14:59.129575+00:00"
+      },
+      {
+        "property_id": "17e55001-ea3d-4ce5-ba51-5f7b5f7fcce0",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 11,
+        "created_at": "2026-11-27T02:14:58.590580+00:00"
+      },
+      {
+        "property_id": "18105515-aea3-4d8d-b733-77cd6a956cd2",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:57.973343+00:00"
+      },
+      {
+        "property_id": "183b08b3-71de-4cb8-b955-d1658edaaa59",
+        "property_type": "submodularity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 6,
+        "created_at": "2026-11-27T02:14:58.439983+00:00"
+      },
+      {
+        "property_id": "1866c256-84e0-44b1-9db3-4ae51c5d5b54",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 2,
+        "created_at": "2026-11-27T02:15:06.195739+00:00"
+      },
+      {
+        "property_id": "191898ef-0974-4d13-9982-1ce161f00ade",
+        "property_type": "discrete_convexity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.266482+00:00"
+      },
+      {
+        "property_id": "1c7c75ce-1fab-4d31-9847-533167757d13",
+        "property_type": "supermodularity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:56.894448+00:00"
+      },
+      {
+        "property_id": "1ca3a656-ce72-4f99-8f4a-5453dbb19e86",
+        "property_type": "parameter_sensitivity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 40,
+        "created_at": "2026-11-27T02:15:00.508838+00:00"
+      },
+      {
+        "property_id": "1cf73ef2-c44b-45af-bf2a-1f08220927d7",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.577472+00:00"
+      },
+      {
+        "property_id": "24d9d55d-c833-443e-ace7-6121710aa50e",
+        "property_type": "submodularity",
+        "status": "violated",
+        "tested_state_count": 4,
+        "created_at": "2026-11-27T02:14:58.172838+00:00"
+      },
+      {
+        "property_id": "26c54b34-4644-481c-b096-e1cbbfc54496",
+        "property_type": "monotonicity",
+        "status": "violated",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:58.688558+00:00"
+      },
+      {
+        "property_id": "285894cb-c72a-4d93-8dc1-0f70155926e1",
+        "property_type": "supermodularity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.480732+00:00"
+      },
+      {
+        "property_id": "2953606b-b209-49ca-adec-1fdf16b73bf1",
+        "property_type": "threshold_structure",
+        "status": "violated",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.355351+00:00"
+      },
+      {
+        "property_id": "298fb30f-89f5-4743-bb0d-0311b42d157c",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:58.857844+00:00"
+      },
+      {
+        "property_id": "29d34c67-a2fd-44a3-8b2a-87b16ce113a3",
+        "property_type": "parameter_sensitivity",
+        "status": "violated",
+        "tested_state_count": 40,
+        "created_at": "2026-11-27T02:15:00.163827+00:00"
+      },
+      {
+        "property_id": "2c895d56-f79e-4b5b-accd-a1a8c0da05ea",
+        "property_type": "supermodularity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 17,
+        "created_at": "2026-11-27T02:14:59.178315+00:00"
+      },
+      {
+        "property_id": "2d4b1cbd-8218-480a-83d5-e82134d9caf5",
+        "property_type": "discrete_convexity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.061032+00:00"
+      },
+      {
+        "property_id": "304cdfaf-9140-4880-9d7f-92482fbd20d7",
+        "property_type": "parameter_sensitivity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 28,
+        "created_at": "2026-11-27T02:15:02.494045+00:00"
+      },
+      {
+        "property_id": "329a02e2-a38b-4c63-90f0-00b75f5d153c",
+        "property_type": "monotonicity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.114993+00:00"
+      },
+      {
+        "property_id": "3554f4aa-cf46-4dd8-ae16-02df060a58c3",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.315429+00:00"
+      },
+      {
+        "property_id": "3787dc75-bce7-4bd6-8f5f-cd143fcc5669",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 5,
+        "created_at": "2026-11-27T02:14:57.853692+00:00"
+      },
+      {
+        "property_id": "37d46d0b-4067-4521-8a12-f598598279f7",
+        "property_type": "parameter_sensitivity",
+        "status": "violated",
+        "tested_state_count": 16,
+        "created_at": "2026-11-27T02:15:02.238576+00:00"
+      },
+      {
+        "property_id": "3a996352-c69d-4bb7-a9c0-cc9771fe3ae0",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:59.010893+00:00"
+      },
+      {
+        "property_id": "3cd44cfa-dcc8-4e90-96f6-e86ca3f47633",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.374321+00:00"
+      },
+      {
+        "property_id": "3daa23ea-fde1-4417-a110-2a836595bc4e",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.319312+00:00"
+      },
+      {
+        "property_id": "3e8171ee-4b94-4e5c-a2d5-6b87354273c3",
+        "property_type": "threshold_structure",
+        "status": "violated",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.260606+00:00"
+      },
+      {
+        "property_id": "43db6813-7b3d-426b-8632-ac80a46bdd1b",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 11,
+        "created_at": "2026-11-27T02:14:58.643642+00:00"
+      },
+      {
+        "property_id": "45a2b586-959c-435b-8cc4-ca667372642e",
+        "property_type": "parameter_sensitivity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 9,
+        "created_at": "2026-11-27T02:15:02.764624+00:00"
+      },
+      {
+        "property_id": "49332664-5e15-4d0d-ad30-cc8a233bb7f1",
+        "property_type": "threshold_structure",
+        "status": "violated",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:59.046768+00:00"
+      },
+      {
+        "property_id": "4c411041-dd49-4032-a71c-21758f7debbe",
+        "property_type": "monotonicity",
+        "status": "violated",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:58.668356+00:00"
+      },
+      {
+        "property_id": "4e851c9f-5b73-4eae-8884-4b4f9d1d2611",
+        "property_type": "parameter_sensitivity",
+        "status": "inconclusive",
+        "tested_state_count": 9,
+        "created_at": "2026-11-27T02:14:59.944446+00:00"
+      },
+      {
+        "property_id": "4ef9b72e-b909-4d37-be55-b40b76d1ccbb",
+        "property_type": "monotonicity",
+        "status": "violated",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.129953+00:00"
+      },
+      {
+        "property_id": "5015038a-6139-49ac-b03e-d3be631d9383",
+        "property_type": "threshold_structure",
+        "status": "violated",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.012241+00:00"
+      },
+      {
+        "property_id": "50f622cc-247b-45e5-bc4a-22df1478c354",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.786843+00:00"
+      },
+      {
+        "property_id": "5588e12e-df7a-4ea5-a69c-3d267a24c428",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 2,
+        "created_at": "2026-11-27T02:14:56.942349+00:00"
+      },
+      {
+        "property_id": "563fca33-8c24-435b-a497-5666bf2003b0",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 15,
+        "created_at": "2026-11-27T02:14:59.143509+00:00"
+      },
+      {
+        "property_id": "5abaa6e8-06e4-44fa-b1e9-b2bbaaa79d1c",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.335404+00:00"
+      },
+      {
+        "property_id": "5ae4cbc5-871a-4380-809b-e791629f08ec",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.220710+00:00"
+      },
+      {
+        "property_id": "5d10026a-fa87-4e3b-b062-935e6fc702b7",
+        "property_type": "parameter_sensitivity",
+        "status": "violated",
+        "tested_state_count": 21,
+        "created_at": "2026-11-27T02:15:02.707505+00:00"
+      },
+      {
+        "property_id": "600352b3-c1c7-4f76-9440-ac2b50016a70",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 2,
+        "created_at": "2026-11-27T02:14:57.020112+00:00"
+      },
+      {
+        "property_id": "62127e8c-c036-4e73-b6fd-72341ef52ed7",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 3,
+        "created_at": "2026-11-27T02:14:57.910512+00:00"
+      },
+      {
+        "property_id": "6238da88-a1ca-4a49-9968-0054b79e4243",
+        "property_type": "parameter_sensitivity",
+        "status": "inconclusive",
+        "tested_state_count": 4,
+        "created_at": "2026-11-27T02:15:03.357589+00:00"
+      },
+      {
+        "property_id": "62401c4b-73ce-4644-a2c1-b60dc449b119",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.562513+00:00"
+      },
+      {
+        "property_id": "6365d0ff-574f-45bf-9a1d-963727866bc2",
+        "property_type": "monotonicity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.049064+00:00"
+      },
+      {
+        "property_id": "64071a78-cae3-41e2-b452-1697048dc19f",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 2,
+        "created_at": "2026-11-27T02:14:56.990224+00:00"
+      },
+      {
+        "property_id": "66045b3f-21a4-4443-9e0a-407ad6c578d1",
+        "property_type": "parameter_sensitivity",
+        "status": "violated",
+        "tested_state_count": 12,
+        "created_at": "2026-11-27T02:15:02.817512+00:00"
+      },
+      {
+        "property_id": "698c86bc-1cc0-483a-a442-69f668205121",
+        "property_type": "submodularity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.466740+00:00"
+      },
+      {
+        "property_id": "6bfaebb6-72d3-436d-8de2-e3cb79554c27",
+        "property_type": "supermodularity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.291415+00:00"
+      },
+      {
+        "property_id": "6e6beabb-a852-4014-b40b-67fc7b9290cf",
+        "property_type": "parameter_sensitivity",
+        "status": "inconclusive",
+        "tested_state_count": 3,
+        "created_at": "2026-11-27T02:14:59.722730+00:00"
+      },
+      {
+        "property_id": "6efdbd5e-d558-4e77-95a8-9cb78a657a6e",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.153784+00:00"
+      },
+      {
+        "property_id": "6fec3a0f-92ad-4c10-b37b-56adbd3482fb",
+        "property_type": "monotonicity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.427180+00:00"
+      },
+      {
+        "property_id": "6fec6d66-18b6-402d-9f1d-08586307022e",
+        "property_type": "supermodularity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.099899+00:00"
+      },
+      {
+        "property_id": "7055cdf7-3049-45d1-932a-6c95ea602ccf",
+        "property_type": "parameter_sensitivity",
+        "status": "violated",
+        "tested_state_count": 16,
+        "created_at": "2026-11-27T02:15:00.944363+00:00"
+      },
+      {
+        "property_id": "751f9d13-19fc-4006-8d42-d7efe09d3d87",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:59.305718+00:00"
+      },
+      {
+        "property_id": "7533330a-2a98-486a-8584-10fdff52c06a",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 15,
+        "created_at": "2026-11-27T02:14:58.729448+00:00"
+      },
+      {
+        "property_id": "764547c8-4855-44c1-afb1-02564c11ce64",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.750939+00:00"
+      },
+      {
+        "property_id": "7787d98f-aae3-4aad-a79c-f10141da31e7",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 9,
+        "created_at": "2026-11-27T02:14:58.470902+00:00"
+      },
+      {
+        "property_id": "77fc2758-a58d-4937-97dd-b50d3a22a565",
+        "property_type": "discrete_convexity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.253519+00:00"
+      },
+      {
+        "property_id": "7838530c-1ef7-42f0-8448-9ad3f3ab6652",
+        "property_type": "supermodularity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 4,
+        "created_at": "2026-11-27T02:14:57.939463+00:00"
+      },
+      {
+        "property_id": "7aaac8fd-3923-4c5b-ae68-0ee77b4e1854",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.181680+00:00"
+      },
+      {
+        "property_id": "7b05413a-3f8b-4e00-af81-c7a43919cf80",
+        "property_type": "supermodularity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 6,
+        "created_at": "2026-11-27T02:14:58.455912+00:00"
+      },
+      {
+        "property_id": "7ba2409f-0a46-40ca-8ea2-70a2b17d83a9",
+        "property_type": "monotonicity",
+        "status": "violated",
+        "tested_state_count": 9,
+        "created_at": "2026-11-27T02:14:58.376266+00:00"
+      },
+      {
+        "property_id": "7c2ccf70-d8ec-4315-ac5c-bb5d786addff",
+        "property_type": "parameter_sensitivity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 16,
+        "created_at": "2026-11-27T02:15:01.015175+00:00"
+      },
+      {
+        "property_id": "7ec12c4a-a63c-4a19-96a7-db52bb310960",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.240657+00:00"
+      },
+      {
+        "property_id": "7f8003de-0056-4e04-9052-a92214dda5a0",
+        "property_type": "supermodularity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 4,
+        "created_at": "2026-11-27T02:14:58.186801+00:00"
+      },
+      {
+        "property_id": "803bde40-669a-48ff-a031-da684a07e6d4",
+        "property_type": "threshold_structure",
+        "status": "violated",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.095043+00:00"
+      },
+      {
+        "property_id": "847151f3-edb5-42e0-b59e-b3843b071c1d",
+        "property_type": "threshold_structure",
+        "status": "violated",
+        "tested_state_count": 2,
+        "created_at": "2026-11-27T02:14:56.957309+00:00"
+      },
+      {
+        "property_id": "85786575-7660-4533-9015-35d1f0c64ca8",
+        "property_type": "monotonicity",
+        "status": "violated",
+        "tested_state_count": 19,
+        "created_at": "2026-11-27T02:14:59.104613+00:00"
+      },
+      {
+        "property_id": "88105654-6ac5-42c9-812c-87803a8fe7fa",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.166720+00:00"
+      },
+      {
+        "property_id": "89476384-a142-4bd1-9415-0de309c948a1",
+        "property_type": "parameter_sensitivity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 12,
+        "created_at": "2026-11-27T02:15:01.527773+00:00"
+      },
+      {
+        "property_id": "8b4517d4-2d3d-4308-91dd-973a38ebf579",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 3,
+        "created_at": "2026-11-27T02:14:58.143916+00:00"
+      },
+      {
+        "property_id": "8c46622f-2e87-4b41-b99a-e11048eb9ddc",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 3,
+        "created_at": "2026-11-27T02:14:58.159873+00:00"
+      },
+      {
+        "property_id": "8c59c4b4-bdc3-4fe7-b26f-f92902b94730",
+        "property_type": "parameter_sensitivity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 28,
+        "created_at": "2026-11-27T02:15:02.105626+00:00"
+      },
+      {
+        "property_id": "8d07bb12-ecda-4413-85b7-5bf5b6a0e881",
+        "property_type": "monotonicity",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.226561+00:00"
+      },
+      {
+        "property_id": "8eb2c0ff-f63d-49f6-b335-61e2074de2cb",
+        "property_type": "threshold_structure",
+        "status": "inconclusive",
+        "tested_state_count": 0,
+        "created_at": "2026-11-27T02:14:57.534559+00:00"
+      },
+      {
+        "property_id": "8f4e4063-11b2-463f-8b98-b1dfeb52913c",
+        "property_type": "discrete_convexity",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 3,
+        "created_at": "2026-11-27T02:14:57.685115+00:00"
+      },
+      {
+        "property_id": "8fdc3379-ac8c-42fe-8ea6-df524981584c",
+        "property_type": "threshold_structure",
+        "status": "holds_on_tested_domain",
+        "tested_state_count": 7,
+        "created_at": "2026-11-27T02:14:58.201761+00:00"
+      }
+    ]
+  },
+  "stderr": ""
+}

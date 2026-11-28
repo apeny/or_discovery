@@ -1,0 +1,12 @@
+{
+  "checked_existing_files": 931,
+  "changed_existing_files": [],
+  "production_code_modified": false,
+  "test_code_modified": false,
+  "scope_exclusions": [
+    ".venv",
+    "__pycache__",
+    "industrial-agent",
+    "industrial-agent.rar"
+  ]
+}

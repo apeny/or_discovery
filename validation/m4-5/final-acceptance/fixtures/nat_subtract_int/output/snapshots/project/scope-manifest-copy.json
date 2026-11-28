@@ -1,0 +1,17 @@
+{
+  "content_sha256": "05274a214e0e514ff99bc33142303b6685c0fa0cd72f97e36c488085db46a063",
+  "created_at": "2026-11-28T06:18:32.628541+00:00",
+  "payload": {
+    "approved_source_roots": [
+      "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\nat_subtract_int"
+    ],
+    "description": "Generated collection scope only; this is not a historical ResearchProject manifest.",
+    "origin": "explicit_user_scope",
+    "project_id": "cd391d02-355e-4c9a-bdec-f8e590de05b6",
+    "scope_kind": "application_generated_scope_manifest"
+  },
+  "project_id": "cd391d02-355e-4c9a-bdec-f8e590de05b6",
+  "record_id": "6e813ed9-c68d-4b70-b0b2-901e6d55161b",
+  "record_type": "evidence_scope_manifest",
+  "schema_version": 1
+}

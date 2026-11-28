@@ -1,0 +1,15 @@
+test_full_source_inspection_succeeds_with_explicit_stores (tests.test_conjecture_evidence_cli.EvidenceCliTests.test_full_source_inspection_succeeds_with_explicit_stores) ... FAIL
+
+======================================================================
+FAIL: test_full_source_inspection_succeeds_with_explicit_stores (tests.test_conjecture_evidence_cli.EvidenceCliTests.test_full_source_inspection_succeeds_with_explicit_stores)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_evidence_cli.py", line 73, in test_full_source_inspection_succeeds_with_explicit_stores
+    self.assertEqual(code, 0, error)
+AssertionError: 2 != 0 : error: evidence is partial, failed, stale or current-source validation was not authorized; inspect the structured result.
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.261s
+
+FAILED (failures=1)

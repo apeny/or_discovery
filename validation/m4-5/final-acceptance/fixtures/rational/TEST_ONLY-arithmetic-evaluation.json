@@ -1,0 +1,44 @@
+{
+  "truth": true,
+  "complete": true,
+  "budget_exhausted": false,
+  "evaluations": 3,
+  "certificate": {
+    "certificate_id": 0,
+    "node_path": "/expression",
+    "bindings": {},
+    "truth": true,
+    "comparison_trace_id": 0
+  },
+  "certificates": [
+    {
+      "certificate_id": 0,
+      "node_path": "/expression",
+      "bindings": {},
+      "truth": true,
+      "comparison_trace_id": 0
+    }
+  ],
+  "counterexample_bindings": [],
+  "trace": [
+    {
+      "trace_id": 0,
+      "kind": "comparison",
+      "node_path": "/expression",
+      "bindings": {},
+      "operator": "eq",
+      "left_ref": "f0995569b8d90f92fee2150bebb715610c04238ade7e78599d1766a8031746fe",
+      "right_ref": "f0995569b8d90f92fee2150bebb715610c04238ade7e78599d1766a8031746fe",
+      "truth": true,
+      "comparison_semantics": "literal_AST_bounds_no_extra_epsilon"
+    }
+  ],
+  "values": {
+    "f0995569b8d90f92fee2150bebb715610c04238ade7e78599d1766a8031746fe": {
+      "number_kind": "exact_rational",
+      "numerator": "1",
+      "denominator": "2"
+    }
+  },
+  "formal_verification": false
+}

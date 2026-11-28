@@ -1,0 +1,80 @@
+{
+  "content_sha256": "6bb9d2029d6ac5d81a0fb0a9a7113548b60bb50694d040ff325c8c301c5d489f",
+  "created_at": "2026-11-28T05:11:52.069399+00:00",
+  "payload": {
+    "adapter_source_hash": "b3531025575384d267a2eb76d41ad45879b028bf87eaeab97efae9636113fda1",
+    "assumption_refs": [],
+    "attempt": 1,
+    "bundle_ref": {
+      "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+      "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+      "record_type": "evidence_bundle"
+    },
+    "candidate_versions": [],
+    "character_budget": {
+      "actual_total": 22178,
+      "max_per_source": 200000,
+      "max_total": 200000
+    },
+    "completed_at": null,
+    "error": null,
+    "formal_verification": false,
+    "generation_run_id": "97d59cf2-ba3d-4821-a855-19bb9295ef3f",
+    "input_artifact": {
+      "file_sha256": "90f4c58904c6922080c2dad7d025d3c5a1da5e4786eaeebb5f4886b261ac40dd",
+      "hash_kind": "file_bytes",
+      "media_type": "application/json",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\generation\\input.json",
+      "snapshot_file_sha256": "90f4c58904c6922080c2dad7d025d3c5a1da5e4786eaeebb5f4886b261ac40dd",
+      "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\generation\\snapshots\\input.json"
+    },
+    "input_candidate": {
+      "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 1
+    },
+    "input_summary": "Exact finite-domain parent, all conflict records and host-owned model-condition catalogue.",
+    "model_requested": "offline-refinement-adapter",
+    "model_returned": {
+      "knowledge": "unknown",
+      "reason": "No provider response yet."
+    },
+    "omitted_ref_ids": [],
+    "output_artifact": null,
+    "output_summary": {
+      "knowledge": "unknown",
+      "reason": "No validated output yet."
+    },
+    "parent_run_ref": null,
+    "pattern_refs": [
+      {
+        "content_sha256": "488b59d943288ef231c89033d87bfa280af648b2826d27a7d5dd6cd1b03857da",
+        "record_id": "45aa81b6-01f9-43a3-8b91-4071fa369fa7",
+        "record_type": "pattern_candidate"
+      }
+    ],
+    "previous_run_event_ref": null,
+    "prompt_template_sha256": "6f582c744b5b5ae0164e557f08d60ad1f59237264397957ed67855c93df8a72a",
+    "prompt_version": "evidence-grounded-refinement-v1",
+    "provider": "mock",
+    "rendered_ref_ids": [
+      "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+      "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+      "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+    ],
+    "request_payload_sha256": "93ef6d2a33731051e799ffae0806b25d937b811ef4255e488e2671f7f46c565a",
+    "research_question_hash": "19f8054bc483f2880ce24d3cfb4f6bdea6f976a146a9b533e9de29648d693c68",
+    "run_event_seq": 1,
+    "started_at": "2026-11-28T05:11:52.069399+00:00",
+    "status": "started",
+    "usage": {
+      "input_tokens": null,
+      "output_tokens": null,
+      "reported_by_provider": false
+    }
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "f8f893a5-b534-4d9c-bf86-db160a9c68d9",
+  "record_type": "conjecture_generation_run",
+  "schema_version": 1
+}

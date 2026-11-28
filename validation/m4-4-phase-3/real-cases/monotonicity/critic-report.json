@@ -1,0 +1,114 @@
+{
+  "content_sha256": "2cc33a9a2559138b801d3265c1d65be18a82ed25545f10d07de246f7c4dca261",
+  "created_at": "2026-11-28T01:09:16.309356+00:00",
+  "payload": {
+    "advisory_generation_run_ref": null,
+    "bundle_ref": {
+      "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+      "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+      "record_type": "evidence_bundle"
+    },
+    "candidate": {
+      "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 1
+    },
+    "checks": {
+      "assumption_completeness": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "counterexample_conflict": {
+        "finding_ids": [
+          "f:1509693f4a5fc11cf9ba891b"
+        ],
+        "reason": "A saved same-scope witness numerically violates a universally quantified candidate comparison; this is not a formal disproof.",
+        "status": "fail"
+      },
+      "coverage_and_precision": {
+        "finding_ids": [
+          "f:ac7f1955344b223d5bc1b1e6"
+        ],
+        "reason": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+        "status": "pass"
+      },
+      "evidence_consistency": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "mathematical_expression": {
+        "finding_ids": [
+          "f:affb26ec0390ee5253a02f8a"
+        ],
+        "reason": "Uncontrolled prose cannot be certified equivalent to the AST by deterministic rules.",
+        "status": "inconclusive"
+      },
+      "model_compatibility": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "provenance_and_freshness": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "quantifiers": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      },
+      "structure": {
+        "finding_ids": [],
+        "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+        "status": "pass"
+      }
+    },
+    "counterexample_result_ref": null,
+    "critic_report_id": "8fa2014e-2cf3-4c17-b9ff-4e56fb177500",
+    "critic_source_hash": "32f4d1c48ac1ef77de8aaf39c27713d9546f2e5f53fbbc85b4b7c9dd5d6c4d32",
+    "critic_version": "1.0.0",
+    "evidence_level": "experimentally_observed",
+    "findings": [
+      {
+        "ast_path": null,
+        "code": "natural_language_semantics_undecided",
+        "evidence_ref_ids": [],
+        "finding_id": "f:affb26ec0390ee5253a02f8a",
+        "message": "Uncontrolled prose cannot be certified equivalent to the AST by deterministic rules.",
+        "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+        "severity": "warning"
+      },
+      {
+        "ast_path": null,
+        "code": "finite_numerical_evidence_only",
+        "evidence_ref_ids": [],
+        "finding_id": "f:ac7f1955344b223d5bc1b1e6",
+        "message": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+        "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+        "severity": "info"
+      },
+      {
+        "ast_path": null,
+        "code": "known_numerical_counterexample_conflict",
+        "evidence_ref_ids": [
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+        ],
+        "finding_id": "f:1509693f4a5fc11cf9ba891b",
+        "message": "A saved same-scope witness numerically violates a universally quantified candidate comparison; this is not a formal disproof.",
+        "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+        "severity": "blocking"
+      }
+    ],
+    "formal_verification": false,
+    "method": "deterministic_rules",
+    "recommendation": "Retain all evidence. Resolve failed/undecided checks in a new version; acceptance only permits bounded future testing.",
+    "verdict": "reject"
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "8fa2014e-2cf3-4c17-b9ff-4e56fb177500",
+  "record_type": "conjecture_critic_report",
+  "schema_version": 1
+}

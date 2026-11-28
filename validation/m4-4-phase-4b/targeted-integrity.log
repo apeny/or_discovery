@@ -1,0 +1,9 @@
+test_source_stale_after_provider_call_prevents_publishing_version (tests.test_conjecture_refinement_guards.RefinementGuardTests.test_source_stale_after_provider_call_prevents_publishing_version) ... ok
+test_malformed_adapter_response_is_a_persisted_failure (tests.test_conjecture_refinement_guards.RefinementGuardTests.test_malformed_adapter_response_is_a_persisted_failure) ... ok
+test_refinement_change_hashes_resolve_to_actual_payload_fields (tests.test_conjecture_refinement_guards.RefinementGuardTests.test_refinement_change_hashes_resolve_to_actual_payload_fields) ... ok
+test_stage_cost_rule_keeps_terminal_values_separate (tests.test_conjecture_refinement.RefinementTests.test_stage_cost_rule_keeps_terminal_values_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 17.598s
+
+OK

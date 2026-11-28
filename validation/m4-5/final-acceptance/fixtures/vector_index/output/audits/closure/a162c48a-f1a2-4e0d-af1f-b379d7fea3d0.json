@@ -1,0 +1,51 @@
+{
+  "content_sha256": "1b42bb4184fffb6896ca01fd9a768d12b5671013c8756fe964bd1b191131f0f9",
+  "created_at": "2026-11-28T06:18:37.920578+00:00",
+  "payload": {
+    "bundle_content_sha256": "16038d3a6286a1ed69892866dd0a14111f404513e6626e627e386b1be18b65ee",
+    "bundle_id": "a162c48a-f1a2-4e0d-af1f-b379d7fea3d0",
+    "bundle_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\vector_index\\output\\bundles\\a162c48a-f1a2-4e0d-af1f-b379d7fea3d0.json",
+    "completeness": "complete_for_explicit_request",
+    "counts": {
+      "counterexample_refs": 1,
+      "difference_rows": 3,
+      "violated_rows": 1
+    },
+    "errors": [],
+    "formal_verification": false,
+    "freshness": "current",
+    "hash_authentication": "File hashes establish byte identity, not an external signature or proof.",
+    "numerical_evidence_only": true,
+    "omissions": [],
+    "request": {
+      "approved_source_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\vector_index"
+      ],
+      "experiments_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\vector_index\\inputs\\experiments"
+      ],
+      "limits": {
+        "max_counterexamples": 10000,
+        "max_experiments": 100,
+        "max_refs": 12000,
+        "max_report_rows": 100000,
+        "max_reports": 1000,
+        "max_total_bytes": 134217728
+      },
+      "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\vector_index\\output",
+      "project_id": "47fd921e-e25a-4a2e-8e53-0f7210268fe5",
+      "project_manifest_path": null,
+      "properties_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\vector_index\\inputs\\properties",
+      "property_ids": [
+        "10f93c11-90cf-42d3-9b36-f43aff878929"
+      ],
+      "research_question": "Trace the numerical inventory evidence."
+    },
+    "row_index_file_sha256": "6ec559aba72258e575a69ec8f5cc97ad363ba75bb997fc4eaea0cab7fb3cd617",
+    "row_index_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fixtures\\vector_index\\output\\difference-row-index.json"
+  },
+  "project_id": "47fd921e-e25a-4a2e-8e53-0f7210268fe5",
+  "record_id": "11b8b30a-13ef-4562-9219-5152713fca94",
+  "record_type": "evidence_closure_audit",
+  "schema_version": 1
+}

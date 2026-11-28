@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "import-library",
+    "EconCSLib",
+    "--project",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\project-with-dataset.json"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "project_id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+    "library_id": "library:c5b11bbdc588227e80da5c2646663a4ad12bbc2b5a358e1db3b873f119960586",
+    "library_node_id": "abe2269e-b22e-592c-bc5b-8c4c0e17da71",
+    "declarations": 2175,
+    "snapshot_id": "151e4e00-7a9e-5003-837f-1044d7626044",
+    "already_present": true,
+    "evidence_level": "static_indexed",
+    "formal_verification": false
+  }
+}

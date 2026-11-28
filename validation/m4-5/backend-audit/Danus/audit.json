@@ -1,0 +1,43 @@
+{
+  "repository_url": "https://github.com/frenzymath/Danus.git",
+  "default_branch": "codex",
+  "commit_hash": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "local_clone_present": false,
+  "installed": false,
+  "sources": [
+    {
+      "repository_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/LICENSE",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Danus\\LICENSE",
+      "sha256": "d51dbb6676bff13e23abd800608ec96bd6e637fd5b5194ef9ea8d848416d8ef3"
+    },
+    {
+      "repository_path": "README.md",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/README.md",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Danus\\README.md",
+      "sha256": "24abd1150deb8b94db7d65c3c8fc80f82d033d6472ac8c89833ad9fd4367a046"
+    },
+    {
+      "repository_path": "danus/orchestration/__main__.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/danus/orchestration/__main__.py",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Danus\\danus\\orchestration\\__main__.py",
+      "sha256": "1e02c6e8e03ecd73e3a596de9344d0f99aa6c9eaeccd16e6b2497bdb0da64654"
+    },
+    {
+      "repository_path": "danus/orchestration/cli.py",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/danus/orchestration/cli.py",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Danus\\danus\\orchestration\\cli.py",
+      "sha256": "181934bdfc6ee50414716cf811b8f95a42edb4de2135d1e62d3bdf5fc3c1c62a"
+    },
+    {
+      "repository_path": "pyproject.toml",
+      "url": "https://raw.githubusercontent.com/frenzymath/Danus/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/pyproject.toml",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\backend-audit\\Danus\\pyproject.toml",
+      "sha256": "3d884d87bf27af2ac6c5a5a8ebfb549801bd9267f2210286ea9f8ea7ce127e85"
+    }
+  ],
+  "relevant_tree_paths": [
+    "danus/orchestration/cli.py",
+    "danus/orchestration/__main__.py"
+  ]
+}

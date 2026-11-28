@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\validation\m4-5\check_cli.py", line 36, in <module>
+    run('old-csv-workflow-help',['-m','or_discovery.research_cli','--help'])
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\validation\m4-5\check_cli.py", line 21, in run
+    assert item['passed'],item
+           ~~~~^^^^^^^^^^
+AssertionError: {'name': 'old-csv-workflow-help', 'command': ['C:\\Users\\Administrator\\Documents\\ChatGPT\\�Է���\\.venv\\Scripts\\python.exe', '-m', 'or_discovery.research_cli', '--help'], 'exit_code': 1, 'expected_exit_code': 0, 'passed': False, 'log_path': 'C:\\Users\\Administrator\\Documents\\ChatGPT\\�Է���\\validation\\m4-5\\cli-final\\old-csv-workflow-help.log'}

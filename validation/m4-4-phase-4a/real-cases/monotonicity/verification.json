@@ -1,0 +1,9 @@
+{
+  "record_id": "61cc865f-53ca-4414-a241-17b434ff94e1",
+  "search_status": "witness_validated",
+  "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\real-cases\\monotonicity\\search-runs\\61cc865f-53ca-4414-a241-17b434ff94e1.json",
+  "run_file_sha256": "0e52b4f1f19345c48821e8f4bb5b0e879d9ba1df6c53ae32567aa9ab3260462e",
+  "witnesses_found": 1,
+  "witnesses_validated": 1,
+  "formal_verification": false
+}

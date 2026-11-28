@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\m4-5\inspect_remote.py", line 40, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\m4-5\inspect_remote.py", line 22, in main
+    repo=json.loads(fetch(base)); branch=repo['default_branch']; commit=json.loads(fetch(base+'/commits/'+branch))['sha']
+                    ^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\m4-5\inspect_remote.py", line 14, in fetch
+    with urlopen(request,timeout=25) as response: data=response.read(2*1024*1024+1)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: rate limit exceeded

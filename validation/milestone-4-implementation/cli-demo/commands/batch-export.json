@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.experiments",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "export-batch",
+    "0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1",
+    "--output",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "batch_id": "0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1",
+    "output": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\batch-export",
+    "completed_exports": 9,
+    "failed_cases": 0
+  }
+}

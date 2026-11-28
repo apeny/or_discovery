@@ -1,0 +1,49 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "add-node",
+    "--file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\inputs\\node-5.json",
+    "--project-id",
+    "4869d9a3-6856-4465-9d93-cc24c6c736bf"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "schema_version": 1,
+    "record_type": "graph_node",
+    "project_id": "4869d9a3-6856-4465-9d93-cc24c6c736bf",
+    "node_type": "Conjecture",
+    "title": "Validation-only candidate: future demand means may be stable",
+    "sources": [
+      {
+        "source_id": "validation:technical-note",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\associated-note.md",
+        "sha256": "70a4fcb91e12c2152ada1f15a5211ad2783a47ab78759007f8f1d3be77158492",
+        "repository_url": "unknown",
+        "commit_hash": "unknown",
+        "locator": "local technical validation note; not a publication",
+        "license": "unknown",
+        "source_url": "unknown"
+      }
+    ],
+    "evidence_level": "source_declared",
+    "content": "",
+    "domain": [
+      "inventory-management"
+    ],
+    "proof_status": "not-applicable",
+    "snapshot_id": null,
+    "metadata": {
+      "validation_fixture": true,
+      "not_an_established_theorem": true
+    },
+    "id": "5b061c5d-cf85-4aad-a52e-0924ecf6eb94",
+    "created_at": "2026-11-26T12:34:09.258241+00:00"
+  }
+}

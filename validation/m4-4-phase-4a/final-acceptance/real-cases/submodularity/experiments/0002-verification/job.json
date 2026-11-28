@@ -1,0 +1,62 @@
+{
+  "configuration": {
+    "capacity": 1,
+    "horizon": 3,
+    "initial_inventory": [
+      0,
+      0
+    ],
+    "order_cost": [
+      0.1,
+      0.1
+    ],
+    "holding_cost": [
+      1.0,
+      1.0
+    ],
+    "lost_sales_cost": [
+      4.0,
+      2.0
+    ],
+    "terminal_inventory_cost": [
+      0.0,
+      0.0
+    ],
+    "demand": [
+      {
+        "family": "binomial",
+        "n": 2,
+        "p": 0.5
+      },
+      {
+        "family": "binomial",
+        "n": 2,
+        "p": 0.5
+      }
+    ]
+  },
+  "solver_config": {
+    "numerical_tolerance": 1e-09,
+    "max_horizon": 30,
+    "max_states_per_period": 5000,
+    "max_total_states": 20000,
+    "max_actions_per_state": 1000,
+    "max_outcomes_per_action": 256,
+    "max_transition_evaluations": 200000,
+    "algorithm": "finite-horizon-backward-induction",
+    "solver_version": "1.0.0",
+    "tie_break": "lexicographic-strict-minimum",
+    "random_sampling": false,
+    "probability_roundoff_normalization_tolerance": 1e-12
+  },
+  "project_snapshot": {
+    "schema_version": 1,
+    "id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "name": "M4 双产品库存数值研究",
+    "description": "Finite-support DP validation with explicitly configured demand; not inferred from compatibility CSV data.",
+    "created_at": "2026-11-26T15:15:02.950151+00:00",
+    "datasets": []
+  },
+  "random_seed": null,
+  "need_actions": null
+}

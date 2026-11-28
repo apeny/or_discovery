@@ -1,0 +1,23 @@
+{
+  "label": "existing-output",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures.generation",
+    "run",
+    "--registry",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\registry.sqlite3",
+    "--bundle",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json",
+    "--pattern",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\monotonicity\\patterns\\45aa81b6-01f9-43a3-8b91-4071fa369fa7.json",
+    "--output-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\repeat",
+    "--question",
+    "请从明确的有限库存数值证据提出未证明的结构化猜想，保留全部已知冲突和不确定性。"
+  ],
+  "returncode": 2,
+  "expected": 2,
+  "stdout": "",
+  "stderr": "error: Phase 2 request or immutable storage validation failed; no real API was called.\n"
+}

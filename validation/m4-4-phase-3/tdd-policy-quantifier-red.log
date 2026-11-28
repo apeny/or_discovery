@@ -1,0 +1,17 @@
+test_existential_policy_wording_does_not_match_all_epsilon_action_pairs (tests.test_conjecture_review_guards.ReviewGuardTests.test_existential_policy_wording_does_not_match_all_epsilon_action_pairs) ... FAIL
+
+======================================================================
+FAIL: test_existential_policy_wording_does_not_match_all_epsilon_action_pairs (tests.test_conjecture_review_guards.ReviewGuardTests.test_existential_policy_wording_does_not_match_all_epsilon_action_pairs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_review_guards.py", line 127, in test_existential_policy_wording_does_not_match_all_epsilon_action_pairs
+    self.assertEqual(result['report']['payload']['checks']['mathematical_expression']['status'],'fail')
+AssertionError: 'inconclusive' != 'fail'
+- inconclusive
++ fail
+
+
+----------------------------------------------------------------------
+Ran 1 test in 3.538s
+
+FAILED (failures=1)

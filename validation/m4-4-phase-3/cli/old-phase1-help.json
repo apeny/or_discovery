@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "--help"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "usage: python -m or_discovery.conjectures [-h] {evidence,patterns} ...\n\nM4.4 Phase 1: read-only evidence closure and deterministic finite-evidence\npatterns\n\npositional arguments:\n  {evidence,patterns}\n    evidence           inspect, close and verify explicitly selected numerical\n                       sources\n    patterns           deterministic finite-evidence pattern mining\n\noptions:\n  -h, --help           show this help message and exit\n",
+  "stderr": ""
+}

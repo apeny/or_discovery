@@ -1,0 +1,19 @@
+test_blocking_critic_prevents_handoff (tests.test_proof_readiness.ProofReadinessTests.test_blocking_critic_prevents_handoff) ... ok
+test_candidate_hash_cross_project_and_superseded_approval_are_rejected (tests.test_proof_readiness.ProofReadinessTests.test_candidate_hash_cross_project_and_superseded_approval_are_rejected) ... ok
+test_conflict_incomplete_inconclusive_and_zero_coverage_are_blocked (tests.test_proof_readiness.ProofReadinessTests.test_conflict_incomplete_inconclusive_and_zero_coverage_are_blocked) ... ok
+test_fixture_requires_explicit_test_acknowledgment (tests.test_proof_readiness.ProofReadinessTests.test_fixture_requires_explicit_test_acknowledgment) ... ok
+test_missing_proof_approval_and_testing_only_do_not_authorize (tests.test_proof_readiness.ProofReadinessTests.test_missing_proof_approval_and_testing_only_do_not_authorize) ... ok
+test_stale_evidence_is_not_ready (tests.test_proof_readiness.ProofReadinessTests.test_stale_evidence_is_not_ready) ... ok
+test_valid_isolated_handoff_is_ready_without_changing_source (tests.test_proof_readiness.ProofReadinessTests.test_valid_isolated_handoff_is_ready_without_changing_source) ... ok
+test_backend_rejects_tainted_observation_and_unknown_ast (tests.test_proof_obligations.ProofObligationTests.test_backend_rejects_tainted_observation_and_unknown_ast) ... ok
+test_dimension_errors_and_unknown_functions_fail_closed (tests.test_proof_obligations.ProofObligationTests.test_dimension_errors_and_unknown_functions_fail_closed) ... ok
+test_exact_rational_is_not_a_float (tests.test_proof_obligations.ProofObligationTests.test_exact_rational_is_not_a_float) ... ok
+test_forall_exists_and_nested_order_are_retained (tests.test_proof_obligations.ProofObligationTests.test_forall_exists_and_nested_order_are_retained) ... ok
+test_implication_is_not_dropped (tests.test_proof_obligations.ProofObligationTests.test_implication_is_not_dropped) ... ok
+test_ir_preserves_ast_quantifiers_sources_and_candidate_hash (tests.test_proof_obligations.ProofObligationTests.test_ir_preserves_ast_quantifiers_sources_and_candidate_hash) ... ok
+test_nat_subtraction_is_integer_subtraction (tests.test_proof_obligations.ProofObligationTests.test_nat_subtraction_is_integer_subtraction) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 18.354s
+
+OK

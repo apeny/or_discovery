@@ -1,0 +1,38 @@
+test_categorical_roundoff_normalization_is_idempotent (tests.test_optimization_model.OptimizationModelTests.test_categorical_roundoff_normalization_is_idempotent) ... FAIL
+test_terminal_cost_overflow_is_an_explicit_validation_error (tests.test_optimization_model.OptimizationModelTests.test_terminal_cost_overflow_is_an_explicit_validation_error) ... ERROR
+test_completed_record_cannot_claim_violated_solver_limits (tests.test_experiment_records.ExperimentRecordTests.test_completed_record_cannot_claim_violated_solver_limits) ... FAIL
+
+======================================================================
+ERROR: test_terminal_cost_overflow_is_an_explicit_validation_error (tests.test_optimization_model.OptimizationModelTests.test_terminal_cost_overflow_is_an_explicit_validation_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_optimization_model.py", line 95, in test_terminal_cost_overflow_is_an_explicit_validation_error
+    model.terminal_cost((1, 1))
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\optimization\inventory.py", line 106, in terminal_cost
+    return number(math.fsum(self.parameters.terminal_inventory_cost[i] * state[i] for i in range(2)), "terminal cost")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OverflowError: intermediate overflow in fsum
+
+======================================================================
+FAIL: test_categorical_roundoff_normalization_is_idempotent (tests.test_optimization_model.OptimizationModelTests.test_categorical_roundoff_normalization_is_idempotent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_optimization_model.py", line 88, in test_categorical_roundoff_normalization_is_idempotent
+    self.assertEqual(FiniteDemand.from_spec(law.to_spec()).to_dict(), law.to_dict())
+AssertionError: {'spe[63 chars]2071438], [1, 0.13026763541880035], [2, 0.0904[313 chars]57]]} != {'spe[63 chars]207144], [1, 0.13026763541880038], [2, 0.09048[317 chars]76]]}
+Diff is 2578 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_completed_record_cannot_claim_violated_solver_limits (tests.test_experiment_records.ExperimentRecordTests.test_completed_record_cannot_claim_violated_solver_limits)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_experiment_records.py", line 154, in test_completed_record_cannot_claim_violated_solver_limits
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.122s
+
+FAILED (failures=2, errors=1)
+

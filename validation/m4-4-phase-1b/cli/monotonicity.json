@@ -1,0 +1,18 @@
+{
+  "label": "monotonicity",
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "patterns",
+    "mine",
+    "--bundle",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json",
+    "--output-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\real-cases\\monotonicity"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "{\n  \"status\": \"passed\",\n  \"pattern_count\": 1,\n  \"evidence_status_counts\": {\n    \"observed_support\": 0,\n    \"observed_conflict\": 1,\n    \"mixed\": 0,\n    \"inconclusive\": 0\n  },\n  \"patterns\": [\n    {\n      \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-1b\\\\real-cases\\\\monotonicity\\\\patterns\\\\45aa81b6-01f9-43a3-8b91-4071fa369fa7.json\",\n      \"content_sha256\": \"488b59d943288ef231c89033d87bfa280af648b2826d27a7d5dd6cd1b03857da\",\n      \"pattern_fingerprint\": \"62d518a7f955a3e3a10a2091e340c406681758a8c888026399474af8b995a692\"\n    }\n  ],\n  \"bundle_ref\": {\n    \"record_type\": \"evidence_bundle\",\n    \"record_id\": \"9d271f42-799e-454c-a950-0086f429647e\",\n    \"content_sha256\": \"b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b\"\n  },\n  \"miner_version\": \"1.0.0\",\n  \"miner_source_hash\": \"4e09f7a626ab0c75fec345f650e74e4527b397f3acafba08a78cc860ab116ecc\",\n  \"unsupported\": [],\n  \"issues\": [],\n  \"evidence_level\": \"experimentally_observed\",\n  \"formal_verification\": false\n}\n",
+  "stderr": ""
+}

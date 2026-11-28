@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.research",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\absent.env",
+    "run",
+    "examples/sample.csv",
+    "--question",
+    "collision check",
+    "--output",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\legacy-csv.json"
+  ],
+  "returncode": 2,
+  "stderr": "error: refusing to overwrite existing research record: C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\legacy-csv.json\n",
+  "output": ""
+}

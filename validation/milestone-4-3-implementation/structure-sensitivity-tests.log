@@ -1,0 +1,32 @@
+test_finite_sample_status_boundary_does_not_claim_interval (test_discovery_structure_sensitivity.KnownParameterSensitivityTests.test_finite_sample_status_boundary_does_not_claim_interval) ... ok
+test_inconclusive_points_do_not_create_failure_boundary (test_discovery_structure_sensitivity.KnownParameterSensitivityTests.test_inconclusive_points_do_not_create_failure_boundary) ... ok
+test_initial_inventory_and_cost_component_axes_are_explicit (test_discovery_structure_sensitivity.KnownParameterSensitivityTests.test_initial_inventory_and_cost_component_axes_are_explicit) ... ERROR
+test_unlisted_cost_changes_are_incompatible (test_discovery_structure_sensitivity.KnownParameterSensitivityTests.test_unlisted_cost_changes_are_incompatible) ... ok
+test_action_analysis_from_another_source_is_rejected (test_discovery_structure_sensitivity.PolicyStructureTests.test_action_analysis_from_another_source_is_rejected) ... ok
+test_all_optimal_selections_and_existence_are_distinct (test_discovery_structure_sensitivity.PolicyStructureTests.test_all_optimal_selections_and_existence_are_distinct) ... ok
+test_known_cross_substitution_and_complement_signs (test_discovery_structure_sensitivity.PolicyStructureTests.test_known_cross_substitution_and_complement_signs) ... ok
+test_known_nonthreshold_policy_returns_full_action_witness (test_discovery_structure_sensitivity.PolicyStructureTests.test_known_nonthreshold_policy_returns_full_action_witness) ... ok
+test_known_unique_threshold_and_boundary (test_discovery_structure_sensitivity.PolicyStructureTests.test_known_unique_threshold_and_boundary) ... ok
+test_missing_policy_points_do_not_connect_regions (test_discovery_structure_sensitivity.PolicyStructureTests.test_missing_policy_points_do_not_connect_regions) ... ok
+test_mutating_action_analysis_is_detected (test_discovery_structure_sensitivity.PolicyStructureTests.test_mutating_action_analysis_is_detected) ... ok
+test_order_no_order_tie_is_inconclusive (test_discovery_structure_sensitivity.PolicyStructureTests.test_order_no_order_tie_is_inconclusive) ... ok
+
+======================================================================
+ERROR: test_initial_inventory_and_cost_component_axes_are_explicit (test_discovery_structure_sensitivity.KnownParameterSensitivityTests.test_initial_inventory_and_cost_component_axes_are_explicit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_discovery_structure_sensitivity.py", line 92, in test_initial_inventory_and_cost_component_axes_are_explicit
+    report = ParameterSensitivityAnalyzer(property_type="convexity").analyze([first, second], varying=("initial_inventory.0", "holding_cost.0"))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\discovery\sensitivity.py", line 53, in analyze
+    compatibility = PropertyDataExtractor.check_compatible(datasets, varying=axes)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\src\or_discovery\discovery\data.py", line 207, in check_compatible
+    raise IncompatibleExperiments("Experiments differ in conditions outside the explicitly varied axes (including costs, demand, project, code or precision).")
+or_discovery.discovery.data.IncompatibleExperiments: Experiments differ in conditions outside the explicitly varied axes (including costs, demand, project, code or precision).
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.168s
+
+FAILED (errors=1)
+

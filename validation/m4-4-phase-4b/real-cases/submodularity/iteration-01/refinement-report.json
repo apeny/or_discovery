@@ -1,0 +1,44 @@
+{
+  "content_sha256": "135c3e59745053b1082905c72b2deaafae9501b1130e302977710c1b13ec24e5",
+  "created_at": "2026-11-28T05:12:09.184180+00:00",
+  "payload": {
+    "analysis_ref": {
+      "content_sha256": "55dfc0bbca5177c792c60e28355f8edf7e9df2ef0cb3405ac4f9f91ec3ca613c",
+      "record_id": "a4ae8977-b5c6-476c-864d-e6a2f7c34c26",
+      "record_type": "counterexample_structure_analysis"
+    },
+    "critic_report_ref": null,
+    "error_code": "no_nonvacuous_model_condition",
+    "evidence_level": "experimentally_observed",
+    "formal_verification": false,
+    "generation_outcome_ref": null,
+    "human_approvals_created": 0,
+    "limitations": [
+      "A narrowed finite statement does not repair or prove the original claim.",
+      "Post-hoc structural conditions are hypotheses; no independent holdout or continuous parameter generalization.",
+      "Automatic regression is a bounded controller capability, not a human acceptance or proof-handoff authorization."
+    ],
+    "new_version": null,
+    "original_version": {
+      "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+      "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+      "version": 1
+    },
+    "refinement_ref": null,
+    "registry_commit_path": null,
+    "regression_run_path": null,
+    "regression_status": null,
+    "restrictions": [],
+    "retained_conflict_ref_ids": [
+      "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+      "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+    ],
+    "source_search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\search-runs\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json",
+    "status": "no_supported_refinement",
+    "witness_membership": []
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "3ccc807f-6edc-4298-9457-4656d1012d9f",
+  "record_type": "conjecture_refinement_report",
+  "schema_version": 1
+}

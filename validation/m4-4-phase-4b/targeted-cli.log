@@ -1,0 +1,8 @@
+test_run_show_verify_and_output_collision (tests.test_conjecture_refinement_cli.RefinementCLITests.test_run_show_verify_and_output_collision) ... ok
+test_analysis_retains_config_inequality_and_all_historical_conflicts (tests.test_conjecture_refinement.RefinementTests.test_analysis_retains_config_inequality_and_all_historical_conflicts) ... ok
+test_mock_proposal_flows_through_existing_critic_and_phase4a_search (tests.test_conjecture_refinement.RefinementTests.test_mock_proposal_flows_through_existing_critic_and_phase4a_search) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 22.403s
+
+OK

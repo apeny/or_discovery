@@ -1,0 +1,21 @@
+test_foreign_project_session_is_rejected (tests.test_experiment_integration.ExperimentIntegrationTests.test_foreign_project_session_is_rejected) ... ok
+test_graph_enriched_agent_reads_numerical_evidence_offline (tests.test_experiment_integration.ExperimentIntegrationTests.test_graph_enriched_agent_reads_numerical_evidence_offline) ... ok
+test_graph_links_model_algorithm_and_observed_experiment_only (tests.test_experiment_integration.ExperimentIntegrationTests.test_graph_links_model_algorithm_and_observed_experiment_only) ... ok
+test_linked_experiment_automatically_enters_frozen_agent_context (tests.test_experiment_integration.ExperimentIntegrationTests.test_linked_experiment_automatically_enters_frozen_agent_context) ... ok
+test_links_are_idempotent_and_preserve_original_record (tests.test_experiment_integration.ExperimentIntegrationTests.test_links_are_idempotent_and_preserve_original_record) ... ok
+test_numerical_record_links_to_existing_research_experiment_schema (tests.test_experiment_integration.ExperimentIntegrationTests.test_numerical_record_links_to_existing_research_experiment_schema) ... ok
+test_running_numerical_experiments_does_not_automatically_publish_knowledge (tests.test_experiment_integration.ExperimentIntegrationTests.test_running_numerical_experiments_does_not_automatically_publish_knowledge) ... ok
+test_unassociated_numerical_result_cannot_invent_project_ownership (tests.test_experiment_integration.ExperimentIntegrationTests.test_unassociated_numerical_result_cannot_invent_project_ownership) ... ok
+test_bad_input_and_unknown_ids_have_no_traceback (tests.test_experiment_cli.ExperimentCliTests.test_bad_input_and_unknown_ids_have_no_traceback) ... ok
+test_batch_show_compare_reproduce_and_export (tests.test_experiment_cli.ExperimentCliTests.test_batch_show_compare_reproduce_and_export) ... ok
+test_export_collision_is_reported_without_overwrite (tests.test_experiment_cli.ExperimentCliTests.test_export_collision_is_reported_without_overwrite) ... ok
+test_module_entrypoint_runs_from_another_directory_without_api (tests.test_experiment_cli.ExperimentCliTests.test_module_entrypoint_runs_from_another_directory_without_api) ... ok
+test_partial_batch_returns_nonzero_and_preserves_manifest (tests.test_experiment_cli.ExperimentCliTests.test_partial_batch_returns_nonzero_and_preserves_manifest) ... ok
+test_run_show_list_reproduce_and_export (tests.test_experiment_cli.ExperimentCliTests.test_run_show_list_reproduce_and_export) ... ok
+test_solver_limits_use_explicit_config_and_return_failure (tests.test_experiment_cli.ExperimentCliTests.test_solver_limits_use_explicit_config_and_return_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.422s
+
+OK
+

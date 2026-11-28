@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "-m",
+    "or_discovery.conjectures.search",
+    "verify",
+    "--run",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\real-cases\\submodularity\\search-runs\\426e56f3-02da-429a-ba50-5beaf648e8ea.json"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"valid\": true,\n  \"errors\": [],\n  \"formal_verification\": false,\n  \"search_status\": \"witness_validated\",\n  \"record_id\": \"426e56f3-02da-429a-ba50-5beaf648e8ea\",\n  \"checked_artifacts\": 15,\n  \"witnesses\": [\n    {\n      \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-4a\\\\real-cases\\\\submodularity\\\\witnesses\\\\eb95aca7-368a-4c70-8f01-fa914e7e56e0.json\",\n      \"file_sha256\": \"e6b6dee1abc23d67a5dc54149d199ed73bfb8a1d882ab5f34f978dd2e94adcd7\",\n      \"kind\": \"counterexample_witness\"\n    }\n  ],\n  \"interpretation\": \"Saved artifact integrity only; no new solve or mathematical proof.\"\n}\n",
+  "stderr": ""
+}

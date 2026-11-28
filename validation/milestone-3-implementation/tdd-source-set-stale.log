@@ -1,0 +1,18 @@
+test_newly_resolved_local_import_marks_snapshot_stale (tests.test_graph_library.GraphLibraryTests.test_newly_resolved_local_import_marks_snapshot_stale) ... FAIL
+
+======================================================================
+FAIL: test_newly_resolved_local_import_marks_snapshot_stale (tests.test_graph_library.GraphLibraryTests.test_newly_resolved_local_import_marks_snapshot_stale)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_graph_library.py", line 100, in test_newly_resolved_local_import_marks_snapshot_stale
+    self.assertEqual(state["status"], "stale")
+AssertionError: 'current' != 'stale'
+- current
++ stale
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.289s
+
+FAILED (failures=1)
+

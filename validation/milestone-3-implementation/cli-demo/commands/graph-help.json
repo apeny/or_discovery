@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-3-implementation\\cli-demo\\absent.env",
+    "graph",
+    "--db",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.or-discovery\\knowledge.sqlite3",
+    "--help"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": "usage: or-discovery graph [-h] [--db DB]\n                          {init,stats,list,search,show,neighbors,path,import-library,snapshots,check-snapshot,add-node,add-edge,ask}\n                          ...\n\npositional arguments:\n  {init,stats,list,search,show,neighbors,path,import-library,snapshots,check-snapshot,add-node,add-edge,ask}\n    init                create a NEW graph database\n    stats               count records and evidence categories for one project\n    list                list or filter bounded node results\n    search              list or filter bounded node results\n    show                show a node, optionally query its explicit typed links\n    neighbors           bounded sourced relationships and adjacent nodes\n    path                bounded simple paths; associations do not prove\n                        conclusions\n    import-library      pin an actual Lean index and link it to a project\n    snapshots           inspect immutable project/resource versions\n    check-snapshot      check pinned source hashes, index and registry\n                        metadata\n    add-node            append explicit sourced JSON; no automatic evidence\n                        promotion\n    add-edge            append explicit sourced JSON; no automatic evidence\n                        promotion\n    ask                 use the frozen ResearchAgent with optional graph\n                        context and critic\n\noptions:\n  -h, --help            show this help message and exit\n  --db DB\n"
+}

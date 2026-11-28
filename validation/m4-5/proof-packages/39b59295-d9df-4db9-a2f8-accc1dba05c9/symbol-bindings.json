@@ -1,0 +1,36 @@
+{
+  "proof_obligation_hash": "9380b746d3e0ed25ee56c3d4d6555a702d045600f720424615fa548ce04f7fff",
+  "functions": [],
+  "definitions": [
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Bool"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Rational"
+    }
+  ],
+  "type_map": {
+    "/expression": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Rational"
+      }
+    },
+    "/expression/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Rational"
+      }
+    }
+  }
+}

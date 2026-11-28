@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.discovery",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "counterexamples",
+    "0c63fea5-ace4-40f6-989e-dd7bab79eeee",
+    "--shrink"
+  ],
+  "returncode": 0,
+  "expected_returncode": 0,
+  "stdout": {
+    "property_id": "0c63fea5-ace4-40f6-989e-dd7bab79eeee",
+    "formal_verification": false,
+    "counterexample": null
+  },
+  "stderr": ""
+}

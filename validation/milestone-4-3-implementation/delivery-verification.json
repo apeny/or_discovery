@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "python_version": "3.12.9",
+  "venv_python": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+  "baseline_test_total": 318,
+  "final_test_total": 387,
+  "passed_tests": 385,
+  "skipped_tests": 2,
+  "new_tests": 69,
+  "preserved_baseline_files": 1299,
+  "modified_baseline_files": [],
+  "unexpected_files_in_frozen_m4": [],
+  "independently_audited_source_records": 45,
+  "complete_action_analysis_files": 48,
+  "independently_checked_action_states": 440,
+  "independently_checked_property_rows": 816,
+  "final_saved_reports": 183,
+  "base_study_status_counts": {
+    "holds_on_tested_domain": 66,
+    "inconclusive": 54,
+    "violated": 20
+  },
+  "actual_cli_commands": 31,
+  "extra_commands": [
+    {
+      "label": "violating-counterexamples",
+      "returncode": 0
+    },
+    {
+      "label": "violating-counterexample-shrink",
+      "returncode": 0
+    }
+  ],
+  "formal_verification": false,
+  "human_graph_approval_provided": false,
+  "unreviewed_graph_created": false,
+  "default_graph_sha256": "d3aa83d6c0a66f03e5a1dd9d8a2bbd340c21f17862ee896682ba837faa328b5d",
+  "file_manifest": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\created-files.json",
+  "earlier_demo_outputs": "cli-demo and cli-demo-final are retained intermediate evidence; cli-demo-accepted is authoritative",
+  "relocation_receipt": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\reproduction-relocation\\receipt.json"
+}

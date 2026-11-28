@@ -1,0 +1,428 @@
+{
+  "status": "passed",
+  "commands": [
+    {
+      "label": "numerical-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "frozen-console-help",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "single-run",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "single-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "numerical-list",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "single-reproduce",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "single-export",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "single-collision",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "export-collision",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "batch-nine-cases",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "batch-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "batch-compare",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "batch-export",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "batch-reproduce",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "partial-batch",
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "label": "research-session-create",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "explicit-link",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "link-again",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "numerical-graph-stats",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "numerical-graph-search",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "linked-research-experiments",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "original-agent-ask",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "graph-agent-ask",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "research-history",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "old-csv-run",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "old-csv-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-list",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-show",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "library-retrieve",
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "label": "frozen-graph-stats",
+      "returncode": 0,
+      "expected": 0
+    }
+  ],
+  "checks": {
+    "numerical-help exit": true,
+    "frozen-console-help exit": true,
+    "single-run exit": true,
+    "two-period hand value": true,
+    "first optimal order": true,
+    "all value and policy rows saved": true,
+    "Git revision not fabricated": true,
+    "seed unused and formal verification false": true,
+    "single-show exit": true,
+    "reopen exact full record": true,
+    "numerical-list exit": true,
+    "single-reproduce exit": true,
+    "independent single recomputation": true,
+    "single-export exit": true,
+    "CSV full value function including terminal": true,
+    "single-collision exit": true,
+    "record collision preserves original bytes": true,
+    "export-collision exit": true,
+    "export collision preserves bytes": true,
+    "batch-nine-cases exit": true,
+    "nine parameter combinations completed": true,
+    "batch-show exit": true,
+    "batch-compare exit": true,
+    "three capacities and three demand families compared": true,
+    "batch-export exit": true,
+    "all nine full tables exported": true,
+    "batch-reproduce exit": true,
+    "all nine independent batch recomputations match": true,
+    "partial-batch exit": true,
+    "failed solver case is not fabricated as completed": true,
+    "research-session-create exit": true,
+    "explicit-link exit": true,
+    "link-again exit": true,
+    "associations are idempotent": true,
+    "numerical-graph-stats exit": true,
+    "model algorithm experiment only, no theorem or conjecture": true,
+    "numerical-graph-search exit": true,
+    "linked-research-experiments exit": true,
+    "original-agent-ask exit": true,
+    "original Agent restores numerical summary": true,
+    "graph-agent-ask exit": true,
+    "graph Agent uses observed numerical evidence": true,
+    "old multi-turn session continues": true,
+    "research-history exit": true,
+    "old-csv-run exit": true,
+    "old-csv-show exit": true,
+    "frozen CSV v1 contract": true,
+    "library-list exit": true,
+    "library-show exit": true,
+    "library-retrieve exit": true,
+    "Lean execution stays disabled": true,
+    "frozen-graph-stats exit": true,
+    "frozen default graph bytes unchanged": true,
+    "original project manifest unchanged": true
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "project_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\project.json",
+  "run_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+  "single_experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+  "single_expected_cost": 2.95,
+  "single_model_hash": "7d5440c5e0be7e31927fe56bacc4b2c49c4c02a414d8605c333f1347b704385f",
+  "source_tree_hash": "7824ab7f1dedae6898589e6e547c2ecfa9537371fc037d2dd95ca8657e1d9b04",
+  "code_revision": "unknown",
+  "single_reproduction": {
+    "original_experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+    "experiment_id": "fa893425-ff87-4108-92e9-a6f69709335f",
+    "matches": true,
+    "same_reachable_states": true,
+    "same_policy": true,
+    "max_absolute_value_difference": 0.0,
+    "numerical_tolerance": 1e-09,
+    "same_code_fingerprint": true,
+    "code_change_override": false,
+    "formal_verification": false
+  },
+  "batch_id": "0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1",
+  "batch_cases": [
+    {
+      "experiment_id": "dcc393e8-c356-48bb-8f27-3f82ddcff955",
+      "capacity": 0,
+      "horizon": 3,
+      "demand_1_family": "deterministic",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 18.0,
+      "model_hash": "559e4f1408983d3d95bb09e83749b96c155545038312e33a7f3cf60744cb664a"
+    },
+    {
+      "experiment_id": "a8a932bb-d441-49bf-b213-e938a14f65d1",
+      "capacity": 0,
+      "horizon": 3,
+      "demand_1_family": "binomial",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 18.0,
+      "model_hash": "abd4583d4fadf9a0656cff9c45b5e42920526e80ec34e0a1b7de7afbcd55d4c2"
+    },
+    {
+      "experiment_id": "0f4173ff-cf17-4e39-9ec7-ef1352d50f66",
+      "capacity": 0,
+      "horizon": 3,
+      "demand_1_family": "uniform",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 18.0,
+      "model_hash": "7dbbb5f395f954a7983196f2942f8e5df7b7756de637ebdc71ed461e1a558a3c"
+    },
+    {
+      "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+      "capacity": 1,
+      "horizon": 3,
+      "demand_1_family": "deterministic",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 6.300000000000001,
+      "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+    },
+    {
+      "experiment_id": "93f43387-37c6-4c05-bca6-2a3d1107160e",
+      "capacity": 1,
+      "horizon": 3,
+      "demand_1_family": "binomial",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 9.3625,
+      "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+    },
+    {
+      "experiment_id": "3ffaad43-4d04-4d4b-b69c-0f3a7be68cbd",
+      "capacity": 1,
+      "horizon": 3,
+      "demand_1_family": "uniform",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 10.378703703703701,
+      "model_hash": "19a4d67a5582cff149d7f2a8632fab0e889f3a463d784c839d4b64160a3aefe8"
+    },
+    {
+      "experiment_id": "c9c307df-19b9-4fca-ae7c-0e136b65770a",
+      "capacity": 2,
+      "horizon": 3,
+      "demand_1_family": "deterministic",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 2.8000000000000003,
+      "model_hash": "dab95d5e349a2d22069c5f5155b7fb504cc56852011f857964e6e61fb2f9f77c"
+    },
+    {
+      "experiment_id": "0b0725f2-5d2c-4016-bc68-60b2ea56f070",
+      "capacity": 2,
+      "horizon": 3,
+      "demand_1_family": "binomial",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 6.311328125,
+      "model_hash": "6a8d2d5a141370932d7c9c6d90d004dc1d78fdaa8821f6e3b2a29de927e71a7d"
+    },
+    {
+      "experiment_id": "a29aa6e2-ad5b-4f66-bf19-2d6cf5a42666",
+      "capacity": 2,
+      "horizon": 3,
+      "demand_1_family": "uniform",
+      "demand_2_family": "binomial",
+      "initial_expected_cost": 7.062499999999999,
+      "model_hash": "3f08778d1de1bbf1648d2379137c772e177828454e034014ca1db0fbcc108d3b"
+    }
+  ],
+  "batch_reproduction": {
+    "original_batch_id": "0a7c6307-acfc-4b4c-a3eb-6c9c0e5936c1",
+    "batch_id": "f700fd91-250f-4091-b15f-924bff8818e5",
+    "matches": true,
+    "cases": [
+      {
+        "index": 0,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 1,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 2,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 3,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 4,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 5,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 6,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 7,
+        "matches": true,
+        "status": "completed"
+      },
+      {
+        "index": 8,
+        "matches": true,
+        "status": "completed"
+      }
+    ],
+    "same_code_fingerprint": true,
+    "code_change_override": false,
+    "formal_verification": false
+  },
+  "partial_batch_id": "52097c02-b087-4bf5-b1e4-34323a4b1872",
+  "session_id": "5ddbe298-108d-4420-b086-30418f0747a3",
+  "memory_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory",
+  "knowledge_graph": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-knowledge.sqlite3",
+  "graph_stats": {
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "nodes": 3,
+    "edges": 2,
+    "node_types": {
+      "Algorithm": 1,
+      "Experiment": 1,
+      "MathematicalModel": 1
+    },
+    "relations": {
+      "tested_by": 2
+    },
+    "evidence_levels": {
+      "experimentally_observed": 1,
+      "source_declared": 2
+    },
+    "snapshots": 0,
+    "formally_verified": 0,
+    "relationships_are_proofs": false
+  },
+  "link": {
+    "experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+    "formal_verification": false,
+    "research": {
+      "schema_version": 1,
+      "record_type": "optimization_association",
+      "experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "source_artifact_sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+      "created_at": "2026-11-26T15:15:07.335088+00:00",
+      "formal_verification": false,
+      "already_present": false,
+      "session_id": "5ddbe298-108d-4420-b086-30418f0747a3",
+      "research_experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+      "memory_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory"
+    },
+    "graph": {
+      "schema_version": 1,
+      "record_type": "optimization_association",
+      "experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "source_artifact_sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+      "created_at": "2026-11-26T15:15:07.517356+00:00",
+      "formal_verification": false,
+      "already_present": false,
+      "graph_database": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-knowledge.sqlite3",
+      "model_node_id": "ae8b9c12-f144-5bda-b436-04b16fbd094a",
+      "algorithm_node_id": "d1615586-48cf-5db8-acf5-cb7822377cb9",
+      "experiment_node_id": "0be77bde-0025-58cd-919e-36f211caff3f"
+    }
+  },
+  "external_network_calls": 0,
+  "formal_verification": false,
+  "scope": "Only M4.1 and M4.2. No Conjecture Generator; demand comes from explicit finite model configuration."
+}

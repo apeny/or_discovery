@@ -1,0 +1,18 @@
+test_contains_imports_and_lexical_definition_references (tests.test_graph_library.GraphLibraryTests.test_contains_imports_and_lexical_definition_references) ... ok
+test_import_is_transactional_if_an_edge_cannot_be_inserted (tests.test_graph_library.GraphLibraryTests.test_import_is_transactional_if_an_edge_cannot_be_inserted) ... ok
+test_lean_import_has_all_real_declaration_fields (tests.test_graph_library.GraphLibraryTests.test_lean_import_has_all_real_declaration_fields) ... ok
+test_new_version_is_appended_without_replacing_old_nodes (tests.test_graph_library.GraphLibraryTests.test_new_version_is_appended_without_replacing_old_nodes) ... ok
+test_placeholder_keeps_source_declaration_status (tests.test_graph_library.GraphLibraryTests.test_placeholder_keeps_source_declaration_status) ... ok
+test_project_library_associations_do_not_cross_projects (tests.test_graph_library.GraphLibraryTests.test_project_library_associations_do_not_cross_projects) ... ok
+test_real_econcslib_imports_all_2175_declarations_without_execution (tests.test_graph_library.GraphLibraryTests.test_real_econcslib_imports_all_2175_declarations_without_execution) ... ok
+test_repeat_import_is_idempotent_and_preserves_snapshot (tests.test_graph_library.GraphLibraryTests.test_repeat_import_is_idempotent_and_preserves_snapshot) ... ok
+test_saved_export_is_validated_against_real_index (tests.test_graph_library.GraphLibraryTests.test_saved_export_is_validated_against_real_index) ... ok
+test_snapshot_detects_changed_missing_and_registry_metadata (tests.test_graph_library.GraphLibraryTests.test_snapshot_detects_changed_missing_and_registry_metadata) ... ok
+test_tampered_export_cannot_invent_verification_or_statements (tests.test_graph_library.GraphLibraryTests.test_tampered_export_cannot_invent_verification_or_statements) ... ok
+test_unknown_license_stays_unknown_and_does_not_grant_reuse (tests.test_graph_library.GraphLibraryTests.test_unknown_license_stays_unknown_and_does_not_grant_reuse) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 12.201s
+
+OK
+

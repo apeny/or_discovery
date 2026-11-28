@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checked_existing_files": 2274,
+  "unchanged_files": 2273,
+  "allowed_incremental_changes": [
+    {
+      "path": "src/or_discovery/conjectures/cli.py",
+      "before_sha256": "dc6fb2f06e205626ee6e8d131f6d2907f99812f5d3ac471585bd160f33ab28c0",
+      "after_sha256": "e0aebdffe2394ad49f545aa319803f7e8f09e240499a7632e9dd0a11253471fa"
+    }
+  ],
+  "unexpected_changes": [],
+  "missing_files": [],
+  "cli_backup": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\cli.py.before",
+  "cli_patch": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1b\\cli.patch",
+  "scope": "Explicit Phase 1A baseline and new-file manifests, including five Phase 0 documents, existing business code, tests, stored records and reference assets. No whole-repository discovery; private config/venv/cache/independent archives were excluded by the original manifests."
+}

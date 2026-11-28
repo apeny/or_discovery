@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\absent.env",
+    "agent",
+    "--memory",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\memory",
+    "experiment-add",
+    "ede4925f-1720-4640-92a7-1d6429844563",
+    "--file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\experiment-input.json"
+  ],
+  "returncode": 2,
+  "stderr": "error: refusing to overwrite existing output: C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\memory\\sessions\\ede4925f-1720-4640-92a7-1d6429844563\\experiments\\0ebd14cb-bd51-4a17-8abf-5e5a83dfb09d.json\n",
+  "output": ""
+}

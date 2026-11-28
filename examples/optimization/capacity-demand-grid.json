@@ -1,0 +1,8 @@
+{
+  "capacity": [0, 1, 2],
+  "demand.0": [
+    {"family": "deterministic", "value": 1},
+    {"family": "binomial", "n": 2, "p": 0.5},
+    {"family": "uniform", "low": 0, "high": 2}
+  ]
+}

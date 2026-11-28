@@ -1,0 +1,1896 @@
+{
+  "schema_version": 1,
+  "record_type": "optimal_action_set_analysis",
+  "formal_verification": false,
+  "analysis_id": "0f8fd378-3dfe-4132-b9e3-b73ef2a4cd6f",
+  "experiment_id": "d55a59d8-6244-475c-98c1-d0963d85263a",
+  "model_hash": "6a8d2d5a141370932d7c9c6d90d004dc1d78fdaa8821f6e3b2a29de927e71a7d",
+  "source_data_hash": "322cc891aabb7c93d1022cd400c6db167af1deed05bf83b6c6c82c889320824f",
+  "tolerance": 1e-09,
+  "rows": [
+    {
+      "period": 0,
+      "state": [
+        0,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 10.284375
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 9.0390625
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 9.259375
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 7.5390625
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 6.311328125
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 7.1734375
+        }
+      ],
+      "minimum_q_value": 6.311328125,
+      "strict_optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.8621093750000002,
+      "next_distinct_gap": 0.8621093750000002,
+      "numerical_suboptimal_gap": 0.8621093750000002,
+      "stored_value": 6.311328125,
+      "stored_action": [
+        1,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 1,
+      "state": [
+        0,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 8.2
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 6.9875
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 7.2749999999999995
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 5.4875
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 4.284375
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 5.1875
+        }
+      ],
+      "minimum_q_value": 4.284375,
+      "strict_optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.9031250000000002,
+      "next_distinct_gap": 0.9031250000000002,
+      "numerical_suboptimal_gap": 0.9031250000000002,
+      "stored_value": 4.284375,
+      "stored_action": [
+        1,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 1,
+      "state": [
+        0,
+        1
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 6.887499999999999
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 7.175
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 8.5875
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 4.184375
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 4.490625
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 3.903125
+        }
+      ],
+      "minimum_q_value": 3.903125,
+      "strict_optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.28125,
+      "next_distinct_gap": 0.28125,
+      "numerical_suboptimal_gap": 0.28125,
+      "stored_value": 3.903125,
+      "stored_action": [
+        2,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 1,
+      "state": [
+        0,
+        2
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 7.074999999999999
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 8.4875
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 10.4
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 4.390625
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 5.8125
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 4.1468750000000005
+        }
+      ],
+      "minimum_q_value": 4.1468750000000005,
+      "strict_optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.24374999999999947,
+      "next_distinct_gap": 0.24374999999999947,
+      "numerical_suboptimal_gap": 0.24374999999999947,
+      "stored_value": 4.1468750000000005,
+      "stored_action": [
+        2,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 1,
+      "state": [
+        1,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 5.387499999999999
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 4.184375
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 4.4906250000000005
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 5.0875
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 3.903125
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 6.325000000000001
+        }
+      ],
+      "minimum_q_value": 3.903125,
+      "strict_optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.28125,
+      "next_distinct_gap": 0.28125,
+      "numerical_suboptimal_gap": 0.28125,
+      "stored_value": 3.903125,
+      "stored_action": [
+        1,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 1,
+      "state": [
+        1,
+        1
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 4.084375
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 4.390625
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 5.8125
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 3.803125
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 4.1468750000000005
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 5.050000000000001
+        }
+      ],
+      "minimum_q_value": 3.803125,
+      "strict_optimal_actions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.28124999999999956,
+      "next_distinct_gap": 0.28124999999999956,
+      "numerical_suboptimal_gap": 0.28124999999999956,
+      "stored_value": 3.803125,
+      "stored_action": [
+        1,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 1,
+      "state": [
+        2,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 4.9875
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 3.803125
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 4.1468750000000005
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 6.225
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 5.050000000000001
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 8.05
+        }
+      ],
+      "minimum_q_value": 3.803125,
+      "strict_optimal_actions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.34375000000000044,
+      "next_distinct_gap": 0.34375000000000044,
+      "numerical_suboptimal_gap": 0.34375000000000044,
+      "stored_value": 3.803125,
+      "stored_action": [
+        0,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        0,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 6.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 4.85
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 5.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 3.35
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 2.1999999999999997
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 3.2
+        }
+      ],
+      "minimum_q_value": 2.1999999999999997,
+      "strict_optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 1.0000000000000004,
+      "next_distinct_gap": 1.0000000000000004,
+      "numerical_suboptimal_gap": 1.0000000000000004,
+      "stored_value": 2.1999999999999997,
+      "stored_action": [
+        1,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        0,
+        1
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 4.75
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 5.1
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 6.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 2.1
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 2.4499999999999997
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 1.9500000000000002
+        }
+      ],
+      "minimum_q_value": 1.9500000000000002,
+      "strict_optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.1499999999999999,
+      "next_distinct_gap": 0.1499999999999999,
+      "numerical_suboptimal_gap": 0.1499999999999999,
+      "stored_value": 1.9500000000000002,
+      "stored_action": [
+        2,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        0,
+        2
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 5.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 6.1
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 7.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 2.35
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 3.45
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 2.2
+        }
+      ],
+      "minimum_q_value": 2.2,
+      "strict_optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.1499999999999999,
+      "next_distinct_gap": 0.1499999999999999,
+      "numerical_suboptimal_gap": 0.1499999999999999,
+      "stored_value": 2.2,
+      "stored_action": [
+        2,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        0,
+        3
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 6.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 7.1
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 8.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 3.35
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 4.45
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 3.2
+        }
+      ],
+      "minimum_q_value": 3.2,
+      "strict_optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.1499999999999999,
+      "next_distinct_gap": 0.1499999999999999,
+      "numerical_suboptimal_gap": 0.1499999999999999,
+      "stored_value": 3.2,
+      "stored_action": [
+        2,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        0,
+        4
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 7.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 8.1
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 9.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 4.35
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 5.449999999999999
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 4.2
+        }
+      ],
+      "minimum_q_value": 4.2,
+      "strict_optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          2,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.14999999999999947,
+      "next_distinct_gap": 0.14999999999999947,
+      "numerical_suboptimal_gap": 0.14999999999999947,
+      "stored_value": 4.2,
+      "stored_action": [
+        2,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        1,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 3.25
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 2.1
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 2.45
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 3.1
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 1.9500000000000002
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 4.2
+        }
+      ],
+      "minimum_q_value": 1.9500000000000002,
+      "strict_optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.1499999999999999,
+      "next_distinct_gap": 0.1499999999999999,
+      "numerical_suboptimal_gap": 0.1499999999999999,
+      "stored_value": 1.9500000000000002,
+      "stored_action": [
+        1,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        1,
+        1
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 2.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 2.35
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 3.45
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 1.85
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 2.2
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 2.95
+        }
+      ],
+      "minimum_q_value": 1.85,
+      "strict_optimal_actions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.1499999999999999,
+      "next_distinct_gap": 0.1499999999999999,
+      "numerical_suboptimal_gap": 0.1499999999999999,
+      "stored_value": 1.85,
+      "stored_action": [
+        1,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        1,
+        2
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 2.25
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 3.35
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 4.45
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 2.1
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 3.2
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 3.2
+        }
+      ],
+      "minimum_q_value": 2.1,
+      "strict_optimal_actions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.1499999999999999,
+      "next_distinct_gap": 0.1499999999999999,
+      "numerical_suboptimal_gap": 0.1499999999999999,
+      "stored_value": 2.1,
+      "stored_action": [
+        1,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        1,
+        3
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 3.25
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 4.35
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 5.45
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 3.1
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 4.2
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 4.2
+        }
+      ],
+      "minimum_q_value": 3.1,
+      "strict_optimal_actions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          1,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.1499999999999999,
+      "next_distinct_gap": 0.1499999999999999,
+      "numerical_suboptimal_gap": 0.1499999999999999,
+      "stored_value": 3.1,
+      "stored_action": [
+        1,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        2,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 3.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 1.85
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 2.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 4.1
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 2.95
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 5.2
+        }
+      ],
+      "minimum_q_value": 1.85,
+      "strict_optimal_actions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.3500000000000001,
+      "next_distinct_gap": 0.3500000000000001,
+      "numerical_suboptimal_gap": 0.3500000000000001,
+      "stored_value": 1.85,
+      "stored_action": [
+        0,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        2,
+        1
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 1.75
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 2.1
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 3.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 2.85
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 3.2
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 3.95
+        }
+      ],
+      "minimum_q_value": 1.75,
+      "strict_optimal_actions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.3500000000000001,
+      "next_distinct_gap": 0.3500000000000001,
+      "numerical_suboptimal_gap": 0.3500000000000001,
+      "stored_value": 1.75,
+      "stored_action": [
+        0,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        2,
+        2
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 2.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 3.1
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 4.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 3.1
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 4.2
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 4.2
+        }
+      ],
+      "minimum_q_value": 2.0,
+      "strict_optimal_actions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 1.1,
+      "next_distinct_gap": 1.1,
+      "numerical_suboptimal_gap": 1.1,
+      "stored_value": 2.0,
+      "stored_action": [
+        0,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        3,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 4.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 2.85
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 3.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 5.1
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 3.95
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 6.2
+        }
+      ],
+      "minimum_q_value": 2.85,
+      "strict_optimal_actions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.3500000000000001,
+      "next_distinct_gap": 0.3500000000000001,
+      "numerical_suboptimal_gap": 0.3500000000000001,
+      "stored_value": 2.85,
+      "stored_action": [
+        0,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        3,
+        1
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 2.75
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 3.1
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 4.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 3.8499999999999996
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 4.2
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 4.95
+        }
+      ],
+      "minimum_q_value": 2.75,
+      "strict_optimal_actions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "optimal_actions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.3500000000000001,
+      "next_distinct_gap": 0.3500000000000001,
+      "numerical_suboptimal_gap": 0.3500000000000001,
+      "stored_value": 2.75,
+      "stored_action": [
+        0,
+        0
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    },
+    {
+      "period": 2,
+      "state": [
+        4,
+        0
+      ],
+      "q_values": [
+        {
+          "action": [
+            0,
+            0
+          ],
+          "q_value": 5.0
+        },
+        {
+          "action": [
+            0,
+            1
+          ],
+          "q_value": 3.8499999999999996
+        },
+        {
+          "action": [
+            0,
+            2
+          ],
+          "q_value": 4.2
+        },
+        {
+          "action": [
+            1,
+            0
+          ],
+          "q_value": 6.1
+        },
+        {
+          "action": [
+            1,
+            1
+          ],
+          "q_value": 4.949999999999999
+        },
+        {
+          "action": [
+            2,
+            0
+          ],
+          "q_value": 7.2
+        }
+      ],
+      "minimum_q_value": 3.8499999999999996,
+      "strict_optimal_actions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_actions": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_action_count": 1,
+      "unique_optimal": true,
+      "strict_unique_optimal": true,
+      "numerical_tie": false,
+      "runner_up_gap": 0.35000000000000053,
+      "next_distinct_gap": 0.35000000000000053,
+      "numerical_suboptimal_gap": 0.35000000000000053,
+      "stored_value": 3.8499999999999996,
+      "stored_action": [
+        0,
+        1
+      ],
+      "bellman_residual": 0.0,
+      "precision": {
+        "absolute_tolerance": 1e-09,
+        "source_numerical_tolerance": 1e-09,
+        "float_mantissa_bits": 53
+      }
+    }
+  ],
+  "provenance": {
+    "origin": "recomputed_all_feasible_Q_values",
+    "original_source": {
+      "source_kind": "optimization_experiment",
+      "record_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\d55a59d8-6244-475c-98c1-d0963d85263a.json",
+      "record_sha256": "dbf712a8d279a789e811de8d3bfc01e25415f730c793dbe0e8af660c9054378f",
+      "hash_kind": "file_sha256",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "reachability_verified": true,
+      "model_version": "1.0.0",
+      "assumptions": {
+        "objective": "min_expected_total_cost",
+        "shortage_handling": "lost_sales",
+        "timing": "order_then_demand_then_holding_and_shortage_cost",
+        "lead_time": 0,
+        "independent_products": true,
+        "independent_periods": true,
+        "stationary_demand": true,
+        "discount_factor": 1.0,
+        "shared_order_constraint": "q1 + q2 <= capacity",
+        "storage_capacity": "unbounded; exact finite-horizon reachable states",
+        "probability_roundoff_normalization_tolerance": 1e-12
+      },
+      "result_hash": "d276f99117ddb156704ade21101b679716aa2c02f6139ede48c393eb12749223"
+    },
+    "original_code_provenance": {
+      "source_files": {
+        "agent_models.py": "c172b6f7cbe19585cbfbd991747977fb3d69da96a57fe2bea162a1e1942c637c",
+        "errors.py": "91a099fc3b33ec2592cb810e18deba289bd070cae56a6894a32935901476b8a8",
+        "experiments/__init__.py": "f0eb0b3f6449f08a16e60b82f4438a6963915e092a17e401bc070f25e423dead",
+        "experiments/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+        "experiments/batch.py": "dc6c53aab9ec1dfb6b75411ef9539d7e3b87288851c870508e096fcba34cee62",
+        "experiments/cli.py": "26e3ad0b2ea19b91ac6ed21e6da5816c3dc21d326932669f116a1ac25345b5fc",
+        "experiments/engine.py": "7d8ecf52f1819a0a3ad9721a531f1e9849bef7813da51ad208768f022e1fe242",
+        "experiments/grid.py": "5c83dfbff37b7474dc1eff1a943095d54f82b4d9321fde60befdf394581df4ad",
+        "experiments/integration.py": "f39e6ffc5d98d640fd65a1c1f32d5c9c4854a10f14da4c9ff2ebd130102be8a7",
+        "experiments/models.py": "5e65202f674c779ec26b7d7cc7e16be9a2221875f251b0430049fd3fd5467c92",
+        "experiments/provenance.py": "8e08890d9269810193ff9c4c95283e6d56db921a1ed2b671628deebe1b79c9fa",
+        "experiments/storage.py": "45fa11d6d5f94a2f45ce271254189d807bbe2b0fd7bea2a44c03c8307c64c1f9",
+        "models.py": "d7a8a2d57b1b174fc2bf9083c162dcc1de011639a3691bcd74be0cbd796cda7a",
+        "optimization/__init__.py": "7440c6a45aa0a191df1b5eea47c1d7870ac26b681831cbc9a1061828f7c3c3fe",
+        "optimization/base.py": "03bf105f3db85b126cec4d22208fa3e4deb73d18413925cce5b5b530466b0e14",
+        "optimization/distributions.py": "b081d673a109c37b3371da005c2255de6a85ed651f748399927c70f83df9b590",
+        "optimization/dp.py": "42b763c803255f0e573ab50f83d0ce01cede145c4a55fc8d944bb1430b7e7cca",
+        "optimization/inventory.py": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+        "storage.py": "fb6d57f746e551745cb0ec107540cf2185f59235f9b922dab7f7317755718c78"
+      },
+      "source_tree_hash": "7824ab7f1dedae6898589e6e547c2ecfa9537371fc037d2dd95ca8657e1d9b04",
+      "code_revision": "unknown",
+      "code_worktree_dirty": "unknown",
+      "python_version": "3.12.9",
+      "platform": "Windows-10-10.0.19043-SP0",
+      "float_mantissa_bits": 53,
+      "random_seed_usage": "not_used; exact finite probability enumeration"
+    },
+    "discovery": {
+      "engine_version": "1.0.0",
+      "source_files": {
+        "__init__.py": "92cfef6a6d9f220ca21928ef0bb0ee6373399bfee8adafd664e7d603d9c5deef",
+        "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+        "actions.py": "420599ad961633a13a89c092045342f0a813f5958d539ad20da5a9d980ec5238",
+        "cli.py": "a2c0ef649589b66064febfe0a7d9dcb980267f5418f283078d6dbdb42fe42c05",
+        "counterexamples.py": "76757f924108ff4616c49cc979422afba5bec7eaf4bb809ec83d40727bc73b7d",
+        "data.py": "fc7dd91ed1e2bff6d6a162e7116da24a0e2204789e37e481711829c767d1550d",
+        "detectors.py": "1f47f801e374012eab41aba5918fe874d1f1fa65a149986803a9ab0ebbaf76aa",
+        "integration.py": "59222b611a162ec942cbdc57149d8cbce1c166581b96111531f826f42286c5da",
+        "provenance.py": "2e3222d09c53fab382c2beca2ec7e97d11aa3244ba866cdb473ce41173c5669a",
+        "reports.py": "f3bbc013700a24a69ec1fb446bf4a6a502ecd967c89d23616325d49e96e71ea8",
+        "sensitivity.py": "c0b75f8af22d4be12a5a534b95eff94cf7a6874634bd2890d1f0d3d6bf4e5794",
+        "storage.py": "33f83c6109b83da79dec1128f4270b5056828ebb4a45fbf05492884ca8900aad",
+        "structure.py": "c0525701a1036110c4bab04733190a729daec26e847c8800cba88b374410a16f"
+      },
+      "source_tree_hash": "1015408c740ffd09bc66c667b72c41cda53cfc219867f2b0db43fbf33a77c1b3",
+      "python_version": "3.12.9",
+      "float_mantissa_bits": 53,
+      "formal_verification": false
+    },
+    "transition_evaluations": 1188
+  },
+  "integrity_hash": "4fea09905a02864daf7bda1a003cee84a128acc4df6b38b201231028abe5e01f"
+}

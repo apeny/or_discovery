@@ -1,0 +1,13 @@
+{
+  "label": "new-module-help",
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures",
+    "--help"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "usage: python -m or_discovery.conjectures [-h] {evidence} ...\n\nM4.4 Phase 1A: read-only evidence source closure and immutable JSON snapshots\n\npositional arguments:\n  {evidence}\n    evidence  inspect, close and verify explicitly selected numerical sources\n\noptions:\n  -h, --help  show this help message and exit\n",
+  "stderr": ""
+}

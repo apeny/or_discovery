@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.conjectures.review",
+    "migrate",
+    "--source",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-2\\demo\\registry.sqlite3",
+    "--target",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3"
+  ],
+  "returncode": 0,
+  "expected": 0,
+  "stdout": "{\n  \"registry_path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-3\\\\demo\\\\review-v2.sqlite3\",\n  \"schema_version\": 2,\n  \"source_unchanged\": true\n}\n",
+  "stderr": ""
+}

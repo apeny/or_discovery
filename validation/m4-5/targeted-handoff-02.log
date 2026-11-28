@@ -1,0 +1,13 @@
+test_agent_success_text_has_no_authority (tests.test_proof_handoff.ProofHandoffTests.test_agent_success_text_has_no_authority) ... ok
+test_backend_missing_file_and_hash_change_are_rejected (tests.test_proof_handoff.ProofHandoffTests.test_backend_missing_file_and_hash_change_are_rejected) ... ok
+test_fake_submission_never_claims_kernel_success (tests.test_proof_handoff.ProofHandoffTests.test_fake_submission_never_claims_kernel_success) ... ok
+test_kernel_errors_sorry_and_unapproved_axioms_are_rejected (tests.test_proof_handoff.ProofHandoffTests.test_kernel_errors_sorry_and_unapproved_axioms_are_rejected) ... ok
+test_modified_goal_or_assumptions_invalidates_package (tests.test_proof_handoff.ProofHandoffTests.test_modified_goal_or_assumptions_invalidates_package) ... ok
+test_package_is_closed_hashed_unproved_and_exclusive (tests.test_proof_handoff.ProofHandoffTests.test_package_is_closed_hashed_unproved_and_exclusive) ... ok
+test_proof_parser_enforces_goal_and_closed_nonexecuting_grammar (tests.test_proof_handoff.ProofHandoffTests.test_proof_parser_enforces_goal_and_closed_nonexecuting_grammar) ... ok
+test_real_agents_default_to_dry_run_and_unknown_protocol_is_unsupported (tests.test_proof_handoff.ProofHandoffTests.test_real_agents_default_to_dry_run_and_unknown_protocol_is_unsupported) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 31.479s
+
+OK

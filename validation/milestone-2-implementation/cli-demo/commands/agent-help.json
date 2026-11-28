@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\absent.env",
+    "agent",
+    "--help"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": "usage: or-discovery agent [-h] [--memory MEMORY]\n                          {create,ask,continue,history,show,sessions,experiment-add,experiments,experiment-show}\n                          ...\n\npositional arguments:\n  {create,ask,continue,history,show,sessions,experiment-add,experiments,experiment-show}\n    create              create an immutable project session and material\n                        associations\n    ask (continue)      ask or continue a saved session\n    history (show)      show turns including stored critiques and failures\n    sessions            list sessions, optionally restricted to a project\n    experiment-add      save structured experiment metadata; does not execute\n                        code\n    experiments         list experiments associated with the session\n    experiment-show     read one saved experiment\n\noptions:\n  -h, --help            show this help message and exit\n  --memory MEMORY\n"
+}

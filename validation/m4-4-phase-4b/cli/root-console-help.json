@@ -1,0 +1,8 @@
+{
+  "args": [
+    "--help"
+  ],
+  "exit_code": 0,
+  "stdout": "usage: or-discovery [-h] [--version] [--env-file ENV_FILE]\n                    {library,agent,graph,doctor,llm,project,import} ...\n\nOR-Discovery MVP: projects, datasets and LLMs\n\npositional arguments:\n  {library,agent,graph,doctor,llm,project,import}\n    library             register, inspect and retrieve external research\n                        resources\n    agent               multi-turn project research, memory and answer review\n    graph               project-scoped SQLite research evidence graph; edges\n                        are not proofs\n    doctor              show Python, safe configuration and optional\n                        dependency status\n    llm                 request a text completion (Mock by default)\n    project             create or inspect a project manifest\n    import              inspect CSV, PDF or Parquet and emit an asset manifest\n\noptions:\n  -h, --help            show this help message and exit\n  --version             show program's version number and exit\n  --env-file ENV_FILE   dotenv path (default: .env in current directory)\n",
+  "stderr": ""
+}

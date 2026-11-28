@@ -1,0 +1,101 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+    "--env-file",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\absent.env",
+    "agent",
+    "--memory",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\research-memory",
+    "experiments",
+    "5ddbe298-108d-4420-b086-30418f0747a3"
+  ],
+  "returncode": 0,
+  "stderr": "",
+  "output": {
+    "count": 1,
+    "experiments": [
+      {
+        "schema_version": 1,
+        "record_type": "research_experiment",
+        "session_id": "5ddbe298-108d-4420-b086-30418f0747a3",
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "hypothesis": "Evaluate the explicitly configured finite inventory model; no universal claim is asserted.",
+        "method": "Finite support probability enumeration and finite-horizon backward induction.",
+        "parameters": {
+          "optimization_experiment_id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+          "model_id": "two-product-stochastic-inventory",
+          "model_hash": "7d5440c5e0be7e31927fe56bacc4b2c49c4c02a414d8605c333f1347b704385f",
+          "artifact_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\c7d9c889-b12b-4f76-ad7d-9970e7b82947.json",
+          "artifact_sha256": "515fef0b3b6478dd3725d8c453ca3bf4db2a15c89a90de144e00553607d5a4c7",
+          "configuration": {
+            "capacity": 1,
+            "horizon": 2,
+            "initial_inventory": [
+              0,
+              0
+            ],
+            "order_cost": [
+              0.1,
+              0.1
+            ],
+            "holding_cost": [
+              1.0,
+              1.0
+            ],
+            "lost_sales_cost": [
+              4.0,
+              2.0
+            ],
+            "terminal_inventory_cost": [
+              0.0,
+              0.0
+            ],
+            "demand": [
+              {
+                "family": "binomial",
+                "n": 1,
+                "p": 0.5
+              },
+              {
+                "family": "binomial",
+                "n": 1,
+                "p": 0.5
+              }
+            ]
+          },
+          "solver_config": {
+            "numerical_tolerance": 1e-09,
+            "max_horizon": 30,
+            "max_states_per_period": 5000,
+            "max_total_states": 20000,
+            "max_actions_per_state": 1000,
+            "max_outcomes_per_action": 256,
+            "max_transition_evaluations": 200000,
+            "algorithm": "finite-horizon-backward-induction",
+            "solver_version": "1.0.0",
+            "tie_break": "lexicographic-strict-minimum",
+            "random_sampling": false,
+            "probability_roundoff_normalization_tolerance": 1e-12
+          },
+          "code_revision": "unknown",
+          "code_source_hash": "7824ab7f1dedae6898589e6e547c2ecfa9537371fc037d2dd95ca8657e1d9b04",
+          "numerical_created_at": "2026-11-26T15:15:03.707581+00:00"
+        },
+        "metrics": {
+          "initial_expected_cost": 2.95,
+          "reachable_value_rows": 10
+        },
+        "result": "Configured minimum expected total cost: 2.95; see the full value and policy artifact.",
+        "limitations": [
+          "Conditional on the saved integer, independent-demand, zero-lead-time lost-sales model.",
+          "Floating point enumeration on reachable states; not a mathematical theorem or formal proof.",
+          "random_seed is retained as metadata and is not used by this deterministic solver."
+        ],
+        "seed": null,
+        "research_record": null,
+        "id": "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+        "created_at": "2026-11-26T15:15:07.330130+00:00"
+      }
+    ]
+  }
+}

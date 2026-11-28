@@ -1,0 +1,18 @@
+usage: or-discovery library [-h] [--registry REGISTRY]
+                            {list,show,search,register,discover,retrieve,index}
+                            ...
+
+positional arguments:
+  {list,show,search,register,discover,retrieve,index}
+    list                list registered resources
+    show                show metadata and license review status
+    search              filter resource metadata by domain and type
+    register            register an explicit JSON metadata file without
+                        installing code
+    discover            propose local metadata through static file inspection
+    retrieve            retrieve local source/document excerpts by keyword
+    index               export a NEW provenance-bearing source index JSON
+
+options:
+  -h, --help            show this help message and exit
+  --registry REGISTRY   local immutable registry directory

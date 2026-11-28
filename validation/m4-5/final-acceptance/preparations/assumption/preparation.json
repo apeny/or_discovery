@@ -1,0 +1,8 @@
+{
+  "status": "ready_for_preparation",
+  "readiness_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\assumption\\readiness.json",
+  "obligation_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\assumption\\obligation.json",
+  "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\assumption\\proof-packages\\37f96fb5-d49f-421c-83c1-5e2c146e1cf3",
+  "formal_verification": false,
+  "proof_package_hash": "bebe7b6c67bc61f2b6d9755ae042d0207d5b6e7786e5a9edabd0c430e330ae53"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "critic_report_ref": {
+    "record_type": "conjecture_critic_report",
+    "record_id": "fa6e9235-0a4b-4b1e-85c8-afb939b8f352",
+    "content_sha256": "a18116d0da467e28c292886e973a25ad80b43ba4dd30032041d805d60253f0d1"
+  },
+  "candidate": {
+    "candidate_content_hash": "3b9a1b5ffe6967a5aa0f5e0a0b6da413a8a93256036955c2d3ed32bc0db12565",
+    "conjecture_id": "ca506327-70a2-402f-bc76-b2fad530a102",
+    "version": 1
+  },
+  "rubric_version": "nine-check-completeness-v1",
+  "components": {
+    "structure": {
+      "weight": 10,
+      "status": "pass",
+      "points": 10
+    },
+    "mathematical_expression": {
+      "weight": 15,
+      "status": "pass",
+      "points": 15
+    },
+    "assumption_completeness": {
+      "weight": 10,
+      "status": "pass",
+      "points": 10
+    },
+    "quantifiers": {
+      "weight": 10,
+      "status": "pass",
+      "points": 10
+    },
+    "evidence_consistency": {
+      "weight": 10,
+      "status": "pass",
+      "points": 10
+    },
+    "counterexample_conflict": {
+      "weight": 20,
+      "status": "pass",
+      "points": 20
+    },
+    "model_compatibility": {
+      "weight": 10,
+      "status": "pass",
+      "points": 10
+    },
+    "coverage_and_precision": {
+      "weight": 10,
+      "status": "pass",
+      "points": 10
+    },
+    "provenance_and_freshness": {
+      "weight": 5,
+      "status": "pass",
+      "points": 5
+    }
+  },
+  "score": 100,
+  "classification": "ready_for_human_review",
+  "score_interpretation": "rule_completeness_not_probability_of_truth",
+  "formal_verification": false,
+  "limitations": [
+    "A quality score cannot authorize acceptance or prove a conjecture."
+  ]
+}

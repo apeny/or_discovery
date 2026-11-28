@@ -1,0 +1,28 @@
+{
+  "content_sha256": "04ee2d0fc5941e26d3978af4a05decec503b17cdc499d51019c9bf9c39ccb3c2",
+  "created_at": "2026-11-28T05:11:52.056431+00:00",
+  "payload": {
+    "candidate": {
+      "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+      "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "version": 1
+    },
+    "formal_verification": false,
+    "search_run_artifact": {
+      "file_sha256": "94cc752fb5df41885676287e753365a7478321996be4da5d4e47d96f566718cd",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+      "result_hash": "73f08b14694b35f3268a0075c0e308cd17d303b30492a3622b7216cabe60b8a7"
+    },
+    "witness_artifacts": [
+      {
+        "file_sha256": "4ea2f984705406c054c14c0103fb6a47ba4a15f8b672318d25cafcfa65414bd5",
+        "kind": "counterexample_witness",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json"
+      }
+    ]
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "198ad4d2-25b4-435b-9517-d312a7072f4a",
+  "record_type": "refinement_counterexample_snapshot",
+  "schema_version": 1
+}

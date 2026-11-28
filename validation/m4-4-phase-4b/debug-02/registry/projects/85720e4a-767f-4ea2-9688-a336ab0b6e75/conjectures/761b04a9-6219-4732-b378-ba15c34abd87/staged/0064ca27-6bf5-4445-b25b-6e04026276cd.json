@@ -1,0 +1,1396 @@
+{
+  "content_sha256": "59238b53aece51bf3f78c4b9ef849269a00b92dfd2fe7a62beef852586e95d3b",
+  "created_at": "2026-11-28T04:58:10.409994+00:00",
+  "payload": {
+    "analysis": {
+      "content_sha256": "ba96079f5fd090be157ffd75c8089d9734faf2b30e7755ba81190d581430b078",
+      "created_at": "2026-11-28T04:58:08.767155+00:00",
+      "payload": {
+        "candidate": {
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 1
+        },
+        "evidence_level": "experimentally_observed",
+        "formal_verification": false,
+        "limitations": [
+          "Observed numerical violations are not exact mathematical disproofs."
+        ],
+        "parameter_points": [
+          {
+            "configuration": {
+              "capacity": 1,
+              "demand": [
+                {
+                  "family": "deterministic",
+                  "value": 1
+                },
+                {
+                  "family": "binomial",
+                  "n": 2,
+                  "p": 0.5
+                }
+              ],
+              "holding_cost": [
+                1.0,
+                1.0
+              ],
+              "horizon": 3,
+              "initial_inventory": [
+                0,
+                0
+              ],
+              "lost_sales_cost": [
+                4.0,
+                2.0
+              ],
+              "order_cost": [
+                0.1,
+                0.1
+              ],
+              "terminal_inventory_cost": [
+                0.0,
+                0.0
+              ]
+            },
+            "experiment_ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+            "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+          }
+        ],
+        "retained_conflict_ref_ids": [
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+          "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+        ],
+        "source_run": {
+          "file_sha256": "94cc752fb5df41885676287e753365a7478321996be4da5d4e47d96f566718cd",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+          "result_hash": "73f08b14694b35f3268a0075c0e308cd17d303b30492a3622b7216cabe60b8a7"
+        },
+        "witnesses": [
+          {
+            "assignment": {
+              "stencil": 1
+            },
+            "configuration": {
+              "capacity": 1,
+              "demand": [
+                {
+                  "family": "deterministic",
+                  "value": 1
+                },
+                {
+                  "family": "binomial",
+                  "n": 2,
+                  "p": 0.5
+                }
+              ],
+              "holding_cost": [
+                1.0,
+                1.0
+              ],
+              "horizon": 3,
+              "initial_inventory": [
+                0,
+                0
+              ],
+              "lost_sales_cost": [
+                4.0,
+                2.0
+              ],
+              "order_cost": [
+                0.1,
+                0.1
+              ],
+              "terminal_inventory_cost": [
+                0.0,
+                0.0
+              ]
+            },
+            "demand_distribution": {
+              "independent_periods": true,
+              "independent_products": true,
+              "products": [
+                {
+                  "effective_pmf": [
+                    [
+                      1,
+                      1.0
+                    ]
+                  ],
+                  "specification": {
+                    "family": "deterministic",
+                    "value": 1
+                  }
+                },
+                {
+                  "effective_pmf": [
+                    [
+                      0,
+                      0.25
+                    ],
+                    [
+                      1,
+                      0.5
+                    ],
+                    [
+                      2,
+                      0.25
+                    ]
+                  ],
+                  "specification": {
+                    "family": "binomial",
+                    "n": 2,
+                    "p": 0.5
+                  }
+                }
+              ]
+            },
+            "formal_verification": false,
+            "historical_ref_ids": [
+              "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+            ],
+            "horizon": 3,
+            "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+            "numerical_tolerance": 1e-09,
+            "source_artifact": {
+              "file_sha256": "4ea2f984705406c054c14c0103fb6a47ba4a15f8b672318d25cafcfa65414bd5",
+              "kind": "counterexample_witness",
+              "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json"
+            },
+            "violations": [
+              {
+                "bindings": {
+                  "stencil": 1
+                },
+                "comparison_semantics": "literal_AST_bounds_no_extra_epsilon",
+                "formal_verification": false,
+                "left": 0.25,
+                "node_path": "/expression/body/operands/1/consequent",
+                "numerical_tolerance": 1e-09,
+                "operator": "le",
+                "right": 1e-09,
+                "strict_boundary_equality": false,
+                "violation_margin": 0.249999999
+              }
+            ],
+            "witness_id": "da08639b-e9b9-43d2-b462-f426954ba433"
+          }
+        ]
+      },
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "record_id": "2b7c121f-00a6-435d-b2cd-eed3cbc8290b",
+      "record_type": "counterexample_structure_analysis",
+      "schema_version": 1
+    },
+    "candidate": {
+      "content_sha256": "7913610536122884b5aebbfa306214c7da3dca87c960565aa5648749cbacee64",
+      "created_at": "2026-11-28T04:58:09.513911+00:00",
+      "payload": {
+        "as_of_event_seq": 9,
+        "assumption_bindings": [],
+        "assumptions": [],
+        "bundle_ref": {
+          "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+          "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+          "record_type": "evidence_bundle"
+        },
+        "candidate_content_hash": "49e4a62c2fbe57984689f80d6ace2d75817fce129fa1cbd3f73b41e18fdeafd6",
+        "conclusion": {
+          "node_path": "/expression/body",
+          "subtree_sha256": "97140efe64ccb0eaff3b6378b4e05a17077cc8457a2b407ed8771ea4d49b88c6"
+        },
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "contradicting_evidence": [
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+          "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+        ],
+        "evidence_level": "experimentally_observed",
+        "formal_ast": {
+          "expression": {
+            "binder_id": "b_stencil",
+            "body": {
+              "node_type": "LogicalAnd",
+              "operands": [
+                {
+                  "antecedent": {
+                    "left": {
+                      "node_type": "Variable",
+                      "symbol_id": "stencil"
+                    },
+                    "node_type": "Comparison",
+                    "operator": "eq",
+                    "right": {
+                      "kind": "integer",
+                      "node_type": "Constant",
+                      "value": "0"
+                    }
+                  },
+                  "consequent": {
+                    "left": {
+                      "node_type": "Addition",
+                      "terms": [
+                        {
+                          "factors": [
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "-1"
+                            },
+                            {
+                              "arguments": [
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "1"
+                                },
+                                {
+                                  "items": [
+                                    {
+                                      "kind": "integer",
+                                      "node_type": "Constant",
+                                      "value": "0"
+                                    },
+                                    {
+                                      "kind": "integer",
+                                      "node_type": "Constant",
+                                      "value": "0"
+                                    }
+                                  ],
+                                  "node_type": "Tuple"
+                                }
+                              ],
+                              "function_id": "V_e19ce6e70277e2fa",
+                              "node_type": "FunctionApplication"
+                            }
+                          ],
+                          "node_type": "Multiplication"
+                        },
+                        {
+                          "arguments": [
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "1"
+                            },
+                            {
+                              "items": [
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "0"
+                                },
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "1"
+                                }
+                              ],
+                              "node_type": "Tuple"
+                            }
+                          ],
+                          "function_id": "V_e19ce6e70277e2fa",
+                          "node_type": "FunctionApplication"
+                        }
+                      ]
+                    },
+                    "node_type": "Inequality",
+                    "operator": "le",
+                    "right": {
+                      "kind": "decimal_observation",
+                      "node_type": "Constant",
+                      "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                      "value": "0.000000001"
+                    }
+                  },
+                  "node_type": "Implication"
+                },
+                {
+                  "antecedent": {
+                    "left": {
+                      "node_type": "Variable",
+                      "symbol_id": "stencil"
+                    },
+                    "node_type": "Comparison",
+                    "operator": "eq",
+                    "right": {
+                      "kind": "integer",
+                      "node_type": "Constant",
+                      "value": "1"
+                    }
+                  },
+                  "consequent": {
+                    "left": {
+                      "node_type": "Addition",
+                      "terms": [
+                        {
+                          "factors": [
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "-1"
+                            },
+                            {
+                              "arguments": [
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "2"
+                                },
+                                {
+                                  "items": [
+                                    {
+                                      "kind": "integer",
+                                      "node_type": "Constant",
+                                      "value": "0"
+                                    },
+                                    {
+                                      "kind": "integer",
+                                      "node_type": "Constant",
+                                      "value": "1"
+                                    }
+                                  ],
+                                  "node_type": "Tuple"
+                                }
+                              ],
+                              "function_id": "V_e19ce6e70277e2fa",
+                              "node_type": "FunctionApplication"
+                            }
+                          ],
+                          "node_type": "Multiplication"
+                        },
+                        {
+                          "arguments": [
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "2"
+                            },
+                            {
+                              "items": [
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "0"
+                                },
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "2"
+                                }
+                              ],
+                              "node_type": "Tuple"
+                            }
+                          ],
+                          "function_id": "V_e19ce6e70277e2fa",
+                          "node_type": "FunctionApplication"
+                        }
+                      ]
+                    },
+                    "node_type": "Inequality",
+                    "operator": "le",
+                    "right": {
+                      "kind": "decimal_observation",
+                      "node_type": "Constant",
+                      "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                      "value": "0.000000001"
+                    }
+                  },
+                  "node_type": "Implication"
+                },
+                {
+                  "antecedent": {
+                    "left": {
+                      "node_type": "Variable",
+                      "symbol_id": "stencil"
+                    },
+                    "node_type": "Comparison",
+                    "operator": "eq",
+                    "right": {
+                      "kind": "integer",
+                      "node_type": "Constant",
+                      "value": "2"
+                    }
+                  },
+                  "consequent": {
+                    "left": {
+                      "node_type": "Addition",
+                      "terms": [
+                        {
+                          "factors": [
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "-1"
+                            },
+                            {
+                              "arguments": [
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "2"
+                                },
+                                {
+                                  "items": [
+                                    {
+                                      "kind": "integer",
+                                      "node_type": "Constant",
+                                      "value": "0"
+                                    },
+                                    {
+                                      "kind": "integer",
+                                      "node_type": "Constant",
+                                      "value": "0"
+                                    }
+                                  ],
+                                  "node_type": "Tuple"
+                                }
+                              ],
+                              "function_id": "V_e19ce6e70277e2fa",
+                              "node_type": "FunctionApplication"
+                            }
+                          ],
+                          "node_type": "Multiplication"
+                        },
+                        {
+                          "arguments": [
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "2"
+                            },
+                            {
+                              "items": [
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "0"
+                                },
+                                {
+                                  "kind": "integer",
+                                  "node_type": "Constant",
+                                  "value": "1"
+                                }
+                              ],
+                              "node_type": "Tuple"
+                            }
+                          ],
+                          "function_id": "V_e19ce6e70277e2fa",
+                          "node_type": "FunctionApplication"
+                        }
+                      ]
+                    },
+                    "node_type": "Inequality",
+                    "operator": "le",
+                    "right": {
+                      "kind": "decimal_observation",
+                      "node_type": "Constant",
+                      "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                      "value": "0.000000001"
+                    }
+                  },
+                  "node_type": "Implication"
+                }
+              ]
+            },
+            "domain": {
+              "element_sort": {
+                "name": "Nat"
+              },
+              "elements": [
+                {
+                  "kind": "integer",
+                  "node_type": "Constant",
+                  "value": "0"
+                },
+                {
+                  "kind": "integer",
+                  "node_type": "Constant",
+                  "value": "2"
+                }
+              ],
+              "node_type": "FiniteSet"
+            },
+            "node_type": "ForAll",
+            "symbol_id": "stencil"
+          },
+          "record_type": "mathematical_expression",
+          "schema_version": 1,
+          "symbols": [
+            {
+              "binding": "declared_function",
+              "definition_ref": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+              "display_name": "V_e19ce6e70277e2fa",
+              "kind": "function",
+              "semantic_key": "inventory.value.numeric.v1",
+              "sort": {
+                "arguments": [
+                  {
+                    "name": "Nat"
+                  },
+                  {
+                    "element": {
+                      "name": "Nat"
+                    },
+                    "length": 2,
+                    "name": "Vector"
+                  }
+                ],
+                "name": "Function",
+                "result": {
+                  "name": "Real"
+                }
+              },
+              "symbol_id": "V_e19ce6e70277e2fa"
+            },
+            {
+              "binding": "quantified",
+              "definition_ref": null,
+              "display_name": "stencil",
+              "kind": "variable",
+              "semantic_key": null,
+              "sort": {
+                "name": "Nat"
+              },
+              "symbol_id": "stencil"
+            }
+          ]
+        },
+        "formal_verification": false,
+        "generation_run_id": "4e67919f-ca16-4cbc-b264-c213378dc946",
+        "mathematical_statement": "forall stencil in {0, 2}: ((((stencil = 0) => (((-1 * V_e19ce6e70277e2fa(1, (0, 0))) + V_e19ce6e70277e2fa(1, (0, 1))) <= 0.000000001)) and ((stencil = 1) => (((-1 * V_e19ce6e70277e2fa(2, (0, 1))) + V_e19ce6e70277e2fa(2, (0, 2))) <= 0.000000001)) and ((stencil = 2) => (((-1 * V_e19ce6e70277e2fa(2, (0, 0))) + V_e19ce6e70277e2fa(2, (0, 1))) <= 0.000000001))))",
+        "model_scope": {
+          "assumption_ids": [],
+          "configuration_refs": [
+            "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+          ],
+          "definition_ref_ids": [
+            "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+          ],
+          "model_hashes": [
+            "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+          ],
+          "model_id": "two-product-stochastic-inventory",
+          "model_versions": [
+            "1.0.0"
+          ],
+          "precision": {
+            "certified_error_bound": false,
+            "comparison_tolerance": 1e-09,
+            "semantics": "binary64_observation",
+            "source_tolerances": [
+              {
+                "absolute_tolerance": 1e-09,
+                "experiment_ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+              }
+            ]
+          },
+          "scope_kind": "single_model",
+          "scope_status": "resolved",
+          "semantic_bindings": [
+            {
+              "bound_value": {
+                "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+                "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+              },
+              "definition_ref_ids": [
+                "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+              ],
+              "parameter_path": null,
+              "semantic_key": "inventory.value.numeric.v1",
+              "symbol_id": "V_e19ce6e70277e2fa"
+            }
+          ]
+        },
+        "natural_language": "Unproved conjecture on the listed finite domain: forall stencil in {0, 2}: ((((stencil = 0) => (((-1 * V_e19ce6e70277e2fa(1, (0, 0))) + V_e19ce6e70277e2fa(1, (0, 1))) <= 0.000000001)) and ((stencil = 1) => (((-1 * V_e19ce6e70277e2fa(2, (0, 1))) + V_e19ce6e70277e2fa(2, (0, 2))) <= 0.000000001)) and ((stencil = 2) => (((-1 * V_e19ce6e70277e2fa(2, (0, 0))) + V_e19ce6e70277e2fa(2, (0, 1))) <= 0.000000001))))",
+        "open_questions": [
+          "Do the recorded numerical conflicts apply to this hypothesis? Further review has not been performed."
+        ],
+        "origin": "refinement",
+        "parameter_domain": {
+          "compatibility": {
+            "groups": [
+              {
+                "experiment_ref_ids": [
+                  "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+                ],
+                "fixed_condition_hash": "2ca58b3ba37cbc7e657f45d6b44651be5ee272c1e4f784977d71aa7affaa0506",
+                "group_id": "b5c476e0a15318e45338edb0818474ff0b33694ac3ac9bf0d8acb967c79cdb68",
+                "varying_axes": []
+              }
+            ],
+            "reason": "Exact fixed conditions, provenance, tolerance, quantifier, periods and finite participating-state domain agree; checked stencils retain separate lineage.",
+            "status": "compatible"
+          },
+          "domain_kind": "finite_tested_points",
+          "extrapolation": {
+            "proposed": false,
+            "reason": null,
+            "verified": false
+          },
+          "proposed_domain": null,
+          "tested_points": [
+            {
+              "configuration": {
+                "capacity": 1,
+                "demand": [
+                  {
+                    "family": "deterministic",
+                    "value": 1
+                  },
+                  {
+                    "family": "binomial",
+                    "n": 2,
+                    "p": 0.5
+                  }
+                ],
+                "holding_cost": [
+                  1.0,
+                  1.0
+                ],
+                "horizon": 3,
+                "initial_inventory": [
+                  0,
+                  0
+                ],
+                "lost_sales_cost": [
+                  4.0,
+                  2.0
+                ],
+                "order_cost": [
+                  0.1,
+                  0.1
+                ],
+                "terminal_inventory_cost": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "experiment_ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+              "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+            }
+          ],
+          "varying_axes": []
+        },
+        "parent_version": {
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 1
+        },
+        "pattern_refs": [
+          {
+            "content_sha256": "488b59d943288ef231c89033d87bfa280af648b2826d27a7d5dd6cd1b03857da",
+            "record_id": "45aa81b6-01f9-43a3-8b91-4071fa369fa7",
+            "record_type": "pattern_candidate"
+          }
+        ],
+        "quantifiers": [
+          {
+            "binder_id": "b_stencil",
+            "domain_ast_hash": "a4225033a2783e77e6a17c1255219daf17064e8085ad39219aebcb9fdcbeb1e5",
+            "node_path": "/expression",
+            "quantifier": "ForAll",
+            "symbol_id": "stencil"
+          }
+        ],
+        "related_theorems": [],
+        "renderer_version": "finite-ast-text-v1",
+        "status": "critic_reviewed",
+        "supporting_evidence": [],
+        "title": "Finite-domain refinement: Unproved finite-domain monotonicity hypothesis",
+        "uncertainties": [
+          "Numerical observations are finite and do not prove the conjecture.",
+          "This Mock has no reasoning or novelty guarantee.",
+          "Input numerical conflicts are retained as unresolved evidence, not a Critic finding or formal disproof.",
+          "Post-hoc finite restriction; no independent parameter holdout or mathematical proof.",
+          "Model-derived domain conditions are not proofs of optimized DP sufficiency; post-hoc finite evidence only."
+        ],
+        "variables": [
+          {
+            "binding": "quantified",
+            "definition_ref": null,
+            "display_name": "stencil",
+            "kind": "variable",
+            "semantic_key": null,
+            "sort": {
+              "name": "Nat"
+            },
+            "symbol_id": "stencil"
+          }
+        ],
+        "version": 2
+      },
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "record_id": "837a9abd-2aed-4c47-ba27-a48813ac93b1",
+      "record_type": "conjecture_candidate",
+      "schema_version": 1
+    },
+    "critic": {
+      "content_sha256": "f29e0b0f17c994586bc2238b861915f9c897f25204431011786562c741c6733c",
+      "created_at": "2026-11-28T04:58:09.693198+00:00",
+      "payload": {
+        "advisory_generation_run_ref": null,
+        "bundle_ref": {
+          "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+          "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+          "record_type": "evidence_bundle"
+        },
+        "candidate": {
+          "candidate_content_hash": "49e4a62c2fbe57984689f80d6ace2d75817fce129fa1cbd3f73b41e18fdeafd6",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 2
+        },
+        "checks": {
+          "assumption_completeness": {
+            "finding_ids": [],
+            "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+            "status": "pass"
+          },
+          "counterexample_conflict": {
+            "finding_ids": [
+              "f:cfe061cd565e0c6c59c29fff",
+              "f:30ad05527dcc4626678c46b4"
+            ],
+            "reason": "The matched saved finite comparisons do not contain an applicable numerical conflict.",
+            "status": "pass"
+          },
+          "coverage_and_precision": {
+            "finding_ids": [
+              "f:ac7f1955344b223d5bc1b1e6"
+            ],
+            "reason": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+            "status": "pass"
+          },
+          "evidence_consistency": {
+            "finding_ids": [],
+            "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+            "status": "pass"
+          },
+          "mathematical_expression": {
+            "finding_ids": [],
+            "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+            "status": "pass"
+          },
+          "model_compatibility": {
+            "finding_ids": [],
+            "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+            "status": "pass"
+          },
+          "provenance_and_freshness": {
+            "finding_ids": [],
+            "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+            "status": "pass"
+          },
+          "quantifiers": {
+            "finding_ids": [],
+            "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+            "status": "pass"
+          },
+          "structure": {
+            "finding_ids": [],
+            "reason": "The supported deterministic check passed on the explicitly supplied frozen data.",
+            "status": "pass"
+          }
+        },
+        "counterexample_result_ref": {
+          "content_sha256": "291bbbb6f5b1eb215d7949c0e8d2f8ad6bb45ab971ad18d1f92a70918c8b97f1",
+          "record_id": "e3695195-2979-4de1-9a16-6c74e1d86bac",
+          "record_type": "refinement_counterexample_snapshot"
+        },
+        "critic_report_id": "ad8d2e4c-a538-407d-9770-e4359e7a7f3f",
+        "critic_source_hash": "32f4d1c48ac1ef77de8aaf39c27713d9546f2e5f53fbbc85b4b7c9dd5d6c4d32",
+        "critic_version": "1.0.0",
+        "evidence_level": "experimentally_observed",
+        "findings": [
+          {
+            "ast_path": null,
+            "code": "finite_numerical_evidence_only",
+            "evidence_ref_ids": [],
+            "finding_id": "f:ac7f1955344b223d5bc1b1e6",
+            "message": "Coverage is restricted to listed saved points; no interpolation, truth probability or proof is inferred.",
+            "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+            "severity": "info"
+          },
+          {
+            "ast_path": null,
+            "code": "witness_outside_candidate_domain",
+            "evidence_ref_ids": [
+              "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+            ],
+            "finding_id": "f:cfe061cd565e0c6c59c29fff",
+            "message": "Retained witnesses outside the actual candidate stencil domain/predicate are not declared counterexamples to it.",
+            "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+            "severity": "info"
+          },
+          {
+            "ast_path": null,
+            "code": "no_applicable_conflict_in_saved_domain",
+            "evidence_ref_ids": [
+              "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95"
+            ],
+            "finding_id": "f:30ad05527dcc4626678c46b4",
+            "message": "The matched saved finite comparisons do not contain an applicable numerical conflict.",
+            "recommendation": "Review the exact stated finite scope and cited source; use a new version for any content change.",
+            "severity": "info"
+          }
+        ],
+        "formal_verification": false,
+        "method": "deterministic_rules",
+        "recommendation": "Retain all evidence. Resolve failed/undecided checks in a new version; acceptance only permits bounded future testing.",
+        "verdict": "pass_with_limits"
+      },
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "record_id": "ad8d2e4c-a538-407d-9770-e4359e7a7f3f",
+      "record_type": "conjecture_critic_report",
+      "schema_version": 1
+    },
+    "events": [
+      {
+        "content_sha256": "7fd32a33e3260a91c02240344fa527238a4b79252300992b313e1190c14762f0",
+        "created_at": "2026-11-28T04:58:10.392042+00:00",
+        "payload": {
+          "actor": {
+            "identifier": "phase4b-refinement-controller",
+            "kind": "system"
+          },
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "event_id": "a83ec1af-6eb3-44f0-80e4-ec4861af2d5d",
+          "expected_previous_sequence": 4,
+          "from": "critic_reviewed",
+          "guard_record_refs": [
+            {
+              "content_sha256": "187e586d06cc7503eef7a0ab982956fd693b7ea00f64de1e1d5f1fcc71326ac2",
+              "record_id": "a8c3295e-e9e2-4330-b449-5fdb1b06895e",
+              "record_type": "conjecture_refinement"
+            }
+          ],
+          "idempotency_key": "761b04a9-6219-4732-b378-ba15c34abd87:1:refined",
+          "previous_event_sha256": "15f46cc4fa467adb888aa304fe008f7653b9d012ebbe7e12b79a8e55464a51d9",
+          "reason": "Evidence-grounded new version; no approval or proof.",
+          "sequence": 5,
+          "to": "refined",
+          "version": 1
+        },
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "record_id": "a83ec1af-6eb3-44f0-80e4-ec4861af2d5d",
+        "record_type": "conjecture_state_transition",
+        "schema_version": 1
+      },
+      {
+        "content_sha256": "1d719c06271cded5bf9c63b3a70061ddfd36255caf05f15fbc86e333b7c1020c",
+        "created_at": "2026-11-28T04:58:10.393043+00:00",
+        "payload": {
+          "actor": {
+            "identifier": "phase4b-refinement-controller",
+            "kind": "system"
+          },
+          "candidate_content_hash": "49e4a62c2fbe57984689f80d6ace2d75817fce129fa1cbd3f73b41e18fdeafd6",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "event_id": "7e274283-ae57-4fd8-a31f-3ce8723f42be",
+          "expected_previous_sequence": 5,
+          "from": null,
+          "guard_record_refs": [
+            {
+              "content_sha256": "187e586d06cc7503eef7a0ab982956fd693b7ea00f64de1e1d5f1fcc71326ac2",
+              "record_id": "a8c3295e-e9e2-4330-b449-5fdb1b06895e",
+              "record_type": "conjecture_refinement"
+            },
+            {
+              "content_sha256": "f29e0b0f17c994586bc2238b861915f9c897f25204431011786562c741c6733c",
+              "record_id": "ad8d2e4c-a538-407d-9770-e4359e7a7f3f",
+              "record_type": "conjecture_critic_report"
+            }
+          ],
+          "idempotency_key": "761b04a9-6219-4732-b378-ba15c34abd87:2:draft",
+          "previous_event_sha256": "7fd32a33e3260a91c02240344fa527238a4b79252300992b313e1190c14762f0",
+          "reason": "Evidence-grounded new version; no approval or proof.",
+          "sequence": 6,
+          "to": "draft",
+          "version": 2
+        },
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "record_id": "7e274283-ae57-4fd8-a31f-3ce8723f42be",
+        "record_type": "conjecture_state_transition",
+        "schema_version": 1
+      },
+      {
+        "content_sha256": "cd8e4096e65e9b42e00de11f4f186f221b5e13ad87486945a0f3e01186e6444d",
+        "created_at": "2026-11-28T04:58:10.395037+00:00",
+        "payload": {
+          "actor": {
+            "identifier": "phase4b-refinement-controller",
+            "kind": "system"
+          },
+          "candidate_content_hash": "49e4a62c2fbe57984689f80d6ace2d75817fce129fa1cbd3f73b41e18fdeafd6",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "event_id": "b50174af-083b-4087-acb2-0db5cc51b16f",
+          "expected_previous_sequence": 6,
+          "from": "draft",
+          "guard_record_refs": [
+            {
+              "content_sha256": "187e586d06cc7503eef7a0ab982956fd693b7ea00f64de1e1d5f1fcc71326ac2",
+              "record_id": "a8c3295e-e9e2-4330-b449-5fdb1b06895e",
+              "record_type": "conjecture_refinement"
+            },
+            {
+              "content_sha256": "f29e0b0f17c994586bc2238b861915f9c897f25204431011786562c741c6733c",
+              "record_id": "ad8d2e4c-a538-407d-9770-e4359e7a7f3f",
+              "record_type": "conjecture_critic_report"
+            }
+          ],
+          "idempotency_key": "761b04a9-6219-4732-b378-ba15c34abd87:2:generated",
+          "previous_event_sha256": "1d719c06271cded5bf9c63b3a70061ddfd36255caf05f15fbc86e333b7c1020c",
+          "reason": "Evidence-grounded new version; no approval or proof.",
+          "sequence": 7,
+          "to": "generated",
+          "version": 2
+        },
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "record_id": "b50174af-083b-4087-acb2-0db5cc51b16f",
+        "record_type": "conjecture_state_transition",
+        "schema_version": 1
+      },
+      {
+        "content_sha256": "830ddaecaa3742e5474271e02d82844e1f9f0fed0a6e8ebb0d3bf80d4e5c364e",
+        "created_at": "2026-11-28T04:58:10.398027+00:00",
+        "payload": {
+          "actor": {
+            "identifier": "phase4b-refinement-controller",
+            "kind": "system"
+          },
+          "candidate_content_hash": "49e4a62c2fbe57984689f80d6ace2d75817fce129fa1cbd3f73b41e18fdeafd6",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "event_id": "98afd537-2045-43b6-b0cd-f3f71de8e0e6",
+          "expected_previous_sequence": 7,
+          "from": "generated",
+          "guard_record_refs": [
+            {
+              "content_sha256": "187e586d06cc7503eef7a0ab982956fd693b7ea00f64de1e1d5f1fcc71326ac2",
+              "record_id": "a8c3295e-e9e2-4330-b449-5fdb1b06895e",
+              "record_type": "conjecture_refinement"
+            },
+            {
+              "content_sha256": "f29e0b0f17c994586bc2238b861915f9c897f25204431011786562c741c6733c",
+              "record_id": "ad8d2e4c-a538-407d-9770-e4359e7a7f3f",
+              "record_type": "conjecture_critic_report"
+            }
+          ],
+          "idempotency_key": "761b04a9-6219-4732-b378-ba15c34abd87:2:schema_validated",
+          "previous_event_sha256": "cd8e4096e65e9b42e00de11f4f186f221b5e13ad87486945a0f3e01186e6444d",
+          "reason": "Evidence-grounded new version; no approval or proof.",
+          "sequence": 8,
+          "to": "schema_validated",
+          "version": 2
+        },
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "record_id": "98afd537-2045-43b6-b0cd-f3f71de8e0e6",
+        "record_type": "conjecture_state_transition",
+        "schema_version": 1
+      },
+      {
+        "content_sha256": "c83557e44d716c456b9d3b498da02b093d3c5a217a0937a0681c281fd67918c7",
+        "created_at": "2026-11-28T04:58:10.399993+00:00",
+        "payload": {
+          "actor": {
+            "identifier": "phase4b-refinement-controller",
+            "kind": "system"
+          },
+          "candidate_content_hash": "49e4a62c2fbe57984689f80d6ace2d75817fce129fa1cbd3f73b41e18fdeafd6",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "event_id": "b763d243-7c9b-4b5d-b289-070facd8d993",
+          "expected_previous_sequence": 8,
+          "from": "schema_validated",
+          "guard_record_refs": [
+            {
+              "content_sha256": "187e586d06cc7503eef7a0ab982956fd693b7ea00f64de1e1d5f1fcc71326ac2",
+              "record_id": "a8c3295e-e9e2-4330-b449-5fdb1b06895e",
+              "record_type": "conjecture_refinement"
+            },
+            {
+              "content_sha256": "f29e0b0f17c994586bc2238b861915f9c897f25204431011786562c741c6733c",
+              "record_id": "ad8d2e4c-a538-407d-9770-e4359e7a7f3f",
+              "record_type": "conjecture_critic_report"
+            }
+          ],
+          "idempotency_key": "761b04a9-6219-4732-b378-ba15c34abd87:2:critic_reviewed",
+          "previous_event_sha256": "830ddaecaa3742e5474271e02d82844e1f9f0fed0a6e8ebb0d3bf80d4e5c364e",
+          "reason": "Evidence-grounded new version; no approval or proof.",
+          "sequence": 9,
+          "to": "critic_reviewed",
+          "version": 2
+        },
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "record_id": "b763d243-7c9b-4b5d-b289-070facd8d993",
+        "record_type": "conjecture_state_transition",
+        "schema_version": 1
+      }
+    ],
+    "formal_verification": false,
+    "generation_outcome": {
+      "content_sha256": "b77190fa61c7cd4b152ad4657c3dd283e644b6a32ba1b198567bf02321e63f39",
+      "created_at": "2026-11-28T04:58:09.566538+00:00",
+      "payload": {
+        "adapter_source_hash": "68f7364bada5b66f53f7a5fef62fae1abc6cda1684dbaa94a5b6e86a454260be",
+        "assumption_refs": [],
+        "attempt": 1,
+        "bundle_ref": {
+          "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+          "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+          "record_type": "evidence_bundle"
+        },
+        "candidate_versions": [
+          {
+            "candidate_content_hash": "49e4a62c2fbe57984689f80d6ace2d75817fce129fa1cbd3f73b41e18fdeafd6",
+            "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+            "version": 2
+          }
+        ],
+        "character_budget": {
+          "actual_total": 20532,
+          "max_per_source": 200000,
+          "max_total": 200000
+        },
+        "completed_at": "2026-11-28T04:58:09.566538+00:00",
+        "error": null,
+        "formal_verification": false,
+        "generation_run_id": "4e67919f-ca16-4cbc-b264-c213378dc946",
+        "input_artifact": {
+          "file_sha256": "401889a0127cddab8351d1c2cb020b36f941f570d2e5afad3a362a86857e9d41",
+          "hash_kind": "file_bytes",
+          "media_type": "application/json",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\debug-02\\output\\iteration-01\\generation\\input.json",
+          "snapshot_file_sha256": "401889a0127cddab8351d1c2cb020b36f941f570d2e5afad3a362a86857e9d41",
+          "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\debug-02\\output\\iteration-01\\generation\\snapshots\\input.json"
+        },
+        "input_candidate": {
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 1
+        },
+        "input_summary": "Exact finite-domain parent, all conflict records and host-owned model-condition catalogue.",
+        "model_requested": "offline-refinement-adapter",
+        "model_returned": {
+          "knowledge": "known",
+          "value": "refinement-mock-v1"
+        },
+        "omitted_ref_ids": [],
+        "output_artifact": {
+          "file_sha256": "424881437c18a46e8548d85a507757a6913f8a56b1cdb01aca8638f1200208a9",
+          "hash_kind": "file_bytes",
+          "media_type": "application/json",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\debug-02\\output\\iteration-01\\generation\\output.json",
+          "snapshot_file_sha256": "424881437c18a46e8548d85a507757a6913f8a56b1cdb01aca8638f1200208a9",
+          "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\debug-02\\output\\iteration-01\\generation\\snapshots\\output.json"
+        },
+        "output_summary": {
+          "knowledge": "known",
+          "value": "Proposed source-grounded finite restriction; not a proof."
+        },
+        "parent_run_ref": null,
+        "pattern_refs": [
+          {
+            "content_sha256": "488b59d943288ef231c89033d87bfa280af648b2826d27a7d5dd6cd1b03857da",
+            "record_id": "45aa81b6-01f9-43a3-8b91-4071fa369fa7",
+            "record_type": "pattern_candidate"
+          }
+        ],
+        "previous_run_event_ref": {
+          "content_sha256": "dafe64ebdeb7ccda88e9d6b95b08ba56d6b7c1fdf62b60b8d4837429095af12b",
+          "record_id": "99ef9fb2-7542-4ca2-a479-44867a4a571a",
+          "record_type": "conjecture_generation_run"
+        },
+        "prompt_template_sha256": "6f582c744b5b5ae0164e557f08d60ad1f59237264397957ed67855c93df8a72a",
+        "prompt_version": "evidence-grounded-refinement-v1",
+        "provider": "mock",
+        "rendered_ref_ids": [
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+          "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+          "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+        ],
+        "request_payload_sha256": "faaa487e5c88d716d823bc57ea31077050b111168e92ac88560cc0ea0a0abe47",
+        "research_question_hash": "19f8054bc483f2880ce24d3cfb4f6bdea6f976a146a9b533e9de29648d693c68",
+        "run_event_seq": 2,
+        "started_at": "2026-11-28T04:58:09.449085+00:00",
+        "status": "completed",
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "reported_by_provider": false
+        }
+      },
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "record_id": "c05aefb1-e8fd-47a3-9ea5-50a51b6bc8b3",
+      "record_type": "conjecture_generation_run",
+      "schema_version": 1
+    },
+    "policy": "bounded_refinement_regression_not_human_approval",
+    "refinement": {
+      "content_sha256": "187e586d06cc7503eef7a0ab982956fd693b7ea00f64de1e1d5f1fcc71326ac2",
+      "created_at": "2026-11-28T04:58:09.581468+00:00",
+      "payload": {
+        "author": {
+          "identifier": "phase4b-offline-refinement",
+          "kind": "system"
+        },
+        "changes": [
+          {
+            "after_subtree_hash": "4d8e4e5e847d1943e19db5e40fb1d57cd4389fddc9608e3b5e5e3b8a84d42918",
+            "before_subtree_hash": "58c64ceeb6ca45187f42bcc474bbbd2782c8026644c2200ad3777484fd1d98e6",
+            "change_kind": "quantifier",
+            "path": "/formal_ast",
+            "reason": "Select the exact finite domain of supplied model-derived conditions; retain the complete original predicate and all evidence."
+          },
+          {
+            "after_subtree_hash": "4b7b0761fadca0e66c581b30f4af12f45adf46ddb0fa6042ca955903deee6332",
+            "before_subtree_hash": "63d40fcec70e523e855acd8f839c2f46359943a56f642e936e045b730daf3ba8",
+            "change_kind": "wording",
+            "path": "/mathematical_statement",
+            "reason": "Select the exact finite domain of supplied model-derived conditions; retain the complete original predicate and all evidence."
+          },
+          {
+            "after_subtree_hash": "9d46ab78dc3f350de89c657ad40b2e8ce4280c0002e409da99ee43a9944ff24b",
+            "before_subtree_hash": "75c5a4834f31783a5536267af1e769a42c2af2ecbe2a88d33c028adb19c7e0a8",
+            "change_kind": "wording",
+            "path": "/natural_language",
+            "reason": "Select the exact finite domain of supplied model-derived conditions; retain the complete original predicate and all evidence."
+          },
+          {
+            "after_subtree_hash": "ae4827781e2bb87f993ae5b79ffa44d3ee6ef6595d8de01ad11f7bd4695b361d",
+            "before_subtree_hash": "2dc2c5194db92e87971bb814ac7d20696aa3b8315f57b695cdad45f9eb270c7b",
+            "change_kind": "quantifier",
+            "path": "/quantifiers",
+            "reason": "Select the exact finite domain of supplied model-derived conditions; retain the complete original predicate and all evidence."
+          }
+        ],
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "generation_run_id": "4e67919f-ca16-4cbc-b264-c213378dc946",
+        "new_bundle_ref": {
+          "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+          "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+          "record_type": "evidence_bundle"
+        },
+        "new_evidence_ref_ids": [],
+        "new_status": "draft",
+        "new_version": {
+          "candidate_content_hash": "49e4a62c2fbe57984689f80d6ace2d75817fce129fa1cbd3f73b41e18fdeafd6",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 2
+        },
+        "original_bundle_ref": {
+          "content_sha256": "b943240b2dad14df303da24cf515a026780a14642e959840e6d5c369ca4c0b9b",
+          "record_id": "9d271f42-799e-454c-a950-0086f429647e",
+          "record_type": "evidence_bundle"
+        },
+        "original_version": {
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 1
+        },
+        "reason": "Propose the supplied model-identity-based domain condition; sufficiency remains unproved and requires bounded regression.",
+        "refinement_id": "a8c3295e-e9e2-4330-b449-5fdb1b06895e",
+        "retained_conflict_ref_ids": [
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+          "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c"
+        ],
+        "trigger": "counterexample",
+        "triggering_record_refs": [
+          {
+            "content_sha256": "291bbbb6f5b1eb215d7949c0e8d2f8ad6bb45ab971ad18d1f92a70918c8b97f1",
+            "record_id": "e3695195-2979-4de1-9a16-6c74e1d86bac",
+            "record_type": "refinement_counterexample_snapshot"
+          },
+          {
+            "content_sha256": "ba96079f5fd090be157ffd75c8089d9734faf2b30e7755ba81190d581430b078",
+            "record_id": "2b7c121f-00a6-435d-b2cd-eed3cbc8290b",
+            "record_type": "counterexample_structure_analysis"
+          }
+        ]
+      },
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "record_id": "a8c3295e-e9e2-4330-b449-5fdb1b06895e",
+      "record_type": "conjecture_refinement",
+      "schema_version": 1
+    },
+    "registry_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\debug-02\\registry",
+    "restrictions": [
+      {
+        "basis_ref_ids": [
+          "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+        ],
+        "basis_source": {
+          "definitions": [
+            "TwoProductInventory.stage_cost",
+            "TwoProductInventory.transition",
+            "TwoProductInventory.terminal_cost"
+          ],
+          "file_sha256": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py"
+        },
+        "catalog_version": "model-identity-restrictions-v1",
+        "description": "Restrict listed stencils to nonincreasing no-order immediate holding/shortage cost.",
+        "eligible": true,
+        "epistemic_status": "proposed_domain_condition_not_sufficiency_proof",
+        "independent_of_observed_property_outcomes": true,
+        "kept_count": 2,
+        "kept_indices": [
+          0,
+          2
+        ],
+        "mathematical_basis": "For integer demand and zero order: C_i(x+1)-C_i(x) = h_i P(D_i <= x_i) - p_i P(D_i > x_i). This follows from max(x-d,0) and max(d-x,0) in the saved stage cost; it does NOT establish the optimized multi-period value inequality.",
+        "original_count": 3,
+        "parameter_scope": "Exact existing configurations only; no new cost/capacity/demand intervals.",
+        "post_hoc_selection": true,
+        "predicate_checks": {
+          "0": {
+            "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency.",
+            "axis": 1,
+            "base_inventory": [
+              0,
+              0
+            ],
+            "cdf": {
+              "denominator": "4",
+              "numerator": "1"
+            },
+            "marginal": {
+              "denominator": "4",
+              "numerator": "-5"
+            },
+            "passes": true,
+            "period": 1,
+            "predicate_ast": {
+              "expression": {
+                "left": {
+                  "denominator": "4",
+                  "kind": "rational",
+                  "node_type": "Constant",
+                  "numerator": "-5"
+                },
+                "node_type": "Inequality",
+                "operator": "le",
+                "right": {
+                  "kind": "integer",
+                  "node_type": "Constant",
+                  "value": "0"
+                }
+              },
+              "record_type": "mathematical_expression",
+              "schema_version": 1,
+              "symbols": []
+            }
+          },
+          "1": {
+            "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency.",
+            "axis": 1,
+            "base_inventory": [
+              0,
+              1
+            ],
+            "cdf": {
+              "denominator": "4",
+              "numerator": "3"
+            },
+            "marginal": {
+              "denominator": "4",
+              "numerator": "1"
+            },
+            "passes": false,
+            "period": 2,
+            "predicate_ast": {
+              "expression": {
+                "left": {
+                  "denominator": "4",
+                  "kind": "rational",
+                  "node_type": "Constant",
+                  "numerator": "1"
+                },
+                "node_type": "Inequality",
+                "operator": "le",
+                "right": {
+                  "kind": "integer",
+                  "node_type": "Constant",
+                  "value": "0"
+                }
+              },
+              "record_type": "mathematical_expression",
+              "schema_version": 1,
+              "symbols": []
+            }
+          },
+          "2": {
+            "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency.",
+            "axis": 1,
+            "base_inventory": [
+              0,
+              0
+            ],
+            "cdf": {
+              "denominator": "4",
+              "numerator": "1"
+            },
+            "marginal": {
+              "denominator": "4",
+              "numerator": "-5"
+            },
+            "passes": true,
+            "period": 2,
+            "predicate_ast": {
+              "expression": {
+                "left": {
+                  "denominator": "4",
+                  "kind": "rational",
+                  "node_type": "Constant",
+                  "numerator": "-5"
+                },
+                "node_type": "Inequality",
+                "operator": "le",
+                "right": {
+                  "kind": "integer",
+                  "node_type": "Constant",
+                  "value": "0"
+                }
+              },
+              "record_type": "mathematical_expression",
+              "schema_version": 1,
+              "symbols": []
+            }
+          }
+        },
+        "restriction_id": "restriction:fb674d9d87e53a5289ba08d3176ae3b303ab861783e8027df0b9c1f0702cc6af",
+        "rule_key": "no_order_stage_cost_nonincreasing"
+      }
+    ],
+    "source_snapshot": {
+      "content_sha256": "291bbbb6f5b1eb215d7949c0e8d2f8ad6bb45ab971ad18d1f92a70918c8b97f1",
+      "created_at": "2026-11-28T04:58:09.426147+00:00",
+      "payload": {
+        "candidate": {
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c",
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 1
+        },
+        "formal_verification": false,
+        "search_run_artifact": {
+          "file_sha256": "94cc752fb5df41885676287e753365a7478321996be4da5d4e47d96f566718cd",
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+          "result_hash": "73f08b14694b35f3268a0075c0e308cd17d303b30492a3622b7216cabe60b8a7"
+        },
+        "witness_artifacts": [
+          {
+            "file_sha256": "4ea2f984705406c054c14c0103fb6a47ba4a15f8b672318d25cafcfa65414bd5",
+            "kind": "counterexample_witness",
+            "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json"
+          }
+        ]
+      },
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "record_id": "e3695195-2979-4de1-9a16-6c74e1d86bac",
+      "record_type": "refinement_counterexample_snapshot",
+      "schema_version": 1
+    }
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "3b3dd961-8615-4d3d-8fab-c95b15e9f4ee",
+  "record_type": "refinement_version_transaction",
+  "schema_version": 1
+}

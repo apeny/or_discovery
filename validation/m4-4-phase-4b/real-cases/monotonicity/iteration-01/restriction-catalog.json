@@ -1,0 +1,200 @@
+[
+  {
+    "rule_key": "no_order_stage_cost_nonincreasing",
+    "description": "Restrict listed stencils to nonincreasing no-order immediate holding/shortage cost.",
+    "mathematical_basis": "For integer demand and zero order: C_i(x+1)-C_i(x) = h_i P(D_i <= x_i) - p_i P(D_i > x_i). This follows from max(x-d,0) and max(d-x,0) in the saved stage cost; it does NOT establish the optimized multi-period value inequality.",
+    "basis_ref_ids": [
+      "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+    ],
+    "basis_source": {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py",
+      "file_sha256": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+      "definitions": [
+        "TwoProductInventory.stage_cost",
+        "TwoProductInventory.transition",
+        "TwoProductInventory.terminal_cost"
+      ]
+    },
+    "predicate_checks": {
+      "0": {
+        "passes": true,
+        "period": 1,
+        "period_role": "decision",
+        "axis": 1,
+        "base_inventory": [
+          0,
+          0
+        ],
+        "cdf": {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        "marginal": {
+          "numerator": "-5",
+          "denominator": "4"
+        },
+        "predicate_ast": {
+          "schema_version": 1,
+          "record_type": "mathematical_expression",
+          "symbols": [],
+          "expression": {
+            "node_type": "Inequality",
+            "operator": "le",
+            "left": {
+              "node_type": "Constant",
+              "kind": "rational",
+              "numerator": "-5",
+              "denominator": "4"
+            },
+            "right": {
+              "node_type": "Constant",
+              "kind": "integer",
+              "value": "0"
+            }
+          }
+        },
+        "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency."
+      },
+      "1": {
+        "passes": false,
+        "period": 2,
+        "period_role": "decision",
+        "axis": 1,
+        "base_inventory": [
+          0,
+          1
+        ],
+        "cdf": {
+          "numerator": "3",
+          "denominator": "4"
+        },
+        "marginal": {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        "predicate_ast": {
+          "schema_version": 1,
+          "record_type": "mathematical_expression",
+          "symbols": [],
+          "expression": {
+            "node_type": "Inequality",
+            "operator": "le",
+            "left": {
+              "node_type": "Constant",
+              "kind": "rational",
+              "numerator": "1",
+              "denominator": "4"
+            },
+            "right": {
+              "node_type": "Constant",
+              "kind": "integer",
+              "value": "0"
+            }
+          }
+        },
+        "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency."
+      },
+      "2": {
+        "passes": true,
+        "period": 2,
+        "period_role": "decision",
+        "axis": 1,
+        "base_inventory": [
+          0,
+          0
+        ],
+        "cdf": {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        "marginal": {
+          "numerator": "-5",
+          "denominator": "4"
+        },
+        "predicate_ast": {
+          "schema_version": 1,
+          "record_type": "mathematical_expression",
+          "symbols": [],
+          "expression": {
+            "node_type": "Inequality",
+            "operator": "le",
+            "left": {
+              "node_type": "Constant",
+              "kind": "rational",
+              "numerator": "-5",
+              "denominator": "4"
+            },
+            "right": {
+              "node_type": "Constant",
+              "kind": "integer",
+              "value": "0"
+            }
+          }
+        },
+        "assumption_scope": "No-order immediate holding/shortage cost only, not optimal DP sufficiency."
+      }
+    },
+    "kept_indices": [
+      0,
+      2
+    ],
+    "kept_count": 2,
+    "original_count": 3,
+    "eligible": true,
+    "parameter_scope": "Exact existing configurations only; no new cost/capacity/demand intervals.",
+    "epistemic_status": "proposed_domain_condition_not_sufficiency_proof",
+    "post_hoc_selection": true,
+    "independent_of_observed_property_outcomes": true,
+    "catalog_version": "model-identity-restrictions-v1",
+    "restriction_id": "restriction:6690f1ae3a4746852d8e44c4bed4df5c0a4c0b2004b5ab1869b9652eeaaf1d7a"
+  },
+  {
+    "rule_key": "before_last_decision",
+    "description": "Restrict listed stencils to at least two remaining decision periods.",
+    "mathematical_basis": "Bellman recursion with a continuation decision (T-t>=2) has a different boundary from the last decision/terminal condition. This is a model-defined stage classification, not a sufficient condition for the property.",
+    "basis_ref_ids": [
+      "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+    ],
+    "basis_source": {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py",
+      "file_sha256": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+      "definitions": [
+        "TwoProductInventory.stage_cost",
+        "TwoProductInventory.transition",
+        "TwoProductInventory.terminal_cost"
+      ]
+    },
+    "predicate_checks": {
+      "0": {
+        "passes": true,
+        "period": 1,
+        "horizon": 3,
+        "remaining_decisions": 2
+      },
+      "1": {
+        "passes": false,
+        "period": 2,
+        "horizon": 3,
+        "remaining_decisions": 1
+      },
+      "2": {
+        "passes": false,
+        "period": 2,
+        "horizon": 3,
+        "remaining_decisions": 1
+      }
+    },
+    "kept_indices": [
+      0
+    ],
+    "kept_count": 1,
+    "original_count": 3,
+    "eligible": true,
+    "parameter_scope": "Exact existing configurations only; no new cost/capacity/demand intervals.",
+    "epistemic_status": "proposed_domain_condition_not_sufficiency_proof",
+    "post_hoc_selection": true,
+    "independent_of_observed_property_outcomes": true,
+    "catalog_version": "model-identity-restrictions-v1",
+    "restriction_id": "restriction:4bebd7c896645e2298f394022478790314e2812b267181095c8ed9ab2b582dad"
+  }
+]

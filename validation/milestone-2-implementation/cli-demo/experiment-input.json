@@ -1,0 +1,18 @@
+{
+  "experiment_id": "0ebd14cb-bd51-4a17-8abf-5e5a83dfb09d",
+  "hypothesis": "这三条示例需求记录的均值为 120。",
+  "method": "Full CSV descriptive statistics; no optimizer or external code executed.",
+  "parameters": {
+    "column": "demand",
+    "rows": 3
+  },
+  "metrics": {
+    "mean": 120.0,
+    "sum": 360.0
+  },
+  "result": "Descriptive values match the linked CSV ResearchRecord v1.",
+  "limitations": [
+    "Only three illustrative rows; no general optimality or causal conclusion."
+  ],
+  "research_record": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-2-implementation\\cli-demo\\legacy-csv.json"
+}

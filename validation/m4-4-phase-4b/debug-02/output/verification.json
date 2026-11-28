@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "status": "failed",
+      "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\debug-02\\output\\iteration-01\\refinement-report.json",
+      "candidate": null
+    }
+  ],
+  "status": "failed",
+  "formal_verification": false,
+  "human_approvals_created": 0,
+  "real_api_calls": 0
+}

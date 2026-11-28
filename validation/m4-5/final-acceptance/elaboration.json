@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\Administrator\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+    "--json",
+    "--memory=512",
+    "--threads=1",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\elaboration\\Statements.lean"
+  ],
+  "exit_code": 0,
+  "output": "{\"caption\":\"\",\"data\":\"ORDiscovery_aaf351a4_d2fc_4eb9_81a2_abbd58920794.conjecture_statement : Prop\",\"endPos\":{\"column\":6,\"line\":8},\"fileName\":\"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-5\\\\final-acceptance\\\\elaboration\\\\Statements.lean\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":8},\"severity\":\"information\"}\n{\"caption\":\"\",\"data\":\"ORDiscovery_e72ae798_82e4_4f75_95b2_85ea47f2df9c.conjecture_statement : Prop\",\"endPos\":{\"column\":6,\"line\":15},\"fileName\":\"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-5\\\\final-acceptance\\\\elaboration\\\\Statements.lean\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":15},\"severity\":\"information\"}\n{\"caption\":\"\",\"data\":\"ORDiscovery_5c110a3f_92fb_45ae_a1d8_003c2fc8bff4.conjecture_statement : Prop\",\"endPos\":{\"column\":6,\"line\":22},\"fileName\":\"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-5\\\\final-acceptance\\\\elaboration\\\\Statements.lean\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":22},\"severity\":\"information\"}\n{\"caption\":\"\",\"data\":\"ORDiscovery_39b59295_d9df_4db9_a2f8_accc1dba05c9.conjecture_statement : Prop\",\"endPos\":{\"column\":6,\"line\":29},\"fileName\":\"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-5\\\\final-acceptance\\\\elaboration\\\\Statements.lean\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":29},\"severity\":\"information\"}\n{\"caption\":\"\",\"data\":\"ORDiscovery_fb0450dc_f902_4bb6_a135_9e926c5ae8b1.conjecture_statement : Prop\",\"endPos\":{\"column\":6,\"line\":36},\"fileName\":\"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-5\\\\final-acceptance\\\\elaboration\\\\Statements.lean\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":36},\"severity\":\"information\"}\n{\"caption\":\"\",\"data\":\"ORDiscovery_cd2947d4_52eb_4d73_8e22_a0162c296670.conjecture_statement : Prop\",\"endPos\":{\"column\":6,\"line\":43},\"fileName\":\"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-5\\\\final-acceptance\\\\elaboration\\\\Statements.lean\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":43},\"severity\":\"information\"}\n{\"caption\":\"\",\"data\":\"ORDiscovery_37f96fb5_d49f_421c_83c1_5e2c146e1cf3.conjecture_statement : Prop\",\"endPos\":{\"column\":6,\"line\":50},\"fileName\":\"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-5\\\\final-acceptance\\\\elaboration\\\\Statements.lean\",\"isSilent\":false,\"keepFullRange\":false,\"kind\":\"[anonymous]\",\"pos\":{\"column\":0,\"line\":50},\"severity\":\"information\"}\n",
+  "error": null,
+  "elapsed_seconds": 0.5629999999946449,
+  "log_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\elaboration\\lean.log",
+  "truncated": false,
+  "source_sha256": "829e1fc0920c499252189a33ea13f9164473aba1cf96649519f6f0689c27be7d",
+  "case_count": 7,
+  "formal_verification": false
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "rule_key": "before_last_decision",
+    "description": "Restrict listed stencils to at least two remaining decision periods.",
+    "mathematical_basis": "Bellman recursion with a continuation decision (T-t>=2) has a different boundary from the last decision/terminal condition. This is a model-defined stage classification, not a sufficient condition for the property.",
+    "basis_ref_ids": [
+      "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+    ],
+    "basis_source": {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py",
+      "file_sha256": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+      "definitions": [
+        "TwoProductInventory.stage_cost",
+        "TwoProductInventory.transition",
+        "TwoProductInventory.terminal_cost"
+      ]
+    },
+    "predicate_checks": {
+      "0": {
+        "passes": false,
+        "period": 2,
+        "horizon": 3,
+        "remaining_decisions": 1
+      }
+    },
+    "kept_indices": [],
+    "kept_count": 0,
+    "original_count": 1,
+    "eligible": false,
+    "parameter_scope": "Exact existing configurations only; no new cost/capacity/demand intervals.",
+    "epistemic_status": "proposed_domain_condition_not_sufficiency_proof",
+    "post_hoc_selection": true,
+    "independent_of_observed_property_outcomes": true,
+    "catalog_version": "model-identity-restrictions-v1",
+    "restriction_id": "restriction:2dd83ded6d6d7f613ad99b1ff03be4aeace37df84d55730e5e6685c9267c80b6"
+  }
+]

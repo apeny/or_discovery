@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.discovery",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+    "--experiments-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "compare",
+    "a8a932bb-d441-49bf-b213-e938a14f65d1",
+    "93f43387-37c6-4c05-bca6-2a3d1107160e",
+    "0b0725f2-5d2c-4016-bc68-60b2ea56f070"
+  ],
+  "returncode": 2,
+  "expected_returncode": 2,
+  "stdout": "",
+  "stderr": "error: Experiments differ in conditions outside the explicitly varied axes (including costs, demand, project, code or precision).\n"
+}

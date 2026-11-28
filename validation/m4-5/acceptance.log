@@ -1,0 +1,12 @@
+real cases blocked as expected
+prepared TEST ONLY finite_forall
+prepared TEST ONLY forall_exists
+prepared TEST ONLY nat_subtract_int
+prepared TEST ONLY rational
+prepared TEST ONLY vector_index
+prepared TEST ONLY bool_prop
+prepared TEST ONLY assumption
+all statements elaborated
+kernel verified TEST ONLY fixture
+kernel verified TEST ONLY fixture
+{"real_blocked": 2, "test_packages": 7, "kernel_verified": 2, "econ_reference": "candidate_dependency_unverified"}

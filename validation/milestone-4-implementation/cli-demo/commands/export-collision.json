@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+    "-m",
+    "or_discovery.experiments",
+    "--root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs",
+    "export",
+    "c7d9c889-b12b-4f76-ad7d-9970e7b82947",
+    "--output",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\single-export"
+  ],
+  "returncode": 2,
+  "stderr": "error: [WinError 183] 当文件已存在时，无法创建该文件。: 'C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\milestone-4-implementation\\\\cli-demo\\\\single-export'\n",
+  "output": ""
+}

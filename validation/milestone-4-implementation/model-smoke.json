@@ -1,0 +1,331 @@
+{
+  "model": {
+    "model_id": "two-product-stochastic-inventory",
+    "model_version": "1.0.0",
+    "parameters": {
+      "capacity": 1,
+      "horizon": 2,
+      "initial_inventory": [
+        0,
+        0
+      ],
+      "order_cost": [
+        0.1,
+        0.1
+      ],
+      "holding_cost": [
+        1.0,
+        1.0
+      ],
+      "lost_sales_cost": [
+        4.0,
+        2.0
+      ],
+      "terminal_inventory_cost": [
+        0.0,
+        0.0
+      ],
+      "demand": [
+        {
+          "family": "binomial",
+          "n": 1,
+          "p": 0.5
+        },
+        {
+          "family": "binomial",
+          "n": 1,
+          "p": 0.5
+        }
+      ]
+    },
+    "state_variables": [
+      {
+        "name": "inventory_1",
+        "kind": "integer",
+        "lower": 0,
+        "upper": null
+      },
+      {
+        "name": "inventory_2",
+        "kind": "integer",
+        "lower": 0,
+        "upper": null
+      }
+    ],
+    "decision_variables": [
+      {
+        "name": "q1",
+        "kind": "integer",
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "name": "q2",
+        "kind": "integer",
+        "lower": 0,
+        "upper": 1
+      }
+    ],
+    "assumptions": {
+      "objective": "min_expected_total_cost",
+      "shortage_handling": "lost_sales",
+      "timing": "order_then_demand_then_holding_and_shortage_cost",
+      "lead_time": 0,
+      "independent_products": true,
+      "independent_periods": true,
+      "stationary_demand": true,
+      "discount_factor": 1.0,
+      "shared_order_constraint": "q1 + q2 <= capacity",
+      "storage_capacity": "unbounded; exact finite-horizon reachable states",
+      "probability_roundoff_normalization_tolerance": 1e-12
+    },
+    "demand_distribution": {
+      "independent_products": true,
+      "independent_periods": true,
+      "products": [
+        {
+          "specification": {
+            "family": "binomial",
+            "n": 1,
+            "p": 0.5
+          },
+          "effective_pmf": [
+            [
+              0,
+              0.5
+            ],
+            [
+              1,
+              0.5
+            ]
+          ]
+        },
+        {
+          "specification": {
+            "family": "binomial",
+            "n": 1,
+            "p": 0.5
+          },
+          "effective_pmf": [
+            [
+              0,
+              0.5
+            ],
+            [
+              1,
+              0.5
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "model_hash": "7d5440c5e0be7e31927fe56bacc4b2c49c4c02a414d8605c333f1347b704385f",
+  "solver_config": {
+    "numerical_tolerance": 1e-09,
+    "max_horizon": 30,
+    "max_states_per_period": 5000,
+    "max_total_states": 20000,
+    "max_actions_per_state": 1000,
+    "max_outcomes_per_action": 256,
+    "max_transition_evaluations": 200000,
+    "algorithm": "finite-horizon-backward-induction",
+    "solver_version": "1.0.0",
+    "tie_break": "lexicographic-strict-minimum",
+    "random_sampling": false,
+    "probability_roundoff_normalization_tolerance": 1e-12
+  },
+  "initial_expected_cost": 2.95,
+  "state_space": {
+    "representation": "exact_reachable_under_all_feasible_policies",
+    "initial_state": [
+      0,
+      0
+    ],
+    "states_by_period": [
+      {
+        "period": 0,
+        "states": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "period": 1,
+        "states": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "period": 2,
+        "states": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "value_function": [
+    {
+      "period": 0,
+      "state": [
+        0,
+        0
+      ],
+      "value": 2.95
+    },
+    {
+      "period": 1,
+      "state": [
+        0,
+        0
+      ],
+      "value": 1.6
+    },
+    {
+      "period": 1,
+      "state": [
+        0,
+        1
+      ],
+      "value": 1.1
+    },
+    {
+      "period": 1,
+      "state": [
+        1,
+        0
+      ],
+      "value": 1.1
+    },
+    {
+      "period": 2,
+      "state": [
+        0,
+        0
+      ],
+      "value": 0.0
+    },
+    {
+      "period": 2,
+      "state": [
+        0,
+        1
+      ],
+      "value": 0.0
+    },
+    {
+      "period": 2,
+      "state": [
+        0,
+        2
+      ],
+      "value": 0.0
+    },
+    {
+      "period": 2,
+      "state": [
+        1,
+        0
+      ],
+      "value": 0.0
+    },
+    {
+      "period": 2,
+      "state": [
+        1,
+        1
+      ],
+      "value": 0.0
+    },
+    {
+      "period": 2,
+      "state": [
+        2,
+        0
+      ],
+      "value": 0.0
+    }
+  ],
+  "optimal_policy": [
+    {
+      "period": 0,
+      "state": [
+        0,
+        0
+      ],
+      "action": [
+        1,
+        0
+      ]
+    },
+    {
+      "period": 1,
+      "state": [
+        0,
+        0
+      ],
+      "action": [
+        1,
+        0
+      ]
+    },
+    {
+      "period": 1,
+      "state": [
+        0,
+        1
+      ],
+      "action": [
+        1,
+        0
+      ]
+    },
+    {
+      "period": 1,
+      "state": [
+        1,
+        0
+      ],
+      "action": [
+        0,
+        1
+      ]
+    }
+  ]
+}

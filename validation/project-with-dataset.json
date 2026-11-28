@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "ef028c81-ad7b-4b54-b272-dbede1be089a",
+  "name": "OR-Discovery 示例研究",
+  "description": "CSV import smoke test",
+  "created_at": "2026-11-26T06:57:28.180073+00:00",
+  "datasets": [
+    {
+      "schema_version": 1,
+      "id": "85326eca-fe1b-4d73-bc15-0e42a93f444a",
+      "name": "sample",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\examples\\sample.csv",
+      "format": "csv",
+      "size_bytes": 109,
+      "sha256": "33b22938c813238115cae1ec854122142fe689a5d9a6d383d006e272c44d6fc3",
+      "row_count": 3,
+      "columns": [
+        "instance",
+        "facility",
+        "demand",
+        "unit_cost"
+      ],
+      "metadata": {
+        "encoding": "utf-8-sig",
+        "delimiter": ",",
+        "sample_rows": [
+          {
+            "instance": "case-01",
+            "facility": "Shanghai",
+            "demand": "120",
+            "unit_cost": "4.5"
+          },
+          {
+            "instance": "case-02",
+            "facility": "Beijing",
+            "demand": "90",
+            "unit_cost": "5.2"
+          },
+          {
+            "instance": "case-03",
+            "facility": "Shenzhen",
+            "demand": "150",
+            "unit_cost": "4.8"
+          }
+        ]
+      },
+      "created_at": "2026-11-26T06:57:28.330697+00:00"
+    }
+  ]
+}

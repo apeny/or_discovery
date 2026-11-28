@@ -1,0 +1,18 @@
+test_all_points_excluded_is_rejected_not_vacuous_success (tests.test_conjecture_refinement.RefinementTests.test_all_points_excluded_is_rejected_not_vacuous_success) ... ok
+test_analysis_retains_config_inequality_and_all_historical_conflicts (tests.test_conjecture_refinement.RefinementTests.test_analysis_retains_config_inequality_and_all_historical_conflicts) ... ok
+test_budget_failure_remains_inconclusive_after_revision (tests.test_conjecture_refinement.RefinementTests.test_budget_failure_remains_inconclusive_after_revision) ... ok
+test_catalog_is_derived_from_model_identity_not_report_success_labels (tests.test_conjecture_refinement.RefinementTests.test_catalog_is_derived_from_model_identity_not_report_success_labels) ... ok
+test_exclusive_outputs_and_no_paid_api_or_theorem (tests.test_conjecture_refinement.RefinementTests.test_exclusive_outputs_and_no_paid_api_or_theorem) ... ok
+test_generated_prompt_has_hard_budget_and_no_model_call_if_too_small (tests.test_conjecture_refinement.RefinementTests.test_generated_prompt_has_hard_budget_and_no_model_call_if_too_small) ... ok
+test_llm_cannot_change_quantifier_or_tolerance_or_status (tests.test_conjecture_refinement.RefinementTests.test_llm_cannot_change_quantifier_or_tolerance_or_status) ... ok
+test_mock_proposal_flows_through_existing_critic_and_phase4a_search (tests.test_conjecture_refinement.RefinementTests.test_mock_proposal_flows_through_existing_critic_and_phase4a_search) ... ok
+test_provider_failure_and_invalid_json_are_persisted_without_fake_version (tests.test_conjecture_refinement.RefinementTests.test_provider_failure_and_invalid_json_are_persisted_without_fake_version) ... ok
+test_real_dp_regression_completes_narrowed_finite_domain (tests.test_conjecture_refinement.RefinementTests.test_real_dp_regression_completes_narrowed_finite_domain) ... ok
+test_registry_reopens_isolates_projects_and_blocks_stale_parent (tests.test_conjecture_refinement.RefinementTests.test_registry_reopens_isolates_projects_and_blocks_stale_parent) ... ok
+test_unfounded_restriction_and_unknown_evidence_do_not_create_candidate (tests.test_conjecture_refinement.RefinementTests.test_unfounded_restriction_and_unknown_evidence_do_not_create_candidate) ... ok
+test_v2_is_real_version_with_same_id_parent_and_preserved_conflicts (tests.test_conjecture_refinement.RefinementTests.test_v2_is_real_version_with_same_id_parent_and_preserved_conflicts) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 71.274s
+
+OK

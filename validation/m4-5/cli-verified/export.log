@@ -1,0 +1,29 @@
+{
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\cli-verified\\reexport\\d2d5bf95-8f32-42bc-a3c5-c61aaeb7e339",
+  "proof_package_hash": "5b1726e5415bd1963c0df8d7f4856a3c06b1407c9edfa747e3cff8f1b84f0eeb",
+  "manifest": {
+    "schema_version": 1,
+    "record_type": "proof_package",
+    "obligation_id": "d2d5bf95-8f32-42bc-a3c5-c61aaeb7e339",
+    "project_id": "9710d6a8-2ea7-4b70-aa67-ca71bddfde11",
+    "candidate_ref": {
+      "candidate_content_hash": "703cc46243cc7f1be9e640227442d5dd1e061015e2ca9db3045144776d6639b9",
+      "conjecture_id": "3d8f4535-b3e7-4d94-a149-d23daed7cd6b",
+      "version": 1
+    },
+    "candidate_content_hash": "703cc46243cc7f1be9e640227442d5dd1e061015e2ca9db3045144776d6639b9",
+    "proof_obligation_hash": "9293a9a9d04d7e7ea3fc5a3330a2d8fd23736cb8579d59943257def5938af940",
+    "ast_hash": "29b6a9d2a8dd258b0264ee834bbaa20343640f2789f3bd2083495250ae0e1731",
+    "assumptions_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "model_scope_hash": "5a2602aa96ab25dcfd4aa68bb45942121cbdfab8061f826f9284238ccf8aa9f3",
+    "parameter_domain_hash": "daf7b8e3c16ecae11d4420a68456556f76b4911d74a71545311a62ac7ebc825f",
+    "statement_name": "ORDiscovery_d2d5bf95_8f32_42bc_a3c5_c61aaeb7e339.conjecture_statement",
+    "theorem_name": "ORDiscovery_d2d5bf95_8f32_42bc_a3c5_c61aaeb7e339.candidate_proof",
+    "lean_source_hash": "6430873409ea320268a528031dde893e805717911c7b1ad5206bf6c89becc962",
+    "imports": [],
+    "backend_version": "lean4-restricted-exact-ast-v1",
+    "fixture_only": true,
+    "elaboration_status": "not_run",
+    "formal_verification": false
+  }
+}

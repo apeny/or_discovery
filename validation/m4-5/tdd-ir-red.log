@@ -1,0 +1,19 @@
+test_proof_obligations (unittest.loader._FailedTest.test_proof_obligations) ... ERROR
+
+======================================================================
+ERROR: test_proof_obligations (unittest.loader._FailedTest.test_proof_obligations)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_proof_obligations
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\tests\test_proof_obligations.py", line 9, in <module>
+    from or_discovery.proof_preparation.obligations import ProofObligationBuilder
+ModuleNotFoundError: No module named 'or_discovery.proof_preparation.obligations'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

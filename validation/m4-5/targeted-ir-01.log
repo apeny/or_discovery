@@ -1,0 +1,12 @@
+test_backend_rejects_tainted_observation_and_unknown_ast (tests.test_proof_obligations.ProofObligationTests.test_backend_rejects_tainted_observation_and_unknown_ast) ... ok
+test_dimension_errors_and_unknown_functions_fail_closed (tests.test_proof_obligations.ProofObligationTests.test_dimension_errors_and_unknown_functions_fail_closed) ... ok
+test_exact_rational_is_not_a_float (tests.test_proof_obligations.ProofObligationTests.test_exact_rational_is_not_a_float) ... ok
+test_forall_exists_and_nested_order_are_retained (tests.test_proof_obligations.ProofObligationTests.test_forall_exists_and_nested_order_are_retained) ... ok
+test_implication_is_not_dropped (tests.test_proof_obligations.ProofObligationTests.test_implication_is_not_dropped) ... ok
+test_ir_preserves_ast_quantifiers_sources_and_candidate_hash (tests.test_proof_obligations.ProofObligationTests.test_ir_preserves_ast_quantifiers_sources_and_candidate_hash) ... ok
+test_nat_subtraction_is_integer_subtraction (tests.test_proof_obligations.ProofObligationTests.test_nat_subtraction_is_integer_subtraction) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 7.901s
+
+OK

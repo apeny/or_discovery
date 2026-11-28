@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "-m",
+    "or_discovery.conjectures.search",
+    "run",
+    "--candidate",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\submodularity\\candidate.json",
+    "--bundle",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+    "--search-spec",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\submodularity\\search-spec.json",
+    "--output-root",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"record_id\": \"98a233d2-72c7-4e5f-bd7f-abd05b06c653\",\n  \"search_status\": \"witness_validated\",\n  \"run_path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-4a\\\\final-acceptance\\\\real-cases\\\\submodularity\\\\search-runs\\\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json\",\n  \"witnesses_found\": 1,\n  \"witnesses_validated\": 1,\n  \"historical_rechecks\": 1,\n  \"complete\": true,\n  \"witnesses\": [\n    {\n      \"path\": \"C:\\\\Users\\\\Administrator\\\\Documents\\\\ChatGPT\\\\吃饭了\\\\validation\\\\m4-4-phase-4a\\\\final-acceptance\\\\real-cases\\\\submodularity\\\\witnesses\\\\635bdcc5-f2b3-4589-826b-d9d31edf5884.json\",\n      \"file_sha256\": \"3bbb9ae49d251e0c3763de287c6ef59ec876bf199e05904e8f117afac84231e9\",\n      \"kind\": \"counterexample_witness\"\n    }\n  ],\n  \"errors\": [],\n  \"formal_verification\": false\n}\n",
+  "stderr": ""
+}

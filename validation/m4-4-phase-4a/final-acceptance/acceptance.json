@@ -1,0 +1,204 @@
+{
+  "search_runs": [
+    {
+      "case": "monotonicity",
+      "purpose": "primary_historical_diagnostic",
+      "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+      "run_id": "49768a16-e86b-4dbc-ae5f-1bccb9f45678",
+      "candidate_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+      "witness_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\witnesses\\da08639b-e9b9-43d2-b462-f426954ba433.json",
+      "search_status": "witness_validated",
+      "solver_runs": 2,
+      "determinism_fingerprint": "7a7031fb66748e82970f0c59d8e92d1d3c13db56f62b893d43f33783966e133f",
+      "violations": [
+        {
+          "node_path": "/expression/body/operands/1/consequent",
+          "bindings": {
+            "stencil": 1
+          },
+          "operator": "le",
+          "left": 0.25,
+          "right": 1e-09,
+          "violation_margin": 0.249999999,
+          "numerical_tolerance": 1e-09,
+          "comparison_semantics": "literal_AST_bounds_no_extra_epsilon",
+          "strict_boundary_equality": false,
+          "formal_verification": false
+        }
+      ],
+      "source_hashes": {
+        "candidate": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\monotonicity\\candidate.json",
+          "kind": "file_bytes",
+          "sha256": "e82e9a0a58b361b6d6b3a844423c24b7c71801f32ffc90d557ddd2d979fb2db6"
+        },
+        "bundle": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json",
+          "kind": "file_bytes",
+          "sha256": "9562527a920cb9afc3581bf11af9f413039e740f26d64fab8ff52c7caabc302c"
+        },
+        "search_spec": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\monotonicity\\search-spec.json",
+          "kind": "file_bytes",
+          "sha256": "109458ef574dbf6a8acebc839a34057a26dedf68a5fd787bdabd92622b141e5b"
+        },
+        "registry": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3",
+          "kind": "file_bytes",
+          "sha256": "393727d9fb6be7db31c4d59004b2e259d8c6948cd8ea4ebd50ccafe59dff5063"
+        },
+        "pattern": {
+          "kind": "canonical_record",
+          "sha256": "488b59d943288ef231c89033d87bfa280af648b2826d27a7d5dd6cd1b03857da",
+          "location": "authorized_registry_record"
+        },
+        "closed_evidence": {
+          "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d": {
+            "file_sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+            "selected_payload_sha256": "f57fc0774844200a7089d929cb967acd25e61cba10be2f24bf3b2b716b67ac0f"
+          },
+          "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c": {
+            "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+            "selected_payload_sha256": "587f3b11b08f4dc18cf55b5841b88d6469b6a23809d3a74ff3c0ab8dca4bba15"
+          },
+          "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95": {
+            "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+            "selected_payload_sha256": "4d9f5cbed501fbc73ae0aeb698549d52c167db0860717cb451406f9bea58e11c"
+          }
+        },
+        "search_implementation": {
+          "__init__.py": "95c19af9d817f49dad5b4aef09175e960c028e2394688fd4cb66a3e4eb7f4d7c",
+          "cli.py": "f6e6c5358d035aa1d47817773c2bbd8c7a6135e9a15dd4ed5823ea52a62f0fe1",
+          "domain.py": "0a28ced3178bd9349f3a3cf3ac711d75b287cb2fce251556baf4a74f75cc2eeb",
+          "evaluator.py": "01a4fd769cd859bd267cfbb15b022b2b69fb051fde6437ba9b7b5b65b4c46ddb",
+          "models.py": "2108cd4c8276beadd2c36c9703789b493c681217d2ebd93f78bb3a3faeae3663",
+          "optimizer.py": "d0d47bc7840ab4ecc028be33b25c58e9ab753ddbf6a64cc2efa88f1f75cfe54c",
+          "search.py": "5c37794f8f5e3bcf9c7dacc7c2a173414a38a9f04f0fa77d5ac900c4bcfb52b7",
+          "storage.py": "0f0b2997059530bbca73315f8be52acc0033c820358cfd6039d5544b48e77b2e",
+          "verifier.py": "0f3ab480c8e316760e3f11af10984c0cf409d26ae1f119bc98f0027be7cd4df9"
+        }
+      }
+    },
+    {
+      "case": "monotonicity",
+      "purpose": "determinism_repeat",
+      "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\determinism-repeat\\monotonicity\\search-runs\\a17971ca-7492-455f-ab6a-d57ab5f9aa6c.json",
+      "run_id": "a17971ca-7492-455f-ab6a-d57ab5f9aa6c",
+      "candidate_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+      "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+      "search_status": "witness_validated",
+      "solver_runs": 2
+    },
+    {
+      "case": "submodularity",
+      "purpose": "primary_historical_diagnostic",
+      "run_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\search-runs\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json",
+      "run_id": "98a233d2-72c7-4e5f-bd7f-abd05b06c653",
+      "candidate_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+      "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+      "witness_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\witnesses\\635bdcc5-f2b3-4589-826b-d9d31edf5884.json",
+      "search_status": "witness_validated",
+      "solver_runs": 2,
+      "determinism_fingerprint": "a6477d62486ec7768657b2121854f436e6db55ae3d00e175954fb620201fd4f6",
+      "violations": [
+        {
+          "node_path": "/expression/body/consequent",
+          "bindings": {
+            "stencil": 0
+          },
+          "operator": "le",
+          "left": 1.0,
+          "right": 1e-09,
+          "violation_margin": 0.999999999,
+          "numerical_tolerance": 1e-09,
+          "comparison_semantics": "literal_AST_bounds_no_extra_epsilon",
+          "strict_boundary_equality": false,
+          "formal_verification": false
+        }
+      ],
+      "source_hashes": {
+        "candidate": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\submodularity\\candidate.json",
+          "kind": "file_bytes",
+          "sha256": "4b265bd66b0a6da60776f9a69bef6070ab36f261f62063ff5af435ee3807a9a9"
+        },
+        "bundle": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+          "kind": "file_bytes",
+          "sha256": "ac78783e581ec39fbd4c18edd9cf71bf2807d57a6d00c0bedf30f50aa279326a"
+        },
+        "search_spec": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\submodularity\\search-spec.json",
+          "kind": "file_bytes",
+          "sha256": "d2c34ab821bd6f59fd12654109df204750e2d721da23e0c46fccaf4ccf47eddc"
+        },
+        "registry": {
+          "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3",
+          "kind": "file_bytes",
+          "sha256": "393727d9fb6be7db31c4d59004b2e259d8c6948cd8ea4ebd50ccafe59dff5063"
+        },
+        "pattern": {
+          "kind": "canonical_record",
+          "sha256": "5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707",
+          "location": "authorized_registry_record"
+        },
+        "closed_evidence": {
+          "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da": {
+            "file_sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+            "selected_payload_sha256": "bbc8fdf1a570f3615f552505ff50a6035c68f61166f78f0deb386373c2d2d25c"
+          },
+          "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff": {
+            "file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "selected_payload_sha256": "00c247acf4873d5c9d28f0f4f40ae89d1a7db5a29c08f973acd09e011c575112"
+          },
+          "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b": {
+            "file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+            "selected_payload_sha256": "361a6c65d05a4263064d2609ca1ae4277105f50d483c0c1eea71841ea5cd3e1a"
+          }
+        },
+        "search_implementation": {
+          "__init__.py": "95c19af9d817f49dad5b4aef09175e960c028e2394688fd4cb66a3e4eb7f4d7c",
+          "cli.py": "f6e6c5358d035aa1d47817773c2bbd8c7a6135e9a15dd4ed5823ea52a62f0fe1",
+          "domain.py": "0a28ced3178bd9349f3a3cf3ac711d75b287cb2fce251556baf4a74f75cc2eeb",
+          "evaluator.py": "01a4fd769cd859bd267cfbb15b022b2b69fb051fde6437ba9b7b5b65b4c46ddb",
+          "models.py": "2108cd4c8276beadd2c36c9703789b493c681217d2ebd93f78bb3a3faeae3663",
+          "optimizer.py": "d0d47bc7840ab4ecc028be33b25c58e9ab753ddbf6a64cc2efa88f1f75cfe54c",
+          "search.py": "5c37794f8f5e3bcf9c7dacc7c2a173414a38a9f04f0fa77d5ac900c4bcfb52b7",
+          "storage.py": "0f0b2997059530bbca73315f8be52acc0033c820358cfd6039d5544b48e77b2e",
+          "verifier.py": "0f3ab480c8e316760e3f11af10984c0cf409d26ae1f119bc98f0027be7cd4df9"
+        }
+      }
+    }
+  ],
+  "determinism": [
+    {
+      "case": "monotonicity",
+      "equal": true,
+      "original_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json",
+      "repeated_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\determinism-repeat\\monotonicity\\search-runs\\a17971ca-7492-455f-ab6a-d57ab5f9aa6c.json",
+      "fingerprint": "7a7031fb66748e82970f0c59d8e92d1d3c13db56f62b893d43f33783966e133f"
+    }
+  ],
+  "candidates_unchanged": [
+    {
+      "case": "monotonicity",
+      "payload_unchanged": true,
+      "status": "critic_reviewed",
+      "event_seq": 4
+    },
+    {
+      "case": "submodularity",
+      "payload_unchanged": true,
+      "status": "critic_reviewed",
+      "event_seq": 4
+    }
+  ],
+  "historical_rechecks": 3,
+  "unique_historical_witnesses": 2,
+  "new_original_conjecture_witnesses": 0,
+  "llm_calls": 0,
+  "formal_verification": false,
+  "source_registries_modified": false,
+  "cli_checks_passed": true
+}

@@ -1,0 +1,15 @@
+test_changed_bundle_after_revalidation_cannot_be_used (tests.test_conjecture_patterns.PatternTests.test_changed_bundle_after_revalidation_cannot_be_used) ... FAIL
+
+======================================================================
+FAIL: test_changed_bundle_after_revalidation_cannot_be_used (tests.test_conjecture_patterns.PatternTests.test_changed_bundle_after_revalidation_cannot_be_used)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_patterns.py", line 254, in test_changed_bundle_after_revalidation_cannot_be_used
+    with self.assertRaises(ValueError): MathematicalPatternMiner().mine(BUNDLES[0],{})
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.375s
+
+FAILED (failures=1)

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "record_type": "proof_verification_attempt",
+  "attempt_id": "33db22a3-0ab7-445b-8413-9a952073a2d1",
+  "created_at": "2026-11-28T06:24:23.577034+00:00",
+  "status": "attestation_invalid",
+  "kernel_checked": false,
+  "formal_verification": false,
+  "error": "toolchain_version_mismatch",
+  "attestation_path": null,
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\proof-attempts\\33db22a3-0ab7-445b-8413-9a952073a2d1",
+  "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\preparations\\finite_forall\\proof-packages\\aaf351a4-d2fc-4eb9-81a2-abbd58920794",
+  "proof_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\final-acceptance\\fake-backend\\886ed859-7bf0-445a-9bb3-a211ef4e32a2\\candidate.lean",
+  "verification_policy_version": "lean-core-closed-tactics-native-axioms-v1",
+  "verification_command": null,
+  "verification_exit_code": null,
+  "proof_package_hash": "301d09796a2b823825e0561187ae6fbf358a984abf65da89781944d2a50f1974",
+  "proof_source_hash": "bf23383e946e59731f2e973be18281de537570bff446c3222514599798c8b1c7"
+}

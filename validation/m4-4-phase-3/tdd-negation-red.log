@@ -1,0 +1,14 @@
+test_explicit_negation_is_not_misreported_as_a_proof_or_global_claim (tests.test_conjecture_review.CriticTests.test_explicit_negation_is_not_misreported_as_a_proof_or_global_claim) ... FAIL
+
+======================================================================
+FAIL: test_explicit_negation_is_not_misreported_as_a_proof_or_global_claim (tests.test_conjecture_review.CriticTests.test_explicit_negation_is_not_misreported_as_a_proof_or_global_claim)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\�Է���\tests\test_conjecture_review.py", line 106, in test_explicit_negation_is_not_misreported_as_a_proof_or_global_claim
+    self.assertNotIn('unverified_proof_or_verification_claim',codes)
+AssertionError: 'unverified_proof_or_verification_claim' unexpectedly found in {'natural_language_semantics_undecided', 'unverified_proof_or_verification_claim', 'finite_evidence_overgeneralized', 'known_numerical_counterexample_conflict', 'finite_numerical_evidence_only'}
+
+----------------------------------------------------------------------
+Ran 1 test in 1.009s
+
+FAILED (failures=1)
