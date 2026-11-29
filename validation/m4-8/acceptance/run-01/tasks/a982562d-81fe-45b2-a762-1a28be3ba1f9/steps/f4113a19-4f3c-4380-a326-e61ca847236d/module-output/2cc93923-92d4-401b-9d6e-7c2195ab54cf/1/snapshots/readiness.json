@@ -1,0 +1,62 @@
+{
+  "content_sha256": "4a2e40d23b53376178db082d74ba9f6649b837d3fad0f5ec36cdb27fd8370b8f",
+  "created_at": "2026-11-29T02:29:41.951762+00:00",
+  "payload": {
+    "candidate": {
+      "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+      "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+      "version": 1
+    },
+    "findings": [
+      {
+        "category": "permission",
+        "code": "state_not_approved_for_proof_handoff",
+        "severity": "blocking"
+      },
+      {
+        "category": "permission",
+        "code": "critic_blocking_or_unresolved",
+        "severity": "blocking"
+      },
+      {
+        "category": "permission",
+        "code": "counterexample_not_clear",
+        "severity": "blocking"
+      },
+      {
+        "category": "permission",
+        "code": "counterexample_effective_coverage_not_confirmed",
+        "severity": "blocking"
+      },
+      {
+        "category": "permission",
+        "code": "unresolved_numerical_conflict",
+        "severity": "blocking"
+      },
+      {
+        "category": "permission",
+        "code": "proof_handoff_acceptance_missing",
+        "severity": "blocking"
+      },
+      {
+        "category": "formalization",
+        "code": "observational_ast_requires_exact_mathematical_definitions",
+        "severity": "blocking"
+      }
+    ],
+    "fixture_only": false,
+    "formal_verification": false,
+    "observation_taint": true,
+    "source_context": {
+      "kind": "existing_registry",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+      "search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\search-runs\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json"
+    },
+    "source_context_hash": "299cc40e153709600b3a5b4dd88862666cbca038a9ca20a01a86b2551051da6e",
+    "status": "blocked"
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "6b07aaa9-5867-4d0e-8f72-0cf590f4292b",
+  "record_type": "proof_readiness_report",
+  "schema_version": 1
+}

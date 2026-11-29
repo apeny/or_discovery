@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "stage": "M4.8.7",
+  "status": "passed",
+  "recorded_at": "2026-11-29T12:28:31.036009+00:00",
+  "acceptance_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\acceptance.json",
+  "acceptance_sha256": "c1ea755e279a3d19eb39988cd093df62e10a56ffe35f41acc0b4396509331189",
+  "full_tests": {
+    "total": 796,
+    "passed": 794,
+    "skipped": 2,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 1367.409,
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\final-tests-02.log",
+    "sha256": "d2352359a139b66c238cc4fbb45a6bef3aae446767b1dce2913ddd1d3df1ab6f"
+  },
+  "database": {
+    "integrity_check": "ok",
+    "foreign_key_errors": [],
+    "task_count": 16,
+    "event_count": 187,
+    "command_count": 138
+  },
+  "fixture_kernel_success_and_failure_actually_executed": true,
+  "actual_process_termination_and_restart": true
+}

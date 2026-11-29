@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "case_id": "T04",
+  "status": "passed",
+  "recorded_at": "2026-11-29T02:37:23.399685+00:00",
+  "task_run_id": "be727038-73f0-4c35-a009-0a06c902669f",
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\be727038-73f0-4c35-a009-0a06c902669f\\steps\\01f8838c-8515-45e6-8b60-99ed7e6d7173\\report",
+  "verification": {
+    "valid": true,
+    "task_run_id": "be727038-73f0-4c35-a009-0a06c902669f",
+    "event_count": 11,
+    "last_event_sha256": "c506da4d8914eec6a222e1d868284dfe2b1697aaf383a124044d64e2b0733575",
+    "sqlite_integrity": "ok",
+    "projection_matches_replay": true,
+    "source_checks": "performed",
+    "formal_verification": false
+  },
+  "report_verification": {
+    "valid": true,
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\be727038-73f0-4c35-a009-0a06c902669f\\steps\\01f8838c-8515-45e6-8b60-99ed7e6d7173\\report",
+    "view_kind": "final",
+    "as_of_event_seq": 10,
+    "publication_checked": true,
+    "formal_verification": false
+  },
+  "execution_status": "failed",
+  "research_status": "readiness_blocked",
+  "formal_status": "not_requested",
+  "formal_verification": false,
+  "fixture_only": false,
+  "last_event_seq": 11,
+  "last_event_sha256": "c506da4d8914eec6a222e1d868284dfe2b1697aaf383a124044d64e2b0733575",
+  "source": {
+    "kind": "registry",
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+    "version": 1,
+    "search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json"
+  },
+  "readiness_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\be727038-73f0-4c35-a009-0a06c902669f\\steps\\2c54f62a-7471-4281-9949-5c0cebb70c0b\\module-output\\readiness.json",
+  "math_approval_created": false,
+  "proof_package_created": false
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "record_type": "task_system_health",
+  "status": "healthy",
+  "checks": {
+    "python": {
+      "status": "healthy",
+      "version": "3.12.9",
+      "interpreter": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+      "virtual_environment": true
+    },
+    "dependencies": {
+      "status": "healthy",
+      "required": {
+        "sqlite3": true,
+        "json": true,
+        "hashlib": true,
+        "argparse": true,
+        "ctypes": true,
+        "dataclasses": true
+      },
+      "optional": {
+        "pypdf": "not_installed_optional",
+        "pyarrow": "not_installed_optional"
+      },
+      "installed_dependencies": false
+    },
+    "filesystem": {
+      "status": "healthy",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance",
+      "free_bytes": 99102941184,
+      "readable_prediction": true,
+      "writable_prediction": true,
+      "permission_method": "os.access is advisory; no write was attempted.",
+      "write_probe": "not_checked"
+    },
+    "sqlite": {
+      "status": "healthy",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+      "integrity": "ok",
+      "readable": true,
+      "writable_prediction": true,
+      "write_transaction": "not_checked",
+      "schema_version": 1
+    },
+    "experiment_engine": {
+      "status": "healthy",
+      "module": "or_discovery.experiments.engine",
+      "scope": "Trusted module import only; no research operation executed."
+    },
+    "mathematical_discovery": {
+      "status": "healthy",
+      "module": "or_discovery.discovery.detectors",
+      "scope": "Trusted module import only; no research operation executed."
+    },
+    "proof_package": {
+      "status": "healthy",
+      "module": "or_discovery.proof_preparation.packages",
+      "scope": "Trusted module import only; no research operation executed."
+    },
+    "proof_execution": {
+      "status": "healthy",
+      "module": "or_discovery.proof_execution.service",
+      "scope": "Trusted module import only; no research operation executed.",
+      "native_backends": {
+        "danus": "not_checked_native_execution_disabled",
+        "archon": "not_checked_native_execution_disabled"
+      }
+    },
+    "dossier": {
+      "status": "healthy",
+      "module": "or_discovery.research_dossier.service",
+      "scope": "Trusted module import only; no research operation executed."
+    },
+    "registry": {
+      "status": "not_checked",
+      "reason": "No registry was selected; no global project scan."
+    },
+    "lean": {
+      "status": "healthy",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "environment_fingerprint": "c982b3be668ae7cca9df8f8f5e2b0c962b7fe5c6f240d5dcab6d5c4ea6ab0796",
+      "version_source": "pinned_manifest_with_current_binary_and_dependency_hashes",
+      "binary_version_execution": "not_checked; verification service performs the actual version probes",
+      "installed_tools": false
+    }
+  },
+  "read_only": true,
+  "paid_api_calls": 0,
+  "external_agent_executions": 0,
+  "task_state_modified": false,
+  "formal_verification": false,
+  "health_fingerprint": "5814cf26f295f2e3091ad45a278e77867b23924358683a08c25f4ae9c584289d"
+}

@@ -1,0 +1,13 @@
+test_all_twenty_stages_are_declared_without_faking_unexecuted_math (tests.test_task_runs_services.TaskServiceBoundaryTests.test_all_twenty_stages_are_declared_without_faking_unexecuted_math) ... ok
+test_managed_step_paths_leave_room_for_windows_native_lean (tests.test_task_runs_services.TaskServiceBoundaryTests.test_managed_step_paths_leave_room_for_windows_native_lean) ... ok
+test_native_and_provider_parameters_cannot_become_commands (tests.test_task_runs_services.TaskServiceBoundaryTests.test_native_and_provider_parameters_cannot_become_commands) ... ok
+test_nested_evidence_roots_cannot_expand_the_task_read_scope (tests.test_task_runs_services.TaskServiceBoundaryTests.test_nested_evidence_roots_cannot_expand_the_task_read_scope) ... ok
+test_numeric_evidence_pattern_mock_generation_uses_original_services (tests.test_task_runs_services.TaskServiceBoundaryTests.test_numeric_evidence_pattern_mock_generation_uses_original_services) ... ok
+test_preexisting_step_directory_is_preserved_without_claiming_its_files (tests.test_task_runs_services.TaskServiceBoundaryTests.test_preexisting_step_directory_is_preserved_without_claiming_its_files) ... ok
+test_reference_json_cannot_override_task_execution_status (tests.test_task_runs_services.TaskServiceBoundaryTests.test_reference_json_cannot_override_task_execution_status) ... ok
+test_unapproved_registry_root_is_rejected_before_old_service_call (tests.test_task_runs_services.TaskServiceBoundaryTests.test_unapproved_registry_root_is_rejected_before_old_service_call) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 44.519s
+
+OK

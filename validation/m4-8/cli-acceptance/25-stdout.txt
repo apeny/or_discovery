@@ -1,0 +1,13 @@
+usage: python -m or_discovery.proof_execution [-h] [--env-file ENV_FILE]
+                                              {capabilities,dispatch,run,receive,collect}
+                                              ...
+
+Automatic local proof-file handoff and independent Lean checking; no model
+calls.
+
+positional arguments:
+  {capabilities,dispatch,run,receive,collect}
+
+options:
+  -h, --help            show this help message and exit
+  --env-file ENV_FILE

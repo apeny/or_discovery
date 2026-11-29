@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_started",
+  "task_run_id": "bbfd8fd8-3584-490e-8689-564773ee17ed",
+  "step_run_id": "c41fee9f-a635-4824-8c1f-1c34ac86bf94",
+  "operation": "proof.receive",
+  "config_fingerprint": "93dd2f05e4f67c301e2c70589055ccb783b7632158958c1dd3ba679308e08a98"
+}

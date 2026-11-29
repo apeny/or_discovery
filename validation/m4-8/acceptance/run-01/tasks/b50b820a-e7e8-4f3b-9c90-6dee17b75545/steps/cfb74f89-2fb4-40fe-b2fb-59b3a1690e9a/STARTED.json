@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_started",
+  "task_run_id": "b50b820a-e7e8-4f3b-9c90-6dee17b75545",
+  "step_run_id": "cfb74f89-2fb4-40fe-b2fb-59b3a1690e9a",
+  "operation": "records.inspect",
+  "config_fingerprint": "31c320d5c08a93b05fc28111616b72c964b6bce9a2117f34ec1fc6a901655514"
+}

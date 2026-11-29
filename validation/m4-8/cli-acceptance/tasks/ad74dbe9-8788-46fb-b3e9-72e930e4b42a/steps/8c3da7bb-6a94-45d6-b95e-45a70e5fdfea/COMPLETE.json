@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_completion",
+  "project_id": "62af4aff-c348-401b-8464-3591e2df4849",
+  "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+  "step_run_id": "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+  "operation": "inputs.validate",
+  "config_fingerprint": "6fc382eaee2a17aaba7c029b50c7100212d498b571a890a1ff30a7f0825926f6",
+  "input_hashes": {
+    "205f0299-1f51-4919-93d5-0211d12e50ea": "0ca4efd34d7f332417c0fd511acbb478e5bee6726760e5105b1549842e5c1db5"
+  },
+  "result_file": {
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\8c3da7bb-6a94-45d6-b95e-45a70e5fdfea\\operation-result.json",
+    "sha256": "5748e32b58b6f23ff2785ad3b3a708814d3ce6124b3db7d44b0719349ee9a76c"
+  },
+  "output_artifacts": [
+    {
+      "schema_version": 1,
+      "record_type": "task_artifact",
+      "artifact_id": "ae014eb4-6d89-4ee2-9b97-e8d797028b17",
+      "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+      "step_run_id": "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+      "artifact_type": "step_output",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\8c3da7bb-6a94-45d6-b95e-45a70e5fdfea\\operation-result.json",
+      "sha256": "5748e32b58b6f23ff2785ad3b3a708814d3ce6124b3db7d44b0719349ee9a76c",
+      "size_bytes": 294,
+      "created_at": "2026-11-29T02:15:47.285317+00:00",
+      "source_refs": [],
+      "fixture_only": false,
+      "verification_status": "file_hash_checked"
+    },
+    {
+      "schema_version": 1,
+      "record_type": "task_artifact",
+      "artifact_id": "ce5caff2-0fa6-43ad-b1a0-a990c07bf1b4",
+      "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+      "step_run_id": "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+      "artifact_type": "step_output",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\8c3da7bb-6a94-45d6-b95e-45a70e5fdfea\\STARTED.json",
+      "sha256": "01e8013a6dc406a803292d129e4fbcfc7d438b1525ac9e0dd5087e3f10b71a6f",
+      "size_bytes": 304,
+      "created_at": "2026-11-29T02:15:47.325211+00:00",
+      "source_refs": [],
+      "fixture_only": false,
+      "verification_status": "file_hash_checked"
+    }
+  ],
+  "observations": [],
+  "warnings": [],
+  "duration_ms": 407,
+  "status": "completed"
+}

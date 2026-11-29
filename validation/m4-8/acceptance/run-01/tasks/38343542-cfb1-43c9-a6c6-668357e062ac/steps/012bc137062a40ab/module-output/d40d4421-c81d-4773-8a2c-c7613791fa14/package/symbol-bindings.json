@@ -1,0 +1,68 @@
+{
+  "proof_obligation_hash": "3ca4770b766b30b11693ccf0c2d4e644f29e5ee1249b8049833495c84f3fb817",
+  "functions": [],
+  "definitions": [
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Bool"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Nat"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Set"
+    }
+  ],
+  "type_map": {
+    "/expression": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/domain": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "name": "Set"
+      }
+    },
+    "/expression/domain/elements/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/domain/elements/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    }
+  }
+}

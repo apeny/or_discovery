@@ -1,0 +1,68 @@
+{
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\b50b820a-e7e8-4f3b-9c90-6dee17b75545\\steps\\2fa5c968-29a4-43a7-bbd6-97b184268de4\\module-output\\761b04a9-6219-4732-b378-ba15c34abd87\\1",
+  "dossier_hash": "077f36a53ac9b6daf40cbc0175098bb3c3d5a3d5a5147b21c41ad9c1a7b03779",
+  "schema_version": 1,
+  "record_type": "research_dossier_inspection",
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "candidate_ref": {
+    "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+    "version": 1,
+    "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c"
+  },
+  "title": "Unproved finite-domain monotonicity hypothesis",
+  "mode": "research_only",
+  "readiness_status": "blocked",
+  "fixture_only": false,
+  "human_handoff_authorized": false,
+  "proof_package_present": false,
+  "experiment_count": 1,
+  "property_report_count": 1,
+  "counterexample_count": 1,
+  "difference_row_count": 3,
+  "related_reading_count": 0,
+  "source_count": 26,
+  "unresolved": [
+    {
+      "code": "derivation_unresolved",
+      "detail": "No confirmed analytic derivation is present; numerical checks are not a proof."
+    },
+    {
+      "code": "exact_function_definition_unresolved",
+      "symbol_id": "V_e19ce6e70277e2fa"
+    },
+    {
+      "code": "observation_taint_cannot_be_cleared",
+      "source_nodes": [
+        "/expression/body/operands/0/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/0/consequent/left/terms/0",
+        "/expression/body/operands/0/consequent/left/terms/1",
+        "/expression/body/operands/0/consequent/left",
+        "/expression/body/operands/0/consequent/right",
+        "/expression/body/operands/0/consequent",
+        "/expression/body/operands/0",
+        "/expression/body/operands/1/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/1/consequent/left/terms/0",
+        "/expression/body/operands/1/consequent/left/terms/1",
+        "/expression/body/operands/1/consequent/left",
+        "/expression/body/operands/1/consequent/right",
+        "/expression/body/operands/1/consequent",
+        "/expression/body/operands/1",
+        "/expression/body/operands/2/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/2/consequent/left/terms/0",
+        "/expression/body/operands/2/consequent/left/terms/1",
+        "/expression/body/operands/2/consequent/left",
+        "/expression/body/operands/2/consequent/right",
+        "/expression/body/operands/2/consequent",
+        "/expression/body/operands/2",
+        "/expression/body",
+        "/expression"
+      ]
+    },
+    {
+      "code": "related_theorems_unresolved",
+      "detail": "No linked result was supplied; no theorem name or citation was invented."
+    }
+  ],
+  "evidence_level": "experimentally_observed",
+  "formal_verification": false
+}

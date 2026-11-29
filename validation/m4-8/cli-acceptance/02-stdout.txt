@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "status": "initialized",
+  "ledger_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3"
+}

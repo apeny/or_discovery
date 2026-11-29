@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "task_run_id": "1dea2efc-75c0-4f44-b3ed-fe0a1e15fb38",
+  "step_run_id": "465b3fa1-a45e-471c-8eb2-6c5bce8986f3",
+  "launcher_pid": 5856,
+  "worker_owner": {
+    "creation_token": "134403944336610462",
+    "host_id": "116302f19d49e2e30af81292a8337b9ce60660164c7d568e8c1371f2360948eb",
+    "pid": 7572
+  },
+  "recorded_at": "2026-11-29T02:53:54.578627+00:00",
+  "note": "On Windows a venv executable can launch a different Python worker PID. Only this acknowledged task worker is terminated."
+}

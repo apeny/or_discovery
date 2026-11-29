@@ -1,0 +1,15 @@
+test_preexisting_step_directory_is_preserved_without_claiming_its_files (tests.test_task_runs_services.TaskServiceBoundaryTests.test_preexisting_step_directory_is_preserved_without_claiming_its_files) ... FAIL
+
+======================================================================
+FAIL: test_preexisting_step_directory_is_preserved_without_claiming_its_files (tests.test_task_runs_services.TaskServiceBoundaryTests.test_preexisting_step_directory_is_preserved_without_claiming_its_files)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\tests\test_task_runs_services.py", line 103, in test_preexisting_step_directory_is_preserved_without_claiming_its_files
+    self.assertEqual({p.name for p in root.iterdir()},{'preserved.txt'})
+AssertionError: Items in the first set but not the second:
+'FAILURE.json'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.777s
+
+FAILED (failures=1)

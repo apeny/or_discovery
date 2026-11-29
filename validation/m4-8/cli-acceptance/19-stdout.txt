@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\new-view",
+  "view_kind": "archived_task_snapshot",
+  "as_of_event_seq": 10,
+  "publication_checked": false,
+  "formal_verification": false
+}

@@ -1,0 +1,151 @@
+[
+  {
+    "attempt_number": 1,
+    "code_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+    "code_source_hash": "82fd71dc53b0499b64f909992036e1975646accea8686f209653bfe52076a255",
+    "completed_at": "2026-11-29T02:15:47.877505+00:00",
+    "completion_marker": {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\8c3da7bb-6a94-45d6-b95e-45a70e5fdfea\\COMPLETE.json",
+      "sha256": "a694b231edbe66e586d20fdc3dc17c2cf03342c52454cc729683a43ca15ade72"
+    },
+    "config_fingerprint": "6fc382eaee2a17aaba7c029b50c7100212d498b571a890a1ff30a7f0825926f6",
+    "duration_ms": 407,
+    "error_code": null,
+    "execution_kind": "executed_operation",
+    "input_hashes": {
+      "205f0299-1f51-4919-93d5-0211d12e50ea": "0ca4efd34d7f332417c0fd511acbb478e5bee6726760e5105b1549842e5c1db5"
+    },
+    "input_refs": [
+      "205f0299-1f51-4919-93d5-0211d12e50ea"
+    ],
+    "lease": {
+      "expires_at": "2026-11-29T02:17:46.806028+00:00",
+      "heartbeat_at": "2026-11-29T02:15:46.806028+00:00",
+      "owner": {
+        "creation_token": "134403921465959409",
+        "host_id": "116302f19d49e2e30af81292a8337b9ce60660164c7d568e8c1371f2360948eb",
+        "pid": 4296
+      }
+    },
+    "module_name": "or_discovery.task_runs.artifacts.validate_inputs",
+    "operation": "inputs.validate",
+    "output_hashes": {
+      "0b3f9c36-f2af-488d-b3b9-56b2d06c1fb4": "a694b231edbe66e586d20fdc3dc17c2cf03342c52454cc729683a43ca15ade72",
+      "ae014eb4-6d89-4ee2-9b97-e8d797028b17": "5748e32b58b6f23ff2785ad3b3a708814d3ce6124b3db7d44b0719349ee9a76c",
+      "ce5caff2-0fa6-43ad-b1a0-a990c07bf1b4": "01e8013a6dc406a803292d129e4fbcfc7d438b1525ac9e0dd5087e3f10b71a6f"
+    },
+    "output_refs": [
+      "ae014eb4-6d89-4ee2-9b97-e8d797028b17",
+      "ce5caff2-0fa6-43ad-b1a0-a990c07bf1b4",
+      "0b3f9c36-f2af-488d-b3b9-56b2d06c1fb4"
+    ],
+    "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+    "parameters": {
+      "paths": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\material.txt"
+      ]
+    },
+    "parent_attempt_ref": null,
+    "record_type": "step_run",
+    "recovery_status": "not_required",
+    "retry_policy": "safe_retry",
+    "retry_reason": null,
+    "safe_error_message": null,
+    "schema_version": 1,
+    "started_at": "2026-11-29T02:15:46.806028+00:00",
+    "status": "completed",
+    "step_name": "input_validation",
+    "step_run_id": "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+    "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+    "warnings": []
+  },
+  {
+    "attempt_number": 1,
+    "code_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+    "code_source_hash": "82fd71dc53b0499b64f909992036e1975646accea8686f209653bfe52076a255",
+    "completed_at": "2026-11-29T02:15:48.854922+00:00",
+    "completion_marker": null,
+    "config_fingerprint": "dd4f1a5d29aa76082b4b67ebcc3b346e781ce2120dbdbd7c85bd2bd35029439c",
+    "duration_ms": 0,
+    "error_code": null,
+    "execution_kind": "not_executed",
+    "input_hashes": {},
+    "input_refs": [],
+    "lease": null,
+    "module_name": "or_discovery.task_runs.artifacts.snapshot_inputs",
+    "operation": "inputs.snapshot",
+    "output_hashes": {},
+    "output_refs": [],
+    "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\001c25f0-8fc4-4ec4-b48b-47e547af3957",
+    "parameters": {},
+    "parent_attempt_ref": null,
+    "record_type": "step_run",
+    "recovery_status": "not_required",
+    "retry_policy": "inspect_before_retry",
+    "retry_reason": null,
+    "safe_error_message": null,
+    "schema_version": 1,
+    "started_at": null,
+    "status": "skipped",
+    "step_name": "source_snapshot",
+    "step_run_id": "001c25f0-8fc4-4ec4-b48b-47e547af3957",
+    "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+    "warnings": []
+  },
+  {
+    "attempt_number": 1,
+    "code_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+    "code_source_hash": "82fd71dc53b0499b64f909992036e1975646accea8686f209653bfe52076a255",
+    "completed_at": "2026-11-29T02:15:50.040976+00:00",
+    "completion_marker": null,
+    "config_fingerprint": "3a43e6cce577f2d2b4c486582eb20acd11e9010471add4259f72dd02595b9136",
+    "duration_ms": 563,
+    "error_code": null,
+    "execution_kind": "executed_operation",
+    "input_hashes": {},
+    "input_refs": [],
+    "lease": {
+      "expires_at": "2026-11-29T02:17:49.340621+00:00",
+      "heartbeat_at": "2026-11-29T02:15:49.340621+00:00",
+      "owner": {
+        "creation_token": "134403921490126577",
+        "host_id": "116302f19d49e2e30af81292a8337b9ce60660164c7d568e8c1371f2360948eb",
+        "pid": 11044
+      }
+    },
+    "module_name": "or_discovery.task_runs.report.finalize",
+    "operation": "task.finalize",
+    "output_hashes": {
+      "5821c2d1-c47b-4921-8fd9-a5bdfc7e3266": "63c9c23dd8b2298cac4869cddd3c4bb3c335dc8dddc7eab0b7149e88662e2bce",
+      "6214968f-b43e-4a33-a181-99a8c07f2bb4": "4129db168471cf6bacbc78cecb8d815fac8ed6ea3ce62f49def16ba401ee0a43",
+      "63b36c50-1d59-4b2f-a15e-976df8d2eea3": "4a508300fcbe43453a2043a937ed676d48947921e2e6b01f5492b1a4f9d1be2b",
+      "c260c2a7-d8ce-45fa-9ece-2435de0ed0ce": "e65dd3f7214c5f6c46ac23263e9220310795e29be8c30aaf9137cff714ce19c1",
+      "d9ecdf0b-f32d-4178-b33c-fda0cfebadb4": "101429c9dc215e8a21e33e32bebc5784ed904f48e1605333b86de5e7bbfbabf2"
+    },
+    "output_refs": [
+      "5821c2d1-c47b-4921-8fd9-a5bdfc7e3266",
+      "c260c2a7-d8ce-45fa-9ece-2435de0ed0ce",
+      "63b36c50-1d59-4b2f-a15e-976df8d2eea3",
+      "d9ecdf0b-f32d-4178-b33c-fda0cfebadb4",
+      "6214968f-b43e-4a33-a181-99a8c07f2bb4"
+    ],
+    "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+    "parameters": {
+      "issues": [],
+      "outcome": "auto"
+    },
+    "parent_attempt_ref": null,
+    "record_type": "step_run",
+    "recovery_status": "not_required",
+    "retry_policy": "inspect_before_retry",
+    "retry_reason": null,
+    "safe_error_message": null,
+    "schema_version": 1,
+    "started_at": "2026-11-29T02:15:49.340621+00:00",
+    "status": "completed",
+    "step_name": "finalization",
+    "step_run_id": "7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+    "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+    "warnings": []
+  }
+]

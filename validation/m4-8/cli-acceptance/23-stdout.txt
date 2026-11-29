@@ -1,0 +1,22 @@
+usage: or-discovery [-h] [--version] [--env-file ENV_FILE]
+                    {library,agent,graph,doctor,llm,project,import} ...
+
+OR-Discovery MVP: projects, datasets and LLMs
+
+positional arguments:
+  {library,agent,graph,doctor,llm,project,import}
+    library             register, inspect and retrieve external research
+                        resources
+    agent               multi-turn project research, memory and answer review
+    graph               project-scoped SQLite research evidence graph; edges
+                        are not proofs
+    doctor              show Python, safe configuration and optional
+                        dependency status
+    llm                 request a text completion (Mock by default)
+    project             create or inspect a project manifest
+    import              inspect CSV, PDF or Parquet and emit an asset manifest
+
+options:
+  -h, --help            show this help message and exit
+  --version             show program's version number and exit
+  --env-file ENV_FILE   dotenv path (default: .env in current directory)

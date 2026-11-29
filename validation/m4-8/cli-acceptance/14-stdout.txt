@@ -1,0 +1,15 @@
+{
+  "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+  "reports": [
+    {
+      "as_of_event_seq": 9,
+      "as_of_event_sha256": "b0c10152160f6e7858ba85c9342e915071defc8f460d8e2c934b0aa94577a390",
+      "file_count": 5,
+      "manifest_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report\\task-manifest.json",
+      "manifest_sha256": "4a508300fcbe43453a2043a937ed676d48947921e2e6b01f5492b1a4f9d1be2b",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report",
+      "producer_step_run_id": "7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+      "view_kind": "final"
+    }
+  ]
+}

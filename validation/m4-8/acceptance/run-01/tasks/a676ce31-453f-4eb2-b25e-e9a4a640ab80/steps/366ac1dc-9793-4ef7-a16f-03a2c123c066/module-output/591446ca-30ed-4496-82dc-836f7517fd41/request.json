@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "record_type": "proof_execution_request",
+  "job_id": "591446ca-30ed-4496-82dc-836f7517fd41",
+  "created_at": "2026-11-29T02:37:28.563659+00:00",
+  "backend": "archon",
+  "backend_profile": {
+    "repository_url": "https://github.com/frenzymath/Archon",
+    "commit": "3fe2618870808d8c20912ab8b5aff80af275a1de",
+    "branch": "main",
+    "input_file": "statement.md",
+    "native_interface": "archon prove <statement-text> [new-empty-project-path] --max-iterations N --max-parallel N --serial",
+    "source_file": "src/archon/commands/prove.py",
+    "native_limitations": "Not installed. prove writes statement.md and calls init before loop, including with --dry-run. Model-backed proving is outside the no-paid-API execution policy.",
+    "schema_version": 1,
+    "backend": "archon",
+    "transport": "local_file_spool_v1",
+    "automatic_file_handoff": true,
+    "automatic_proof_collection": true,
+    "native_execution_supported": false,
+    "native_execution_enabled": false,
+    "agent_executed": false,
+    "model_api_calls": 0,
+    "source_url": "https://github.com/frenzymath/Archon/blob/3fe2618870808d8c20912ab8b5aff80af275a1de/src/archon/commands/prove.py"
+  },
+  "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f",
+  "proof_package_hash": "0c339f70474ccff5da28c04c9f51e25939fb998dcace95e2e3d95c5f31c9f973",
+  "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+  "candidate_ref": {
+    "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed",
+    "conjecture_id": "fbe53078-2f7d-4e31-992d-f81077169a14",
+    "version": 1
+  },
+  "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed",
+  "proof_obligation_hash": "3ca4770b766b30b11693ccf0c2d4e644f29e5ee1249b8049833495c84f3fb817",
+  "fixture_only": true,
+  "file_hashes": {
+    "package/README.md": "6bc88432e0268ccb4f0642560c61c32056755592c0d87bd80a9c28d118ac71aa",
+    "package/assumptions.json": "8345dcf2726fa28890e4d994d89d14821a4be0a454cf462bf1ba2fcf48711023",
+    "package/hashes.json": "61ef4d94c5472b0c88c092b06ac657118e754ab08069ff7cf4fb953dd2df372b",
+    "package/manifest.json": "718e811ab3dc5f617d8efe8e7cff83f6b8706e9d47825335638de63187b0f28c",
+    "package/obligation.json": "66a15dadacb71abb776806aefcce500064aec1df9028e2613176cc36aaac8fe5",
+    "package/proof-task.json": "a0bd7f8fa58fd72e2887164d66c787ff9308118e35186457b571cbe5916e30f9",
+    "package/source-references.json": "da9e55a8fb36b5160e457e875f56e58365791189299b279b455a4e2beba544dd",
+    "package/symbol-bindings.json": "ee31c936ef504109d991f52c2124acb60e12a02c26013edba80c0585e3ba0132",
+    "package/theorem-statement.lean": "68c0997f25d2375c9c12855c8f952f55f2acff40cf948733d1ebd8f5b6f77d16",
+    "handoff/statement.md": "7ed7df936466dac67f5454ffa5c6512a1daff35524e2bc9d013646a528f93a80"
+  },
+  "content_hash": "da653206fa557fb8b54cdd627061e5f4f1669c125d20613ee7b18d001469557c"
+}

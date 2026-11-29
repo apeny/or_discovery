@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_failure",
+  "task_run_id": "d58c249e-7f2a-4b42-b300-ce8cda99de7f",
+  "step_run_id": "80e2c0e7-57c8-41eb-a8ce-9a9861d246c0",
+  "error_code": "cross_project_reference_rejected",
+  "safe_error_message": "The operation did not complete; review input hashes and safe diagnostics."
+}

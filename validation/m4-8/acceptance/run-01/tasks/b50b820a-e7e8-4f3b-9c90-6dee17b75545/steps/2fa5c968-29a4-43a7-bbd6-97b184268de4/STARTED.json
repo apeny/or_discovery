@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_started",
+  "task_run_id": "b50b820a-e7e8-4f3b-9c90-6dee17b75545",
+  "step_run_id": "2fa5c968-29a4-43a7-bbd6-97b184268de4",
+  "operation": "dossier.export",
+  "config_fingerprint": "a63f911b4927ba9136f4583312d1c984aebf3914649099c1152a5691657586ac"
+}

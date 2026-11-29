@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "failed",
+  "recorded_at": "2026-11-29T02:38:29.608868+00:00",
+  "completed_cases": [
+    "T01",
+    "T13",
+    "T02",
+    "T03",
+    "T04"
+  ],
+  "safe_error_code": "acceptance_assertion_failed",
+  "error_type": "AssertionError"
+}

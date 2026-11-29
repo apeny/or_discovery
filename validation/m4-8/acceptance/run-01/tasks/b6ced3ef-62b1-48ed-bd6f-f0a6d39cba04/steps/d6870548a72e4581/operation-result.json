@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "checked_paths": [
+    {
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\inputs\\tamper-copy.txt",
+      "sha256": "5e0a0db97d0776593243b1822efcd54bcc807ca303b8a9f5f595f49c93e037c6",
+      "size_bytes": 33
+    }
+  ]
+}

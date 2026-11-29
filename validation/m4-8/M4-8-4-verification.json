@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "stage": "M4.8.4",
+  "record_type": "m4_8_stage_verification",
+  "status": "passed",
+  "recorded_at": "2026-11-29T02:21:33.502297+00:00",
+  "passed_tests": {
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\phase-4-tests-02.log",
+    "sha256": "439870a601cb8df3f6d550d039159a3664a983f5352131e597f9c147a2a3028d",
+    "total": 33,
+    "seconds": 45.275,
+    "status": "passed"
+  },
+  "tdd_red_log": {
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\phase-4-tdd-red.log",
+    "sha256": "60f3b1dc686b6c0817f4a76481b34831924444a4df28df391d8aa7b8a77f1743"
+  },
+  "scope_note": "Stage checkpoint; final regression and acceptance bind the final implementation."
+}

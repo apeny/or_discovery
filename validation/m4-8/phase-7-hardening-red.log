@@ -1,0 +1,26 @@
+test_nested_evidence_roots_cannot_expand_the_task_read_scope (tests.test_task_runs_services.TaskServiceBoundaryTests.test_nested_evidence_roots_cannot_expand_the_task_read_scope) ... FAIL
+test_managed_step_paths_leave_room_for_windows_native_lean (tests.test_task_runs_services.TaskServiceBoundaryTests.test_managed_step_paths_leave_room_for_windows_native_lean) ... FAIL
+
+======================================================================
+FAIL: test_nested_evidence_roots_cannot_expand_the_task_read_scope (tests.test_task_runs_services.TaskServiceBoundaryTests.test_nested_evidence_roots_cannot_expand_the_task_read_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\tests\test_task_runs_services.py", line 84, in test_nested_evidence_roots_cannot_expand_the_task_read_scope
+    self.assertEqual(result['step']['error_code'],'source_outside_approved_roots')
+AssertionError: 'input_missing' != 'source_outside_approved_roots'
+- input_missing
++ source_outside_approved_roots
+
+
+======================================================================
+FAIL: test_managed_step_paths_leave_room_for_windows_native_lean (tests.test_task_runs_services.TaskServiceBoundaryTests.test_managed_step_paths_leave_room_for_windows_native_lean)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\tests\test_task_runs_services.py", line 93, in test_managed_step_paths_leave_room_for_windows_native_lean
+    self.assertLess(len(str(driver)),260,'Native Windows subprocess cwd must fit, even when Python supports longer paths.')
+AssertionError: 271 not less than 260 : Native Windows subprocess cwd must fit, even when Python supports longer paths.
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.069s
+
+FAILED (failures=2)

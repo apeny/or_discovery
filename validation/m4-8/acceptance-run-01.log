@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\validation\m4-8\run_acceptance.py", line 22, in <module>
+    from tests.task_run_fixtures import profile,minimal_profile
+ModuleNotFoundError: No module named 'tests'

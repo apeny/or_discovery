@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+  "event_count": 10,
+  "last_event_sha256": "d3b1505457535527be04b9a86535fabc57119d904723406d4306529905f17954",
+  "sqlite_integrity": "ok",
+  "projection_matches_replay": true,
+  "source_checks": "performed",
+  "formal_verification": false
+}

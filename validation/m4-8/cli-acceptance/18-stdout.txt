@@ -1,0 +1,10 @@
+{
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\new-view",
+  "manifest_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\new-view\\task-manifest.json",
+  "manifest_sha256": "e276b4a3549c743af549e24562b62b8bd7ec7aa098abb9820112c45bfd1a8e03",
+  "as_of_event_seq": 10,
+  "as_of_event_sha256": "d3b1505457535527be04b9a86535fabc57119d904723406d4306529905f17954",
+  "producer_step_run_id": null,
+  "view_kind": "archived_task_snapshot",
+  "file_count": 5
+}

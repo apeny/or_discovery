@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_failure",
+  "task_run_id": "d8cf68b0-3e4c-4c2d-9a23-4fd8d0df2bee",
+  "step_run_id": "4a6aa107-3201-49b3-a677-d6562e21a565",
+  "error_code": "fixture_reference_in_real_task",
+  "safe_error_message": "The operation did not complete; review input hashes and safe diagnostics."
+}

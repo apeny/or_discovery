@@ -1,0 +1,256 @@
+{
+  "task": {
+    "archive_status": "published",
+    "candidate_refs": [],
+    "code_provenance": {
+      "code_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+      "environment_fingerprint": "875572be22d27369f9376f6b892e11105309693067e6e97a3e5f2df0f8ef3323",
+      "source_files": {
+        "__init__.py": "56d03b921163fee3479386389b72e280db378a472441282ccd746ba7c58c7fc8",
+        "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+        "adapters.py": "08001e23ad6b3a21d3d345160961d3c0c6d5b6324caaee35d77e708c5ee67ac4",
+        "artifacts.py": "89b71bbcd09c3dd4fc05460af1a42b157e49d5f3edc40b3c173ea1c50ab56b07",
+        "cli.py": "a83a8adb0eb543f767c1379c55db179793682e5a8b69a16f5f739bcd19910098",
+        "events.py": "6e057bad33f982b6ebf74c36bb374d56cdef64efb39ad4c041a4327bf117ed7b",
+        "health.py": "f491f7f04b9e99c5aa363b8c578da548776e7889403bedff87384bc12c095966",
+        "ledger.py": "a96027dea2994b3ea7161b8ce1b682a4ae551a3abdd382222ec84c75c9e67740",
+        "models.py": "9dec31f1347f88b3d7a304fb8394c5ae6a6d0185bb16878aed8eecb0162e0b3d",
+        "operations.py": "2503e31078f00736af0798f26029130bcc11ea60b0791d06ba729c9e54569610",
+        "recovery.py": "951430f7b27debc82768521504ad5c5e1a16e39552bb6f48af67533953725a31",
+        "report.py": "b5bde850de5196ff31b8fbb3c6090394e3aa04e32372a5e5d22e15e8398308cd",
+        "steps.py": "2bd1f383dbe558cbaeace5a100cd426a4be05c729aec4784a3577af32f216a09"
+      },
+      "source_hash": "82fd71dc53b0499b64f909992036e1975646accea8686f209653bfe52076a255",
+      "source_scope": "task_runs package bytes; revision alone does not describe uncommitted implementation"
+    },
+    "code_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+    "completed_at": "2026-11-29T02:15:50.050949+00:00",
+    "config_fingerprint": "2b8ba7fae5aa543d1c6a2d0ef35fa94a25c89192a89f86a28589736aa422caaf",
+    "created_at": "2026-11-29T02:15:46.462869+00:00",
+    "dossier_refs": [],
+    "environment_fingerprint": "875572be22d27369f9376f6b892e11105309693067e6e97a3e5f2df0f8ef3323",
+    "execution_status": "completed_with_warnings",
+    "fixture_only": false,
+    "formal_status": "not_requested",
+    "formal_verification": false,
+    "input_artifacts": [
+      {
+        "artifact_id": "205f0299-1f51-4919-93d5-0211d12e50ea",
+        "artifact_type": "step_input",
+        "created_at": "2026-11-29T02:15:46.991103+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\material.txt",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "0ca4efd34d7f332417c0fd511acbb478e5bee6726760e5105b1549842e5c1db5",
+        "size_bytes": 31,
+        "source_refs": [],
+        "step_run_id": "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      }
+    ],
+    "io_policy": {
+      "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+      "source_root_aliases": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance"
+      ],
+      "source_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance"
+      ]
+    },
+    "last_event_seq": 10,
+    "last_event_sha256": "d3b1505457535527be04b9a86535fabc57119d904723406d4306529905f17954",
+    "output_artifacts": [
+      {
+        "artifact_id": "ae014eb4-6d89-4ee2-9b97-e8d797028b17",
+        "artifact_type": "step_output",
+        "created_at": "2026-11-29T02:15:47.285317+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\8c3da7bb-6a94-45d6-b95e-45a70e5fdfea\\operation-result.json",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "5748e32b58b6f23ff2785ad3b3a708814d3ce6124b3db7d44b0719349ee9a76c",
+        "size_bytes": 294,
+        "source_refs": [],
+        "step_run_id": "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      },
+      {
+        "artifact_id": "ce5caff2-0fa6-43ad-b1a0-a990c07bf1b4",
+        "artifact_type": "step_output",
+        "created_at": "2026-11-29T02:15:47.325211+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\8c3da7bb-6a94-45d6-b95e-45a70e5fdfea\\STARTED.json",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "01e8013a6dc406a803292d129e4fbcfc7d438b1525ac9e0dd5087e3f10b71a6f",
+        "size_bytes": 304,
+        "source_refs": [],
+        "step_run_id": "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      },
+      {
+        "artifact_id": "0b3f9c36-f2af-488d-b3b9-56b2d06c1fb4",
+        "artifact_type": "step_completion_marker",
+        "created_at": "2026-11-29T02:15:47.371087+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\8c3da7bb-6a94-45d6-b95e-45a70e5fdfea\\COMPLETE.json",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "a694b231edbe66e586d20fdc3dc17c2cf03342c52454cc729683a43ca15ade72",
+        "size_bytes": 2502,
+        "source_refs": [],
+        "step_run_id": "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      },
+      {
+        "artifact_id": "5821c2d1-c47b-4921-8fd9-a5bdfc7e3266",
+        "artifact_type": "task_report_view",
+        "created_at": "2026-11-29T02:15:50.110789+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report\\artifacts.json",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "63c9c23dd8b2298cac4869cddd3c4bb3c335dc8dddc7eab0b7149e88662e2bce",
+        "size_bytes": 3170,
+        "source_refs": [],
+        "step_run_id": "7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      },
+      {
+        "artifact_id": "c260c2a7-d8ce-45fa-9ece-2435de0ed0ce",
+        "artifact_type": "task_report_view",
+        "created_at": "2026-11-29T02:15:50.152676+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report\\events.jsonl",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "e65dd3f7214c5f6c46ac23263e9220310795e29be8c30aaf9137cff714ce19c1",
+        "size_bytes": 15880,
+        "source_refs": [],
+        "step_run_id": "7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      },
+      {
+        "artifact_id": "63b36c50-1d59-4b2f-a15e-976df8d2eea3",
+        "artifact_type": "task_report_view",
+        "created_at": "2026-11-29T02:15:50.188580+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report\\task-manifest.json",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "4a508300fcbe43453a2043a937ed676d48947921e2e6b01f5492b1a4f9d1be2b",
+        "size_bytes": 1335,
+        "source_refs": [],
+        "step_run_id": "7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      },
+      {
+        "artifact_id": "d9ecdf0b-f32d-4178-b33c-fda0cfebadb4",
+        "artifact_type": "task_report_view",
+        "created_at": "2026-11-29T02:15:50.225481+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report\\task-report.json",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "101429c9dc215e8a21e33e32bebc5784ed904f48e1605333b86de5e7bbfbabf2",
+        "size_bytes": 18352,
+        "source_refs": [],
+        "step_run_id": "7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      },
+      {
+        "artifact_id": "6214968f-b43e-4a33-a181-99a8c07f2bb4",
+        "artifact_type": "task_report_view",
+        "created_at": "2026-11-29T02:15:50.271359+00:00",
+        "fixture_only": false,
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report\\task-report.md",
+        "record_type": "task_artifact",
+        "schema_version": 1,
+        "sha256": "4129db168471cf6bacbc78cecb8d815fac8ed6ea3ce62f49def16ba401ee0a43",
+        "size_bytes": 5261,
+        "source_refs": [],
+        "step_run_id": "7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+        "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "verification_status": "file_hash_checked"
+      }
+    ],
+    "project_id": "62af4aff-c348-401b-8464-3591e2df4849",
+    "proof_job_refs": [],
+    "record_type": "task_run",
+    "report_refs": [
+      {
+        "as_of_event_seq": 9,
+        "as_of_event_sha256": "b0c10152160f6e7858ba85c9342e915071defc8f460d8e2c934b0aa94577a390",
+        "file_count": 5,
+        "manifest_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report\\task-manifest.json",
+        "manifest_sha256": "4a508300fcbe43453a2043a937ed676d48947921e2e6b01f5492b1a4f9d1be2b",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report",
+        "producer_step_run_id": "7aa1a094-c024-4688-ad7f-cbc1b4e318da",
+        "view_kind": "final"
+      }
+    ],
+    "research_question": "Inspect explicit source files.",
+    "research_status": "not_started",
+    "schema_version": 1,
+    "source_observations": [],
+    "started_at": "2026-11-29T02:15:46.812012+00:00",
+    "step_run_refs": [
+      "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+      "001c25f0-8fc4-4ec4-b48b-47e547af3957",
+      "7aa1a094-c024-4688-ad7f-cbc1b4e318da"
+    ],
+    "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+    "task_title": "CLI acceptance",
+    "task_type": "research",
+    "unresolved_issues": [],
+    "workflow_profile": {
+      "profile_id": "test-material-profile-v1",
+      "steps": [
+        {
+          "depends_on": [],
+          "operation": "inputs.validate",
+          "requirement": "required",
+          "skip_reason": null,
+          "step_name": "input_validation"
+        },
+        {
+          "depends_on": [
+            "input_validation"
+          ],
+          "operation": "inputs.snapshot",
+          "requirement": "optional",
+          "skip_reason": null,
+          "step_name": "source_snapshot"
+        },
+        {
+          "depends_on": [
+            "input_validation"
+          ],
+          "operation": "task.finalize",
+          "requirement": "required",
+          "skip_reason": null,
+          "step_name": "finalization"
+        }
+      ]
+    }
+  },
+  "current_verification": {
+    "valid": true,
+    "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+    "event_count": 10,
+    "last_event_sha256": "d3b1505457535527be04b9a86535fabc57119d904723406d4306529905f17954",
+    "sqlite_integrity": "ok",
+    "projection_matches_replay": true,
+    "source_checks": "performed",
+    "formal_verification": false
+  }
+}

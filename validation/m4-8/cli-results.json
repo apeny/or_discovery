@@ -1,0 +1,547 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "recorded_at": "2026-11-29T02:16:08.298146+00:00",
+  "command_count": 26,
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": false,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\01-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\01-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "init"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\02-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\02-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "create",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--title",
+        "CLI acceptance",
+        "--question",
+        "Inspect explicit source files.",
+        "--profile",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\profile.json",
+        "--source-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks",
+        "--key",
+        "create"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\03-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\03-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "run",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--step",
+        "input_validation",
+        "--params",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\params.json",
+        "--key",
+        "run"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\04-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\04-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "run",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--step",
+        "input_validation",
+        "--params",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\params.json",
+        "--key",
+        "run"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\05-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\05-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "human",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--action",
+        "confirm_input",
+        "--object-ref",
+        "8c3da7bb-6a94-45d6-b95e-45a70e5fdfea",
+        "--actor",
+        "CLI local operator",
+        "--result",
+        "Input checked; no mathematical approval.",
+        "--key",
+        "human"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\06-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\06-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "skip",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--step",
+        "source_snapshot",
+        "--reason",
+        "Source hashes suffice for this profile.",
+        "--key",
+        "skip"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\07-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\07-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "finish",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--key",
+        "finish"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\08-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\08-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "list",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\09-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\09-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "show",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\10-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\10-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "timeline",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\11-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\11-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "steps",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\12-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\12-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "artifacts",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\13-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\13-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "report",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\14-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\14-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "verify",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\15-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\15-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "resume",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\16-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\16-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "verify",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--report",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\17-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\17-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "report",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\new-view"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\18-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\18-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "verify",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--report",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\new-view"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\19-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\19-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "resume",
+        "--project-id",
+        "62af4aff-c348-401b-8464-3591e2df4849",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+        "--apply"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\20-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\20-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "health",
+        "--filesystem-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance",
+        "--lean-environment",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\lean-environment-final\\environment.json"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\21-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\21-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.task_runs",
+        "--ledger",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+        "show",
+        "--project-id",
+        "0c944414-7261-4c6f-985d-535a26992031",
+        "--task-id",
+        "ad74dbe9-8788-46fb-b3e9-72e930e4b42a"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "json_parsed": true,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\22-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\22-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": false,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\23-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\23-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": false,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\24-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\24-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": false,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\25-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\25-stderr.txt",
+      "passed": true
+    },
+    {
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "json_parsed": false,
+      "stdout_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\26-stdout.txt",
+      "stderr_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\26-stderr.txt",
+      "passed": true
+    }
+  ],
+  "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+  "project_id": "62af4aff-c348-401b-8464-3591e2df4849",
+  "ledger_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\task-ledger.sqlite3",
+  "final_report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report",
+  "module_and_console_entries_checked": true,
+  "api_calls": 0,
+  "external_agents_executed": 0,
+  "environment_policy": "Only public process-launch variables forwarded; no API credentials."
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "relative_links": [
+    {
+      "target": "validation/m4-8/verification.json",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/baseline.json",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/existing-capabilities.md",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/audit-findings.json",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/audit-real-records.json",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/integration-map.md",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/baseline-tests.log",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/final-tests-02.log",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/cli-results.json",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/freeze-check.json",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/verification.json",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/acceptance/run-01/acceptance.json",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/acceptance/run-01/tasks/b50b820a-e7e8-4f3b-9c90-6dee17b75545/steps/3da846a7-ceeb-4aec-8798-8295743df40a/report/task-report.md",
+      "exists_or_pending_final_output": true
+    },
+    {
+      "target": "validation/m4-8/acceptance/run-01/T08.json",
+      "exists_or_pending_final_output": true
+    }
+  ],
+  "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\M4_8_IMPLEMENTATION.md",
+  "powershell_syntax_check_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\powershell-syntax-check.json",
+  "cli_runtime_check_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-results.json"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "record_type": "task_report_manifest",
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "task_run_id": "1dea2efc-75c0-4f44-b3ed-fe0a1e15fb38",
+  "ledger_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\task-ledger.sqlite3",
+  "view_kind": "final",
+  "producer_step_run_id": "f5daf1fd-cec2-4115-bf45-41f47e964a42",
+  "as_of_event_seq": 11,
+  "as_of_event_sha256": "61260285318656b8c4c3104840808ffa8dc005341670c9b1cbf7a94d00fdd595",
+  "publication_required": true,
+  "expected_publication_sequence": 12,
+  "file_hashes": {
+    "task-report.json": "be42182de23e5bb315f4dc9a1d10c3ea0defe4bd7a48c54329f8f79dbeea0762",
+    "task-report.md": "5245b735fbff6d73df3fcdd3f183dbc634fd59e17ddb71f64ad7ecb04f3c6798",
+    "events.jsonl": "6acd9185c889918245d218409f32079d9e2ca298a42c22228b79e26c0b235075",
+    "artifacts.json": "7a15e729652ed58a6b9ed8d1ead0b05ccbd6474d7ef49d98fbd78093c3f1762d"
+  },
+  "code_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+  "config_fingerprint": "c35320b1fd7521da82de01a70905d5e868a2e0ecabca06abe480e257c64aa026",
+  "environment_fingerprint": "875572be22d27369f9376f6b892e11105309693067e6e97a3e5f2df0f8ef3323",
+  "hash_scope": "Four report payloads; the manifest hash is bound by the subsequent ledger publication event."
+}

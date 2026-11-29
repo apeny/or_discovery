@@ -1,0 +1,14 @@
+usage: python -m or_discovery.task_runs [-h] [--ledger LEDGER] [--json]
+                                        {init,create,list,show,timeline,steps,artifacts,run,skip,human,finish,report,verify,resume,health}
+                                        ...
+
+Task events, immutable artifacts, human handoff and safe recovery; no external
+agents or model APIs.
+
+positional arguments:
+  {init,create,list,show,timeline,steps,artifacts,run,skip,human,finish,report,verify,resume,health}
+
+options:
+  -h, --help            show this help message and exit
+  --ledger LEDGER
+  --json                All commands already return JSON.

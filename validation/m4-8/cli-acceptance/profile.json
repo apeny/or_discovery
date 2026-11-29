@@ -1,0 +1,30 @@
+{
+  "profile_id": "test-material-profile-v1",
+  "steps": [
+    {
+      "step_name": "input_validation",
+      "requirement": "required",
+      "depends_on": [],
+      "operation": "inputs.validate",
+      "skip_reason": null
+    },
+    {
+      "step_name": "source_snapshot",
+      "requirement": "optional",
+      "depends_on": [
+        "input_validation"
+      ],
+      "operation": "inputs.snapshot",
+      "skip_reason": null
+    },
+    {
+      "step_name": "finalization",
+      "requirement": "required",
+      "depends_on": [
+        "input_validation"
+      ],
+      "operation": "task.finalize",
+      "skip_reason": null
+    }
+  ]
+}

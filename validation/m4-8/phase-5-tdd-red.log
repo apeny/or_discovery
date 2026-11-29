@@ -1,0 +1,19 @@
+test_task_runs_report_cli (unittest.loader._FailedTest.test_task_runs_report_cli) ... ERROR
+
+======================================================================
+ERROR: test_task_runs_report_cli (unittest.loader._FailedTest.test_task_runs_report_cli)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_task_runs_report_cli
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\ChatGPT\吃饭了\tests\test_task_runs_report_cli.py", line 14, in <module>
+    from or_discovery.task_runs.report import TaskReporter,verify_report
+ModuleNotFoundError: No module named 'or_discovery.task_runs.report'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

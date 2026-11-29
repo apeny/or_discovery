@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "job_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\a676ce31-453f-4eb2-b25e-e9a4a640ab80\\steps\\366ac1dc-9793-4ef7-a16f-03a2c123c066\\module-output\\591446ca-30ed-4496-82dc-836f7517fd41",
+  "job_id": "591446ca-30ed-4496-82dc-836f7517fd41",
+  "request_hash": "da653206fa557fb8b54cdd627061e5f4f1669c125d20613ee7b18d001469557c",
+  "status": "waiting_for_proof",
+  "backend": "archon",
+  "transport": "local_file_spool_v1",
+  "native_agent_executed": false,
+  "fixture_only": true,
+  "kernel_checked": false,
+  "formal_verification": false
+}

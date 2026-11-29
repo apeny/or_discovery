@@ -1,0 +1,11 @@
+test_all_required_health_components_have_explicit_statuses (tests.test_task_runs_health.TaskHealthTests.test_all_required_health_components_have_explicit_statuses) ... ok
+test_default_checks_are_read_only_and_do_not_execute_processes (tests.test_task_runs_health.TaskHealthTests.test_default_checks_are_read_only_and_do_not_execute_processes) ... ok
+test_installed_pinned_lean_is_hash_checked_without_install_or_execution (tests.test_task_runs_health.TaskHealthTests.test_installed_pinned_lean_is_hash_checked_without_install_or_execution) ... ok
+test_invalid_ledger_is_reported_without_modification (tests.test_task_runs_health.TaskHealthTests.test_invalid_ledger_is_reported_without_modification) ... ok
+test_missing_optional_tools_do_not_make_system_unavailable (tests.test_task_runs_health.TaskHealthTests.test_missing_optional_tools_do_not_make_system_unavailable) ... ok
+test_no_private_environment_values_are_saved (tests.test_task_runs_health.TaskHealthTests.test_no_private_environment_values_are_saved) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 8.501s
+
+OK

@@ -1,0 +1,31 @@
+{
+  "task_run_id": "a676ce31-453f-4eb2-b25e-e9a4a640ab80",
+  "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+  "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\a676ce31-453f-4eb2-b25e-e9a4a640ab80\\steps\\c69670e000f549b3\\report",
+  "verification": {
+    "valid": true,
+    "task_run_id": "a676ce31-453f-4eb2-b25e-e9a4a640ab80",
+    "event_count": 15,
+    "last_event_sha256": "f3d29f23a55a9b66b699417c1aa500137df46de3490137a3f8a69af12250a768",
+    "sqlite_integrity": "ok",
+    "projection_matches_replay": true,
+    "source_checks": "performed",
+    "formal_verification": false
+  },
+  "report_verification": {
+    "valid": true,
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\a676ce31-453f-4eb2-b25e-e9a4a640ab80\\steps\\c69670e000f549b3\\report",
+    "view_kind": "final",
+    "as_of_event_seq": 14,
+    "publication_checked": true,
+    "formal_verification": false
+  },
+  "execution_status": "failed",
+  "research_status": "not_started",
+  "formal_status": "unsupported",
+  "formal_verification": false,
+  "fixture_only": true,
+  "last_event_seq": 15,
+  "last_event_sha256": "f3d29f23a55a9b66b699417c1aa500137df46de3490137a3f8a69af12250a768",
+  "reason": "Observed native Windows cwd limit; original job and failed attempt retained."
+}

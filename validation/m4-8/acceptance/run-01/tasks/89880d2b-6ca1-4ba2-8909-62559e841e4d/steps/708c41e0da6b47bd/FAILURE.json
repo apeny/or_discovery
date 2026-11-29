@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_failure",
+  "task_run_id": "89880d2b-6ca1-4ba2-8909-62559e841e4d",
+  "step_run_id": "708c41e0-da6b-47bd-8484-64eef7808782",
+  "error_code": "input_missing",
+  "safe_error_message": "The operation did not complete; review input hashes and safe diagnostics."
+}

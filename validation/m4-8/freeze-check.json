@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "record_type": "m4_8_freeze_check",
+  "recorded_at": "2026-11-29T12:28:31.036009+00:00",
+  "baseline_manifest_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\freeze-manifest.json",
+  "baseline_manifest_sha256": "833b6238cdf456905928dcbabb0723c3deae7a266e6ebb5fe14e50d87a9f514a",
+  "base_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+  "checked_files": 3923,
+  "changed_files": [],
+  "missing_files": [],
+  "status": "passed"
+}

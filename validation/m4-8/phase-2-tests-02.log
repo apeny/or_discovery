@@ -1,0 +1,18 @@
+test_append_only_sql_events_and_unique_ids (tests.test_task_runs_ledger.TaskLedgerTests.test_append_only_sql_events_and_unique_ids) ... ok
+test_concurrent_duplicate_commands_have_one_event (tests.test_task_runs_ledger.TaskLedgerTests.test_concurrent_duplicate_commands_have_one_event) ... ok
+test_contract_rejects_unknown_fields_booleans_and_secrets (tests.test_task_runs_ledger.TaskLedgerTests.test_contract_rejects_unknown_fields_booleans_and_secrets) ... ok
+test_event_chain_is_canonical_and_replays_exact_projection (tests.test_task_runs_ledger.TaskLedgerTests.test_event_chain_is_canonical_and_replays_exact_projection) ... ok
+test_existing_database_cannot_be_overwritten_or_migrated (tests.test_task_runs_ledger.TaskLedgerTests.test_existing_database_cannot_be_overwritten_or_migrated) ... ok
+test_optional_and_not_applicable_skips_are_events_not_successes (tests.test_task_runs_ledger.TaskLedgerTests.test_optional_and_not_applicable_skips_are_events_not_successes) ... ok
+test_profile_dependencies_cycles_and_missing_steps_are_rejected (tests.test_task_runs_ledger.TaskLedgerTests.test_profile_dependencies_cycles_and_missing_steps_are_rejected) ... ok
+test_project_scope_is_required_for_queries (tests.test_task_runs_ledger.TaskLedgerTests.test_project_scope_is_required_for_queries) ... ok
+test_projection_tampering_is_detected_by_replay (tests.test_task_runs_ledger.TaskLedgerTests.test_projection_tampering_is_detected_by_replay) ... ok
+test_required_fields_and_three_status_axes_round_trip (tests.test_task_runs_ledger.TaskLedgerTests.test_required_fields_and_three_status_axes_round_trip) ... ok
+test_retry_is_new_attempt_and_keeps_first_failure (tests.test_task_runs_ledger.TaskLedgerTests.test_retry_is_new_attempt_and_keeps_first_failure) ... ok
+test_same_command_is_idempotent_and_different_content_is_rejected (tests.test_task_runs_ledger.TaskLedgerTests.test_same_command_is_idempotent_and_different_content_is_rejected) ... ok
+test_transaction_failure_does_not_leave_event_or_projection (tests.test_task_runs_ledger.TaskLedgerTests.test_transaction_failure_does_not_leave_event_or_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 5.379s
+
+OK

@@ -1,0 +1,11 @@
+usage: python -m or_discovery.research_dossier [-h]
+                                               {inspect,export,verify} ...
+
+Human-readable research material and manual proof handoff. No model or
+external agent invocation.
+
+positional arguments:
+  {inspect,export,verify}
+
+options:
+  -h, --help            show this help message and exit

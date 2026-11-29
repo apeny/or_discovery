@@ -1,0 +1,16 @@
+test_artifact_hash_and_credential_path_checks (tests.test_task_runs_adapters.TaskAdapterTests.test_artifact_hash_and_credential_path_checks) ... ok
+test_cross_project_reference_is_rejected (tests.test_task_runs_adapters.TaskAdapterTests.test_cross_project_reference_is_rejected) ... ok
+test_dossier_uses_original_current_verifier (tests.test_task_runs_adapters.TaskAdapterTests.test_dossier_uses_original_current_verifier) ... ok
+test_fixture_collection_cannot_enter_real_task (tests.test_task_runs_adapters.TaskAdapterTests.test_fixture_collection_cannot_enter_real_task) ... ok
+test_forged_collection_success_does_not_confer_authority (tests.test_task_runs_adapters.TaskAdapterTests.test_forged_collection_success_does_not_confer_authority) ... ok
+test_numerical_conflict_is_research_result_not_execution_failure (tests.test_task_runs_adapters.TaskAdapterTests.test_numerical_conflict_is_research_result_not_execution_failure) ... ok
+test_real_experiment_full_record_identity_is_retained (tests.test_task_runs_adapters.TaskAdapterTests.test_real_experiment_full_record_identity_is_retained) ... ok
+test_registry_critic_and_original_events_are_read_only (tests.test_task_runs_adapters.TaskAdapterTests.test_registry_critic_and_original_events_are_read_only) ... ok
+test_runner_keeps_observation_separate_from_old_execution (tests.test_task_runs_adapters.TaskAdapterTests.test_runner_keeps_observation_separate_from_old_execution) ... ok
+test_runner_records_missing_input_and_never_replays_side_effect (tests.test_task_runs_adapters.TaskAdapterTests.test_runner_records_missing_input_and_never_replays_side_effect) ... ok
+test_unknown_schema_and_external_paths_are_rejected (tests.test_task_runs_adapters.TaskAdapterTests.test_unknown_schema_and_external_paths_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 16.121s
+
+OK

@@ -1,0 +1,1 @@
+{"status": "invalid_or_blocked", "error_code": "task_input_or_integrity_validation_failed", "formal_verification": false}

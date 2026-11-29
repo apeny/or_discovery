@@ -1,0 +1,238 @@
+{
+  "observations": [
+    {
+      "schema_version": 1,
+      "record_type": "task_source_observation",
+      "kind": "dossier",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "identity": {
+        "candidate_ref": {
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 2,
+          "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+        },
+        "dossier_hash": "35202afc527831a54cdfc37bcb91cd284044ed8adf0ce407a28d51f60b09ce03"
+      },
+      "spec": {
+        "kind": "dossier",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2"
+      },
+      "digest": "565ba875c3cb73a964bb0ef2468bead4cea8f2ea2c531b1d72f0ed5c0ddfc5e2",
+      "fixture_only": false,
+      "facts": {
+        "trusted_attestation_scope": null,
+        "proof_status": null,
+        "dossier_hash": "35202afc527831a54cdfc37bcb91cd284044ed8adf0ce407a28d51f60b09ce03",
+        "candidate_ref": {
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 2,
+          "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+        },
+        "formal_status": null,
+        "research_status": "readiness_blocked",
+        "job_id": null,
+        "source_status": "current",
+        "evidence_level": "experimentally_observed",
+        "issues": [
+          "derivation_unresolved",
+          "exact_function_definition_unresolved",
+          "observation_taint_cannot_be_cleared",
+          "related_theorems_unresolved"
+        ]
+      },
+      "source_artifacts": [
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\README.md",
+          "sha256": "6991086fcbffbb2baea4f954f4fd6cf417b978b60246927eaa7488fabe240bde",
+          "size_bytes": 3842
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\assumptions.md",
+          "sha256": "c9058dc4af61e5b7df1644727f85d3bf1629ab129556c2cc3b470f2bf633305e",
+          "size_bytes": 806
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\conjecture.md",
+          "sha256": "489fe7183fbbc62e5603b243cb8f0f9f63a59330beb1407a18cb598fa3d4edf3",
+          "size_bytes": 13645
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\counterexamples.md",
+          "sha256": "3995066723538b214929d5399ea571b8482302d755678fb5ba55c2e8b15a3fe7",
+          "size_bytes": 3799
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\derivation.md",
+          "sha256": "4cea20b9623f25819ef2e34a47febcd03b9b4c5ef2f6a73a1de8296ab572be70",
+          "size_bytes": 21644
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\hashes.json",
+          "sha256": "ead75976a7754952e37b7a849e6056c3c1c4a0f9001f33cc8826579472c3f018",
+          "size_bytes": 4761
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\lean-statement.lean",
+          "sha256": "a2585daa578da4ac7c24f08081ce3032876dad19ca1e92d0fa187487951e8a0b",
+          "size_bytes": 172
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\manifest.json",
+          "sha256": "4f600288b03ed2e60f4d716ecc986b602e00aaf5e7f4f7057f166f2428ccc9d6",
+          "size_bytes": 3426
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\mathematical-model.md",
+          "sha256": "ef3e56fa0e745ebc9ca7be8f2c66a1126f848eae37f950337e6ec61a4b425255",
+          "size_bytes": 10560
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\numerical-evidence.md",
+          "sha256": "b427d361896244953239668ac74d0dc67209d29dd126f40dbdef8e66b6072f6d",
+          "size_bytes": 3482
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\proof-task.md",
+          "sha256": "e54c4118db08e9b4477036f96fbd9cf9dc3bab2c2cad8265331defd2c719362e",
+          "size_bytes": 1410
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\related-theorems.md",
+          "sha256": "52772b201100d307e13ce0c5ef1ba4d4b510d1e808e485de73389c490cf36d31",
+          "size_bytes": 998
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\snapshots\\archive.json",
+          "sha256": "4f88d454fcc0576a97f6c863267b470679db576b5f0d43f9122d1c7fb70dfe28",
+          "size_bytes": 7987
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\snapshots\\context.json",
+          "sha256": "4314afadec56d0a0f8f6c796e57c3eee55aabed7558e60c073cca377642a1045",
+          "size_bytes": 122423
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\snapshots\\obligation.json",
+          "sha256": "fe3c33be3ac9d86a08b5202bc18d2b57e85df44f47508219b22ca19d38a7fd5e",
+          "size_bytes": 45076
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\snapshots\\package.json",
+          "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed",
+          "size_bytes": 5
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\snapshots\\readiness.json",
+          "sha256": "9a16e45cf9167ae028f4c1f954b4df1d4107cff791d32cf75b1012096a4e15f5",
+          "size_bytes": 1606
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\snapshots\\related.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "size_bytes": 3
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\snapshots\\request.json",
+          "sha256": "bddbdf36771196e48faf42528b9e309e18dda1da8ada6011e721ffa2938e5f04",
+          "size_bytes": 548
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\source-references.json",
+          "sha256": "eed49876b397d18137ea94a4b01f28e036973dee0abc9b404a6718c56b3829c8",
+          "size_bytes": 16207
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc.json",
+          "sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+          "size_bytes": 21764
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\0d02e92697f4cbf53c213f0e3610678b44ac66910adadb224ec3fab5ec20dff2.json",
+          "sha256": "0d02e92697f4cbf53c213f0e3610678b44ac66910adadb224ec3fab5ec20dff2",
+          "size_bytes": 19567
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\2be0f107ab8e6040fecdd01a96b9993ee5ff08013976963dd6c32f56fd6e740d.json",
+          "sha256": "2be0f107ab8e6040fecdd01a96b9993ee5ff08013976963dd6c32f56fd6e740d",
+          "size_bytes": 36969
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\442f997953f488087b57a5bf230052a8fd37e236a487e8d1d4fcce708cc60628.json",
+          "sha256": "442f997953f488087b57a5bf230052a8fd37e236a487e8d1d4fcce708cc60628",
+          "size_bytes": 2752
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\5c4b6c1a4176944c58404f8af11557ce4ef0c0ad61b84d6136bea38eb2d05571.json",
+          "sha256": "5c4b6c1a4176944c58404f8af11557ce4ef0c0ad61b84d6136bea38eb2d05571",
+          "size_bytes": 27938
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\604e116c1ce8b91bc9443562b3ba43b882cee19059fbbbc0c401d67685610d3d.json",
+          "sha256": "604e116c1ce8b91bc9443562b3ba43b882cee19059fbbbc0c401d67685610d3d",
+          "size_bytes": 18667
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\682b33b032aeea1b8dda237c313610164b3963b33f62d9d74951b24ffd46404d.json",
+          "sha256": "682b33b032aeea1b8dda237c313610164b3963b33f62d9d74951b24ffd46404d",
+          "size_bytes": 309
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\6bc9b90a77c03b1f14bdff6eee924f7f6acd87a00cbd620a3fa32ad043fad583.json",
+          "sha256": "6bc9b90a77c03b1f14bdff6eee924f7f6acd87a00cbd620a3fa32ad043fad583",
+          "size_bytes": 11758
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\8c8dbf2d93e28aa04565af01ab9f635aa004402bae8678c7308380ad26e60957.json",
+          "sha256": "8c8dbf2d93e28aa04565af01ab9f635aa004402bae8678c7308380ad26e60957",
+          "size_bytes": 13730
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\91cfd7f341abb7360a7d3e1d8c8bc2b1436cd78cf36b9297c590b97bbdbf12ad.json",
+          "sha256": "91cfd7f341abb7360a7d3e1d8c8bc2b1436cd78cf36b9297c590b97bbdbf12ad",
+          "size_bytes": 1383
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01.py",
+          "sha256": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01",
+          "size_bytes": 6658
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\9562527a920cb9afc3581bf11af9f413039e740f26d64fab8ff52c7caabc302c.json",
+          "sha256": "9562527a920cb9afc3581bf11af9f413039e740f26d64fab8ff52c7caabc302c",
+          "size_bytes": 14642
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\95b7f2139a314d886805d0e20d03e05d842660836c79ca9f0e339a12ca4bb15c.json",
+          "sha256": "95b7f2139a314d886805d0e20d03e05d842660836c79ca9f0e339a12ca4bb15c",
+          "size_bytes": 6581
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\96743994854e0e7fec8588731d00a27a75d8f300b3ff1622ffb894016878691d.json",
+          "sha256": "96743994854e0e7fec8588731d00a27a75d8f300b3ff1622ffb894016878691d",
+          "size_bytes": 14944
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3.json",
+          "sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+          "size_bytes": 11888
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\d22f9e635474301e28898d3bd033983078804eeb7019e40d393ec13f8f46fc25.json",
+          "sha256": "d22f9e635474301e28898d3bd033983078804eeb7019e40d393ec13f8f46fc25",
+          "size_bytes": 132
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\sources\\f751f2e1860147211d6fa4d19190fd7e91393083b1236913e9854b9c851e91ed.json",
+          "sha256": "f751f2e1860147211d6fa4d19190fd7e91393083b1236913e9854b9c851e91ed",
+          "size_bytes": 1925
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2\\symbol-bindings.json",
+          "sha256": "4c384818bc0df9de919faeb392e34ae4a689a593740ba6a7c80ed1f71b6b67d7",
+          "size_bytes": 14911
+        }
+      ]
+    }
+  ],
+  "interpretation": "Observed existing record; original execution was not repeated."
+}

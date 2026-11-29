@@ -1,0 +1,12 @@
+{
+  "source": {
+    "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+    "kind": "registry",
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+    "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+    "search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\search-runs\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json",
+    "version": 1
+  },
+  "graph_db": null,
+  "graph_references": []
+}

@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "proof_obligation_hash": "4e8c0f4ebeebeb6821adbec681e4d1b31a53d362588c311a65e98b6ad094dd13",
+  "functions": [
+    {
+      "definition_bindings": [
+        {
+          "definition_ref": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+          "lean_definition_status": "unresolved",
+          "reason": "A located numerical record does not constitute an exact Lean mathematical definition.",
+          "resolution_status": "source_located_only",
+          "source_payload_hash": "f57fc0774844200a7089d929cb967acd25e61cba10be2f24bf3b2b716b67ac0f",
+          "source_record_type": "optimization_experiment"
+        }
+      ],
+      "definition_ref_ids": [
+        "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+      ],
+      "function_id": "V_e19ce6e70277e2fa",
+      "lean_definition_status": "unresolved",
+      "mathematical_definition_source": {
+        "knowledge": "unknown",
+        "reason": "Only a numerical model/value/optimal-action implementation is currently bound."
+      },
+      "model_versions": [
+        "1.0.0"
+      ],
+      "observation_taint": true,
+      "parameter_bindings": [
+        {
+          "capacity": 1,
+          "demand": [
+            {
+              "family": "deterministic",
+              "value": 1
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "period_semantics": [
+        {
+          "decision_periods": [
+            0,
+            1,
+            2
+          ],
+          "terminal_period": 3
+        }
+      ],
+      "reason": "No confirmed exact mathematical definition and elaborated Lean binding; preserve strict/epsilon and decision/terminal semantics.",
+      "resolution_status": "unresolved",
+      "semantic_key": "inventory.value.numeric.v1",
+      "source_file": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py",
+      "source_hash": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01"
+    }
+  ],
+  "definitions": [
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Bool"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Int"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Nat"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Real"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Set"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Vector"
+    }
+  ],
+  "theorem_dependencies": [],
+  "type_map": {
+    "/expression": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/0": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/0/antecedent": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/0/antecedent/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/antecedent/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/0/consequent/left": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Int"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/right": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/1/antecedent": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/1/antecedent/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/antecedent/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/1/consequent/left": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Int"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/right": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/2/antecedent": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/2/antecedent/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/antecedent/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/2/consequent/left": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Int"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/right": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/domain": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "name": "Set"
+      }
+    },
+    "/expression/domain/elements/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/domain/elements/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/domain/elements/2": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    }
+  },
+  "unresolved": [
+    {
+      "code": "exact_function_definition_unresolved",
+      "symbol_id": "V_e19ce6e70277e2fa"
+    },
+    {
+      "code": "observation_taint_cannot_be_cleared",
+      "source_nodes": [
+        "/expression/body/operands/0/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/0/consequent/left/terms/0",
+        "/expression/body/operands/0/consequent/left/terms/1",
+        "/expression/body/operands/0/consequent/left",
+        "/expression/body/operands/0/consequent/right",
+        "/expression/body/operands/0/consequent",
+        "/expression/body/operands/0",
+        "/expression/body/operands/1/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/1/consequent/left/terms/0",
+        "/expression/body/operands/1/consequent/left/terms/1",
+        "/expression/body/operands/1/consequent/left",
+        "/expression/body/operands/1/consequent/right",
+        "/expression/body/operands/1/consequent",
+        "/expression/body/operands/1",
+        "/expression/body/operands/2/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/2/consequent/left/terms/0",
+        "/expression/body/operands/2/consequent/left/terms/1",
+        "/expression/body/operands/2/consequent/left",
+        "/expression/body/operands/2/consequent/right",
+        "/expression/body/operands/2/consequent",
+        "/expression/body/operands/2",
+        "/expression/body",
+        "/expression"
+      ]
+    }
+  ]
+}

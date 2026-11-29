@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "case_id": "T10",
+  "status": "passed",
+  "recorded_at": "2026-11-29T02:54:15.017924+00:00",
+  "task_run_id": "8ddc4be7-ab3b-4159-9e7e-44cf1adfbc8b",
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "report_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\8ddc4be7-ab3b-4159-9e7e-44cf1adfbc8b\\steps\\8e66a597983c4cb0\\report",
+  "verification": {
+    "valid": true,
+    "task_run_id": "8ddc4be7-ab3b-4159-9e7e-44cf1adfbc8b",
+    "event_count": 8,
+    "last_event_sha256": "283d8c080cbe0a5c0dd17cabb851916cf880e9e344cae8bd0d6cda4781e35278",
+    "sqlite_integrity": "ok",
+    "projection_matches_replay": true,
+    "source_checks": "performed",
+    "formal_verification": false
+  },
+  "report_verification": {
+    "valid": true,
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\8ddc4be7-ab3b-4159-9e7e-44cf1adfbc8b\\steps\\8e66a597983c4cb0\\report",
+    "view_kind": "final",
+    "as_of_event_seq": 7,
+    "publication_checked": true,
+    "formal_verification": false
+  },
+  "execution_status": "completed",
+  "research_status": "not_started",
+  "formal_status": "not_requested",
+  "formal_verification": false,
+  "fixture_only": false,
+  "last_event_seq": 8,
+  "last_event_sha256": "283d8c080cbe0a5c0dd17cabb851916cf880e9e344cae8bd0d6cda4781e35278",
+  "event_count_before_duplicates": 4,
+  "event_count_after_duplicates": 4,
+  "duplicate_request_count": 3
+}

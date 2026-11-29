@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_started",
+  "task_run_id": "847e432b-b75a-4215-996d-fa04474520f9",
+  "step_run_id": "47f66a28-90b9-4e7c-89dd-f69eb241c1ec",
+  "operation": "dossier.verify",
+  "config_fingerprint": "3e259aa947e069282adac6a9404954f46594020ab50be4364c4b8be2242c5f04"
+}

@@ -1,0 +1,2229 @@
+{
+  "schema_version": 1,
+  "record_type": "m4_8_audit_findings",
+  "source_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "75d7dffab247b2cfb7d55f209ec4995fac7746a4d4104b5ec70416417b7e76d2"
+    },
+    {
+      "path": "CONJECTURE_LIFECYCLE.md",
+      "sha256": "0592edf417afa7694dd9f236121628e4104b779abb5d18f31db0d6fc2b8edebd"
+    },
+    {
+      "path": "CONJECTURE_DATA_CONTRACT.md",
+      "sha256": "06471736c4e41f3d038ed7d65a0ddbec50d12172a57f3a8b30ac5889355ae6fd"
+    },
+    {
+      "path": "src/or_discovery/conjectures/registry.py",
+      "sha256": "ba8dc235af3011c549b5e508cbf628b4451283bd1e72056c5727c1535cf95f4a",
+      "public_interfaces": [
+        {
+          "name": "validate_event",
+          "line": 59,
+          "signature": "def validate_event(record):"
+        },
+        {
+          "name": "validate_record",
+          "line": 78,
+          "signature": "def validate_record(record):"
+        },
+        {
+          "name": "ConjectureRegistry",
+          "line": 88,
+          "signature": "class ConjectureRegistry:"
+        },
+        {
+          "name": "put_inputs",
+          "line": 135,
+          "signature": "def put_inputs(self,records):"
+        },
+        {
+          "name": "get_record",
+          "line": 139,
+          "signature": "def get_record(self,project_id,ref):"
+        },
+        {
+          "name": "start_run",
+          "line": 147,
+          "signature": "def start_run(self,record):"
+        },
+        {
+          "name": "finish_run",
+          "line": 155,
+          "signature": "def finish_run(self,outcome,candidates=(),assumptions=()):"
+        },
+        {
+          "name": "events",
+          "line": 193,
+          "signature": "def events(self,project_id,conjecture_id):"
+        },
+        {
+          "name": "get_candidate",
+          "line": 204,
+          "signature": "def get_candidate(self,project_id,conjecture_id,version=1):"
+        },
+        {
+          "name": "get_run",
+          "line": 218,
+          "signature": "def get_run(self,project_id,run_id):"
+        },
+        {
+          "name": "list_runs",
+          "line": 229,
+          "signature": "def list_runs(self,project_id,*,limit=100):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/review_registry.py",
+      "sha256": "abdd5ae2be1d03b5943c73736845eb86fbfec166c244556580d8a209b73cddab",
+      "public_interfaces": [
+        {
+          "name": "validate_review_event",
+          "line": 54,
+          "signature": "def validate_review_event(record):"
+        },
+        {
+          "name": "validate_record",
+          "line": 71,
+          "signature": "def validate_record(record):"
+        },
+        {
+          "name": "ReviewRegistry",
+          "line": 80,
+          "signature": "class ReviewRegistry(ConjectureRegistry):"
+        },
+        {
+          "name": "migrate",
+          "line": 96,
+          "signature": "def migrate(cls,source_path,target_path):"
+        },
+        {
+          "name": "get_record",
+          "line": 129,
+          "signature": "def get_record(self,project_id,ref):"
+        },
+        {
+          "name": "events",
+          "line": 152,
+          "signature": "def events(self,project_id,conjecture_id):"
+        },
+        {
+          "name": "get_candidate",
+          "line": 169,
+          "signature": "def get_candidate(self,project_id,conjecture_id,version=1,*,as_of_event_seq=None):"
+        },
+        {
+          "name": "latest_critic",
+          "line": 183,
+          "signature": "def latest_critic(self,project_id,conjecture_id):"
+        },
+        {
+          "name": "command",
+          "line": 193,
+          "signature": "def command(self,project,key,digest):"
+        },
+        {
+          "name": "store_critic",
+          "line": 210,
+          "signature": "def store_critic(self,report,quality,*,expected_sequence,key,command_hash):"
+        },
+        {
+          "name": "store_review",
+          "line": 228,
+          "signature": "def store_review(self,record,*,expected_sequence,key,command_hash):"
+        },
+        {
+          "name": "command_result",
+          "line": 250,
+          "signature": "def command_result(self,project,cid,entry):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/refinement/registry.py",
+      "sha256": "4808ba6ee68dbd95e60205eba24dbaf27db335c4643f38756a5e11ffffc7f92e",
+      "public_interfaces": [
+        {
+          "name": "RefinementRegistry",
+          "line": 44,
+          "signature": "class RefinementRegistry:"
+        },
+        {
+          "name": "folder",
+          "line": 55,
+          "signature": "def folder(self,project,cid):"
+        },
+        {
+          "name": "commit_path",
+          "line": 59,
+          "signature": "def commit_path(self,project,cid,version):"
+        },
+        {
+          "name": "register_base",
+          "line": 63,
+          "signature": "def register_base(self,data):"
+        },
+        {
+          "name": "base",
+          "line": 85,
+          "signature": "def base(self,project,cid):"
+        },
+        {
+          "name": "validate_originals",
+          "line": 92,
+          "signature": "def validate_originals(self,project,cid):"
+        },
+        {
+          "name": "commits",
+          "line": 98,
+          "signature": "def commits(self,project,cid):"
+        },
+        {
+          "name": "current",
+          "line": 121,
+          "signature": "def current(self,project,cid):"
+        },
+        {
+          "name": "get_candidate",
+          "line": 125,
+          "signature": "def get_candidate(self,project,cid,version=None):"
+        },
+        {
+          "name": "history",
+          "line": 132,
+          "signature": "def history(self,project,cid):"
+        },
+        {
+          "name": "commit",
+          "line": 136,
+          "signature": "def commit(self,*,parent,candidate,refinement,critic,generation_outcome,restrictions,analysis,source_snapshot):"
+        },
+        {
+          "name": "event",
+          "line": 150,
+          "signature": "def event(version,source,target,ref,guards):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/generation_models.py",
+      "sha256": "ae295a3336b4bc6b63846aca083229d05ff9528fde574adfe387f490598cc8f1",
+      "public_interfaces": [
+        {
+          "name": "secret_present",
+          "line": 17,
+          "signature": "def secret_present(value):"
+        },
+        {
+          "name": "sanitized",
+          "line": 24,
+          "signature": "def sanitized(text): return SECRET.sub('[REDACTED]',text)"
+        },
+        {
+          "name": "record_ref",
+          "line": 27,
+          "signature": "def record_ref(record):"
+        },
+        {
+          "name": "validate_record_ref",
+          "line": 31,
+          "signature": "def validate_record_ref(ref,kind=None):"
+        },
+        {
+          "name": "safe_error",
+          "line": 38,
+          "signature": "def safe_error(code,stage,retryable=False):"
+        },
+        {
+          "name": "validate_error",
+          "line": 44,
+          "signature": "def validate_error(error):"
+        },
+        {
+          "name": "walk",
+          "line": 51,
+          "signature": "def walk(node,path='/expression'):"
+        },
+        {
+          "name": "projections",
+          "line": 60,
+          "signature": "def projections(ast):"
+        },
+        {
+          "name": "render_ast",
+          "line": 75,
+          "signature": "def render_ast(ast):"
+        },
+        {
+          "name": "candidate_hash",
+          "line": 109,
+          "signature": "def candidate_hash(payload):"
+        },
+        {
+          "name": "validate_scope",
+          "line": 113,
+          "signature": "def validate_scope(scope,domain):"
+        },
+        {
+          "name": "validate_candidate",
+          "line": 148,
+          "signature": "def validate_candidate(record):"
+        },
+        {
+          "name": "ConjectureCandidate",
+          "line": 192,
+          "signature": "class ConjectureCandidate(_Contract): _validate=staticmethod(validate_candidate)"
+        },
+        {
+          "name": "validate_assumption",
+          "line": 195,
+          "signature": "def validate_assumption(record):"
+        },
+        {
+          "name": "MathematicalAssumption",
+          "line": 211,
+          "signature": "class MathematicalAssumption(_Contract): _validate=staticmethod(validate_assumption)"
+        },
+        {
+          "name": "validate_run",
+          "line": 214,
+          "signature": "def validate_run(record):"
+        },
+        {
+          "name": "GenerationRun",
+          "line": 263,
+          "signature": "class GenerationRun(_Contract): _validate=staticmethod(validate_run)"
+        },
+        {
+          "name": "render",
+          "line": 76,
+          "signature": "def render(n):"
+        },
+        {
+          "name": "tolerance",
+          "line": 135,
+          "signature": "def tolerance(x):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/workflow.py",
+      "sha256": "878ade72167a9d4de108925218a795ddea172c0675136661099f7e28e251e73b",
+      "public_interfaces": [
+        {
+          "name": "ConjectureWorkflow",
+          "line": 41,
+          "signature": "class ConjectureWorkflow:"
+        },
+        {
+          "name": "token",
+          "line": 32,
+          "signature": "def token(*keys):"
+        },
+        {
+          "name": "generate",
+          "line": 46,
+          "signature": "def generate(self,*,bundle_path,pattern_paths,research_question,output_root,max_total_chars=200000,"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/evidence.py",
+      "sha256": "480c7dbaed5fd5807ea0d37a24a7079aa3083f63607c52cc767a50b8f780fab1",
+      "public_interfaces": [
+        {
+          "name": "EvidenceError",
+          "line": 36,
+          "signature": "class EvidenceError(ValueError):"
+        },
+        {
+          "name": "EvidenceSourceResolver",
+          "line": 119,
+          "signature": "class EvidenceSourceResolver:"
+        },
+        {
+          "name": "EvidenceClosureService",
+          "line": 281,
+          "signature": "class EvidenceClosureService:"
+        },
+        {
+          "name": "resolve_property_report",
+          "line": 125,
+          "signature": "def resolve_property_report(self, property_id, project_id, property_store):"
+        },
+        {
+          "name": "resolve_experiment",
+          "line": 155,
+          "signature": "def resolve_experiment(self, experiment_id, project_id, experiment_store, *, source_claim=None):"
+        },
+        {
+          "name": "resolve_report_experiments",
+          "line": 193,
+          "signature": "def resolve_report_experiments(self, report):"
+        },
+        {
+          "name": "resolve_difference_rows",
+          "line": 204,
+          "signature": "def resolve_difference_rows(self, property_report, experiment_records):"
+        },
+        {
+          "name": "inspect_report",
+          "line": 324,
+          "signature": "def inspect_report(self, request):"
+        },
+        {
+          "name": "collect",
+          "line": 359,
+          "signature": "def collect(self, request):"
+        },
+        {
+          "name": "validate",
+          "line": 515,
+          "signature": "def validate(self, bundle, *, approved_source_roots=None, bundle_path=None):"
+        },
+        {
+          "name": "revalidate",
+          "line": 531,
+          "signature": "def revalidate(self, bundle_path, *, approved_source_roots=None, experiments_roots=None):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/patterns.py",
+      "sha256": "cfe00cff9889704bf17d1603aaaf001863213061d92e8dcea512c7c8e6c1bdd7",
+      "public_interfaces": [
+        {
+          "name": "source_hash",
+          "line": 29,
+          "signature": "def source_hash():"
+        },
+        {
+          "name": "validate_pattern",
+          "line": 40,
+          "signature": "def validate_pattern(record):"
+        },
+        {
+          "name": "PatternCandidate",
+          "line": 126,
+          "signature": "class PatternCandidate(_Contract):"
+        },
+        {
+          "name": "MathematicalPatternMiner",
+          "line": 235,
+          "signature": "class MathematicalPatternMiner:"
+        },
+        {
+          "name": "function",
+          "line": 186,
+          "signature": "def function(key, eid):"
+        },
+        {
+          "name": "call",
+          "line": 195,
+          "signature": "def call(key,eid,period,state,report_id):"
+        },
+        {
+          "name": "mine",
+          "line": 239,
+          "signature": "def mine(self, evidence_bundle, config=None):"
+        },
+        {
+          "name": "save",
+          "line": 432,
+          "signature": "def save(self, evidence_bundle, output_root, config=None):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/critic.py",
+      "sha256": "0a10f981430ed86c5bb786332e9575e13b89a7c66d68bc78d79987c0e4f7151a",
+      "public_interfaces": [
+        {
+          "name": "CriticContext",
+          "line": 25,
+          "signature": "class CriticContext:"
+        },
+        {
+          "name": "critic_source_hash",
+          "line": 68,
+          "signature": "def critic_source_hash():"
+        },
+        {
+          "name": "semantic_fingerprint",
+          "line": 73,
+          "signature": "def semantic_fingerprint(report):"
+        },
+        {
+          "name": "ConjectureCritic",
+          "line": 163,
+          "signature": "class ConjectureCritic:"
+        },
+        {
+          "name": "load",
+          "line": 34,
+          "signature": "def load(cls,bundle_path,patterns,*,approved_source_roots=()):"
+        },
+        {
+          "name": "call",
+          "line": 108,
+          "signature": "def call(n,key):"
+        },
+        {
+          "name": "evaluate",
+          "line": 164,
+          "signature": "def evaluate(self,candidate,context,*,assumptions=()):"
+        },
+        {
+          "name": "finding",
+          "line": 169,
+          "signature": "def finding(check,code,severity,message,refs=(),path=None,status=None):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/review.py",
+      "sha256": "2695b5e3d428b6ebc06174f67cb401a0a84af7494d0c7ce9c26cd398cfcc7f46",
+      "public_interfaces": [
+        {
+          "name": "ReviewService",
+          "line": 24,
+          "signature": "class ReviewService:"
+        },
+        {
+          "name": "main",
+          "line": 94,
+          "signature": "def main(argv=None):"
+        },
+        {
+          "name": "critic",
+          "line": 35,
+          "signature": "def critic(self,project_id,conjecture_id,*,bundle_path,approved_source_roots=(),expected_sequence,idempotency_key):"
+        },
+        {
+          "name": "decide",
+          "line": 53,
+          "signature": "def decide(self,project_id,conjecture_id,*,critic_ref,expected_candidate_hash,expected_sequence,decision,reviewer,"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/counterexample_search/search.py",
+      "sha256": "cc4d0dbee4060891c25e2b7bdea3c27c996b48d75f42da18207e44d7360921b8",
+      "public_interfaces": [
+        {
+          "name": "CounterexampleSearchService",
+          "line": 46,
+          "signature": "class CounterexampleSearchService:"
+        },
+        {
+          "name": "clean",
+          "line": 39,
+          "signature": "def clean(value):"
+        },
+        {
+          "name": "search",
+          "line": 76,
+          "signature": "def search(self,*,candidate,evidence_bundle,search_spec,output_root,bundle_path=None):"
+        },
+        {
+          "name": "solve",
+          "line": 96,
+          "signature": "def solve(case,label):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/conjectures/refinement/analysis.py",
+      "sha256": "b52bceb140df05ff5c1fef8f2847a5c21a9e59110ea08d9bb8fddc226fb286e0",
+      "public_interfaces": [
+        {
+          "name": "read",
+          "line": 18,
+          "signature": "def read(path):"
+        },
+        {
+          "name": "verify_search",
+          "line": 23,
+          "signature": "def verify_search(path):"
+        },
+        {
+          "name": "CounterexampleAnalyzer",
+          "line": 30,
+          "signature": "class CounterexampleAnalyzer:"
+        },
+        {
+          "name": "RestrictionCatalog",
+          "line": 81,
+          "signature": "class RestrictionCatalog:"
+        },
+        {
+          "name": "analyze",
+          "line": 31,
+          "signature": "def analyze(self,search_run):"
+        },
+        {
+          "name": "build",
+          "line": 85,
+          "signature": "def build(self,data):"
+        },
+        {
+          "name": "apply",
+          "line": 140,
+          "signature": "def apply(ast,rules):"
+        },
+        {
+          "name": "item",
+          "line": 37,
+          "signature": "def item(kind): return next(a['path'] for a in artifacts if a['kind']==kind)"
+        },
+        {
+          "name": "rule",
+          "line": 92,
+          "signature": "def rule(key,description,basis,checks):"
+        },
+        {
+          "name": "rational",
+          "line": 116,
+          "signature": "def rational(n):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/models.py",
+      "sha256": "3198754aa43c64989e8d3546e241880fd1fd678a7bec5703dc447f613548ad4c",
+      "public_interfaces": [
+        {
+          "name": "PreparationError",
+          "line": 16,
+          "signature": "class PreparationError(ValueError):"
+        },
+        {
+          "name": "rehash",
+          "line": 20,
+          "signature": "def rehash(record):"
+        },
+        {
+          "name": "read",
+          "line": 24,
+          "signature": "def read(path):"
+        },
+        {
+          "name": "record_ref",
+          "line": 31,
+          "signature": "def record_ref(record): return {k:record[k] for k in ('record_type','record_id','content_sha256')}"
+        },
+        {
+          "name": "validate_candidate",
+          "line": 34,
+          "signature": "def validate_candidate(candidate):"
+        },
+        {
+          "name": "validate_obligation",
+          "line": 51,
+          "signature": "def validate_obligation(record):"
+        },
+        {
+          "name": "ProofObligation",
+          "line": 64,
+          "signature": "class ProofObligation(_Contract): _validate=staticmethod(validate_obligation)"
+        },
+        {
+          "name": "validate_attestation",
+          "line": 75,
+          "signature": "def validate_attestation(record):"
+        },
+        {
+          "name": "FormalVerificationAttestation",
+          "line": 94,
+          "signature": "class FormalVerificationAttestation(_Contract): _validate=staticmethod(validate_attestation)"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/packages.py",
+      "sha256": "b7687851d8ffd99d25ea8d9b02b17f7b8947e3edcb2ab54688f1bc851b57870e",
+      "public_interfaces": [
+        {
+          "name": "authorization_snapshot",
+          "line": 14,
+          "signature": "def authorization_snapshot(obligation):"
+        },
+        {
+          "name": "export_package",
+          "line": 39,
+          "signature": "def export_package(obligation,output_root):"
+        },
+        {
+          "name": "load_package",
+          "line": 80,
+          "signature": "def load_package(path,*,check_authorization=True):"
+        },
+        {
+          "name": "save",
+          "line": 47,
+          "signature": "def save(name,data):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/registry.py",
+      "sha256": "55d5961bbfcd8ea1de821d60572dbda502494d105ce14b09c2fcc21fb9724dd5",
+      "public_interfaces": [
+        {
+          "name": "SnapshotRegistry",
+          "line": 14,
+          "signature": "class SnapshotRegistry:"
+        },
+        {
+          "name": "ExistingRegistry",
+          "line": 31,
+          "signature": "class ExistingRegistry:"
+        },
+        {
+          "name": "snapshot",
+          "line": 21,
+          "signature": "def snapshot(self,project,cid,version):"
+        },
+        {
+          "name": "snapshot",
+          "line": 38,
+          "signature": "def snapshot(self,project,cid,version):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/readiness.py",
+      "sha256": "1b4f4ba8789cc1f92d93bb6c5f52c215642f9884861f796774198c5316a8ce08",
+      "public_interfaces": [
+        {
+          "name": "checked_leaf_count",
+          "line": 19,
+          "signature": "def checked_leaf_count(evaluation):"
+        },
+        {
+          "name": "symbol_catalog",
+          "line": 32,
+          "signature": "def symbol_catalog(candidate):"
+        },
+        {
+          "name": "authorization_fingerprint",
+          "line": 39,
+          "signature": "def authorization_fingerprint(snapshot):"
+        },
+        {
+          "name": "ProofReadinessValidator",
+          "line": 48,
+          "signature": "class ProofReadinessValidator:"
+        },
+        {
+          "name": "count",
+          "line": 22,
+          "signature": "def count(cert,depth=0):"
+        },
+        {
+          "name": "inspect",
+          "line": 51,
+          "signature": "def inspect(self,project_id,conjecture_id,version):"
+        },
+        {
+          "name": "validate",
+          "line": 61,
+          "signature": "def validate(self,candidate,registry,evidence):"
+        },
+        {
+          "name": "issue",
+          "line": 63,
+          "signature": "def issue(code,category='permission',severity='blocking'): findings.append({'code':code,'severity':severity,'category':category})"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/service.py",
+      "sha256": "98ef7400ee0a304fce1a9502d0d0ff1dfd0f4f5cbda5c9e845d033171cc5a7a5",
+      "public_interfaces": [
+        {
+          "name": "ProofPreparationService",
+          "line": 13,
+          "signature": "class ProofPreparationService:"
+        },
+        {
+          "name": "prepare",
+          "line": 16,
+          "signature": "def prepare(self,project_id,conjecture_id,version,output_root):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/verification.py",
+      "sha256": "e1ab70a8e38eb5f8694e91b5bf26b3c5ff1d2c451850834e88941fa2d0048d65",
+      "public_interfaces": [
+        {
+          "name": "parse_proof",
+          "line": 24,
+          "signature": "def parse_proof(source,task):"
+        },
+        {
+          "name": "check_kernel_output",
+          "line": 42,
+          "signature": "def check_kernel_output(output,theorem,goal,exit_code):"
+        },
+        {
+          "name": "ProofVerifier",
+          "line": 67,
+          "signature": "class ProofVerifier:"
+        },
+        {
+          "name": "verify",
+          "line": 70,
+          "signature": "def verify(self,package_path,proof_path,output_root,*,timeout=30):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/attestation.py",
+      "sha256": "bf1bf169746148dec5eebd1105c06d35563d32cea9466a798c8e384a21cb1e1a",
+      "public_interfaces": [
+        {
+          "name": "show_attestation",
+          "line": 8,
+          "signature": "def show_attestation(path):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/environment.py",
+      "sha256": "3dbd138fc0079198895372813356ec526b33e8eee1e74686d4c02223f55eb19b",
+      "public_interfaces": [
+        {
+          "name": "sha",
+          "line": 15,
+          "signature": "def sha(path):"
+        },
+        {
+          "name": "environment_state",
+          "line": 22,
+          "signature": "def environment_state(toolchain,project):"
+        },
+        {
+          "name": "initialize_environment",
+          "line": 47,
+          "signature": "def initialize_environment(toolchain,project,version):"
+        },
+        {
+          "name": "LeanEnvironment",
+          "line": 69,
+          "signature": "class LeanEnvironment:"
+        },
+        {
+          "name": "validate",
+          "line": 73,
+          "signature": "def validate(self):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_preparation/cli.py",
+      "sha256": "5498ac38e7add29b10f3c399f6310bad7525779967621b87a8487d7eadca43a5",
+      "public_interfaces": [
+        {
+          "name": "parser",
+          "line": 20,
+          "signature": "def parser():"
+        },
+        {
+          "name": "main",
+          "line": 35,
+          "signature": "def main(argv=None):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_execution/transport.py",
+      "sha256": "b2332240f844b56eb58894990f452fc5e834a273ba4350179121013e2fe0a34a",
+      "public_interfaces": [
+        {
+          "name": "digest",
+          "line": 34,
+          "signature": "def digest(raw):"
+        },
+        {
+          "name": "seal",
+          "line": 38,
+          "signature": "def seal(record):"
+        },
+        {
+          "name": "checked_record",
+          "line": 43,
+          "signature": "def checked_record(raw, keys, record_type):"
+        },
+        {
+          "name": "read_policy",
+          "line": 64,
+          "signature": "def read_policy(root, settings):"
+        },
+        {
+          "name": "binding",
+          "line": 70,
+          "signature": "def binding(package):"
+        },
+        {
+          "name": "require_fixture_permission",
+          "line": 78,
+          "signature": "def require_fixture_permission(package, allowed):"
+        },
+        {
+          "name": "render_handoff",
+          "line": 83,
+          "signature": "def render_handoff(package, job_id, backend):"
+        },
+        {
+          "name": "dispatch",
+          "line": 101,
+          "signature": "def dispatch(package_path, backend, output_root, *, allow_test_fixture=False, settings=None):"
+        },
+        {
+          "name": "load_job",
+          "line": 145,
+          "signature": "def load_job(job_path, *, allow_test_fixture=False, settings=None):"
+        },
+        {
+          "name": "publish_proof",
+          "line": 181,
+          "signature": "def publish_proof(job_path, proof_path, *, allow_test_fixture=False, settings=None):"
+        },
+        {
+          "name": "read_response",
+          "line": 213,
+          "signature": "def read_response(root, request, package, settings):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_execution/service.py",
+      "sha256": "e0d847feba34dd605caa5f8cf8329054e7145d5dfbec90228f246345dd03289c",
+      "public_interfaces": [
+        {
+          "name": "check_attestation",
+          "line": 18,
+          "signature": "def check_attestation(attempt, request, package, response):"
+        },
+        {
+          "name": "ProofExecutionService",
+          "line": 37,
+          "signature": "class ProofExecutionService:"
+        },
+        {
+          "name": "dispatch",
+          "line": 43,
+          "signature": "def dispatch(self, package, backend, output_root, *, allow_test_fixture=False):"
+        },
+        {
+          "name": "receive",
+          "line": 47,
+          "signature": "def receive(self, job, proof, *, allow_test_fixture=False):"
+        },
+        {
+          "name": "collect",
+          "line": 50,
+          "signature": "def collect(self, job, environment, *, wait_seconds=0, allow_test_fixture=False):"
+        },
+        {
+          "name": "run",
+          "line": 116,
+          "signature": "def run(self, package, backend, proof, output_root, environment, *, allow_test_fixture=False):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_execution/backends.py",
+      "sha256": "182ca222b32609feaf3be201f5a3feddb322a4de77daa8dc9cb6e0db1020add8",
+      "public_interfaces": [
+        {
+          "name": "capabilities",
+          "line": 28,
+          "signature": "def capabilities(backend):"
+        },
+        {
+          "name": "reject_native_execution",
+          "line": 41,
+          "signature": "def reject_native_execution(backend):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_execution/config.py",
+      "sha256": "959b97c38f3be95ff346a82db2d727370d786288f3d7cfc30aaf81a09b464e44",
+      "public_interfaces": [
+        {
+          "name": "ExecutionSettings",
+          "line": 12,
+          "signature": "class ExecutionSettings:"
+        },
+        {
+          "name": "load_settings",
+          "line": 32,
+          "signature": "def load_settings(*, environ=None, env_file=Path(\".env\")):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/proof_execution/cli.py",
+      "sha256": "67b7b660882bb098a6a19bfea9cd300c95c3ce81b139800f262890f7ba8406c2",
+      "public_interfaces": [
+        {
+          "name": "parser",
+          "line": 11,
+          "signature": "def parser():"
+        },
+        {
+          "name": "main",
+          "line": 40,
+          "signature": "def main(argv=None):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/research_dossier/service.py",
+      "sha256": "a49b4dc4cd4c11396cdc9f31681054d5454f651c1c791af662087102e31e86da",
+      "public_interfaces": [
+        {
+          "name": "fingerprint",
+          "line": 22,
+          "signature": "def fingerprint(context,related): return v.canonical_hash({'context':authorization_fingerprint(context),'related':related})"
+        },
+        {
+          "name": "package_metadata",
+          "line": 25,
+          "signature": "def package_metadata(package):"
+        },
+        {
+          "name": "manifest",
+          "line": 29,
+          "signature": "def manifest(data):"
+        },
+        {
+          "name": "payload_files",
+          "line": 36,
+          "signature": "def payload_files(data):"
+        },
+        {
+          "name": "ResearchDossierService",
+          "line": 52,
+          "signature": "class ResearchDossierService:"
+        },
+        {
+          "name": "inspect",
+          "line": 53,
+          "signature": "def inspect(self,source,*,allow_test_fixture=False,graph_db=None,graph_references=()):"
+        },
+        {
+          "name": "export",
+          "line": 57,
+          "signature": "def export(self,source,output_root,*,allow_test_fixture=False,graph_db=None,graph_references=()):"
+        },
+        {
+          "name": "verify",
+          "line": 80,
+          "signature": "def verify(self,path,*,allow_test_fixture=False,check_current_sources=True):"
+        },
+        {
+          "name": "record",
+          "line": 82,
+          "signature": "def record(name): return v.strict_json_loads(policy.read(root/name))"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/research_dossier/sources.py",
+      "sha256": "00fa03a69ff30977df0ec1d58f3cf191d6767a6714f8473a952225e967501ffb",
+      "public_interfaces": [
+        {
+          "name": "source_request",
+          "line": 25,
+          "signature": "def source_request(source):"
+        },
+        {
+          "name": "validate_context",
+          "line": 43,
+          "signature": "def validate_context(context):"
+        },
+        {
+          "name": "numerical_material",
+          "line": 70,
+          "signature": "def numerical_material(context):"
+        },
+        {
+          "name": "collect",
+          "line": 93,
+          "signature": "def collect(source,*,allow_test_fixture=False,graph_db=None,graph_references=()):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/research_dossier/cli.py",
+      "sha256": "59e6fec74dc5202fe17786693b3764d02d4740a1d9b91c105a82143f0b82d979",
+      "public_interfaces": [
+        {
+          "name": "parser",
+          "line": 9,
+          "signature": "def parser():"
+        },
+        {
+          "name": "main",
+          "line": 26,
+          "signature": "def main(argv=None):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/experiments/engine.py",
+      "sha256": "7d8ecf52f1819a0a3ad9721a531f1e9849bef7813da51ad208768f022e1fe242",
+      "public_interfaces": [
+        {
+          "name": "ReproductionMismatch",
+          "line": 21,
+          "signature": "class ReproductionMismatch(ORDiscoveryError):"
+        },
+        {
+          "name": "write_csv_new",
+          "line": 25,
+          "signature": "def write_csv_new(path, rows, fields):"
+        },
+        {
+          "name": "ExperimentEngine",
+          "line": 32,
+          "signature": "class ExperimentEngine:"
+        },
+        {
+          "name": "run",
+          "line": 36,
+          "signature": "def run(self, configuration, *, solver_config=None, project=None, random_seed=None, experiment_id=None, batch_id=None, grid_parameters=None, reproduction_of=None):"
+        },
+        {
+          "name": "reproduce",
+          "line": 65,
+          "signature": "def reproduce(self, experiment_id, *, allow_code_change=False):"
+        },
+        {
+          "name": "export",
+          "line": 87,
+          "signature": "def export(self, experiment_id, output):"
+        },
+        {
+          "name": "run_grid",
+          "line": 98,
+          "signature": "def run_grid(self, base_configuration, axes, **kwargs):"
+        },
+        {
+          "name": "reproduce_batch",
+          "line": 102,
+          "signature": "def reproduce_batch(self, batch_id, **kwargs):"
+        },
+        {
+          "name": "compare",
+          "line": 106,
+          "signature": "def compare(self, experiment_ids):"
+        },
+        {
+          "name": "export_comparison",
+          "line": 125,
+          "signature": "def export_comparison(self, experiment_ids, output):"
+        },
+        {
+          "name": "export_batch",
+          "line": 138,
+          "signature": "def export_batch(self, batch_id, output):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/experiments/models.py",
+      "sha256": "5e65202f674c779ec26b7d7cc7e16be9a2221875f251b0430049fd3fd5467c92",
+      "public_interfaces": [
+        {
+          "name": "action_space",
+          "line": 16,
+          "signature": "def action_space(model):"
+        },
+        {
+          "name": "calculate_result_hash",
+          "line": 22,
+          "signature": "def calculate_result_hash(payload):"
+        },
+        {
+          "name": "ExperimentRecord",
+          "line": 27,
+          "signature": "class ExperimentRecord:"
+        },
+        {
+          "name": "to_dict",
+          "line": 146,
+          "signature": "def to_dict(self):"
+        },
+        {
+          "name": "from_dict",
+          "line": 150,
+          "signature": "def from_dict(cls, value):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/experiments/storage.py",
+      "sha256": "45fa11d6d5f94a2f45ce271254189d807bbe2b0fd7bea2a44c03c8307c64c1f9",
+      "public_interfaces": [
+        {
+          "name": "ExperimentStore",
+          "line": 11,
+          "signature": "class ExperimentStore:"
+        },
+        {
+          "name": "safe",
+          "line": 15,
+          "signature": "def safe(self, path):"
+        },
+        {
+          "name": "path",
+          "line": 25,
+          "signature": "def path(self, experiment_id):"
+        },
+        {
+          "name": "save",
+          "line": 28,
+          "signature": "def save(self, record):"
+        },
+        {
+          "name": "load",
+          "line": 33,
+          "signature": "def load(self, experiment_id, *, project_id=None):"
+        },
+        {
+          "name": "list",
+          "line": 42,
+          "signature": "def list(self, *, project_id=None, limit=100):"
+        },
+        {
+          "name": "batch_directory",
+          "line": 54,
+          "signature": "def batch_directory(self, batch_id):"
+        },
+        {
+          "name": "load_batch",
+          "line": 57,
+          "signature": "def load_batch(self, batch_id):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/discovery/reports.py",
+      "sha256": "f3bbc013700a24a69ec1fb446bf4a6a502ecd967c89d23616325d49e96e71ea8",
+      "public_interfaces": [
+        {
+          "name": "PropertyReport",
+          "line": 12,
+          "signature": "class PropertyReport:"
+        },
+        {
+          "name": "source_reference",
+          "line": 88,
+          "signature": "def source_reference(data):"
+        },
+        {
+          "name": "build_report",
+          "line": 95,
+          "signature": "def build_report(data, property_type, expression, rows, coverage, tolerance, *, metadata=None, limitations=()):"
+        },
+        {
+          "name": "to_dict",
+          "line": 77,
+          "signature": "def to_dict(self):"
+        },
+        {
+          "name": "from_dict",
+          "line": 81,
+          "signature": "def from_dict(cls, payload):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/discovery/storage.py",
+      "sha256": "33f83c6109b83da79dec1128f4270b5056828ebb4a45fbf05492884ca8900aad",
+      "public_interfaces": [
+        {
+          "name": "PropertyStore",
+          "line": 12,
+          "signature": "class PropertyStore:"
+        },
+        {
+          "name": "safe",
+          "line": 16,
+          "signature": "def safe(self, path):"
+        },
+        {
+          "name": "path",
+          "line": 27,
+          "signature": "def path(self, property_id):"
+        },
+        {
+          "name": "save",
+          "line": 30,
+          "signature": "def save(self, report):"
+        },
+        {
+          "name": "save_analysis",
+          "line": 36,
+          "signature": "def save_analysis(self, analysis):"
+        },
+        {
+          "name": "read",
+          "line": 44,
+          "signature": "def read(path):"
+        },
+        {
+          "name": "load",
+          "line": 54,
+          "signature": "def load(self, property_id):"
+        },
+        {
+          "name": "list",
+          "line": 60,
+          "signature": "def list(self, *, limit=100):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/discovery/counterexamples.py",
+      "sha256": "76757f924108ff4616c49cc979422afba5bec7eaf4bb809ec83d40727bc73b7d",
+      "public_interfaces": [
+        {
+          "name": "witness_order",
+          "line": 6,
+          "signature": "def witness_order(witness):"
+        },
+        {
+          "name": "CounterexampleSearch",
+          "line": 11,
+          "signature": "class CounterexampleSearch:"
+        },
+        {
+          "name": "find",
+          "line": 12,
+          "signature": "def find(self, report, *, limit=1):"
+        },
+        {
+          "name": "shrink",
+          "line": 31,
+          "signature": "def shrink(self, reports):"
+        },
+        {
+          "name": "key",
+          "line": 33,
+          "signature": "def key(witness):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/discovery/detectors.py",
+      "sha256": "f7f6098190c217cbb1c94f3a95df23c8aae57281755f2425cba84a9d973a8064",
+      "public_interfaces": [
+        {
+          "name": "observed_lines",
+          "line": 10,
+          "signature": "def observed_lines(layer, axis):"
+        },
+        {
+          "name": "difference_row",
+          "line": 45,
+          "signature": "def difference_row(data, period, states, coefficients, tolerance, inequality, *, step=1):"
+        },
+        {
+          "name": "MonotonicityDetector",
+          "line": 65,
+          "signature": "class MonotonicityDetector(_Detector):"
+        },
+        {
+          "name": "DiscreteConvexityDetector",
+          "line": 85,
+          "signature": "class DiscreteConvexityDetector(_Detector):"
+        },
+        {
+          "name": "SubmodularityDetector",
+          "line": 130,
+          "signature": "class SubmodularityDetector(_CrossDetector):"
+        },
+        {
+          "name": "SupermodularityDetector",
+          "line": 134,
+          "signature": "class SupermodularityDetector(_CrossDetector):"
+        },
+        {
+          "name": "detect",
+          "line": 72,
+          "signature": "def detect(self, data):"
+        },
+        {
+          "name": "detect",
+          "line": 86,
+          "signature": "def detect(self, data):"
+        },
+        {
+          "name": "detect",
+          "line": 110,
+          "signature": "def detect(self, data):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/discovery/integration.py",
+      "sha256": "59222b611a162ec942cbdc57149d8cbce1c166581b96111531f826f42286c5da",
+      "public_interfaces": [
+        {
+          "name": "HumanReview",
+          "line": 19,
+          "signature": "class HumanReview:"
+        },
+        {
+          "name": "owned_report",
+          "line": 43,
+          "signature": "def owned_report(store, property_id):"
+        },
+        {
+          "name": "link_research_memory",
+          "line": 79,
+          "signature": "def link_research_memory(store, property_id, memory, session_id):"
+        },
+        {
+          "name": "explain_report",
+          "line": 120,
+          "signature": "def explain_report(store, property_id, memory, session_id, *, agent=None):"
+        },
+        {
+          "name": "link_graph",
+          "line": 130,
+          "signature": "def link_graph(store, property_id, graph, *, review=None):"
+        },
+        {
+          "name": "from_file",
+          "line": 36,
+          "signature": "def from_file(cls, path):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/research_memory.py",
+      "sha256": "563f6d91cd6e8c1a0a7c2021a156f5d2e081e9d0152bab2e78767ff403f9a8b2",
+      "public_interfaces": [
+        {
+          "name": "SessionBusy",
+          "line": 20,
+          "signature": "class SessionBusy(ORDiscoveryError):"
+        },
+        {
+          "name": "ResearchMemory",
+          "line": 24,
+          "signature": "class ResearchMemory:"
+        },
+        {
+          "name": "create_session",
+          "line": 41,
+          "signature": "def create_session("
+        },
+        {
+          "name": "load_session",
+          "line": 69,
+          "signature": "def load_session(self, session_id: str, *, project_id: str | None = None) -> ResearchSession:"
+        },
+        {
+          "name": "sessions",
+          "line": 76,
+          "signature": "def sessions(self, *, project_id: str | None = None) -> list[ResearchSession]:"
+        },
+        {
+          "name": "session_lock",
+          "line": 84,
+          "signature": "def session_lock(self, session_id: str) -> Iterator[None]:"
+        },
+        {
+          "name": "turn_path",
+          "line": 99,
+          "signature": "def turn_path(self, session_id: str, sequence: int) -> Path:"
+        },
+        {
+          "name": "turns",
+          "line": 104,
+          "signature": "def turns(self, session_id: str) -> list[ResearchTurn]:"
+        },
+        {
+          "name": "save_turn",
+          "line": 120,
+          "signature": "def save_turn(self, turn: ResearchTurn) -> ResearchTurn:"
+        },
+        {
+          "name": "save_experiment",
+          "line": 133,
+          "signature": "def save_experiment("
+        },
+        {
+          "name": "experiments",
+          "line": 152,
+          "signature": "def experiments(self, session_id: str) -> list[ExperimentRecord]:"
+        },
+        {
+          "name": "get_experiment",
+          "line": 163,
+          "signature": "def get_experiment(self, session_id: str, experiment_id: str) -> ExperimentRecord:"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/storage.py",
+      "sha256": "fb6d57f746e551745cb0ec107540cf2185f59235f9b922dab7f7317755718c78",
+      "public_interfaces": [
+        {
+          "name": "write_json_new",
+          "line": 12,
+          "signature": "def write_json_new(path: str | Path, payload: dict[str, Any]) -> Path:"
+        },
+        {
+          "name": "read_project",
+          "line": 22,
+          "signature": "def read_project(path: str | Path) -> ResearchProject:"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/knowledge_graph/store.py",
+      "sha256": "8310ee64ddc7e87432f389e7c18717727c57a16babed9170dcef1306c6b740de",
+      "public_interfaces": [
+        {
+          "name": "GraphError",
+          "line": 50,
+          "signature": "class GraphError(ORDiscoveryError):"
+        },
+        {
+          "name": "GraphNotFound",
+          "line": 54,
+          "signature": "class GraphNotFound(GraphError):"
+        },
+        {
+          "name": "GraphConflict",
+          "line": 58,
+          "signature": "class GraphConflict(GraphError):"
+        },
+        {
+          "name": "encode",
+          "line": 62,
+          "signature": "def encode(value):"
+        },
+        {
+          "name": "direction_sql",
+          "line": 66,
+          "signature": "def direction_sql(direction):"
+        },
+        {
+          "name": "GraphStore",
+          "line": 72,
+          "signature": "class GraphStore:"
+        },
+        {
+          "name": "initialize",
+          "line": 76,
+          "signature": "def initialize(self):"
+        },
+        {
+          "name": "add_bundle",
+          "line": 112,
+          "signature": "def add_bundle(self, nodes=(), edges=(), *, snapshot=None):"
+        },
+        {
+          "name": "add_node",
+          "line": 128,
+          "signature": "def add_node(self, node):"
+        },
+        {
+          "name": "add_edge",
+          "line": 132,
+          "signature": "def add_edge(self, edge):"
+        },
+        {
+          "name": "get_node",
+          "line": 136,
+          "signature": "def get_node(self, project_id, node_id):"
+        },
+        {
+          "name": "search",
+          "line": 145,
+          "signature": "def search(self, project_id, *, keyword=None, node_type=None, domain=None, limit=20, offset=0):"
+        },
+        {
+          "name": "list_nodes",
+          "line": 169,
+          "signature": "def list_nodes(self, project_id, **kwargs):"
+        },
+        {
+          "name": "list_edges",
+          "line": 172,
+          "signature": "def list_edges(self, project_id, *, relation=None, limit=20):"
+        },
+        {
+          "name": "stats",
+          "line": 181,
+          "signature": "def stats(self, project_id):"
+        },
+        {
+          "name": "neighbors",
+          "line": 190,
+          "signature": "def neighbors(self, project_id, node_id, *, relation=None, direction=\"both\", limit=20, node_type=None):"
+        },
+        {
+          "name": "definitions_for_theorem",
+          "line": 222,
+          "signature": "def definitions_for_theorem(self, project_id, node_id, *, limit=20):"
+        },
+        {
+          "name": "papers_for_algorithm",
+          "line": 225,
+          "signature": "def papers_for_algorithm(self, project_id, node_id, *, limit=20):"
+        },
+        {
+          "name": "conjectures_for_question",
+          "line": 228,
+          "signature": "def conjectures_for_question(self, project_id, node_id, *, limit=20):"
+        },
+        {
+          "name": "find_paths",
+          "line": 231,
+          "signature": "def find_paths(self, project_id, start_id, end_id, *, max_depth=3, limit=3, direction=\"both\", max_visited=500):"
+        },
+        {
+          "name": "get_snapshot",
+          "line": 259,
+          "signature": "def get_snapshot(self, project_id, snapshot_id):"
+        },
+        {
+          "name": "snapshots",
+          "line": 268,
+          "signature": "def snapshots(self, project_id, *, library_id=None, limit=20):"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/libraries/registry.py",
+      "sha256": "e591697deb2df6da6f0b3143b4928aa7f35f8d48331aca771f4654a40931a830",
+      "public_interfaces": [
+        {
+          "name": "ResourceNotFound",
+          "line": 15,
+          "signature": "class ResourceNotFound(ORDiscoveryError):"
+        },
+        {
+          "name": "LibraryRegistry",
+          "line": 26,
+          "signature": "class LibraryRegistry:"
+        },
+        {
+          "name": "register",
+          "line": 30,
+          "signature": "def register(self, resource: LibraryResource) -> LibraryResource:"
+        },
+        {
+          "name": "get",
+          "line": 44,
+          "signature": "def get(self, name: str) -> LibraryResource:"
+        },
+        {
+          "name": "list",
+          "line": 50,
+          "signature": "def list(self) -> list[LibraryResource]:"
+        },
+        {
+          "name": "search",
+          "line": 55,
+          "signature": "def search(self, *, domain: str | None = None, resource_type: str | None = None) -> list[LibraryResource]:"
+        }
+      ]
+    },
+    {
+      "path": "src/or_discovery/workflow.py",
+      "sha256": "7ebae3ad8f7c24b3403cc65162ce0636ba78f688cfa1dc823880a487ff8c6a7c",
+      "public_interfaces": [
+        {
+          "name": "run_research",
+          "line": 23,
+          "signature": "def run_research("
+        }
+      ]
+    },
+    {
+      "path": "tests/test_conjecture_generation.py",
+      "sha256": "ae37c167bc9da07e00b97efe83880d358f6d76c7e4203e739aedf122fc73ce82",
+      "public_interfaces": [
+        {
+          "name": "SpyAdapter",
+          "line": 23,
+          "signature": "class SpyAdapter:"
+        },
+        {
+          "name": "GenerationTests",
+          "line": 34,
+          "signature": "class GenerationTests(FileTestCase):"
+        },
+        {
+          "name": "complete",
+          "line": 25,
+          "signature": "def complete(self,messages):"
+        },
+        {
+          "name": "workflow",
+          "line": 35,
+          "signature": "def workflow(self,adapter=None):"
+        },
+        {
+          "name": "run_case",
+          "line": 39,
+          "signature": "def run_case(self,workflow,case=0,output='run',**options):"
+        },
+        {
+          "name": "test_default_mock_generates_and_restart_restores_schema_validated",
+          "line": 44,
+          "signature": "def test_default_mock_generates_and_restart_restores_schema_validated(self):"
+        },
+        {
+          "name": "test_two_real_cases_preserve_all_counterexamples_and_frozen_inputs",
+          "line": 60,
+          "signature": "def test_two_real_cases_preserve_all_counterexamples_and_frozen_inputs(self):"
+        },
+        {
+          "name": "test_total_prompt_budget_counts_serialized_messages",
+          "line": 70,
+          "signature": "def test_total_prompt_budget_counts_serialized_messages(self):"
+        },
+        {
+          "name": "test_required_context_budget_failure_is_recorded_before_model_call",
+          "line": 80,
+          "signature": "def test_required_context_budget_failure_is_recorded_before_model_call(self):"
+        },
+        {
+          "name": "test_frozen_echo_mock_is_output_invalid",
+          "line": 86,
+          "signature": "def test_frozen_echo_mock_is_output_invalid(self):"
+        },
+        {
+          "name": "test_model_cannot_grant_status_or_verification",
+          "line": 92,
+          "signature": "def test_model_cannot_grant_status_or_verification(self):"
+        },
+        {
+          "name": "test_unknown_and_nonrendered_real_refs_are_rejected",
+          "line": 99,
+          "signature": "def test_unknown_and_nonrendered_real_refs_are_rejected(self):"
+        },
+        {
+          "name": "test_omitted_model_counterexample_is_merged_by_host",
+          "line": 106,
+          "signature": "def test_omitted_model_counterexample_is_merged_by_host(self):"
+        },
+        {
+          "name": "test_free_variable_and_unknown_numeric_function_rejected",
+          "line": 111,
+          "signature": "def test_free_variable_and_unknown_numeric_function_rejected(self):"
+        },
+        {
+          "name": "test_forall_exists_projections_and_renderer_preserve_distinction",
+          "line": 116,
+          "signature": "def test_forall_exists_projections_and_renderer_preserve_distinction(self):"
+        },
+        {
+          "name": "test_untested_quantifier_domain_rejected",
+          "line": 123,
+          "signature": "def test_untested_quantifier_domain_rejected(self):"
+        },
+        {
+          "name": "test_new_unformalized_assumption_is_proposed_and_never_schema_validated",
+          "line": 128,
+          "signature": "def test_new_unformalized_assumption_is_proposed_and_never_schema_validated(self):"
+        },
+        {
+          "name": "test_repeated_generation_creates_distinct_runs_not_overwrites",
+          "line": 137,
+          "signature": "def test_repeated_generation_creates_distinct_runs_not_overwrites(self):"
+        },
+        {
+          "name": "test_provider_failure_safe_error_and_retry_chain",
+          "line": 146,
+          "signature": "def test_provider_failure_safe_error_and_retry_chain(self):"
+        },
+        {
+          "name": "test_secret_output_is_redacted_and_not_hashed_or_saved_raw",
+          "line": 160,
+          "signature": "def test_secret_output_is_redacted_and_not_hashed_or_saved_raw(self):"
+        },
+        {
+          "name": "test_interrupted_run_visible_after_restart_and_project_isolation",
+          "line": 169,
+          "signature": "def test_interrupted_run_visible_after_restart_and_project_isolation(self):"
+        },
+        {
+          "name": "test_real_http_adapter_disabled_by_default",
+          "line": 178,
+          "signature": "def test_real_http_adapter_disabled_by_default(self):"
+        },
+        {
+          "name": "test_http_substitute_exercises_existing_adapter_and_persists_response",
+          "line": 183,
+          "signature": "def test_http_substitute_exercises_existing_adapter_and_persists_response(self):"
+        },
+        {
+          "name": "test_independent_cli_run_and_show",
+          "line": 201,
+          "signature": "def test_independent_cli_run_and_show(self):"
+        },
+        {
+          "name": "edit",
+          "line": 112,
+          "signature": "def edit(obj): obj['proposals'][0]['formal_ast']['expression']['body']={'node_type':'Variable','symbol_id':'unbound'}"
+        },
+        {
+          "name": "edit",
+          "line": 117,
+          "signature": "def edit(obj): obj['proposals'][0]['formal_ast']['expression']['node_type']='Exists'"
+        },
+        {
+          "name": "edit",
+          "line": 124,
+          "signature": "def edit(obj): obj['proposals'][0]['formal_ast']['expression']['domain']['elements'].append({'node_type':'Constant','kind':'integer','value':'999'})"
+        },
+        {
+          "name": "edit",
+          "line": 129,
+          "signature": "def edit(obj): obj['proposals'][0]['proposed_assumptions']=[{'statement':'Additional regularity remains unconfirmed.',"
+        },
+        {
+          "name": "Flaky",
+          "line": 147,
+          "signature": "class Flaky:"
+        },
+        {
+          "name": "Secret",
+          "line": 162,
+          "signature": "class Secret:"
+        },
+        {
+          "name": "Interrupt",
+          "line": 170,
+          "signature": "class Interrupt:"
+        },
+        {
+          "name": "HTTPDouble",
+          "line": 184,
+          "signature": "class HTTPDouble:"
+        },
+        {
+          "name": "complete",
+          "line": 149,
+          "signature": "def complete(self,messages):"
+        },
+        {
+          "name": "complete",
+          "line": 163,
+          "signature": "def complete(self,messages): return LLMResponse(secret,'offline','mock')"
+        },
+        {
+          "name": "complete",
+          "line": 171,
+          "signature": "def complete(self,messages): raise KeyboardInterrupt()"
+        },
+        {
+          "name": "complete",
+          "line": 185,
+          "signature": "def complete(self,messages):"
+        },
+        {
+          "name": "Response",
+          "line": 188,
+          "signature": "class Response:"
+        },
+        {
+          "name": "Opener",
+          "line": 192,
+          "signature": "class Opener:"
+        },
+        {
+          "name": "read",
+          "line": 191,
+          "signature": "def read(self,n): return raw"
+        },
+        {
+          "name": "open",
+          "line": 193,
+          "signature": "def open(self,request,timeout): return Response()"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_conjecture_review_guards.py",
+      "sha256": "be1b9679f197ee6ea8dba15bedbde6d530690795519ecb54845fa4391ffa5052",
+      "public_interfaces": [
+        {
+          "name": "fixture",
+          "line": 28,
+          "signature": "def fixture(root,*,positive=True,repeat=0,action=False,inner_exists=False):"
+        },
+        {
+          "name": "ReviewGuardTests",
+          "line": 68,
+          "signature": "class ReviewGuardTests(FileTestCase):"
+        },
+        {
+          "name": "FixtureAdapter",
+          "line": 51,
+          "signature": "class FixtureAdapter:"
+        },
+        {
+          "name": "setup_positive",
+          "line": 69,
+          "signature": "def setup_positive(self):"
+        },
+        {
+          "name": "test_changed_original_source_blocks_acceptance_without_mutating_old_candidate",
+          "line": 79,
+          "signature": "def test_changed_original_source_blocks_acceptance_without_mutating_old_candidate(self):"
+        },
+        {
+          "name": "test_new_critic_makes_old_report_approval_stale",
+          "line": 85,
+          "signature": "def test_new_critic_makes_old_report_approval_stale(self):"
+        },
+        {
+          "name": "test_concurrent_accept_reject_only_one_state_transition_commits",
+          "line": 90,
+          "signature": "def test_concurrent_accept_reject_only_one_state_transition_commits(self):"
+        },
+        {
+          "name": "test_review_transaction_rolls_back_record_event_and_idempotency_row",
+          "line": 103,
+          "signature": "def test_review_transaction_rolls_back_record_event_and_idempotency_row(self):"
+        },
+        {
+          "name": "test_more_than_twenty_witnesses_are_all_retained_in_findings",
+          "line": 113,
+          "signature": "def test_more_than_twenty_witnesses_are_all_retained_in_findings(self):"
+        },
+        {
+          "name": "test_existential_policy_wording_does_not_match_all_epsilon_action_pairs",
+          "line": 123,
+          "signature": "def test_existential_policy_wording_does_not_match_all_epsilon_action_pairs(self):"
+        },
+        {
+          "name": "test_changed_inner_action_quantifier_is_inconclusive_not_falsely_refuted",
+          "line": 129,
+          "signature": "def test_changed_inner_action_quantifier_is_inconclusive_not_falsely_refuted(self):"
+        },
+        {
+          "name": "test_cross_project_decision_and_manual_theorem_status_not_allowed",
+          "line": 135,
+          "signature": "def test_cross_project_decision_and_manual_theorem_status_not_allowed(self):"
+        },
+        {
+          "name": "test_critic_never_calls_llm_search_or_optimizer",
+          "line": 142,
+          "signature": "def test_critic_never_calls_llm_search_or_optimizer(self):"
+        },
+        {
+          "name": "complete",
+          "line": 52,
+          "signature": "def complete(self,messages):"
+        },
+        {
+          "name": "decide",
+          "line": 92,
+          "signature": "def decide(decision):"
+        },
+        {
+          "name": "fail",
+          "line": 105,
+          "signature": "def fail(*a,**k): raise sqlite3.IntegrityError('TEST ONLY failed event insert')"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_proof_execution_native.py",
+      "sha256": "b4f350d5718ecc50db170f5ab05fef808203cb60c6fc6fb8ed4b9ef403fa9b52",
+      "public_interfaces": [
+        {
+          "name": "NativeProofExecutionTests",
+          "line": 18,
+          "signature": "class NativeProofExecutionTests(FileTestCase):"
+        },
+        {
+          "name": "create",
+          "line": 19,
+          "signature": "def create(self):"
+        },
+        {
+          "name": "test_both_file_bridges_reach_the_real_lean_kernel_with_isolated_attestations",
+          "line": 26,
+          "signature": "def test_both_file_bridges_reach_the_real_lean_kernel_with_isolated_attestations(self):"
+        },
+        {
+          "name": "test_a_real_lean_compilation_failure_never_creates_an_attestation",
+          "line": 51,
+          "signature": "def test_a_real_lean_compilation_failure_never_creates_an_attestation(self):"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_research_dossier_native.py",
+      "sha256": "8095747f6716550230f71808885024c4fce53388808843c0be4bb2806d5dcf6c",
+      "public_interfaces": [
+        {
+          "name": "DossierNativeTests",
+          "line": 17,
+          "signature": "class DossierNativeTests(FileTestCase):"
+        },
+        {
+          "name": "test_manual_return_reuses_m46_real_kernel_success_and_failure",
+          "line": 18,
+          "signature": "def test_manual_return_reuses_m46_real_kernel_success_and_failure(self):"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_research_dossier.py",
+      "sha256": "9a32dfa08d2dab8373d4290ac03868851342dd20bdf79d84713780f61722025a",
+      "public_interfaces": [
+        {
+          "name": "request",
+          "line": 14,
+          "signature": "def request(data):"
+        },
+        {
+          "name": "DossierTests",
+          "line": 19,
+          "signature": "class DossierTests(FileTestCase):"
+        },
+        {
+          "name": "setUp",
+          "line": 20,
+          "signature": "def setUp(self):"
+        },
+        {
+          "name": "export",
+          "line": 27,
+          "signature": "def export(self): return self.service.export(self.source,self.root/'research-dossier',allow_test_fixture=True)"
+        },
+        {
+          "name": "test_complete_candidate_and_review_records_are_exported_without_new_approvals",
+          "line": 29,
+          "signature": "def test_complete_candidate_and_review_records_are_exported_without_new_approvals(self):"
+        },
+        {
+          "name": "test_test_fixtures_require_explicit_acknowledgement_at_all_boundaries",
+          "line": 43,
+          "signature": "def test_test_fixtures_require_explicit_acknowledgement_at_all_boundaries(self):"
+        },
+        {
+          "name": "test_unresolved_derivation_and_no_linked_theorems_are_not_fabricated",
+          "line": 50,
+          "signature": "def test_unresolved_derivation_and_no_linked_theorems_are_not_fabricated(self):"
+        },
+        {
+          "name": "test_lean_statement_and_original_package_are_byte_exact",
+          "line": 58,
+          "signature": "def test_lean_statement_and_original_package_are_byte_exact(self):"
+        },
+        {
+          "name": "test_export_conflict_never_overwrites_existing_files",
+          "line": 63,
+          "signature": "def test_export_conflict_never_overwrites_existing_files(self):"
+        },
+        {
+          "name": "test_source_and_proof_package_mutations_are_detected",
+          "line": 68,
+          "signature": "def test_source_and_proof_package_mutations_are_detected(self):"
+        },
+        {
+          "name": "test_unreviewed_package_files_are_not_exported",
+          "line": 73,
+          "signature": "def test_unreviewed_package_files_are_not_exported(self):"
+        },
+        {
+          "name": "test_archived_source_bytes_are_hashed_and_cannot_be_changed",
+          "line": 77,
+          "signature": "def test_archived_source_bytes_are_hashed_and_cannot_be_changed(self):"
+        },
+        {
+          "name": "test_rendered_document_change_is_detected_even_after_rehashing",
+          "line": 85,
+          "signature": "def test_rendered_document_change_is_detected_even_after_rehashing(self):"
+        },
+        {
+          "name": "test_snapshot_verification_is_not_current_authorization",
+          "line": 93,
+          "signature": "def test_snapshot_verification_is_not_current_authorization(self):"
+        },
+        {
+          "name": "test_research_only_export_retains_missing_assumption_refs_without_a_proof_package",
+          "line": 99,
+          "signature": "def test_research_only_export_retains_missing_assumption_refs_without_a_proof_package(self):"
+        },
+        {
+          "name": "test_counterexamples_include_every_violated_difference_not_only_report_preview",
+          "line": 108,
+          "signature": "def test_counterexamples_include_every_violated_difference_not_only_report_preview(self):"
+        },
+        {
+          "name": "test_source_paths_cannot_be_used_as_output_roots",
+          "line": 116,
+          "signature": "def test_source_paths_cannot_be_used_as_output_roots(self):"
+        },
+        {
+          "name": "test_shared_registry_bytes_are_not_copied_into_project_dossier",
+          "line": 119,
+          "signature": "def test_shared_registry_bytes_are_not_copied_into_project_dossier(self):"
+        },
+        {
+          "name": "test_no_external_agent_or_llm_is_called",
+          "line": 127,
+          "signature": "def test_no_external_agent_or_llm_is_called(self):"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_research_dossier_materials.py",
+      "sha256": "3c74fbe14ee66b37c97839be8f07b912c7b8f5c2b7cc80065a98ee3c9362df00",
+      "public_interfaces": [
+        {
+          "name": "source",
+          "line": 22,
+          "signature": "def source(data):"
+        },
+        {
+          "name": "DossierMaterialTests",
+          "line": 27,
+          "signature": "class DossierMaterialTests(FileTestCase):"
+        },
+        {
+          "name": "test_untrusted_backticks_cannot_close_the_generated_source_fence",
+          "line": 28,
+          "signature": "def test_untrusted_backticks_cannot_close_the_generated_source_fence(self):"
+        },
+        {
+          "name": "test_twenty_first_counterexample_is_preserved_with_original_pointer",
+          "line": 32,
+          "signature": "def test_twenty_first_counterexample_is_preserved_with_original_pointer(self):"
+        },
+        {
+          "name": "test_referenced_missing_assumption_is_visible_and_cannot_generate_lean",
+          "line": 41,
+          "signature": "def test_referenced_missing_assumption_is_visible_and_cannot_generate_lean(self):"
+        },
+        {
+          "name": "test_versions_have_distinct_directories_and_old_source_is_unchanged",
+          "line": 51,
+          "signature": "def test_versions_have_distinct_directories_and_old_source_is_unchanged(self):"
+        },
+        {
+          "name": "test_live_source_edit_is_stale_while_intact_snapshots_remain_distinct",
+          "line": 67,
+          "signature": "def test_live_source_edit_is_stale_while_intact_snapshots_remain_distinct(self):"
+        },
+        {
+          "name": "test_cli_inspect_export_verify_and_conflict",
+          "line": 74,
+          "signature": "def test_cli_inspect_export_verify_and_conflict(self):"
+        },
+        {
+          "name": "test_unknown_licence_static_lean_reading_is_scoped_and_not_a_verified_dependency",
+          "line": 87,
+          "signature": "def test_unknown_licence_static_lean_reading_is_scoped_and_not_a_verified_dependency(self):"
+        },
+        {
+          "name": "test_extra_unhashed_files_and_traversal_manifest_entries_are_rejected",
+          "line": 112,
+          "signature": "def test_extra_unhashed_files_and_traversal_manifest_entries_are_rejected(self):"
+        },
+        {
+          "name": "test_traversal_hash_manifest_cannot_read_outside_a_dossier",
+          "line": 117,
+          "signature": "def test_traversal_hash_manifest_cannot_read_outside_a_dossier(self):"
+        },
+        {
+          "name": "call",
+          "line": 77,
+          "signature": "def call(arguments):"
+        }
+      ]
+    }
+  ],
+  "baseline_test_status": "See completed baseline.json; no business implementation before audit completion.",
+  "findings": [
+    {
+      "code": "phase_zero_is_design_not_implemented_state_machine",
+      "classification": "design_only"
+    },
+    {
+      "code": "generation_interrupt_is_missing_outcome_not_process_confirmed",
+      "classification": "implemented_with_limitation"
+    },
+    {
+      "code": "file_spool_is_not_native_agent_execution",
+      "classification": "implemented_with_limitation"
+    },
+    {
+      "code": "complete_proof_handoff_approval_chain_in_isolated_snapshots",
+      "classification": "fixture_only"
+    },
+    {
+      "code": "real_research_dossiers_are_blocked_for_proof_handoff",
+      "classification": "actual_records"
+    },
+    {
+      "code": "frozen_old_cli_cannot_be_silently_instrumented",
+      "classification": "integration_boundary",
+      "resolution": "New managed entry and service wrappers; old invocations remain compatible and are only observed when explicitly linked."
+    }
+  ],
+  "real_dossiers": [
+    {
+      "case": "monotonicity-v1",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\1",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "candidate_ref": {
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "version": 1,
+        "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c"
+      },
+      "fixture_only": false,
+      "readiness_status": "blocked"
+    },
+    {
+      "case": "monotonicity-v2",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "candidate_ref": {
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "version": 2,
+        "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+      },
+      "fixture_only": false,
+      "readiness_status": "blocked"
+    },
+    {
+      "case": "submodularity-v1",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\2cc93923-92d4-401b-9d6e-7c2195ab54cf\\1",
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "candidate_ref": {
+        "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+        "version": 1,
+        "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78"
+      },
+      "fixture_only": false,
+      "readiness_status": "blocked"
+    }
+  ],
+  "native_execution_supported": false,
+  "changes_to_frozen_modules_required": false,
+  "reuse_conclusion": "Independent ledger and wrappers are viable; mathematical authorities remain unchanged."
+}

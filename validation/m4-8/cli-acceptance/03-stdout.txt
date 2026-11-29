@@ -1,0 +1,92 @@
+{
+  "archive_status": "not_published",
+  "candidate_refs": [],
+  "code_provenance": {
+    "code_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+    "environment_fingerprint": "875572be22d27369f9376f6b892e11105309693067e6e97a3e5f2df0f8ef3323",
+    "source_files": {
+      "__init__.py": "56d03b921163fee3479386389b72e280db378a472441282ccd746ba7c58c7fc8",
+      "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "adapters.py": "08001e23ad6b3a21d3d345160961d3c0c6d5b6324caaee35d77e708c5ee67ac4",
+      "artifacts.py": "89b71bbcd09c3dd4fc05460af1a42b157e49d5f3edc40b3c173ea1c50ab56b07",
+      "cli.py": "a83a8adb0eb543f767c1379c55db179793682e5a8b69a16f5f739bcd19910098",
+      "events.py": "6e057bad33f982b6ebf74c36bb374d56cdef64efb39ad4c041a4327bf117ed7b",
+      "health.py": "f491f7f04b9e99c5aa363b8c578da548776e7889403bedff87384bc12c095966",
+      "ledger.py": "a96027dea2994b3ea7161b8ce1b682a4ae551a3abdd382222ec84c75c9e67740",
+      "models.py": "9dec31f1347f88b3d7a304fb8394c5ae6a6d0185bb16878aed8eecb0162e0b3d",
+      "operations.py": "2503e31078f00736af0798f26029130bcc11ea60b0791d06ba729c9e54569610",
+      "recovery.py": "951430f7b27debc82768521504ad5c5e1a16e39552bb6f48af67533953725a31",
+      "report.py": "b5bde850de5196ff31b8fbb3c6090394e3aa04e32372a5e5d22e15e8398308cd",
+      "steps.py": "2bd1f383dbe558cbaeace5a100cd426a4be05c729aec4784a3577af32f216a09"
+    },
+    "source_hash": "82fd71dc53b0499b64f909992036e1975646accea8686f209653bfe52076a255",
+    "source_scope": "task_runs package bytes; revision alone does not describe uncommitted implementation"
+  },
+  "code_revision": "97ec1e46247a35d6d700b6a1c6d7c8fd35749886",
+  "completed_at": null,
+  "config_fingerprint": "2b8ba7fae5aa543d1c6a2d0ef35fa94a25c89192a89f86a28589736aa422caaf",
+  "created_at": "2026-11-29T02:15:46.462869+00:00",
+  "dossier_refs": [],
+  "environment_fingerprint": "875572be22d27369f9376f6b892e11105309693067e6e97a3e5f2df0f8ef3323",
+  "execution_status": "created",
+  "fixture_only": false,
+  "formal_status": "not_requested",
+  "formal_verification": false,
+  "input_artifacts": [],
+  "io_policy": {
+    "output_root": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+    "source_root_aliases": [
+      "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance"
+    ],
+    "source_roots": [
+      "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance"
+    ]
+  },
+  "last_event_seq": 1,
+  "last_event_sha256": "abaa027de39a954fcdfc4cc9c2800a621cf4f3c471a6fa211fd249d7d8e78292",
+  "output_artifacts": [],
+  "project_id": "62af4aff-c348-401b-8464-3591e2df4849",
+  "proof_job_refs": [],
+  "record_type": "task_run",
+  "report_refs": [],
+  "research_question": "Inspect explicit source files.",
+  "research_status": "not_started",
+  "schema_version": 1,
+  "source_observations": [],
+  "started_at": null,
+  "step_run_refs": [],
+  "task_run_id": "ad74dbe9-8788-46fb-b3e9-72e930e4b42a",
+  "task_title": "CLI acceptance",
+  "task_type": "research",
+  "unresolved_issues": [],
+  "workflow_profile": {
+    "profile_id": "test-material-profile-v1",
+    "steps": [
+      {
+        "depends_on": [],
+        "operation": "inputs.validate",
+        "requirement": "required",
+        "skip_reason": null,
+        "step_name": "input_validation"
+      },
+      {
+        "depends_on": [
+          "input_validation"
+        ],
+        "operation": "inputs.snapshot",
+        "requirement": "optional",
+        "skip_reason": null,
+        "step_name": "source_snapshot"
+      },
+      {
+        "depends_on": [
+          "input_validation"
+        ],
+        "operation": "task.finalize",
+        "requirement": "required",
+        "skip_reason": null,
+        "step_name": "finalization"
+      }
+    ]
+  }
+}

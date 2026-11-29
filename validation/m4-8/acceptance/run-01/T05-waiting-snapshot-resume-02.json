@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "task_run_id": "38343542-cfb1-43c9-a6c6-668357e062ac",
+  "execution_status": "waiting_for_human",
+  "event": {
+    "actor": {
+      "authentication": "local_assertion",
+      "identifier": "M4.8 fixture operator (local assertion)",
+      "kind": "human"
+    },
+    "event_id": "a3d7a08a-bee1-406f-ad6b-7e3a772fed79",
+    "event_sha256": "5ae7314d5259165b9cac5de9e7707eb4e74eb660c17e57c0930800c12056848f",
+    "event_type": "human_action",
+    "occurred_at": "2026-11-29T02:47:13.956460+00:00",
+    "payload": {
+      "action": "submitted_to_external_tool",
+      "notes": "TEST ONLY acceptance. Local identity is not authenticated.",
+      "object_hash": "3165feaa75074dbcdff2ea311ad950383ceff422b662234476c816d923ba8e2e",
+      "object_ref": "3165feaa75074dbcdff2ea311ad950383ceff422b662234476c816d923ba8e2e",
+      "result": "Local handoff accepted for manual proof return; no external Agent was launched."
+    },
+    "previous_event_sha256": "0239966465bc5a8e3b5a7166d700b8b5d325e8cad2eadfe959b76e97a6ec31f1",
+    "record_type": "task_event",
+    "schema_version": 1,
+    "sequence": 5,
+    "step_run_id": "012bc137-062a-40ab-bdb8-892763290d52",
+    "task_run_id": "38343542-cfb1-43c9-a6c6-668357e062ac"
+  },
+  "job_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\38343542-cfb1-43c9-a6c6-668357e062ac\\steps\\012bc137062a40ab\\module-output\\d40d4421-c81d-4773-8a2c-c7613791fa14"
+}

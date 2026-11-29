@@ -1,0 +1,8 @@
+{
+  "status": "proof_candidate_received",
+  "response_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\38343542-cfb1-43c9-a6c6-668357e062ac\\steps\\012bc137062a40ab\\module-output\\d40d4421-c81d-4773-8a2c-c7613791fa14\\response",
+  "proof_sha256": "fe1177114f7ca621dde1480cef60b726bb35fb646c82f18262fdbc3b86552b4c",
+  "kernel_checked": false,
+  "formal_verification": false,
+  "native_agent_executed": false
+}

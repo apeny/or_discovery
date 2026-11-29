@@ -1,0 +1,7 @@
+{
+  "errors": [],
+  "block_count": 1,
+  "status": "passed",
+  "schema_version": 1,
+  "method": "PowerShell parser only; example placeholders were not executed."
+}

@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\cli-acceptance\\tasks\\ad74dbe9-8788-46fb-b3e9-72e930e4b42a\\steps\\7aa1a094-c024-4688-ad7f-cbc1b4e318da\\report",
+  "view_kind": "final",
+  "as_of_event_seq": 9,
+  "publication_checked": true,
+  "formal_verification": false
+}

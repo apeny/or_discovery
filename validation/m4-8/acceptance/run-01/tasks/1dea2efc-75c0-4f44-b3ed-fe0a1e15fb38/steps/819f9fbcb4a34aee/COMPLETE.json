@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "record_type": "task_step_completion",
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "task_run_id": "1dea2efc-75c0-4f44-b3ed-fe0a1e15fb38",
+  "step_run_id": "819f9fbc-b4a3-4aee-91f5-ebbe48ee4f94",
+  "operation": "inputs.validate",
+  "config_fingerprint": "953459a13a9718814c65ec2ec7eda756b92471528757d15c041e583723ef2403",
+  "input_hashes": {
+    "51a6944c-10f5-443f-ab55-f4e61b8e39c0": "9ebeb0df6cc440e0780dad44aaf132bd3173070aec3f502276b416eaf7db8c08"
+  },
+  "result_file": {
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\1dea2efc-75c0-4f44-b3ed-fe0a1e15fb38\\steps\\819f9fbcb4a34aee\\operation-result.json",
+    "sha256": "6fccac9844220875caa85ed6c3ecc3bcf92795f31f4d402c32fd1926a381fc8e"
+  },
+  "output_artifacts": [
+    {
+      "schema_version": 1,
+      "record_type": "task_artifact",
+      "artifact_id": "363d0b7a-3799-49ca-9aa3-8089712bbea1",
+      "task_run_id": "1dea2efc-75c0-4f44-b3ed-fe0a1e15fb38",
+      "step_run_id": "819f9fbc-b4a3-4aee-91f5-ebbe48ee4f94",
+      "artifact_type": "step_output",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\1dea2efc-75c0-4f44-b3ed-fe0a1e15fb38\\steps\\819f9fbcb4a34aee\\operation-result.json",
+      "sha256": "6fccac9844220875caa85ed6c3ecc3bcf92795f31f4d402c32fd1926a381fc8e",
+      "size_bytes": 306,
+      "created_at": "2026-11-29T02:53:56.613139+00:00",
+      "source_refs": [],
+      "fixture_only": false,
+      "verification_status": "file_hash_checked"
+    },
+    {
+      "schema_version": 1,
+      "record_type": "task_artifact",
+      "artifact_id": "d61bbae4-3a6c-4d00-90b1-02eb3d5179ea",
+      "task_run_id": "1dea2efc-75c0-4f44-b3ed-fe0a1e15fb38",
+      "step_run_id": "819f9fbc-b4a3-4aee-91f5-ebbe48ee4f94",
+      "artifact_type": "step_output",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-8\\acceptance\\run-01\\tasks\\1dea2efc-75c0-4f44-b3ed-fe0a1e15fb38\\steps\\819f9fbcb4a34aee\\STARTED.json",
+      "sha256": "a055939ff8841c223e0d92345138ea19320175b00d2ea32a501c92162054399f",
+      "size_bytes": 304,
+      "created_at": "2026-11-29T02:53:56.652006+00:00",
+      "source_refs": [],
+      "fixture_only": false,
+      "verification_status": "file_hash_checked"
+    }
+  ],
+  "observations": [],
+  "warnings": [],
+  "duration_ms": 553,
+  "status": "completed"
+}
