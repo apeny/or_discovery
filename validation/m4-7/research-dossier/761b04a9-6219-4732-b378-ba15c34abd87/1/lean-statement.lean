@@ -1,0 +1,2 @@
+-- unresolved: research-only dossier; no approved ProofPackage or exact Lean statement is available.
+-- No theorem, axiom, placeholder proof, or new approval is generated.

@@ -1,0 +1,6 @@
+test_complete_candidate_and_review_records_are_exported_without_new_approvals (tests.test_research_dossier.DossierTests.test_complete_candidate_and_review_records_are_exported_without_new_approvals) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 10.628s
+
+OK

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "record_type": "research_dossier_verification",
+  "status": "snapshot_integrity_checked",
+  "candidate_ref": {
+    "conjecture_id": "fbe53078-2f7d-4e31-992d-f81077169a14",
+    "version": 1,
+    "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed"
+  },
+  "dossier_hash": "fa6f92141dca73f930a9ccb8a83e539b0d05cd8c70d785c424fd9bbdc149325e",
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\cli\\dossiers\\fbe53078-2f7d-4e31-992d-f81077169a14\\1",
+  "source_check": "not_checked",
+  "formal_verification": false,
+  "proof_package_present": true,
+  "fixture_only": true,
+  "mode": "proof_package_bound",
+  "readiness_status": "ready_for_preparation",
+  "handoff_authorization_checked": false,
+  "human_handoff_authorized": false
+}

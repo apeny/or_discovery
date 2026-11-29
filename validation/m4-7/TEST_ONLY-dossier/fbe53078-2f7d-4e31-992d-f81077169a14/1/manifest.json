@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "record_type": "research_dossier",
+  "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+  "candidate_ref": {
+    "conjecture_id": "fbe53078-2f7d-4e31-992d-f81077169a14",
+    "version": 1,
+    "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed"
+  },
+  "title": "TEST ONLY independent exact arithmetic goal",
+  "mode": "proof_package_bound",
+  "readiness_status": "ready_for_preparation",
+  "fixture_only": true,
+  "human_handoff_authorized": false,
+  "proof_package_present": true,
+  "experiment_count": 1,
+  "property_report_count": 1,
+  "counterexample_count": 1,
+  "difference_row_count": 3,
+  "related_reading_count": 0,
+  "source_count": 16,
+  "unresolved": [
+    {
+      "code": "derivation_unresolved",
+      "detail": "No confirmed analytic derivation is present; numerical checks are not a proof."
+    },
+    {
+      "code": "related_theorems_unresolved",
+      "detail": "No linked result was supplied; no theorem name or citation was invented."
+    }
+  ],
+  "evidence_level": "experimentally_observed",
+  "formal_verification": false,
+  "renderer_version": "research-dossier-v1",
+  "source_fingerprint": "dc03cf3037d5e6c6102866dd4f73e16160b9c9decd07a6d3132c7cec1cb349d3",
+  "request": {
+    "source": {
+      "kind": "proof_package",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f"
+    },
+    "graph_db": null,
+    "graph_references": []
+  },
+  "proof_package_hash": "0c339f70474ccff5da28c04c9f51e25939fb998dcace95e2e3d95c5f31c9f973",
+  "proof_obligation_hash": "3ca4770b766b30b11693ccf0c2d4e644f29e5ee1249b8049833495c84f3fb817"
+}

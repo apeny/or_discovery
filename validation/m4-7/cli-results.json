@@ -1,0 +1,245 @@
+{
+  "checks": [
+    {
+      "name": "help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "inspect-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "inspect",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "export-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "export",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "verify-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "verify",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "inspect-real",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "inspect",
+        "--registry",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+        "--project-id",
+        "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "--conjecture-id",
+        "761b04a9-6219-4732-b378-ba15c34abd87",
+        "--version",
+        "2",
+        "--search-run",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\search-runs\\4201f283-18f5-470a-aa37-ca80083ebdb0.json"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "inspect-package",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "inspect",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f",
+        "--allow-test-fixture"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "fixture-rejected",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "inspect",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "export",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "export",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f",
+        "--allow-test-fixture",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\cli\\dossiers"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "conflict",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "export",
+        "--package",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f",
+        "--allow-test-fixture",
+        "--output-root",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\cli\\dossiers"
+      ],
+      "exit_code": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "verify",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "verify",
+        "--dossier",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\cli\\dossiers\\fbe53078-2f7d-4e31-992d-f81077169a14\\1",
+        "--allow-test-fixture"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "snapshot-only",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.research_dossier",
+        "verify",
+        "--dossier",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\cli\\dossiers\\fbe53078-2f7d-4e31-992d-f81077169a14\\1",
+        "--allow-test-fixture",
+        "--snapshot-only"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "root-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "console-version",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\or-discovery.exe",
+        "--version"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "m46-help",
+      "command": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\.venv\\Scripts\\python.exe",
+        "-m",
+        "or_discovery.proof_execution",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    }
+  ],
+  "count": 14,
+  "all_passed": true,
+  "dossier": {
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\cli\\dossiers\\fbe53078-2f7d-4e31-992d-f81077169a14\\1",
+    "dossier_hash": "fa6f92141dca73f930a9ccb8a83e539b0d05cd8c70d785c424fd9bbdc149325e",
+    "schema_version": 1,
+    "record_type": "research_dossier_inspection",
+    "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+    "candidate_ref": {
+      "conjecture_id": "fbe53078-2f7d-4e31-992d-f81077169a14",
+      "version": 1,
+      "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed"
+    },
+    "title": "TEST ONLY independent exact arithmetic goal",
+    "mode": "proof_package_bound",
+    "readiness_status": "ready_for_preparation",
+    "fixture_only": true,
+    "human_handoff_authorized": false,
+    "proof_package_present": true,
+    "experiment_count": 1,
+    "property_report_count": 1,
+    "counterexample_count": 1,
+    "difference_row_count": 3,
+    "related_reading_count": 0,
+    "source_count": 16,
+    "unresolved": [
+      {
+        "code": "derivation_unresolved",
+        "detail": "No confirmed analytic derivation is present; numerical checks are not a proof."
+      },
+      {
+        "code": "related_theorems_unresolved",
+        "detail": "No linked result was supplied; no theorem name or citation was invented."
+      }
+    ],
+    "evidence_level": "experimentally_observed",
+    "formal_verification": false
+  },
+  "external_agent_executions": 0,
+  "paid_api_calls": 0
+}
