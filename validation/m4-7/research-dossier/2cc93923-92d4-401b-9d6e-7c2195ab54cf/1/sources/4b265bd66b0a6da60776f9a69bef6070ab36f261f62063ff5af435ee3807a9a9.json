@@ -1,0 +1,403 @@
+{
+  "content_sha256": "fbcd53adf200408dc6e7f80095217756ff94d8618eaa778bf89ae0767058e92d",
+  "created_at": "2026-11-28T02:10:31.013291+00:00",
+  "payload": {
+    "as_of_event_seq": 4,
+    "assumption_bindings": [],
+    "assumptions": [],
+    "bundle_ref": {
+      "content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb",
+      "record_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+      "record_type": "evidence_bundle"
+    },
+    "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78",
+    "conclusion": {
+      "node_path": "/expression/body/consequent",
+      "subtree_sha256": "67f42b24e43deac05f4a765895fbc11440250f72bb4c319c715f6da5ab255cec"
+    },
+    "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+    "contradicting_evidence": [
+      "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+      "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b"
+    ],
+    "evidence_level": "experimentally_observed",
+    "formal_ast": {
+      "expression": {
+        "binder_id": "b_stencil",
+        "body": {
+          "antecedent": {
+            "left": {
+              "node_type": "Variable",
+              "symbol_id": "stencil"
+            },
+            "node_type": "Comparison",
+            "operator": "eq",
+            "right": {
+              "kind": "integer",
+              "node_type": "Constant",
+              "value": "0"
+            }
+          },
+          "consequent": {
+            "left": {
+              "node_type": "Addition",
+              "terms": [
+                {
+                  "arguments": [
+                    {
+                      "kind": "integer",
+                      "node_type": "Constant",
+                      "value": "2"
+                    },
+                    {
+                      "items": [
+                        {
+                          "kind": "integer",
+                          "node_type": "Constant",
+                          "value": "0"
+                        },
+                        {
+                          "kind": "integer",
+                          "node_type": "Constant",
+                          "value": "0"
+                        }
+                      ],
+                      "node_type": "Tuple"
+                    }
+                  ],
+                  "function_id": "V_c46ffac80c290fe1",
+                  "node_type": "FunctionApplication"
+                },
+                {
+                  "factors": [
+                    {
+                      "kind": "integer",
+                      "node_type": "Constant",
+                      "value": "-1"
+                    },
+                    {
+                      "arguments": [
+                        {
+                          "kind": "integer",
+                          "node_type": "Constant",
+                          "value": "2"
+                        },
+                        {
+                          "items": [
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "1"
+                            },
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "0"
+                            }
+                          ],
+                          "node_type": "Tuple"
+                        }
+                      ],
+                      "function_id": "V_c46ffac80c290fe1",
+                      "node_type": "FunctionApplication"
+                    }
+                  ],
+                  "node_type": "Multiplication"
+                },
+                {
+                  "factors": [
+                    {
+                      "kind": "integer",
+                      "node_type": "Constant",
+                      "value": "-1"
+                    },
+                    {
+                      "arguments": [
+                        {
+                          "kind": "integer",
+                          "node_type": "Constant",
+                          "value": "2"
+                        },
+                        {
+                          "items": [
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "0"
+                            },
+                            {
+                              "kind": "integer",
+                              "node_type": "Constant",
+                              "value": "1"
+                            }
+                          ],
+                          "node_type": "Tuple"
+                        }
+                      ],
+                      "function_id": "V_c46ffac80c290fe1",
+                      "node_type": "FunctionApplication"
+                    }
+                  ],
+                  "node_type": "Multiplication"
+                },
+                {
+                  "arguments": [
+                    {
+                      "kind": "integer",
+                      "node_type": "Constant",
+                      "value": "2"
+                    },
+                    {
+                      "items": [
+                        {
+                          "kind": "integer",
+                          "node_type": "Constant",
+                          "value": "1"
+                        },
+                        {
+                          "kind": "integer",
+                          "node_type": "Constant",
+                          "value": "1"
+                        }
+                      ],
+                      "node_type": "Tuple"
+                    }
+                  ],
+                  "function_id": "V_c46ffac80c290fe1",
+                  "node_type": "FunctionApplication"
+                }
+              ]
+            },
+            "node_type": "Inequality",
+            "operator": "le",
+            "right": {
+              "kind": "decimal_observation",
+              "node_type": "Constant",
+              "source_ref": "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff",
+              "value": "0.000000001"
+            }
+          },
+          "node_type": "Implication"
+        },
+        "domain": {
+          "element_sort": {
+            "name": "Nat"
+          },
+          "elements": [
+            {
+              "kind": "integer",
+              "node_type": "Constant",
+              "value": "0"
+            }
+          ],
+          "node_type": "FiniteSet"
+        },
+        "node_type": "ForAll",
+        "symbol_id": "stencil"
+      },
+      "record_type": "mathematical_expression",
+      "schema_version": 1,
+      "symbols": [
+        {
+          "binding": "declared_function",
+          "definition_ref": "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da",
+          "display_name": "V_c46ffac80c290fe1",
+          "kind": "function",
+          "semantic_key": "inventory.value.numeric.v1",
+          "sort": {
+            "arguments": [
+              {
+                "name": "Nat"
+              },
+              {
+                "element": {
+                  "name": "Nat"
+                },
+                "length": 2,
+                "name": "Vector"
+              }
+            ],
+            "name": "Function",
+            "result": {
+              "name": "Real"
+            }
+          },
+          "symbol_id": "V_c46ffac80c290fe1"
+        },
+        {
+          "binding": "quantified",
+          "definition_ref": null,
+          "display_name": "stencil",
+          "kind": "variable",
+          "semantic_key": null,
+          "sort": {
+            "name": "Nat"
+          },
+          "symbol_id": "stencil"
+        }
+      ]
+    },
+    "formal_verification": false,
+    "generation_run_id": "b0b0d6c8-39af-4d1b-9782-2b57eaf44c1e",
+    "mathematical_statement": "forall stencil in {0}: (((stencil = 0) => ((V_c46ffac80c290fe1(2, (0, 0)) + (-1 * V_c46ffac80c290fe1(2, (1, 0))) + (-1 * V_c46ffac80c290fe1(2, (0, 1))) + V_c46ffac80c290fe1(2, (1, 1))) <= 0.000000001)))",
+    "model_scope": {
+      "assumption_ids": [],
+      "configuration_refs": [
+        "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+      ],
+      "definition_ref_ids": [
+        "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+      ],
+      "model_hashes": [
+        "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+      ],
+      "model_id": "two-product-stochastic-inventory",
+      "model_versions": [
+        "1.0.0"
+      ],
+      "precision": {
+        "certified_error_bound": false,
+        "comparison_tolerance": 1e-09,
+        "semantics": "binary64_observation",
+        "source_tolerances": [
+          {
+            "absolute_tolerance": 1e-09,
+            "experiment_ref_id": "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+          }
+        ]
+      },
+      "scope_kind": "single_model",
+      "scope_status": "resolved",
+      "semantic_bindings": [
+        {
+          "bound_value": {
+            "experiment_id": "93f43387-37c6-4c05-bca6-2a3d1107160e",
+            "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+          },
+          "definition_ref_ids": [
+            "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+          ],
+          "parameter_path": null,
+          "semantic_key": "inventory.value.numeric.v1",
+          "symbol_id": "V_c46ffac80c290fe1"
+        }
+      ]
+    },
+    "natural_language": "Conjecture: the displayed numerical predicate holds on precisely the listed saved domain, conditional on the supplied model configuration. Known conflicts remain unresolved.",
+    "open_questions": [
+      "Do the recorded numerical conflicts apply to this hypothesis? Further review has not been performed."
+    ],
+    "origin": "llm",
+    "parameter_domain": {
+      "compatibility": {
+        "groups": [
+          {
+            "experiment_ref_ids": [
+              "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da"
+            ],
+            "fixed_condition_hash": "3e7e750e7d21ac530e8699908e4d85d18e835c0e787046d2f61d54533894da1d",
+            "group_id": "91ceefd4ea306475b14af5f9e8c5e7b8b4284d835f0d987cdf6d9332f104d786",
+            "varying_axes": []
+          }
+        ],
+        "reason": "Exact fixed conditions, provenance, tolerance, quantifier, periods and finite participating-state domain agree; checked stencils retain separate lineage.",
+        "status": "compatible"
+      },
+      "domain_kind": "finite_tested_points",
+      "extrapolation": {
+        "proposed": false,
+        "reason": null,
+        "verified": false
+      },
+      "proposed_domain": null,
+      "tested_points": [
+        {
+          "configuration": {
+            "capacity": 1,
+            "demand": [
+              {
+                "family": "binomial",
+                "n": 2,
+                "p": 0.5
+              },
+              {
+                "family": "binomial",
+                "n": 2,
+                "p": 0.5
+              }
+            ],
+            "holding_cost": [
+              1.0,
+              1.0
+            ],
+            "horizon": 3,
+            "initial_inventory": [
+              0,
+              0
+            ],
+            "lost_sales_cost": [
+              4.0,
+              2.0
+            ],
+            "order_cost": [
+              0.1,
+              0.1
+            ],
+            "terminal_inventory_cost": [
+              0.0,
+              0.0
+            ]
+          },
+          "experiment_ref_id": "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da",
+          "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db"
+        }
+      ],
+      "varying_axes": []
+    },
+    "parent_version": null,
+    "pattern_refs": [
+      {
+        "content_sha256": "5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707",
+        "record_id": "2a97294f-f894-4d05-86a2-19eac442216e",
+        "record_type": "pattern_candidate"
+      }
+    ],
+    "quantifiers": [
+      {
+        "binder_id": "b_stencil",
+        "domain_ast_hash": "2b0d8398da7ed6c9b97055b614c577519df503ed0c3c5800b366dd582c751075",
+        "node_path": "/expression",
+        "quantifier": "ForAll",
+        "symbol_id": "stencil"
+      }
+    ],
+    "related_theorems": [],
+    "renderer_version": "finite-ast-text-v1",
+    "status": "critic_reviewed",
+    "supporting_evidence": [],
+    "title": "Unproved finite-domain submodularity hypothesis",
+    "uncertainties": [
+      "Numerical observations are finite and do not prove the conjecture.",
+      "This Mock has no reasoning or novelty guarantee.",
+      "Input numerical conflicts are retained as unresolved evidence, not a Critic finding or formal disproof."
+    ],
+    "variables": [
+      {
+        "binding": "quantified",
+        "definition_ref": null,
+        "display_name": "stencil",
+        "kind": "variable",
+        "semantic_key": null,
+        "sort": {
+          "name": "Nat"
+        },
+        "symbol_id": "stencil"
+      }
+    ],
+    "version": 1
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "record_id": "1cc5827f-edf5-4796-86c1-75e8334e52e0",
+  "record_type": "conjecture_candidate",
+  "schema_version": 1
+}

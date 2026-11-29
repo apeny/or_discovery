@@ -1,0 +1,13 @@
+test_cli_inspect_export_verify_and_conflict (tests.test_research_dossier_materials.DossierMaterialTests.test_cli_inspect_export_verify_and_conflict) ... ok
+test_extra_unhashed_files_and_traversal_manifest_entries_are_rejected (tests.test_research_dossier_materials.DossierMaterialTests.test_extra_unhashed_files_and_traversal_manifest_entries_are_rejected) ... ok
+test_live_source_edit_is_stale_while_intact_snapshots_remain_distinct (tests.test_research_dossier_materials.DossierMaterialTests.test_live_source_edit_is_stale_while_intact_snapshots_remain_distinct) ... ok
+test_referenced_missing_assumption_is_visible_and_cannot_generate_lean (tests.test_research_dossier_materials.DossierMaterialTests.test_referenced_missing_assumption_is_visible_and_cannot_generate_lean) ... ok
+test_twenty_first_counterexample_is_preserved_with_original_pointer (tests.test_research_dossier_materials.DossierMaterialTests.test_twenty_first_counterexample_is_preserved_with_original_pointer) ... ok
+test_unknown_licence_static_lean_reading_is_scoped_and_not_a_verified_dependency (tests.test_research_dossier_materials.DossierMaterialTests.test_unknown_licence_static_lean_reading_is_scoped_and_not_a_verified_dependency) ... ok
+test_versions_have_distinct_directories_and_old_source_is_unchanged (tests.test_research_dossier_materials.DossierMaterialTests.test_versions_have_distinct_directories_and_old_source_is_unchanged) ... ok
+test_manual_return_reuses_m46_real_kernel_success_and_failure (tests.test_research_dossier_native.DossierNativeTests.test_manual_return_reuses_m46_real_kernel_success_and_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 84.036s
+
+OK

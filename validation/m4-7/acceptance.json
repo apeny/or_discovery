@@ -1,0 +1,474 @@
+{
+  "real_research_dossiers": [
+    {
+      "case": "monotonicity-v1",
+      "source": {
+        "kind": "registry",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "version": 1,
+        "search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\monotonicity\\search-runs\\49768a16-e86b-4dbc-ae5f-1bccb9f45678.json"
+      },
+      "export": {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\1",
+        "dossier_hash": "9ef1fcfcc86d8e677fc0c3fe2e7b38d18c40791dc7ac3317012e100129250b33",
+        "schema_version": 1,
+        "record_type": "research_dossier_inspection",
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "candidate_ref": {
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 1,
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c"
+        },
+        "title": "Unproved finite-domain monotonicity hypothesis",
+        "mode": "research_only",
+        "readiness_status": "blocked",
+        "fixture_only": false,
+        "human_handoff_authorized": false,
+        "proof_package_present": false,
+        "experiment_count": 1,
+        "property_report_count": 1,
+        "counterexample_count": 1,
+        "difference_row_count": 3,
+        "related_reading_count": 0,
+        "source_count": 26,
+        "unresolved": [
+          {
+            "code": "derivation_unresolved",
+            "detail": "No confirmed analytic derivation is present; numerical checks are not a proof."
+          },
+          {
+            "code": "exact_function_definition_unresolved",
+            "symbol_id": "V_e19ce6e70277e2fa"
+          },
+          {
+            "code": "observation_taint_cannot_be_cleared",
+            "source_nodes": [
+              "/expression/body/operands/0/consequent/left/terms/0/factors/1",
+              "/expression/body/operands/0/consequent/left/terms/0",
+              "/expression/body/operands/0/consequent/left/terms/1",
+              "/expression/body/operands/0/consequent/left",
+              "/expression/body/operands/0/consequent/right",
+              "/expression/body/operands/0/consequent",
+              "/expression/body/operands/0",
+              "/expression/body/operands/1/consequent/left/terms/0/factors/1",
+              "/expression/body/operands/1/consequent/left/terms/0",
+              "/expression/body/operands/1/consequent/left/terms/1",
+              "/expression/body/operands/1/consequent/left",
+              "/expression/body/operands/1/consequent/right",
+              "/expression/body/operands/1/consequent",
+              "/expression/body/operands/1",
+              "/expression/body/operands/2/consequent/left/terms/0/factors/1",
+              "/expression/body/operands/2/consequent/left/terms/0",
+              "/expression/body/operands/2/consequent/left/terms/1",
+              "/expression/body/operands/2/consequent/left",
+              "/expression/body/operands/2/consequent/right",
+              "/expression/body/operands/2/consequent",
+              "/expression/body/operands/2",
+              "/expression/body",
+              "/expression"
+            ]
+          },
+          {
+            "code": "related_theorems_unresolved",
+            "detail": "No linked result was supplied; no theorem name or citation was invented."
+          }
+        ],
+        "evidence_level": "experimentally_observed",
+        "formal_verification": false
+      },
+      "verification": {
+        "schema_version": 1,
+        "record_type": "research_dossier_verification",
+        "status": "current",
+        "candidate_ref": {
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 1,
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c"
+        },
+        "dossier_hash": "9ef1fcfcc86d8e677fc0c3fe2e7b38d18c40791dc7ac3317012e100129250b33",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\1",
+        "source_check": "current",
+        "formal_verification": false,
+        "proof_package_present": false,
+        "fixture_only": false
+      },
+      "snapshot_verification": {
+        "schema_version": 1,
+        "record_type": "research_dossier_verification",
+        "status": "snapshot_integrity_checked",
+        "candidate_ref": {
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 1,
+          "candidate_content_hash": "6b2d3496394c4a124f6ddcf95edd2b239a5d4be3475a8864b18e85270c9c0b5c"
+        },
+        "dossier_hash": "9ef1fcfcc86d8e677fc0c3fe2e7b38d18c40791dc7ac3317012e100129250b33",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\1",
+        "source_check": "not_checked",
+        "formal_verification": false,
+        "proof_package_present": false,
+        "fixture_only": false
+      }
+    },
+    {
+      "case": "monotonicity-v2",
+      "source": {
+        "kind": "registry",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+        "version": 2,
+        "search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\search-runs\\4201f283-18f5-470a-aa37-ca80083ebdb0.json"
+      },
+      "export": {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2",
+        "dossier_hash": "35202afc527831a54cdfc37bcb91cd284044ed8adf0ce407a28d51f60b09ce03",
+        "schema_version": 1,
+        "record_type": "research_dossier_inspection",
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "candidate_ref": {
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 2,
+          "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+        },
+        "title": "Finite-domain refinement: Unproved finite-domain monotonicity hypothesis",
+        "mode": "research_only",
+        "readiness_status": "blocked",
+        "fixture_only": false,
+        "human_handoff_authorized": false,
+        "proof_package_present": false,
+        "experiment_count": 1,
+        "property_report_count": 1,
+        "counterexample_count": 1,
+        "difference_row_count": 3,
+        "related_reading_count": 0,
+        "source_count": 21,
+        "unresolved": [
+          {
+            "code": "derivation_unresolved",
+            "detail": "No confirmed analytic derivation is present; numerical checks are not a proof."
+          },
+          {
+            "code": "exact_function_definition_unresolved",
+            "symbol_id": "V_e19ce6e70277e2fa"
+          },
+          {
+            "code": "observation_taint_cannot_be_cleared",
+            "source_nodes": [
+              "/expression/body/operands/0/consequent/left/terms/0/factors/1",
+              "/expression/body/operands/0/consequent/left/terms/0",
+              "/expression/body/operands/0/consequent/left/terms/1",
+              "/expression/body/operands/0/consequent/left",
+              "/expression/body/operands/0/consequent/right",
+              "/expression/body/operands/0/consequent",
+              "/expression/body/operands/0",
+              "/expression/body/operands/1/consequent/left/terms/0/factors/1",
+              "/expression/body/operands/1/consequent/left/terms/0",
+              "/expression/body/operands/1/consequent/left/terms/1",
+              "/expression/body/operands/1/consequent/left",
+              "/expression/body/operands/1/consequent/right",
+              "/expression/body/operands/1/consequent",
+              "/expression/body/operands/1",
+              "/expression/body/operands/2/consequent/left/terms/0/factors/1",
+              "/expression/body/operands/2/consequent/left/terms/0",
+              "/expression/body/operands/2/consequent/left/terms/1",
+              "/expression/body/operands/2/consequent/left",
+              "/expression/body/operands/2/consequent/right",
+              "/expression/body/operands/2/consequent",
+              "/expression/body/operands/2",
+              "/expression/body",
+              "/expression"
+            ]
+          },
+          {
+            "code": "related_theorems_unresolved",
+            "detail": "No linked result was supplied; no theorem name or citation was invented."
+          }
+        ],
+        "evidence_level": "experimentally_observed",
+        "formal_verification": false
+      },
+      "verification": {
+        "schema_version": 1,
+        "record_type": "research_dossier_verification",
+        "status": "current",
+        "candidate_ref": {
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 2,
+          "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+        },
+        "dossier_hash": "35202afc527831a54cdfc37bcb91cd284044ed8adf0ce407a28d51f60b09ce03",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2",
+        "source_check": "current",
+        "formal_verification": false,
+        "proof_package_present": false,
+        "fixture_only": false
+      },
+      "snapshot_verification": {
+        "schema_version": 1,
+        "record_type": "research_dossier_verification",
+        "status": "snapshot_integrity_checked",
+        "candidate_ref": {
+          "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+          "version": 2,
+          "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500"
+        },
+        "dossier_hash": "35202afc527831a54cdfc37bcb91cd284044ed8adf0ce407a28d51f60b09ce03",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\761b04a9-6219-4732-b378-ba15c34abd87\\2",
+        "source_check": "not_checked",
+        "formal_verification": false,
+        "proof_package_present": false,
+        "fixture_only": false
+      }
+    },
+    {
+      "case": "submodularity-v1",
+      "source": {
+        "kind": "registry",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+        "version": 1,
+        "search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\search-runs\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json"
+      },
+      "export": {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\2cc93923-92d4-401b-9d6e-7c2195ab54cf\\1",
+        "dossier_hash": "4f9cd818c11c43b8d63405b7280431d7950179173a0d82f9d59ca79c2f221841",
+        "schema_version": 1,
+        "record_type": "research_dossier_inspection",
+        "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+        "candidate_ref": {
+          "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+          "version": 1,
+          "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78"
+        },
+        "title": "Unproved finite-domain submodularity hypothesis",
+        "mode": "research_only",
+        "readiness_status": "blocked",
+        "fixture_only": false,
+        "human_handoff_authorized": false,
+        "proof_package_present": false,
+        "experiment_count": 1,
+        "property_report_count": 1,
+        "counterexample_count": 1,
+        "difference_row_count": 1,
+        "related_reading_count": 0,
+        "source_count": 25,
+        "unresolved": [
+          {
+            "code": "derivation_unresolved",
+            "detail": "No confirmed analytic derivation is present; numerical checks are not a proof."
+          },
+          {
+            "code": "exact_function_definition_unresolved",
+            "symbol_id": "V_c46ffac80c290fe1"
+          },
+          {
+            "code": "observation_taint_cannot_be_cleared",
+            "source_nodes": [
+              "/expression/body/consequent/left/terms/0",
+              "/expression/body/consequent/left/terms/1/factors/1",
+              "/expression/body/consequent/left/terms/1",
+              "/expression/body/consequent/left/terms/2/factors/1",
+              "/expression/body/consequent/left/terms/2",
+              "/expression/body/consequent/left/terms/3",
+              "/expression/body/consequent/left",
+              "/expression/body/consequent/right",
+              "/expression/body/consequent",
+              "/expression/body",
+              "/expression"
+            ]
+          },
+          {
+            "code": "related_theorems_unresolved",
+            "detail": "No linked result was supplied; no theorem name or citation was invented."
+          }
+        ],
+        "evidence_level": "experimentally_observed",
+        "formal_verification": false
+      },
+      "verification": {
+        "schema_version": 1,
+        "record_type": "research_dossier_verification",
+        "status": "current",
+        "candidate_ref": {
+          "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+          "version": 1,
+          "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78"
+        },
+        "dossier_hash": "4f9cd818c11c43b8d63405b7280431d7950179173a0d82f9d59ca79c2f221841",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\2cc93923-92d4-401b-9d6e-7c2195ab54cf\\1",
+        "source_check": "current",
+        "formal_verification": false,
+        "proof_package_present": false,
+        "fixture_only": false
+      },
+      "snapshot_verification": {
+        "schema_version": 1,
+        "record_type": "research_dossier_verification",
+        "status": "snapshot_integrity_checked",
+        "candidate_ref": {
+          "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+          "version": 1,
+          "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78"
+        },
+        "dossier_hash": "4f9cd818c11c43b8d63405b7280431d7950179173a0d82f9d59ca79c2f221841",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\research-dossier\\2cc93923-92d4-401b-9d6e-7c2195ab54cf\\1",
+        "source_check": "not_checked",
+        "formal_verification": false,
+        "proof_package_present": false,
+        "fixture_only": false
+      }
+    }
+  ],
+  "isolated_dossier": {
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\TEST_ONLY-dossier\\fbe53078-2f7d-4e31-992d-f81077169a14\\1",
+    "dossier_hash": "9368f11f82ba032e40a836035f5a6e393b6e46ba33f5b35373dd9e127c188428",
+    "schema_version": 1,
+    "record_type": "research_dossier_inspection",
+    "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+    "candidate_ref": {
+      "conjecture_id": "fbe53078-2f7d-4e31-992d-f81077169a14",
+      "version": 1,
+      "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed"
+    },
+    "title": "TEST ONLY independent exact arithmetic goal",
+    "mode": "proof_package_bound",
+    "readiness_status": "ready_for_preparation",
+    "fixture_only": true,
+    "human_handoff_authorized": false,
+    "proof_package_present": true,
+    "experiment_count": 1,
+    "property_report_count": 1,
+    "counterexample_count": 1,
+    "difference_row_count": 3,
+    "related_reading_count": 0,
+    "source_count": 16,
+    "unresolved": [
+      {
+        "code": "derivation_unresolved",
+        "detail": "No confirmed analytic derivation is present; numerical checks are not a proof."
+      },
+      {
+        "code": "related_theorems_unresolved",
+        "detail": "No linked result was supplied; no theorem name or citation was invented."
+      }
+    ],
+    "evidence_level": "experimentally_observed",
+    "formal_verification": false
+  },
+  "isolated_source": {
+    "kind": "proof_package",
+    "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\preparation\\proof-packages\\0fd01259-929d-4879-b09c-2d36e4ceff7f"
+  },
+  "manual_returns": [
+    {
+      "job": {
+        "schema_version": 1,
+        "job_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\b7ab729b-d97c-40de-88b1-6ff4f46a9c58",
+        "job_id": "b7ab729b-d97c-40de-88b1-6ff4f46a9c58",
+        "request_hash": "0dfcf743175361217f78a3c2501dc54fa821ebf17710f71c296c212def7076c2",
+        "status": "waiting_for_proof",
+        "backend": "archon",
+        "transport": "local_file_spool_v1",
+        "native_agent_executed": false,
+        "fixture_only": true,
+        "kernel_checked": false,
+        "formal_verification": false
+      },
+      "receipt": {
+        "status": "proof_candidate_received",
+        "response_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\b7ab729b-d97c-40de-88b1-6ff4f46a9c58\\response",
+        "proof_sha256": "fe1177114f7ca621dde1480cef60b726bb35fb646c82f18262fdbc3b86552b4c",
+        "kernel_checked": false,
+        "formal_verification": false,
+        "native_agent_executed": false
+      },
+      "collection": {
+        "schema_version": 1,
+        "record_type": "proof_execution_collection",
+        "created_at": "2026-11-28T14:31:41.081536+00:00",
+        "job_id": "b7ab729b-d97c-40de-88b1-6ff4f46a9c58",
+        "request_hash": "0dfcf743175361217f78a3c2501dc54fa821ebf17710f71c296c212def7076c2",
+        "proof_package_hash": "0c339f70474ccff5da28c04c9f51e25939fb998dcace95e2e3d95c5f31c9f973",
+        "backend": "archon",
+        "transport": "local_file_spool_v1",
+        "native_agent_executed": false,
+        "model_api_calls": 0,
+        "fixture_only": true,
+        "status": "proof_kernel_verified",
+        "error": null,
+        "kernel_checked": true,
+        "formal_verification": true,
+        "research_formal_verification": false,
+        "timed_out": false,
+        "attempt_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\b7ab729b-d97c-40de-88b1-6ff4f46a9c58\\kernel\\8c45a148-c159-4dcb-903d-1340e4145fc8",
+        "attestation_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\b7ab729b-d97c-40de-88b1-6ff4f46a9c58\\kernel\\8c45a148-c159-4dcb-903d-1340e4145fc8\\attestations\\9e725583-c86d-405c-a181-8e6ace442016.json",
+        "verification_scope": "isolated_test_fixture",
+        "proof_sha256": "fe1177114f7ca621dde1480cef60b726bb35fb646c82f18262fdbc3b86552b4c",
+        "proof_origin": "external_file",
+        "attestation_hash": "7c5590e843a04fd76ab0b92452c743ef03fdf11c6faef1317d70267ef4b3906c",
+        "elapsed_seconds": 26.437,
+        "record_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\b7ab729b-d97c-40de-88b1-6ff4f46a9c58\\collections\\04bd31e0-90cd-420d-93c0-e89719bc3d0e\\collection.json",
+        "content_hash": "b7a5048978b6b37e2ce4e5d41637b905df85d4117161c1f2f5c7919cee48a6eb"
+      }
+    },
+    {
+      "job": {
+        "schema_version": 1,
+        "job_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\3c344a66-6c29-4aff-b1e6-4f01cbf12739",
+        "job_id": "3c344a66-6c29-4aff-b1e6-4f01cbf12739",
+        "request_hash": "a8c0347d957930c7ab64862a958be7c31d3fae3ae4f399d60b24c2f5e37757a7",
+        "status": "waiting_for_proof",
+        "backend": "archon",
+        "transport": "local_file_spool_v1",
+        "native_agent_executed": false,
+        "fixture_only": true,
+        "kernel_checked": false,
+        "formal_verification": false
+      },
+      "receipt": {
+        "status": "proof_candidate_received",
+        "response_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\3c344a66-6c29-4aff-b1e6-4f01cbf12739\\response",
+        "proof_sha256": "6512cfd664a86da499e9cd1a6d4bb83e04522b7ce7c40ce75aefde6e918c1cc6",
+        "kernel_checked": false,
+        "formal_verification": false,
+        "native_agent_executed": false
+      },
+      "collection": {
+        "schema_version": 1,
+        "record_type": "proof_execution_collection",
+        "created_at": "2026-11-28T14:32:13.775333+00:00",
+        "job_id": "3c344a66-6c29-4aff-b1e6-4f01cbf12739",
+        "request_hash": "a8c0347d957930c7ab64862a958be7c31d3fae3ae4f399d60b24c2f5e37757a7",
+        "proof_package_hash": "0c339f70474ccff5da28c04c9f51e25939fb998dcace95e2e3d95c5f31c9f973",
+        "backend": "archon",
+        "transport": "local_file_spool_v1",
+        "native_agent_executed": false,
+        "model_api_calls": 0,
+        "fixture_only": true,
+        "status": "proof_compile_failed",
+        "error": "lean_compilation_or_kernel_failed",
+        "kernel_checked": false,
+        "formal_verification": false,
+        "research_formal_verification": false,
+        "timed_out": false,
+        "attempt_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\3c344a66-6c29-4aff-b1e6-4f01cbf12739\\kernel\\1e56bb8e-4484-4147-a103-cc1f622a92e2",
+        "attestation_path": null,
+        "verification_scope": null,
+        "proof_sha256": "6512cfd664a86da499e9cd1a6d4bb83e04522b7ce7c40ce75aefde6e918c1cc6",
+        "proof_origin": "external_file",
+        "elapsed_seconds": 14.359,
+        "record_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\3c344a66-6c29-4aff-b1e6-4f01cbf12739\\collections\\e8ac4ca2-4563-4083-8720-f5827ae3c213\\collection.json",
+        "content_hash": "76fa2a292dd4b38a801eb93888b6315b8eca1c22b386c57af71297a8a1d84576"
+      }
+    }
+  ],
+  "environment": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-5\\lean-environment-final\\environment.json",
+  "real_approvals_created": 0,
+  "theorems_created": 0,
+  "paid_api_calls": 0,
+  "external_agent_executions": 0,
+  "real_candidate_formal_verification": false
+}

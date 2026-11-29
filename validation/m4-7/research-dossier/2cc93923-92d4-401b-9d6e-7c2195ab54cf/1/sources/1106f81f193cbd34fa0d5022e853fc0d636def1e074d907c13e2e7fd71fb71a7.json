@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "search_mode": "conjecture_domain",
+  "configurations": [
+    {
+      "configuration": {
+        "capacity": 1,
+        "horizon": 3,
+        "initial_inventory": [
+          0,
+          0
+        ],
+        "order_cost": [
+          0.1,
+          0.1
+        ],
+        "holding_cost": [
+          1.0,
+          1.0
+        ],
+        "lost_sales_cost": [
+          4.0,
+          2.0
+        ],
+        "terminal_inventory_cost": [
+          0.0,
+          0.0
+        ],
+        "demand": [
+          {
+            "family": "binomial",
+            "n": 2,
+            "p": 0.5
+          },
+          {
+            "family": "binomial",
+            "n": 2,
+            "p": 0.5
+          }
+        ]
+      },
+      "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+      "in_original_model_domain": true,
+      "parameter_values": {},
+      "horizon": 3,
+      "demand_distribution": {
+        "independent_products": true,
+        "independent_periods": true,
+        "products": [
+          {
+            "specification": {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            },
+            "effective_pmf": [
+              [
+                0,
+                0.25
+              ],
+              [
+                1,
+                0.5
+              ],
+              [
+                2,
+                0.25
+              ]
+            ]
+          },
+          {
+            "specification": {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            },
+            "effective_pmf": [
+              [
+                0,
+                0.25
+              ],
+              [
+                1,
+                0.5
+              ],
+              [
+                2,
+                0.25
+              ]
+            ]
+          }
+        ]
+      },
+      "decision_periods": [
+        2
+      ],
+      "terminal_periods": []
+    }
+  ],
+  "variable_domains": {},
+  "quantified_domains": [
+    {
+      "node_path": "/expression",
+      "quantifier": "ForAll",
+      "symbol_id": "stencil",
+      "declared_domain": {
+        "element_sort": {
+          "name": "Nat"
+        },
+        "elements": [
+          {
+            "kind": "integer",
+            "node_type": "Constant",
+            "value": "0"
+          }
+        ],
+        "node_type": "FiniteSet"
+      }
+    }
+  ],
+  "period_scope": [
+    2
+  ],
+  "state_domain": "Only states in the newly solved exact reachable layers; no interpolation.",
+  "action_domain": "All nonnegative integer order pairs with q1+q2<=capacity.",
+  "enumeration": "deterministic finite explicit parameter Cartesian product; no inferred continuous ranges",
+  "random_seed": null,
+  "random_sampling": false
+}

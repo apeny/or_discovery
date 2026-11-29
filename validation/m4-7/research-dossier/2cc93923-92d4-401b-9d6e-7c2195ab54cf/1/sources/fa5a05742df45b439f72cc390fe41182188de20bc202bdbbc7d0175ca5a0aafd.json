@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "record_type": "counterexample_search_run",
+  "record_id": "98a233d2-72c7-4e5f-bd7f-abd05b06c653",
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "candidate_ref": {
+    "conjecture_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+    "version": 1,
+    "candidate_content_hash": "8267bca5c64a9eb10f1b427a21a150f224282e7e66365ae9e91c093ecf92da78"
+  },
+  "bundle_ref": {
+    "content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb",
+    "record_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+    "record_type": "evidence_bundle"
+  },
+  "pattern_ref": {
+    "content_sha256": "5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707",
+    "record_id": "2a97294f-f894-4d05-86a2-19eac442216e",
+    "record_type": "pattern_candidate"
+  },
+  "search_spec_hash": "4253c6aebe19848be4b42f4be48696c13d907196f363b56051ce61b2a1aab4aa",
+  "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+  "search_domain_hash": "8900925697a038919fc51e1d02e8edd9b09e0cddf00f08785ab1e22b3b5975cb",
+  "source_hashes": {
+    "candidate": {
+      "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\submodularity\\candidate.json",
+      "kind": "file_bytes",
+      "sha256": "4b265bd66b0a6da60776f9a69bef6070ab36f261f62063ff5af435ee3807a9a9"
+    },
+    "bundle": {
+      "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\submodularity\\bundles\\05bbf34f-75fe-4f4a-886a-8e70263849a5.json",
+      "kind": "file_bytes",
+      "sha256": "ac78783e581ec39fbd4c18edd9cf71bf2807d57a6d00c0bedf30f50aa279326a"
+    },
+    "search_spec": {
+      "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\inputs\\submodularity\\search-spec.json",
+      "kind": "file_bytes",
+      "sha256": "d2c34ab821bd6f59fd12654109df204750e2d721da23e0c46fccaf4ccf47eddc"
+    },
+    "registry": {
+      "location": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3",
+      "kind": "file_bytes",
+      "sha256": "393727d9fb6be7db31c4d59004b2e259d8c6948cd8ea4ebd50ccafe59dff5063"
+    },
+    "pattern": {
+      "kind": "canonical_record",
+      "sha256": "5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707",
+      "location": "authorized_registry_record"
+    },
+    "closed_evidence": {
+      "e:c46ffac80c290fe1d5561a5a940fa37e546bef4d8eb8ec357513cc44036ef0da": {
+        "file_sha256": "c3f551c0f584c60878405323fa7c64af6829cd06f70b38843c6fc2a1dc9ac306",
+        "selected_payload_sha256": "bbc8fdf1a570f3615f552505ff50a6035c68f61166f78f0deb386373c2d2d25c"
+      },
+      "e:05059c7b50803e3ba0108f27b6256ecc3eb91a337f921d48955afcef9b326dff": {
+        "file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+        "selected_payload_sha256": "00c247acf4873d5c9d28f0f4f40ae89d1a7db5a29c08f973acd09e011c575112"
+      },
+      "e:fcabfb0c3c30e22a5802e698cd3a828e0a3be975dcd2be96a60a33615b52fa5b": {
+        "file_sha256": "39799eb01e0842053bfe5a0c9e8be805f8504d12349797a89023ae5071ee32cc",
+        "selected_payload_sha256": "361a6c65d05a4263064d2609ca1ae4277105f50d483c0c1eea71841ea5cd3e1a"
+      }
+    },
+    "search_implementation": {
+      "__init__.py": "95c19af9d817f49dad5b4aef09175e960c028e2394688fd4cb66a3e4eb7f4d7c",
+      "cli.py": "f6e6c5358d035aa1d47817773c2bbd8c7a6135e9a15dd4ed5823ea52a62f0fe1",
+      "domain.py": "0a28ced3178bd9349f3a3cf3ac711d75b287cb2fce251556baf4a74f75cc2eeb",
+      "evaluator.py": "01a4fd769cd859bd267cfbb15b022b2b69fb051fde6437ba9b7b5b65b4c46ddb",
+      "models.py": "2108cd4c8276beadd2c36c9703789b493c681217d2ebd93f78bb3a3faeae3663",
+      "optimizer.py": "d0d47bc7840ab4ecc028be33b25c58e9ab753ddbf6a64cc2efa88f1f75cfe54c",
+      "search.py": "5c37794f8f5e3bcf9c7dacc7c2a173414a38a9f04f0fa77d5ac900c4bcfb52b7",
+      "storage.py": "0f0b2997059530bbca73315f8be52acc0033c820358cfd6039d5544b48e77b2e",
+      "verifier.py": "0f3ab480c8e316760e3f11af10984c0cf409d26ae1f119bc98f0027be7cd4df9"
+    }
+  },
+  "created_at": "2026-11-28T02:10:34.688381+00:00",
+  "search_status": "witness_validated",
+  "payload": {
+    "search_spec": {
+      "approved_source_roots": [
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo",
+        "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo"
+      ],
+      "authorization": {
+        "critic_report_ref": {
+          "content_sha256": "b09be1cd2ee261c9e72daba283012fe2f0113cdb0b37e7a3a58d22c395b1012f",
+          "record_id": "ab9935f6-a900-4996-8e5a-c7595ea6f2b1",
+          "record_type": "conjecture_critic_report"
+        },
+        "human_review_ref": null,
+        "mode": "diagnostic_existing_conflict",
+        "registry_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3"
+      },
+      "bundle_ref": {
+        "content_sha256": "a3786b8b09b951801086f600a67176bf951ad2b39b6373ae977e3c807fc0ebfb",
+        "record_id": "05bbf34f-75fe-4f4a-886a-8e70263849a5",
+        "record_type": "evidence_bundle"
+      },
+      "candidate_id": "2cc93923-92d4-401b-9d6e-7c2195ab54cf",
+      "extension_acknowledged": false,
+      "max_evaluations": 20000,
+      "max_solver_runs": 4,
+      "numerical_tolerance": 1e-09,
+      "parameter_domains": {},
+      "pattern_ref": {
+        "content_sha256": "5c2ce93436b6fd07b14282f41f9f6721f2515f140c07e8f03f3a19365108f707",
+        "record_id": "2a97294f-f894-4d05-86a2-19eac442216e",
+        "record_type": "pattern_candidate"
+      },
+      "period_scope": [
+        2
+      ],
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "random_seed": null,
+      "schema_version": 1,
+      "search_mode": "conjecture_domain",
+      "stop_on_first_witness": true,
+      "timeout_seconds": 30,
+      "variable_domains": {}
+    },
+    "domain": {
+      "schema_version": 1,
+      "search_mode": "conjecture_domain",
+      "configurations": [
+        {
+          "configuration": {
+            "capacity": 1,
+            "horizon": 3,
+            "initial_inventory": [
+              0,
+              0
+            ],
+            "order_cost": [
+              0.1,
+              0.1
+            ],
+            "holding_cost": [
+              1.0,
+              1.0
+            ],
+            "lost_sales_cost": [
+              4.0,
+              2.0
+            ],
+            "terminal_inventory_cost": [
+              0.0,
+              0.0
+            ],
+            "demand": [
+              {
+                "family": "binomial",
+                "n": 2,
+                "p": 0.5
+              },
+              {
+                "family": "binomial",
+                "n": 2,
+                "p": 0.5
+              }
+            ]
+          },
+          "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+          "in_original_model_domain": true,
+          "parameter_values": {},
+          "horizon": 3,
+          "demand_distribution": {
+            "independent_products": true,
+            "independent_periods": true,
+            "products": [
+              {
+                "specification": {
+                  "family": "binomial",
+                  "n": 2,
+                  "p": 0.5
+                },
+                "effective_pmf": [
+                  [
+                    0,
+                    0.25
+                  ],
+                  [
+                    1,
+                    0.5
+                  ],
+                  [
+                    2,
+                    0.25
+                  ]
+                ]
+              },
+              {
+                "specification": {
+                  "family": "binomial",
+                  "n": 2,
+                  "p": 0.5
+                },
+                "effective_pmf": [
+                  [
+                    0,
+                    0.25
+                  ],
+                  [
+                    1,
+                    0.5
+                  ],
+                  [
+                    2,
+                    0.25
+                  ]
+                ]
+              }
+            ]
+          },
+          "decision_periods": [
+            2
+          ],
+          "terminal_periods": []
+        }
+      ],
+      "variable_domains": {},
+      "quantified_domains": [
+        {
+          "node_path": "/expression",
+          "quantifier": "ForAll",
+          "symbol_id": "stencil",
+          "declared_domain": {
+            "element_sort": {
+              "name": "Nat"
+            },
+            "elements": [
+              {
+                "kind": "integer",
+                "node_type": "Constant",
+                "value": "0"
+              }
+            ],
+            "node_type": "FiniteSet"
+          }
+        }
+      ],
+      "period_scope": [
+        2
+      ],
+      "state_domain": "Only states in the newly solved exact reachable layers; no interpolation.",
+      "action_domain": "All nonnegative integer order pairs with q1+q2<=capacity.",
+      "enumeration": "deterministic finite explicit parameter Cartesian product; no inferred continuous ranges",
+      "random_seed": null,
+      "random_sampling": false
+    },
+    "evaluations": [
+      {
+        "configuration": {
+          "capacity": 1,
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ],
+          "demand": [
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ]
+        },
+        "model_hash": "4e80747d023e3ad38d7448e5533b90a38f483c623b51b27a4eccacf2fb8de8db",
+        "in_original_model_domain": true,
+        "evaluation_artifact": {
+          "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\evaluations\\0000-search.json",
+          "file_sha256": "7de3580f662f3ce463994a9c73a491d9dddd6de2f2d22a5b47e69259263a1764",
+          "kind": "full_ast_evaluation"
+        },
+        "truth": false,
+        "complete": true,
+        "numeric_fingerprint": "41d6aff4fcea7b98aed6f73e9977dee831ce30c24e34001ac30efd346b140182"
+      }
+    ],
+    "witness_refs": [
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\witnesses\\635bdcc5-f2b3-4589-826b-d9d31edf5884.json",
+        "file_sha256": "3bbb9ae49d251e0c3763de287c6ef59ec876bf199e05904e8f117afac84231e9",
+        "kind": "counterexample_witness"
+      }
+    ],
+    "witnesses_found": 1,
+    "witnesses_validated": 1,
+    "original_conjecture_new_witnesses": 0,
+    "historical_rechecks": 1,
+    "complete": true,
+    "errors": [],
+    "solver_runs": 2,
+    "ast_evaluations": 70,
+    "determinism_fingerprint": "a6477d62486ec7768657b2121854f436e6db55ae3d00e175954fb620201fd4f6",
+    "artifact_manifest": [
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\inputs\\candidate.json",
+        "file_sha256": "4b265bd66b0a6da60776f9a69bef6070ab36f261f62063ff5af435ee3807a9a9",
+        "kind": "input_candidate"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\inputs\\bundle.json",
+        "file_sha256": "ac78783e581ec39fbd4c18edd9cf71bf2807d57a6d00c0bedf30f50aa279326a",
+        "kind": "input_bundle"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\inputs\\search-spec.json",
+        "file_sha256": "5703016a5f47bc7ff2d709d13641ee33ad4c540f19a41c8052628ebfe4e1b972",
+        "kind": "input_search_spec"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\inputs\\pattern.json",
+        "file_sha256": "99777f6787644eb07c90d7786b5ab767a06017e84fc17c1feea895d112dfb744",
+        "kind": "input_pattern"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\inputs\\search-domain.json",
+        "file_sha256": "1106f81f193cbd34fa0d5022e853fc0d636def1e074d907c13e2e7fd71fb71a7",
+        "kind": "search_domain"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\experiments\\0001-search\\experiment\\records\\85d91a84-941c-4557-a471-588af84eecd7.json",
+        "file_sha256": "055e9ff46ef870b5b3d4a199b4bdc5c6e5039b6ae8ac5f41e0bde29ac3ec71ae",
+        "kind": "isolated_optimizer_artifact"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\experiments\\0001-search\\job.json",
+        "file_sha256": "ff233f9ea7a045a634e3fba7aabf4c9a846e6c530e0a6c251bf6e16e46babca3",
+        "kind": "isolated_optimizer_artifact"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\experiments\\0001-search\\response.json",
+        "file_sha256": "bc8cd9453d2d8e38586bf156f65188822d52d94e7ffcb15805a45ea8f4766890",
+        "kind": "isolated_optimizer_artifact"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\evaluations\\0000-search.json",
+        "file_sha256": "7de3580f662f3ce463994a9c73a491d9dddd6de2f2d22a5b47e69259263a1764",
+        "kind": "full_ast_evaluation"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\experiments\\0002-verification\\experiment\\records\\1a24191c-9fb3-4cb2-8f00-8f05d072a3f2.json",
+        "file_sha256": "4f73ca527c130b180985f3fe822561c35d0aecbf9e9741671d1a230e4215978b",
+        "kind": "isolated_optimizer_artifact"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\experiments\\0002-verification\\job.json",
+        "file_sha256": "ff233f9ea7a045a634e3fba7aabf4c9a846e6c530e0a6c251bf6e16e46babca3",
+        "kind": "isolated_optimizer_artifact"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\experiments\\0002-verification\\response.json",
+        "file_sha256": "10897ae2837f87c47b32bc097e6be8e14903cf48c2e9ab00515ae55f0aca7d66",
+        "kind": "isolated_optimizer_artifact"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\evaluations\\635bdcc5-f2b3-4589-826b-d9d31edf5884-verification.json",
+        "file_sha256": "7313a5ccfaf69cb440ddafc55b23fc98bf86c19fe2d94b39d3a4bf2ee632902f",
+        "kind": "independent_witness_verification"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\witnesses\\635bdcc5-f2b3-4589-826b-d9d31edf5884.json",
+        "file_sha256": "3bbb9ae49d251e0c3763de287c6ef59ec876bf199e05904e8f117afac84231e9",
+        "kind": "counterexample_witness"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4a\\final-acceptance\\real-cases\\submodularity\\audits\\98a233d2-72c7-4e5f-bd7f-abd05b06c653.json",
+        "file_sha256": "385c62443cc7d1a837ff113f0c52add714a1a50b31785954d8262b32cba3efe2",
+        "kind": "search_audit"
+      }
+    ],
+    "formal_verification": false,
+    "interpretation": "Finite numerical search only. Neither a validated witness nor absence of witnesses is a mathematical proof."
+  },
+  "result_hash": "54ea3f808c04b91a1ad3e17d11ecb5395125f20c2934d505c1cd2632fbf69c5e"
+}

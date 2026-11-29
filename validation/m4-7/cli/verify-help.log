@@ -1,0 +1,9 @@
+usage: python -m or_discovery.research_dossier verify [-h] --dossier DOSSIER
+                                                      [--allow-test-fixture]
+                                                      [--snapshot-only]
+
+options:
+  -h, --help            show this help message and exit
+  --dossier DOSSIER
+  --allow-test-fixture
+  --snapshot-only

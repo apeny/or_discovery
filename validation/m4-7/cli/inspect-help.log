@@ -1,0 +1,22 @@
+usage: python -m or_discovery.research_dossier inspect [-h]
+                                                       (--package PACKAGE | --registry REGISTRY | --test-snapshot TEST_SNAPSHOT)
+                                                       [--project-id PROJECT_ID]
+                                                       [--conjecture-id CONJECTURE_ID]
+                                                       [--version VERSION]
+                                                       [--search-run SEARCH_RUN]
+                                                       [--allow-test-fixture]
+                                                       [--graph-db GRAPH_DB]
+                                                       [--related SNAPSHOT_UUID:NODE_UUID]
+
+options:
+  -h, --help            show this help message and exit
+  --package PACKAGE
+  --registry REGISTRY
+  --test-snapshot TEST_SNAPSHOT
+  --project-id PROJECT_ID
+  --conjecture-id CONJECTURE_ID
+  --version VERSION
+  --search-run SEARCH_RUN
+  --allow-test-fixture
+  --graph-db GRAPH_DB
+  --related SNAPSHOT_UUID:NODE_UUID

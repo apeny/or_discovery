@@ -1,0 +1,1300 @@
+{
+  "assumptions": [],
+  "authorization": {
+    "evidence_source_manifest": [
+      {
+        "file_sha256": "d22f9e635474301e28898d3bd033983078804eeb7019e40d393ec13f8f46fc25",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry\\registry.json"
+      },
+      {
+        "file_sha256": "393727d9fb6be7db31c4d59004b2e259d8c6948cd8ea4ebd50ccafe59dff5063",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-3\\demo\\review-v2.sqlite3"
+      },
+      {
+        "file_sha256": "5c4b6c1a4176944c58404f8af11557ce4ef0c0ad61b84d6136bea38eb2d05571",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry\\projects\\85720e4a-767f-4ea2-9688-a336ab0b6e75\\conjectures\\761b04a9-6219-4732-b378-ba15c34abd87\\base.json"
+      },
+      {
+        "file_sha256": "2be0f107ab8e6040fecdd01a96b9993ee5ff08013976963dd6c32f56fd6e740d",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry\\projects\\85720e4a-767f-4ea2-9688-a336ab0b6e75\\conjectures\\761b04a9-6219-4732-b378-ba15c34abd87\\versions\\002.json"
+      },
+      {
+        "file_sha256": "9562527a920cb9afc3581bf11af9f413039e740f26d64fab8ff52c7caabc302c",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\bundles\\9d271f42-799e-454c-a950-0086f429647e.json"
+      },
+      {
+        "file_sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\978988aa-71c5-4aa8-8609-bb0c50f4c992.json"
+      },
+      {
+        "file_sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\snapshots\\experiments\\978988aa-71c5-4aa8-8609-bb0c50f4c992.json"
+      },
+      {
+        "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9e4f4757-0f22-4186-8107-8bfbba92c425.json"
+      },
+      {
+        "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\snapshots\\properties\\9e4f4757-0f22-4186-8107-8bfbba92c425.json"
+      },
+      {
+        "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9e4f4757-0f22-4186-8107-8bfbba92c425.json"
+      },
+      {
+        "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\snapshots\\properties\\9e4f4757-0f22-4186-8107-8bfbba92c425.json"
+      },
+      {
+        "file_sha256": "96743994854e0e7fec8588731d00a27a75d8f300b3ff1622ffb894016878691d",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\search-runs\\4201f283-18f5-470a-aa37-ca80083ebdb0.json"
+      },
+      {
+        "file_sha256": "0d02e92697f4cbf53c213f0e3610678b44ac66910adadb224ec3fab5ec20dff2",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\inputs\\candidate.json"
+      },
+      {
+        "file_sha256": "9562527a920cb9afc3581bf11af9f413039e740f26d64fab8ff52c7caabc302c",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\inputs\\bundle.json"
+      },
+      {
+        "file_sha256": "f751f2e1860147211d6fa4d19190fd7e91393083b1236913e9854b9c851e91ed",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\inputs\\search-spec.json"
+      },
+      {
+        "file_sha256": "604e116c1ce8b91bc9443562b3ba43b882cee19059fbbbc0c401d67685610d3d",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\inputs\\pattern.json"
+      },
+      {
+        "file_sha256": "442f997953f488087b57a5bf230052a8fd37e236a487e8d1d4fcce708cc60628",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\inputs\\search-domain.json"
+      },
+      {
+        "file_sha256": "6bc9b90a77c03b1f14bdff6eee924f7f6acd87a00cbd620a3fa32ad043fad583",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\experiments\\0001-search\\experiment\\records\\07e145f7-dacb-48b3-8780-02cc4161006b.json"
+      },
+      {
+        "file_sha256": "91cfd7f341abb7360a7d3e1d8c8bc2b1436cd78cf36b9297c590b97bbdbf12ad",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\experiments\\0001-search\\job.json"
+      },
+      {
+        "file_sha256": "682b33b032aeea1b8dda237c313610164b3963b33f62d9d74951b24ffd46404d",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\experiments\\0001-search\\response.json"
+      },
+      {
+        "file_sha256": "8c8dbf2d93e28aa04565af01ab9f635aa004402bae8678c7308380ad26e60957",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\evaluations\\0000-search.json"
+      },
+      {
+        "file_sha256": "95b7f2139a314d886805d0e20d03e05d842660836c79ca9f0e339a12ca4bb15c",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\audits\\4201f283-18f5-470a-aa37-ca80083ebdb0.json"
+      }
+    ],
+    "readiness_ref": {
+      "content_sha256": "7f05d8b11b9f05dc4ac0c88adf10dd34d111c3cab444ceeca118ad492072a51d",
+      "record_id": "289fc179-bf5e-4314-8b6c-0907707f01e9",
+      "record_type": "proof_readiness_report"
+    },
+    "source_context": {
+      "kind": "existing_registry",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\registry",
+      "search_run": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-4b\\real-cases\\monotonicity\\iteration-01\\regression\\search-runs\\4201f283-18f5-470a-aa37-ca80083ebdb0.json"
+    },
+    "source_context_hash": "41823c1c21a63fcf93c324485f78fd1e1b00a8545a9db77e3870989174966c7b",
+    "status": "blocked"
+  },
+  "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500",
+  "candidate_ref": {
+    "candidate_content_hash": "690b1fec3ff7aa590b4aea75936adc924974e6f340b637a15793f3a4d52f2500",
+    "conjecture_id": "761b04a9-6219-4732-b378-ba15c34abd87",
+    "version": 2
+  },
+  "conclusion": {
+    "node_path": "/expression/body",
+    "subtree_sha256": "97140efe64ccb0eaff3b6378b4e05a17077cc8457a2b407ed8771ea4d49b88c6"
+  },
+  "content_hash": "09eddd7d00d1fe3887d48133ec9ac74517d98a6466bf049a07c2f1e1230ca596",
+  "created_at": "2026-11-28T14:30:44.554000+00:00",
+  "definition_bindings": [
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Bool"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Int"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Nat"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Real"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Set"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Vector"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "artifact": {
+        "file_sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-implementation\\cli-demo\\numerical-runs\\records\\978988aa-71c5-4aa8-8609-bb0c50f4c992.json",
+        "snapshot_file_sha256": "9c912b9113b2437cb6046bdb9604cd7bc960b45024e4fea6ebfaa142187c53e3",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\snapshots\\experiments\\978988aa-71c5-4aa8-8609-bb0c50f4c992.json"
+      },
+      "binding": {
+        "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+        "kind": "experiment",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+        "model_id": "two-product-stochastic-inventory",
+        "model_version": "1.0.0",
+        "result_hash": "74e8d1198dfd912d821411e60e75e625a9ee1e983881c396909d07b8cea4104e",
+        "source_schema_version": 1
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "experiment",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Complete optimization_experiment v1 JSON",
+        "json_pointer": "",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [],
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "proof_status": "not-applicable",
+      "ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "f57fc0774844200a7089d929cb967acd25e61cba10be2f24bf3b2b716b67ac0f"
+    },
+    {
+      "artifact": {
+        "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9e4f4757-0f22-4186-8107-8bfbba92c425.json",
+        "snapshot_file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\snapshots\\properties\\9e4f4757-0f22-4186-8107-8bfbba92c425.json"
+      },
+      "binding": {
+        "kind": "property_report",
+        "model_hashes": [
+          "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+        ],
+        "property_id": "9e4f4757-0f22-4186-8107-8bfbba92c425",
+        "source_schema_version": 1
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "property_report",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Complete numerical_property_report v1 JSON",
+        "json_pointer": "",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [
+        "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+      ],
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "proof_status": "not-applicable",
+      "ref_id": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "587f3b11b08f4dc18cf55b5841b88d6469b6a23809d3a74ff3c0ab8dca4bba15"
+    },
+    {
+      "artifact": {
+        "file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\milestone-4-3-implementation\\cli-demo-accepted\\properties\\reports\\9e4f4757-0f22-4186-8107-8bfbba92c425.json",
+        "snapshot_file_sha256": "0a5a2e9d7bf9467f6a6bef0c8bd7d96e2d0149fd31082748709704957fede1fc",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-4-phase-1a\\real-cases\\monotonicity\\snapshots\\properties\\9e4f4757-0f22-4186-8107-8bfbba92c425.json"
+      },
+      "binding": {
+        "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+        "kind": "counterexample",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+        "property_id": "9e4f4757-0f22-4186-8107-8bfbba92c425",
+        "row_index": 2,
+        "row_sha256": "4d9f5cbed501fbc73ae0aeb698549d52c167db0860717cb451406f9bea58e11c"
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "counterexample",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Actual violated difference_values row",
+        "json_pointer": "/difference_values/2",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [
+        "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+        "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+      ],
+      "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+      "proof_status": "not-applicable",
+      "ref_id": "e:1b6774e4aeb52facc2a0e8e2d759d809c6ebbb2ef243fbe72e4bf54c11c9ed95",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "4d9f5cbed501fbc73ae0aeb698549d52c167db0860717cb451406f9bea58e11c"
+    }
+  ],
+  "fixture_only": false,
+  "formal_ast": {
+    "expression": {
+      "binder_id": "b_stencil",
+      "body": {
+        "node_type": "LogicalAnd",
+        "operands": [
+          {
+            "antecedent": {
+              "left": {
+                "node_type": "Variable",
+                "symbol_id": "stencil"
+              },
+              "node_type": "Comparison",
+              "operator": "eq",
+              "right": {
+                "kind": "integer",
+                "node_type": "Constant",
+                "value": "0"
+              }
+            },
+            "consequent": {
+              "left": {
+                "node_type": "Addition",
+                "terms": [
+                  {
+                    "factors": [
+                      {
+                        "kind": "integer",
+                        "node_type": "Constant",
+                        "value": "-1"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "1"
+                          },
+                          {
+                            "items": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "0"
+                              },
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "0"
+                              }
+                            ],
+                            "node_type": "Tuple"
+                          }
+                        ],
+                        "function_id": "V_e19ce6e70277e2fa",
+                        "node_type": "FunctionApplication"
+                      }
+                    ],
+                    "node_type": "Multiplication"
+                  },
+                  {
+                    "arguments": [
+                      {
+                        "kind": "integer",
+                        "node_type": "Constant",
+                        "value": "1"
+                      },
+                      {
+                        "items": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "0"
+                          },
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "1"
+                          }
+                        ],
+                        "node_type": "Tuple"
+                      }
+                    ],
+                    "function_id": "V_e19ce6e70277e2fa",
+                    "node_type": "FunctionApplication"
+                  }
+                ]
+              },
+              "node_type": "Inequality",
+              "operator": "le",
+              "right": {
+                "kind": "decimal_observation",
+                "node_type": "Constant",
+                "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                "value": "0.000000001"
+              }
+            },
+            "node_type": "Implication"
+          },
+          {
+            "antecedent": {
+              "left": {
+                "node_type": "Variable",
+                "symbol_id": "stencil"
+              },
+              "node_type": "Comparison",
+              "operator": "eq",
+              "right": {
+                "kind": "integer",
+                "node_type": "Constant",
+                "value": "1"
+              }
+            },
+            "consequent": {
+              "left": {
+                "node_type": "Addition",
+                "terms": [
+                  {
+                    "factors": [
+                      {
+                        "kind": "integer",
+                        "node_type": "Constant",
+                        "value": "-1"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "2"
+                          },
+                          {
+                            "items": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "0"
+                              },
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "1"
+                              }
+                            ],
+                            "node_type": "Tuple"
+                          }
+                        ],
+                        "function_id": "V_e19ce6e70277e2fa",
+                        "node_type": "FunctionApplication"
+                      }
+                    ],
+                    "node_type": "Multiplication"
+                  },
+                  {
+                    "arguments": [
+                      {
+                        "kind": "integer",
+                        "node_type": "Constant",
+                        "value": "2"
+                      },
+                      {
+                        "items": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "0"
+                          },
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "2"
+                          }
+                        ],
+                        "node_type": "Tuple"
+                      }
+                    ],
+                    "function_id": "V_e19ce6e70277e2fa",
+                    "node_type": "FunctionApplication"
+                  }
+                ]
+              },
+              "node_type": "Inequality",
+              "operator": "le",
+              "right": {
+                "kind": "decimal_observation",
+                "node_type": "Constant",
+                "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                "value": "0.000000001"
+              }
+            },
+            "node_type": "Implication"
+          },
+          {
+            "antecedent": {
+              "left": {
+                "node_type": "Variable",
+                "symbol_id": "stencil"
+              },
+              "node_type": "Comparison",
+              "operator": "eq",
+              "right": {
+                "kind": "integer",
+                "node_type": "Constant",
+                "value": "2"
+              }
+            },
+            "consequent": {
+              "left": {
+                "node_type": "Addition",
+                "terms": [
+                  {
+                    "factors": [
+                      {
+                        "kind": "integer",
+                        "node_type": "Constant",
+                        "value": "-1"
+                      },
+                      {
+                        "arguments": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "2"
+                          },
+                          {
+                            "items": [
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "0"
+                              },
+                              {
+                                "kind": "integer",
+                                "node_type": "Constant",
+                                "value": "0"
+                              }
+                            ],
+                            "node_type": "Tuple"
+                          }
+                        ],
+                        "function_id": "V_e19ce6e70277e2fa",
+                        "node_type": "FunctionApplication"
+                      }
+                    ],
+                    "node_type": "Multiplication"
+                  },
+                  {
+                    "arguments": [
+                      {
+                        "kind": "integer",
+                        "node_type": "Constant",
+                        "value": "2"
+                      },
+                      {
+                        "items": [
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "0"
+                          },
+                          {
+                            "kind": "integer",
+                            "node_type": "Constant",
+                            "value": "1"
+                          }
+                        ],
+                        "node_type": "Tuple"
+                      }
+                    ],
+                    "function_id": "V_e19ce6e70277e2fa",
+                    "node_type": "FunctionApplication"
+                  }
+                ]
+              },
+              "node_type": "Inequality",
+              "operator": "le",
+              "right": {
+                "kind": "decimal_observation",
+                "node_type": "Constant",
+                "source_ref": "e:f3ce435b6143cf5f8ea1e5d66067df92492a578bbcb9c95294cd4487612e417c",
+                "value": "0.000000001"
+              }
+            },
+            "node_type": "Implication"
+          }
+        ]
+      },
+      "domain": {
+        "element_sort": {
+          "name": "Nat"
+        },
+        "elements": [
+          {
+            "kind": "integer",
+            "node_type": "Constant",
+            "value": "0"
+          },
+          {
+            "kind": "integer",
+            "node_type": "Constant",
+            "value": "2"
+          }
+        ],
+        "node_type": "FiniteSet"
+      },
+      "node_type": "ForAll",
+      "symbol_id": "stencil"
+    },
+    "record_type": "mathematical_expression",
+    "schema_version": 1,
+    "symbols": [
+      {
+        "binding": "declared_function",
+        "definition_ref": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+        "display_name": "V_e19ce6e70277e2fa",
+        "kind": "function",
+        "semantic_key": "inventory.value.numeric.v1",
+        "sort": {
+          "arguments": [
+            {
+              "name": "Nat"
+            },
+            {
+              "element": {
+                "name": "Nat"
+              },
+              "length": 2,
+              "name": "Vector"
+            }
+          ],
+          "name": "Function",
+          "result": {
+            "name": "Real"
+          }
+        },
+        "symbol_id": "V_e19ce6e70277e2fa"
+      },
+      {
+        "binding": "quantified",
+        "definition_ref": null,
+        "display_name": "stencil",
+        "kind": "variable",
+        "semantic_key": null,
+        "sort": {
+          "name": "Nat"
+        },
+        "symbol_id": "stencil"
+      }
+    ]
+  },
+  "function_bindings": [
+    {
+      "definition_bindings": [
+        {
+          "definition_ref": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+          "lean_definition_status": "unresolved",
+          "reason": "A located numerical record does not constitute an exact Lean mathematical definition.",
+          "resolution_status": "source_located_only",
+          "source_payload_hash": "f57fc0774844200a7089d929cb967acd25e61cba10be2f24bf3b2b716b67ac0f",
+          "source_record_type": "optimization_experiment"
+        }
+      ],
+      "definition_ref_ids": [
+        "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+      ],
+      "function_id": "V_e19ce6e70277e2fa",
+      "lean_definition_status": "unresolved",
+      "mathematical_definition_source": {
+        "knowledge": "unknown",
+        "reason": "Only a numerical model/value/optimal-action implementation is currently bound."
+      },
+      "model_versions": [
+        "1.0.0"
+      ],
+      "observation_taint": true,
+      "parameter_bindings": [
+        {
+          "capacity": 1,
+          "demand": [
+            {
+              "family": "deterministic",
+              "value": 1
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "period_semantics": [
+        {
+          "decision_periods": [
+            0,
+            1,
+            2
+          ],
+          "terminal_period": 3
+        }
+      ],
+      "reason": "No confirmed exact mathematical definition and elaborated Lean binding; preserve strict/epsilon and decision/terminal semantics.",
+      "resolution_status": "unresolved",
+      "semantic_key": "inventory.value.numeric.v1",
+      "source_file": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\src\\or_discovery\\optimization\\inventory.py",
+      "source_hash": "91f8aff42eb417a6f93033e797a589f0f76f89272adeb2781bb2b5b47e102b01"
+    }
+  ],
+  "model_scope": {
+    "assumption_ids": [],
+    "configuration_refs": [
+      "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+    ],
+    "definition_ref_ids": [
+      "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+    ],
+    "model_hashes": [
+      "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+    ],
+    "model_id": "two-product-stochastic-inventory",
+    "model_versions": [
+      "1.0.0"
+    ],
+    "precision": {
+      "certified_error_bound": false,
+      "comparison_tolerance": 1e-09,
+      "semantics": "binary64_observation",
+      "source_tolerances": [
+        {
+          "absolute_tolerance": 1e-09,
+          "experiment_ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+        }
+      ]
+    },
+    "scope_kind": "single_model",
+    "scope_status": "resolved",
+    "semantic_bindings": [
+      {
+        "bound_value": {
+          "experiment_id": "978988aa-71c5-4aa8-8609-bb0c50f4c992",
+          "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+        },
+        "definition_ref_ids": [
+          "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+        ],
+        "parameter_path": null,
+        "semantic_key": "inventory.value.numeric.v1",
+        "symbol_id": "V_e19ce6e70277e2fa"
+      }
+    ]
+  },
+  "numerical_limitations": [
+    "Numeric evidence is context only; no floating observations were replaced by exact rationals.",
+    "No-order, full optimal set, epsilon and terminal/decision semantics remain those of the source AST; unresolved functions block export."
+  ],
+  "obligation_id": "2dc488e0-3de1-4e45-9eba-6a80b998a29b",
+  "observation_taint": true,
+  "parameter_domain": {
+    "compatibility": {
+      "groups": [
+        {
+          "experiment_ref_ids": [
+            "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d"
+          ],
+          "fixed_condition_hash": "2ca58b3ba37cbc7e657f45d6b44651be5ee272c1e4f784977d71aa7affaa0506",
+          "group_id": "b5c476e0a15318e45338edb0818474ff0b33694ac3ac9bf0d8acb967c79cdb68",
+          "varying_axes": []
+        }
+      ],
+      "reason": "Exact fixed conditions, provenance, tolerance, quantifier, periods and finite participating-state domain agree; checked stencils retain separate lineage.",
+      "status": "compatible"
+    },
+    "domain_kind": "finite_tested_points",
+    "extrapolation": {
+      "proposed": false,
+      "reason": null,
+      "verified": false
+    },
+    "proposed_domain": null,
+    "tested_points": [
+      {
+        "configuration": {
+          "capacity": 1,
+          "demand": [
+            {
+              "family": "deterministic",
+              "value": 1
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ]
+        },
+        "experiment_ref_id": "e:e19ce6e70277e2fa2b3690660022cc1cbf3daef865a0a4c57a5c2bb394dcc99d",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+      }
+    ],
+    "varying_axes": []
+  },
+  "project_id": "85720e4a-767f-4ea2-9688-a336ab0b6e75",
+  "quantifiers": [
+    {
+      "binder_id": "b_stencil",
+      "domain_ast_hash": "a4225033a2783e77e6a17c1255219daf17064e8085ad39219aebcb9fdcbeb1e5",
+      "node_path": "/expression",
+      "quantifier": "ForAll",
+      "symbol_id": "stencil"
+    }
+  ],
+  "record_type": "proof_obligation",
+  "schema_version": 1,
+  "semantic_fidelity": "needs_formalization",
+  "theorem_dependencies": [],
+  "type_map": {
+    "/expression": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/0": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/0/antecedent": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/0/antecedent/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/antecedent/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/0/consequent/left": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Int"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/0/factors/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/left/terms/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/0/consequent/right": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/1/antecedent": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/1/antecedent/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/antecedent/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/1/consequent/left": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Int"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/0/factors/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/left/terms/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/1/consequent/right": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/2/antecedent": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/2/antecedent/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/antecedent/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/operands/2/consequent/left": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Int"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/0/factors/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1/arguments/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1/arguments/1": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "length": 2,
+        "name": "Vector"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1/arguments/1/items/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/left/terms/1/arguments/1/items/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/operands/2/consequent/right": {
+      "observation_taint": true,
+      "sort": {
+        "name": "Real"
+      }
+    },
+    "/expression/domain": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "name": "Set"
+      }
+    },
+    "/expression/domain/elements/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/domain/elements/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    }
+  },
+  "unresolved_obligations": [
+    {
+      "code": "exact_function_definition_unresolved",
+      "symbol_id": "V_e19ce6e70277e2fa"
+    },
+    {
+      "code": "observation_taint_cannot_be_cleared",
+      "source_nodes": [
+        "/expression/body/operands/0/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/0/consequent/left/terms/0",
+        "/expression/body/operands/0/consequent/left/terms/1",
+        "/expression/body/operands/0/consequent/left",
+        "/expression/body/operands/0/consequent/right",
+        "/expression/body/operands/0/consequent",
+        "/expression/body/operands/0",
+        "/expression/body/operands/1/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/1/consequent/left/terms/0",
+        "/expression/body/operands/1/consequent/left/terms/1",
+        "/expression/body/operands/1/consequent/left",
+        "/expression/body/operands/1/consequent/right",
+        "/expression/body/operands/1/consequent",
+        "/expression/body/operands/1",
+        "/expression/body/operands/2/consequent/left/terms/0/factors/1",
+        "/expression/body/operands/2/consequent/left/terms/0",
+        "/expression/body/operands/2/consequent/left/terms/1",
+        "/expression/body/operands/2/consequent/left",
+        "/expression/body/operands/2/consequent/right",
+        "/expression/body/operands/2/consequent",
+        "/expression/body/operands/2",
+        "/expression/body",
+        "/expression"
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "binding": "quantified",
+      "definition_ref": null,
+      "display_name": "stencil",
+      "kind": "variable",
+      "semantic_key": null,
+      "sort": {
+        "name": "Nat"
+      },
+      "symbol_id": "stencil"
+    }
+  ]
+}

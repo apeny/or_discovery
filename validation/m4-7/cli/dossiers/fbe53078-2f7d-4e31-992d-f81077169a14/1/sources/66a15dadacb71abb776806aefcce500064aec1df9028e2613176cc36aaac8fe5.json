@@ -1,0 +1,458 @@
+{
+  "assumptions": [],
+  "authorization": {
+    "evidence_source_manifest": [
+      {
+        "file_sha256": "a3219615429312714d24565e0213ec6bcf6b426d77b9677fe30711cfc8af7081",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\bundles\\a85f8f98-ab66-4cbb-8e84-63a7425e2f57.json"
+      },
+      {
+        "file_sha256": "0785f910c5bee0fcace2c257e2b6f1fa8b67b05ea30c7b48b96e37772350c178",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\TEST_ONLY-arithmetic-evaluation.json"
+      },
+      {
+        "file_sha256": "85b14e009566f6c4849a9c921ac55cf60bed9186024b41b54f2690d7cb8d02bb",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\inputs\\experiments\\records\\3c40417a-03ab-4a1c-a18a-7d5110f9479a.json"
+      },
+      {
+        "file_sha256": "85b14e009566f6c4849a9c921ac55cf60bed9186024b41b54f2690d7cb8d02bb",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\snapshots\\experiments\\3c40417a-03ab-4a1c-a18a-7d5110f9479a.json"
+      },
+      {
+        "file_sha256": "90ccc361896aa4a900a0af466941266cedf391a41077205e109ebd83cb2eb987",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\inputs\\properties\\reports\\873f2e71-e062-41ec-851a-1bad9493ada3.json"
+      },
+      {
+        "file_sha256": "90ccc361896aa4a900a0af466941266cedf391a41077205e109ebd83cb2eb987",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\snapshots\\properties\\873f2e71-e062-41ec-851a-1bad9493ada3.json"
+      }
+    ],
+    "readiness_ref": {
+      "content_sha256": "cb68fcd05963537947953c65bd66fe7d40b7c4ee41706442aff1458a3110e1db",
+      "record_id": "3e60860a-6e04-49b2-b92f-816ec7044cdf",
+      "record_type": "proof_readiness_report"
+    },
+    "source_context": {
+      "file_sha256": "0430690e4e6b1ec732b0c17975a9b600e7d5953c92f902172fe84ddf770cc891",
+      "kind": "test_snapshot",
+      "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\TEST_ONLY-proof-context.json"
+    },
+    "source_context_hash": "0ead68188fc0d9ea076cbf3a06e44aac8f43fa1b20b7bc2979855d0d54073ec6",
+    "status": "ready_for_preparation"
+  },
+  "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed",
+  "candidate_ref": {
+    "candidate_content_hash": "4023f97db170ec68b0bb0c2afcd52159ab8d52c9da70bf78a59a6c2b9b5ee3ed",
+    "conjecture_id": "fbe53078-2f7d-4e31-992d-f81077169a14",
+    "version": 1
+  },
+  "conclusion": {
+    "node_path": "/expression/body",
+    "subtree_sha256": "ff4545fc82ce8dd7a26ef953df918a852beae0a7a95443a7ff018e27fe8fe0b5"
+  },
+  "content_hash": "3ca4770b766b30b11693ccf0c2d4e644f29e5ee1249b8049833495c84f3fb817",
+  "created_at": "2026-11-28T09:27:48.285329+00:00",
+  "definition_bindings": [
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Bool"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Nat"
+    },
+    {
+      "lean_definition_status": "requires_pinned_core_elaboration",
+      "resolution_status": "builtin_type_mapping",
+      "symbol_kind": "Set"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "artifact": {
+        "file_sha256": "85b14e009566f6c4849a9c921ac55cf60bed9186024b41b54f2690d7cb8d02bb",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\inputs\\experiments\\records\\3c40417a-03ab-4a1c-a18a-7d5110f9479a.json",
+        "snapshot_file_sha256": "85b14e009566f6c4849a9c921ac55cf60bed9186024b41b54f2690d7cb8d02bb",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\snapshots\\experiments\\3c40417a-03ab-4a1c-a18a-7d5110f9479a.json"
+      },
+      "binding": {
+        "experiment_id": "3c40417a-03ab-4a1c-a18a-7d5110f9479a",
+        "kind": "experiment",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+        "model_id": "two-product-stochastic-inventory",
+        "model_version": "1.0.0",
+        "result_hash": "74e8d1198dfd912d821411e60e75e625a9ee1e983881c396909d07b8cea4104e",
+        "source_schema_version": 1
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "experiment",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Complete optimization_experiment v1 JSON",
+        "json_pointer": "",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [],
+      "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+      "proof_status": "not-applicable",
+      "ref_id": "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "e38010db9051bbb15452d59872e0e80112e52d2f9d7b34310be934b068f117f1"
+    },
+    {
+      "artifact": {
+        "file_sha256": "90ccc361896aa4a900a0af466941266cedf391a41077205e109ebd83cb2eb987",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\inputs\\properties\\reports\\873f2e71-e062-41ec-851a-1bad9493ada3.json",
+        "snapshot_file_sha256": "90ccc361896aa4a900a0af466941266cedf391a41077205e109ebd83cb2eb987",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\snapshots\\properties\\873f2e71-e062-41ec-851a-1bad9493ada3.json"
+      },
+      "binding": {
+        "kind": "property_report",
+        "model_hashes": [
+          "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+        ],
+        "property_id": "873f2e71-e062-41ec-851a-1bad9493ada3",
+        "source_schema_version": 1
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "property_report",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Complete numerical_property_report v1 JSON",
+        "json_pointer": "",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [
+        "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921"
+      ],
+      "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+      "proof_status": "not-applicable",
+      "ref_id": "e:0de0a929b79df31dc57a119518056b10099bbb15713ac649922ceaf256e616d2",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "2d9f303e965111050ac8bb9926bd2d517b00cb2aef051e9cdfc6c57a59bc3b6d"
+    },
+    {
+      "artifact": {
+        "file_sha256": "90ccc361896aa4a900a0af466941266cedf391a41077205e109ebd83cb2eb987",
+        "hash_kind": "file_bytes",
+        "media_type": "application/json",
+        "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\inputs\\properties\\reports\\873f2e71-e062-41ec-851a-1bad9493ada3.json",
+        "snapshot_file_sha256": "90ccc361896aa4a900a0af466941266cedf391a41077205e109ebd83cb2eb987",
+        "snapshot_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-6\\acceptance\\TEST_ONLY\\output\\snapshots\\properties\\873f2e71-e062-41ec-851a-1bad9493ada3.json"
+      },
+      "binding": {
+        "experiment_id": "3c40417a-03ab-4a1c-a18a-7d5110f9479a",
+        "kind": "counterexample",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363",
+        "property_id": "873f2e71-e062-41ec-851a-1bad9493ada3",
+        "row_index": 2,
+        "row_sha256": "8ef414edc59c5a0c59ccf5f24cf63e10308de7ff4cadc74ac4bc551a5dd9de0e"
+      },
+      "commit_hash": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "evidence_level": "experimentally_observed",
+      "kind": "counterexample",
+      "license": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "locator": {
+        "description": "Actual violated difference_values row",
+        "json_pointer": "/difference_values/2",
+        "line_end": null,
+        "line_start": null,
+        "page_end": null,
+        "page_start": null
+      },
+      "parent_ref_ids": [
+        "e:0de0a929b79df31dc57a119518056b10099bbb15713ac649922ceaf256e616d2",
+        "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921"
+      ],
+      "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+      "proof_status": "not-applicable",
+      "ref_id": "e:d770cf99a2805cc253d846ef383d03f50443dd6444977fb95bd2ac9a427791f9",
+      "repository_url": {
+        "knowledge": "unknown",
+        "reason": "The numerical source does not declare this metadata."
+      },
+      "selected_payload_sha256": "8ef414edc59c5a0c59ccf5f24cf63e10308de7ff4cadc74ac4bc551a5dd9de0e"
+    }
+  ],
+  "fixture_only": true,
+  "formal_ast": {
+    "expression": {
+      "binder_id": "b_x",
+      "body": {
+        "left": {
+          "node_type": "Variable",
+          "symbol_id": "x"
+        },
+        "node_type": "Comparison",
+        "operator": "eq",
+        "right": {
+          "node_type": "Variable",
+          "symbol_id": "x"
+        }
+      },
+      "domain": {
+        "element_sort": {
+          "name": "Nat"
+        },
+        "elements": [
+          {
+            "kind": "integer",
+            "node_type": "Constant",
+            "value": "0"
+          },
+          {
+            "kind": "integer",
+            "node_type": "Constant",
+            "value": "1"
+          }
+        ],
+        "node_type": "FiniteSet"
+      },
+      "node_type": "ForAll",
+      "symbol_id": "x"
+    },
+    "record_type": "mathematical_expression",
+    "schema_version": 1,
+    "symbols": [
+      {
+        "binding": "quantified",
+        "definition_ref": null,
+        "display_name": "TEST ONLY x",
+        "kind": "variable",
+        "semantic_key": null,
+        "sort": {
+          "name": "Nat"
+        },
+        "symbol_id": "x"
+      }
+    ]
+  },
+  "function_bindings": [],
+  "model_scope": {
+    "assumption_ids": [],
+    "configuration_refs": [
+      "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921"
+    ],
+    "definition_ref_ids": [
+      "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921"
+    ],
+    "model_hashes": [
+      "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+    ],
+    "model_id": "two-product-stochastic-inventory",
+    "model_versions": [
+      "1.0.0"
+    ],
+    "precision": {
+      "certified_error_bound": false,
+      "comparison_tolerance": 1e-09,
+      "semantics": "binary64_observation",
+      "source_tolerances": [
+        {
+          "absolute_tolerance": 1e-09,
+          "experiment_ref_id": "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921"
+        }
+      ]
+    },
+    "scope_kind": "single_model",
+    "scope_status": "resolved",
+    "semantic_bindings": [
+      {
+        "bound_value": {
+          "experiment_id": "3c40417a-03ab-4a1c-a18a-7d5110f9479a",
+          "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+        },
+        "definition_ref_ids": [
+          "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921"
+        ],
+        "parameter_path": null,
+        "semantic_key": "inventory.value.numeric.v1",
+        "symbol_id": "V_ddd5a0346c141074"
+      }
+    ]
+  },
+  "numerical_limitations": [
+    "Numeric evidence is context only; no floating observations were replaced by exact rationals.",
+    "No-order, full optimal set, epsilon and terminal/decision semantics remain those of the source AST; unresolved functions block export."
+  ],
+  "obligation_id": "0fd01259-929d-4879-b09c-2d36e4ceff7f",
+  "observation_taint": false,
+  "parameter_domain": {
+    "compatibility": {
+      "groups": [
+        {
+          "experiment_ref_ids": [
+            "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921"
+          ],
+          "fixed_condition_hash": "2ca58b3ba37cbc7e657f45d6b44651be5ee272c1e4f784977d71aa7affaa0506",
+          "group_id": "b5c476e0a15318e45338edb0818474ff0b33694ac3ac9bf0d8acb967c79cdb68",
+          "varying_axes": []
+        }
+      ],
+      "reason": "Exact fixed conditions, provenance, tolerance, quantifier, periods and finite participating-state domain agree; checked stencils retain separate lineage.",
+      "status": "compatible"
+    },
+    "domain_kind": "finite_tested_points",
+    "extrapolation": {
+      "proposed": false,
+      "reason": null,
+      "verified": false
+    },
+    "proposed_domain": null,
+    "tested_points": [
+      {
+        "configuration": {
+          "capacity": 1,
+          "demand": [
+            {
+              "family": "deterministic",
+              "value": 1
+            },
+            {
+              "family": "binomial",
+              "n": 2,
+              "p": 0.5
+            }
+          ],
+          "holding_cost": [
+            1.0,
+            1.0
+          ],
+          "horizon": 3,
+          "initial_inventory": [
+            0,
+            0
+          ],
+          "lost_sales_cost": [
+            4.0,
+            2.0
+          ],
+          "order_cost": [
+            0.1,
+            0.1
+          ],
+          "terminal_inventory_cost": [
+            0.0,
+            0.0
+          ]
+        },
+        "experiment_ref_id": "e:ddd5a0346c141074d1831062182d3e93f095baa41384c27d693e3bd6ef6f2921",
+        "model_hash": "9cc6b51cb72d1f4c542a871a93510409824634b2ca93af70fd5342daee86c363"
+      }
+    ],
+    "varying_axes": []
+  },
+  "project_id": "61bc105d-66aa-43f8-8d34-d3acae10da88",
+  "quantifiers": [
+    {
+      "binder_id": "b_x",
+      "domain_ast_hash": "ebae0cd92b17b4119e4ea0002db4e8f581850ec0ac8a3b98b09b6d771a54966f",
+      "node_path": "/expression",
+      "quantifier": "ForAll",
+      "symbol_id": "x"
+    }
+  ],
+  "record_type": "proof_obligation",
+  "schema_version": 1,
+  "semantic_fidelity": "exact_supported_ast",
+  "theorem_dependencies": [],
+  "type_map": {
+    "/expression": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Bool"
+      }
+    },
+    "/expression/body/left": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/body/right": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/domain": {
+      "observation_taint": false,
+      "sort": {
+        "element": {
+          "name": "Nat"
+        },
+        "name": "Set"
+      }
+    },
+    "/expression/domain/elements/0": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    },
+    "/expression/domain/elements/1": {
+      "observation_taint": false,
+      "sort": {
+        "name": "Nat"
+      }
+    }
+  },
+  "unresolved_obligations": [],
+  "variables": [
+    {
+      "binding": "quantified",
+      "definition_ref": null,
+      "display_name": "TEST ONLY x",
+      "kind": "variable",
+      "semantic_key": null,
+      "sort": {
+        "name": "Nat"
+      },
+      "symbol_id": "x"
+    }
+  ]
+}

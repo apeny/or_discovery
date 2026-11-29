@@ -1,0 +1,6 @@
+monotonicity-v1 1 preserved violated rows
+monotonicity-v2 1 preserved violated rows
+submodularity-v1 1 preserved violated rows
+manual file return: proof_kernel_verified
+manual file return: proof_compile_failed
+M4.7 acceptance completed.

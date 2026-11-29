@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "record_type": "proof_verification_attempt",
+  "attempt_id": "1e56bb8e-4484-4147-a103-cc1f622a92e2",
+  "created_at": "2026-11-28T14:32:15.143451+00:00",
+  "status": "proof_compile_failed",
+  "kernel_checked": false,
+  "formal_verification": false,
+  "error": "lean_compilation_or_kernel_failed",
+  "attestation_path": null,
+  "path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\3c344a66-6c29-4aff-b1e6-4f01cbf12739\\kernel\\1e56bb8e-4484-4147-a103-cc1f622a92e2",
+  "package_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\TEST_ONLY-dossier\\fbe53078-2f7d-4e31-992d-f81077169a14\\1\\proof-package",
+  "proof_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\3c344a66-6c29-4aff-b1e6-4f01cbf12739\\response\\candidate.lean",
+  "verification_policy_version": "lean-core-closed-tactics-native-axioms-v1",
+  "verification_command": [
+    "C:\\Users\\Administrator\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+    "--json",
+    "--memory=512",
+    "--threads=1",
+    "C:\\Users\\Administrator\\Documents\\ChatGPT\\吃饭了\\validation\\m4-7\\manual-return-jobs\\3c344a66-6c29-4aff-b1e6-4f01cbf12739\\kernel\\1e56bb8e-4484-4147-a103-cc1f622a92e2\\Verify.lean"
+  ],
+  "verification_exit_code": 1,
+  "proof_package_hash": "0c339f70474ccff5da28c04c9f51e25939fb998dcace95e2e3d95c5f31c9f973",
+  "proof_source_hash": "6512cfd664a86da499e9cd1a6d4bb83e04522b7ce7c40ce75aefde6e918c1cc6"
+}
